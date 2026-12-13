@@ -1,0 +1,709 @@
+EMPodCat, el pòdcast d'urgències i emergències mèdiques en València.
+Bon dia a tothom. Un altre dia més, ací a l'EMPodCat, on estem ja els tres habituals.
+Per una banda tenim a Xavi Basurto, metge d'urgències a l'Hospital de Figueres, autor del blog UrgemCat i el podem trobar a Twitter i a Facebook com UrgemCat.
+Què tal, Xavi?
+Hola, bon dia. Bé, molt bé, amb moltes ganes d'explicar algunes coses interessants. Aviam què surt avui.
+Per l'altra banda tenim l'Albert, Albert Homs, @emermedpirineus a Twitter i Mastodon, que és infermera d'urgències de l'Hospital Transfronterer de Cerdanya i també de l'avançada Alfa 202. 
+Sí senyora.
+Què tal, Albert?
+Molt bé, molt bé, molt bé.
+Avui amb molt merder intentant fer funcionar tota la plataforma tècnica. Això comença a ser un clàssic ja, sempre merders, en fi.
+I per l'altra banda... Jo soc Adriana Delgado, metgessa d'Urgències Hospitalàries a l'Hospital de Xàtiva, el Lluís Alcanyís i em podeu trobar en el meu blog Urgente y crónico i també a Twitter com @kubobinsky
+Però bé, a banda dels tres habituals tenim ui d'invitada una companya que aprecie molt, que es diu Sílvia Navarro, que és infermera del Servei d'Emergències Sanitàries de la Comunitat Valenciana.
+I és especialista via EIR en obstetrícia i ginecologia, Aka Comare.
+Què tal, Sílvia?
+Hola Adriana, molt bé.
+Gràcies per presentar-me. M'has presentat molt bé.
+Actualment, Sílvia treballa a la Unitat de Suport Vital Avançat de Xàtiva i és el motiu pel què ens coneguem.
+Ens veiem per les urgències.
+I, bé, hui de que parlarem? Començarem per la novetat i actualitat, no?
+Què mos porteu?
+Sí, de fet, és actualitat, però ja era actualitat quan vam gravar l'episodi anterior, el que passa que la vam gravar just l'endemà que va sortir.
+És un tema que a mi personalment m'interessa molt, però alhora soc molt escèptic.
+Mireu, resulta que el 26 d'octubre el Ministerio de Sanidad del Reino de España va fer públic que iniciava els tràmits per crear l'especialitat d'infermeria de malalt crític, urgències i emergències.
+Ara aquí posaré una fanfàrria i  se sentirà... Perquè és una cosa que els metges ja teniu la vostra, que a més a més em consta que alguns d'aquí ja teniu el paperot i tot, pot ser?
+Sí, sí. Ja fa...
+Jo encara no, desgraciadament.
+Amb la seva polèmica també, no ho deixaré estar, però en el cas d'infermeria jo la veritat és que no l'esperava i de fet m'ha sorprès molt positivament aquesta notícia.
+També haig de dir que hi ha hagut una miqueta de safareig, perquè resulta que tant la nostra societat, la SEMES, bé, la nostra, en aquest cas, jo soc soci de la SoCMUE, que alhora és soci de la SEMES, de la Sociedad Española de Medicina de Urgéncias, 
+sembla que no li mola massa la idea que aquesta especialitat, que és l'especialitat d'infermeria de malalt crític, urgències i emergències, que ens barregem amb els de crítics. 
+Es veu que els que van fer aquesta petició o la van gestionar o als que el Ministeri ha fet cas és una societat, la Sociedad Española de Enfermeria de Urgéncias y Emergéncias i una societat més o menys semblant de malalt crític.
+Diria que a la Sociedad Española de Medicina Intensiva y Crítica tampoc li mola massa aquesta idea que aquests dos anys de l'especialitat infermera siguin compartits entre crítics i urgències.
+No ho sé, veurem. Jo ara, després del resultat de les últimes eleccions al Reino de España, si ja era escèptic abans, ara encara ho soc més.
+Em sembla que això passarà com aquella famosa setena especialitat d'infermeria, aprovada l'any no sé quin, especialitat de mèdico-quirúrgica.
+Les altres sis estan totes en marxa i cada any s'hi presenta gent a les proves de formació sanitària especialitzada.
+Per totes les especialitats d'infermeria, menys per aquesta, la mèdico-quirúrgica, que ni és ni se l'espera.
+O sigui que no sé, veurem.
+Això que comencen els tràmits, ho especifiquen que significa això? Perquè ho veig molt ambigu, no?
+Per això dic que soc molt escèptic.
+Tinc alguns companys una miqueta més ben connectats que jo, que diuen això anirà de pressa.
+No ho tinc gens clar.
+Després hi ha un altre tema que és que no tinc gens clar llavors, com quedarà...
+Ara que comencem a tenir infermeres de pràctica avançada al territori, tot i que legalment la cosa és una miqueta així tèrbola, però sí que hi ha gent que s'està formant com una infermera de pràctica avançada.
+No sé massa bé com encaixarà això.
+Haig de dir que d'infermeria de pràctica avançada en urgències, que jo sàpiga, a Espanya no n'hi ha, però haig de dir que a França hi són i treballen ja.
+Nosaltres ja hem tingut algun servei amb helicòpter, que ha vingut l'helicòpter amb una infermera de pràctica avançada en comptes d'un metge per fer un trasllat.
+A França és una miqueta diferent el tema, és a dir, allà la llei va per davant de la formació, aquí al nostre país gairebé sempre és al revés.
+Primer fem les coses i després ja mirem si això ja, si la llei ens deixa i tal.
+M'ha semblat interessant comentar aquesta part. Les infermeres que ens escolteu tenim esperances.
+Soc escèptic, però alhora estic esperançat que això pugui tirar endavant. Ja ho veurem.
+N'anirem parlant. Jo només volia comentar això d'actualitat.
+Jo crec que podem anar al tema, ja, si vols, Adriana.
+Perfecte.
+Doncs el tema del que parlarem hui és l'assistència al part extrahospitalari.
+I per això de convidada ha vingut Sílvia perquè és la persona ideal per comentar-nos com és l'assistència en este ambient.
+Perquè la majoria dels parts, al final, es donen en un ambient hospitalari, controlat, 
+però moltes vegades tenim la situació que hem d'atendre una dona que comença un treball de part fora de l'hospital i normalment no estem preparats perquè és una situació un poquet especial. 
+Ja no és només com a metges i infermeres d'assistència extrahospitalària, sinó que alguns companys d'atenció primària també tenen eixa sort d'atendre parts.
+I ara que diem això d'extrahospitalari, ja que has dit d'entorn diferent, controlat i tal, penso que un servei d'urgències en què no hi ha una porta separada per l'obstetrícia i la ginecologia gairebé entraria en aquesta categoria.
+Un nostre servei ens passa, per exemple, més o menys ens neixen entre un i dos nadons cada any al servei d'urgències.
+i per molt hospital que siguem gairebé el considero un part extrahospitalari, perquè com et trobis allà que encara no ha arribat ningú, passes una estona interessant.
+Sí, això ha de ser com un malson, però bueno.
+A mi m'agraden, però és un moment interessant, sí.
+Bé, doncs, si voleu comence a parlar un poc del tema.
+Fantàstic, sí.
+Doncs, per començar a parlar del tema, volia fer una breu introducció per a definir què és un part normal o fisiològic.
+Un part normal es tracta d'aquell en què el treball de part s'inicia de forma espontània entre les setmanes 37 i 42 de la gestació, 
+el nounat naix en posició cefàlica i tot el procés es desenvolupa i acaba sense complicacions, ni per a la mare ni per al nadó, de manera que no requereix intervencions mèdiques rutinàries.
+En canvi, el part extrahospitalari és aquell en què el naixement es presenta de forma imprevista i no planificada.
+Per tant, no l'hem de confondre amb el part a casa, que sí que està planificat, compta amb personal qualificat i disposa d'un pla per a resoldre possibles complicacions o per a traslladar a la dona a l'hospital si fora necessari.
+A més, en el part extrahospitalari que ocorre fora de l'entorn hospitalari ens trobem sense el suport tecnològic ni els recursos materials i humans necessaris per a fer front a possibles complicacions.
+Per aquest motiu, sempre es considerarà un part urgent, ja que pot derivar en urgències vitals tant per a la mare com per al nounat.
+Així, doncs, un part extrahospitalari pot ser perfectament un part fisiològic.
+De fet, la majoria de vegades no haurem d'intervindre per a res.
+Tot i això l'hem de tractar sempre com una urgència perquè, si sorgixen complicacions, són molt difícils de solucionar en eixe entorn.
+Aquesta situació exigix prendre decisions ràpides amb recursos limitats.
+Cal garantir la seguretat, preservar la intimitat de la dona, i valorar l'estat del nounat, 
+i per tot això, sempre que el temps i les condicions ho permeten, la prioritat serà el trasllat segur de la gestant a un centre hospitalari. 
+Bé, jo he tractat de buscar dades de la incidència del part extrahospitalari a la comunitat valenciana, però no ho he aconseguit, encara que les he demanades no m'han arribat.
+En lloc d'utilitzar dades oficials, utilitzaré dades personals per a parlar d'aquesta incidència, com són la meva experiència i les vostres.
+Jo volia preguntar-vos, en la vostra trajectòria professional, quants avisos heu fet en què el motiu de la consulta ha sigut part en curs i, de tots ells, quants n'heu assistit al part?
+Jo et diria que he tingut molt mala sort i no he fet cap part extrahospitalari amb 25 anys.
+Sí que he anat a gent que estava amb treball de part i sí que semblava que estigués a punt de parir o gent que ja havia parit,
+però que jo hagués d'estar allà present mentre paria, diria que per desgràcia, perquè si tot va bé ha de ser xulo, però no m'ha tocat mai. 
+Què vols que et digui? No ho sé.
+Bé, i l'Albert o l'Adriana?
+A mi igual, a fora, en tots els anys d'ambulància no m'han tocat cap.
+A dins l'hospital, a dins del servei d'urgències aquest nostre que és partit i tal, doncs uns quants, però a fora no.
+Jo només en treball de part i varen ser dos casos de parts criptogènics o això deia la xiqueta, i clar, no sabíem de quant de temps estaven els dos casos, que m'han tocat a més en atenció primària.
+I estava ja dilatada, no em va tocar fer tot el procés sinó que van vindre els companys de l'avançada i la dona se'n va anar. 
+Bueno, les dues dones. I ja va parir a l'hospital per lo que realment no va ser d'un part extrahospitalari, sinó en un procés de part i se va desplaçar.
+Aixina que, per sort, jo ninguna
+Molt bé. Bé.
+Jo haig de dir que en el meu servei sí que sé de gent que n'ha tingut de parts extrahospitalaris i més d'un, eh?
+I algun part complicat, de preterme, de natges i que s'ha de fer reanimació i xungo de veritat.
+Però la resta crec que tots han anat bé.
+Doncs, més o menys, estem tots en el mateix nombre.
+En la meva experiència, jo he anat a nou avisos de part en quinze anys, sense comptar els de comare, en el carrer, 
+dels quals quatre ja estava el xiquet fora, altres quatre la dona va a parir a l'hospital i només hem atès un part. 
+I va ser fa sis mesos, doncs està calentet.
+Recorde eixe dia que us vaig veure.
+Però si que ocorre rarament.
+ Això sumat al fet que mai atenem ni tan sols a les urgències de l'hospital, ja que els paritoris ho assumeixen tot, excepte en el hospital d'Albert, però en teoria els paritoris...
+A Catalunya en molts hospitals comarcals la porta d'entrada és comuna.
+Sí que hi ha hospitals grans on hi ha dues portes, la porta d'obstètrica i ginecologia, però el triatge, diguéssim, la primera porta és comuna.
+Com que no tenim presència del personal obstètric, tenen 20 minuts per arribar, doncs aquests primers 20 minuts, si la cosa s'accelera, et toquen a tu.
+Que no passa gaire sovint, però bé, sí, sí.
+Dic el meu, però no és només el meu, altres del país que estan igual, no sé quants devem ser, una quinzena, una vintena, potser que estem igual.
+Sí, pot ser.
+Al nostre hospital són dues entrades diferents, però pot passar que per la mateixa entrada nasca el xiquet.
+Aleshores, per tot això i perquè està involucrat un xiquet en aquest tipus d'avisos, fa que com a poc siga un avís que genera molta inquietud.
+Per això us explicaré què hem de fer a l'hora d'enfrontar-nos a l'assistència d'un part.
+En primer lloc, és molt important saber de quin tipus de part es tracta i per això és imprescindible fer una bona anamnesi.
+Haurem de recollir tota la informació possible, tant de la mare com del fetus.
+Per a fer-ho disposem d'un document com és la cartilla del embaràs, on podrem trobar totes les dades disponibles del control gestacional.
+Però, si no disposem de la cartilla o si no estem acostumats al seu maneig, haurem de fer les preguntes directament a la mare.
+Una de les dades més importants serà la fórmula gestacional, és a dir, els embarassos, parts, avortaments i cesàries prèvies,
+perquè és important saber si la dona és primípara o multípara.
+I, d'altra banda, l'edat gestacional serà determinant a l'hora de prendre decisions, ja que ens indicarà si el fetus és a terme, és a dir, si està entre la setmana 37 i 42 de gestació,
+que seran nadons amb un procés de reanimació molt més senzill, o, si és preterme, menys de 37 setmanes de gestació, que seran nadons que requeriran majors mesures de suport. 
+A més, l'edat gestacional ens marcarà el límit de la viabilitat.
+És a dir, en fetus amb menys de 23 setmanes de gestació, no caldrà reanimar.
+Entre les 23 i les 24 setmanes de gestació, haurem d'individualitzar cada cas.
+Tindrem en compte possibilitat de reanimació, la vitalitat del nounat i la distància a l'hospital.
+I sempre, sempre informarem els pares i ho consensuarem amb ells, la reanimació.
+i en fetus amb més de 24 setmanes, haurem de reanimar sempre.
+Si per qualsevol motiu desconeixem les setmanes de gestació, podrem fer-ne una estimació mitjançant l'altura del fons uterí.
+Així, mesurarem amb una cinta mètrica des de la símfisi del pubis fins al fons uterí i el nombre de centímetres coincidirà aproximadament amb les setmanes de gestació, aproximadament.
+Però també ens servirà de manera orientativa saber que quan el fons uterí es troba a l'altura del melic, correspon aproximadament a 22 setmanes de gestació, per això de la viabilitat.
+I per acabar l'anamnesi, i si tenim accés a les ecografies, aquestes ens poden aportar informació molt rellevant.
+Per exemple, el pes fetal estimat, la placenta, si és d'inserció baixa o normoinserta, el líquid amniòtic o la presentació, entre d'altres.
+Quan parles de la placenta, ara diré una bestiesa, segurament.
+La placenta baixa és quan la placenta la tenim per sota, més o menys, de la meitat uterina cap avall.
+Això, quan és el principi de l'embaràs, no és massa preocupant, però quan és el final, probablement, aquí hagis d'anar molt amb compte, no?
+I si és una placenta prèvia, ja no pot sortir per baix, per tant, no...
+Si tenim aquesta informació, és molt important, perquè si és una placenta prèvia o una placenta d'inserció baixa no hem de retardar el traslladar.
+Hem d'anar a l'hospital. Eixa dona no parirà. Hauran de fer-li una cesària. D'acord?
+Per això és molt important tota la informació que hi hagi a les ecografies, que està a la cartilla del embaràs, però hem de saber buscar-ho.
+Una vegada feta l'anamnesi podem passar a l'exploració.
+Dins de l'exploració de la gestant, la realització dels maniobres de Leopold mitjançant la palpació abdominal es pot orientar sobre la estàtica fetal.
+Podrem obtindre informació sobre la situació del fetus respecte de la dona, és a dir, si està longitudinal, obliqua o transversa, la posició del dors fetal, si està a la dreta o a l'esquerra, 
+la presentació, si està en cefàlica o en podàlica i el grau d'encaixament.
+I una vegada completades tant l'anamnesi com l'exploració, ja podem fer-nos una ullada del part al qual ens enfrontem.
+Seguidament, haurem de preguntar-nos: la dona està de part o no està de part.
+Per això hem de saber que el part passa per tres etapes, la dilatació, l'expulsiu i el deslliurament.
+El període dur de part, és a dir, quan la dona realment està de part, començarà quan hi haja una dilatació de 4 centímetres i una dinàmica regular establida.
+Des que comença aquest període actiu fins a la dilatació completa tindrem marge per traslladar la dona.
+Per tant, per a veure si estem de part haurem de valorar la dinàmica uterina i la dilatació.
+Començarem per la dinàmica uterina.
+D'una banda, analitzarem la freqüència i la regularitat de les contraccions. I de l'altra, la intensitat i la duració.
+La contracció funciona, a mesura que avança la contracció notarem que l'abdomen cada vegada és més dur, especialment al fons uterí.
+Augmentaran progressivament la intensitat i el dolor fins arribar a un pic màxim.
+I a partir d'aquí, descendirà el dolor i la duresa i es produirà un període de repòs entre contracció i contracció.
+Així, doncs, tindre tres contraccions cada deu minuts de manera regular i que aquestes tenen una duració d'almenys un minut és un indicatiu que el procés de part ja està establit.
+Amb tota aquesta informació que hem recopilat, des de l'anamnesi fins a com està la dinàmica uterina, podem fer servir el test de Malinas, 
+que es tracta d'un test orientatiu que ens servirà per a prendre la decisió de si hi ha marge per al trasllat o si haurem d'atendre el part en el lloc
+Aquest valora 5 ítems, que són la paritat, si es primípara, secundípara, la duració del part, quant de temps porta la dona amb contraccions, 
+la duració de les contraccions, és a dir, si duren un minut, més o menys, l'interval entre contraccions, el que hem parlat de tres contraccions cada deu minuts, i si s'ha produït ja el trencament de la bossa o no.
+Tot això s'avalua amb una puntuació de 0, 1 i 2 i, si obtenim menys de cinc punts, ens donarà marge per a fer un trasllat segur, fins i tot en una unitat bàsica.
+Entre 5 i 7 punts haurem de prestar especial atenció a la paritat, al temps de trasllat a l'hospital o a les ganes d'espentar de la dona.
+I, amb eixes dades, decidirem.
+I més de 7 punts. sumat a que la dona tingui ganes d'espentar, serà un part imminent.
+Sílvia, és la mateixa escala o eina que fan servir intrahospitalàriament per saber si una dona pot marxar cap a casa mentre està amb contraccions i ja tornarà d'aquí a sis hores, o fan servir uns altres paràmetres?
+No, el test de Malinas és enfocat a l'extrahospitalària.
+Dins de l'hospital tenen més ferramentes.
+Fan també tacte vaginal, tenen un cardiotocògraf que registra la dinàmica uterina, si és regular, si no és regular, 
+no estàs tu amb la mà posada a veure, i comptant amb el rellotge, posen el monitor i veuen si té contracció, si no, i després de l'exploració vaginal, decideixen si pot anar a casa o no.
+I la teva impressió és que aquest, el Malinas, hi podem confiar-hi o no? O et sembla així, així?
+Jo crec, com he dit, si té menys de 5 punts està tot molt clar. I si té més de 7, està molt clar, també.
+Però entre 5 i 7 punts hem de valorar.
+Hem de valorar quan tenim fins a l'hospital. Si són 5 minuts o és una hora, el que he dit tot açò.
+Si la dona té ganes d'espentar o no, si té ganes d'espentar, pot ser que no hi haja molt de marge.
+Jo tinc un dubte del test de Malinas, Sílvia. Quan parla de paritat, és paritat en general o és part vaginal previ?
+És part vaginal.
+Si el part anterior ha estat per cesària, seria una paritat, doncs...
+Zero, sí.
+D'acord, perfecte
+Ara bé, si arribem a aquest punt, que és el que m'esteu preguntant, i encara no tenim clar si estem de part o no, o si el part és imminent o no, haurem de realitzar l'exploració vaginal, d'acord?
+Que és més fiable que el test.
+Aleshores, el tacte vaginal és una tècnica que consisteix en la introducció de dos dits per la vagina de la gestant per a buscar el coll uterí.
+En tot moment, serà molt important preservar la intimitat de la dona, demanar-li permís i consentiment verbal i utilitzar guants estèrils.
+Una vegada trobat el coll de l'úter, en valorarem la posició, la consistència, l'esborrament i la dilatació.
+Un coll de consistència dura, posterior, d'entre 1 i 2 centímetres de longitud i amb una dilatació d'entre 1 i 4 centímetres indicarà que la dona encara no està en període actiu de part i que tenim molt de marge.
+En canvi, un coll uterí centrat, bla, esborrat i amb una dilatació d'entre 5 i 10 centímetres ens confirma que estem en fase activa de part.
+És a dir, que la dona sí està de part.
+I si tenim 10 centímetres de dilatació més deixos d'espentar per part de la mare, estarem davant d'un part imminent.
+Cal recordar, que no s'oblide, que no farem mai un tacte vaginal si sospitem de placenta prèvia, si hi ha un sagnat important o si no tenim clar com fer-ho.
+Aleshores, l'exploració vaginal és el gold estàndard per a veure quan, més o menys, ens queda.
+Una pregunta.
+Dius si sospitem placenta prèvia?
+O sigui, la sospitarem perquè està escrita en algun lloc?
+O tinc alguna altra informació que em pugui fer pensar que té una placenta prèvia?
+La informació de la mare, que ho sap tot.
+La mare sap tot el que l'hi ha passat durant la gestació o les ecografies.
+Si no, no hi ha manera de saber-ho.
+Si hi ha un sagnat, molt important. Un sagnat, ho podem sospitar, per això he posat si hi ha un sagnat no fer-ho.
+I Sílvia, a títol personal, perquè imagine que cada situació no està posada en una guia clínica, però, 
+per exemple, que és una de les coses que més por me fa, és... en els embarassos críptics o estes persones que no porten res de control, tu creus que val la pena fer l'exploració o no? 
+No s'ha controlat, no? Entenc que és açò.
+Exacte, perquè ara veiem situacions paregudes, doncs, de dones sobretot migrants, que baixen a fer la temporada de la fruita i se'n van i o no porten dades o no hi ha comunicació.
+En estos casos, tu què has fet o què creus que val la pena fer?
+Si no estem segurs, no el farem. d'acord?
+Si la dona està de part imminent, té ganes d'espentar i el nadó ja està en un tercer o quart pla, tenim altres senyals.
+El perineu no s'abombarà, començarà a veure's un poquet el cap.
+Si no ho tenim clar, no ho fem.
+Vale, moltes gràcies.
+Ara sí, tenim una dona amb 10 centímetres amb ganes d'espantar i ha arribat el moment d'atendre l'expulsiu.
+I com l'atendrem?
+Doncs com si fora el part número 100 que atenc. No podem mostrar ni por, ni inseguretat.
+Tenim els coneixements, estem preparats per a fer-ho.
+Aleshores, buscarem un lloc còmode, tranquil i, si és possible, amb bona temperatura.
+Preservarem sempre la intimitat de la dona i respectarem la seua voluntat i a més transmetrem tranquil·litat.
+I què necessitem per atendre el part?
+Sempre portarem a mà el kit de parts i el material de reanimació.
+En el meu servei tenim una motxilla pediàtrica on tenim tot el material de reanimació i un kit que està dins.
+Aleshores, sempre el portem tot junt.
+I per asistir-lo, doncs, adoptarem una postura còmoda, tant per a nosaltres com per a la dona.
+L'ajudarem a controlar la respiració durant les contraccions i veurem que espenta espontàniament.
+Visualitzarem com el perineu s'abomba i veurem eixir el cap fetal.
+En eixe moment, protegirem el perineu amb una compresa. Si pot ser calenta, millor.
+I només, només acompanyarem el cap durant la deflexió per evitar possibles esquinçaments vaginals.
+Una vegada tenim el cap fora, deixarem que ell continuï fent la rotació externa.
+Mentre introduïm un dit, per a comprovar que no hi haja voltes circulars de cordó.
+No tocarem res, tret que hi haja una volta circular molt estreta que impedisca l'eixida del fetus.
+En aquest cas, si és necessari, tallarem el cordó i finalitzarem el part, com més pronte millor perquè una vegada tallem el cordó hem tallat el subministrament d'oxigen.
+Només tallarem el cordó en aquesta situació, si té una volta circular i no està molt estreta, podrà eixir la circular.
+Després de treure el cap, el fetus realitzarà una rotació interna dels muscles per presentar el millor diàmetre i permetre'n la eixida.
+Acompanyarem la eixida del muscle anterior sense traccionar amb un moviment cap avall i seguidament eixirà el muscle posterior amb un moviment cap amunt.
+I després d'això, la resta del cos eixirà sense problemes.
+I aquí és on haurem d'anar amb compte, que no ens caiguin.
+Estan resbaladizos.
+Un cop s'ha sortit la segona espatlla, això va de pressa.
+T'imagines? O fas tot bé i se te cau. Això ja és...
+Ja ha passat, ja ha passat. Ha passat més d'una vegada i més de dues, això.
+Ara he vist, allò típic de les pel·lícules de posar els homes a escalfar aigua perquè no donin pel cul,
+ai, perdó, ara ens trauran de l'Spotify per dir paraulotes,
+Almenys té una utilitat.
+O sigui, no és només que l'home l'enviïs allà perquè no molesti, sinó que si t'escalfen les compreses, doncs mira, almenys ha fet alguna cosa útil.
+La compresa calenta aquesta que has de posar el perineu.
+Està demostrat que amb compreses calentes el perineu es disten millor i prevé els esquinçaments vaginals.
+Bé, continue, eh?
+Una vegada s'ha produït el naixement, anotarem l'hora i aplicarem les cures necessàries al nounat.
+En primer lloc, l'eixugarem i l'estimularem, amb l'objectiu que comenci a respirar per si mateix.
+Retirarem draps o la roba banyada.
+L'envoltarem en teixit secs,
+si és possible, prèviament calfats, com hem dit. L'home que vaja a calfar draps.
+Això es pot escalfar al microones?
+Pregunto. Podem fotre una tovallola al microones i escalfar-la allà?
+Això funciona? No ho he provat mai.
+Jo tampoc, però potser sí. Haurem de provar-ho.
+Si no explota el microones, jo no sé si es pot posar roba...
+Un calefactor.
+En fi, idees de bomber, no em feu gaire cas.
+Si algun dels oients vol provar-ho, que mos ho comente i... Potser ens denuncien perquè fem un incendi, però bé.
+Bé, no cal que ho proveu. Ho acabo de provar i sí, efectivament, podem escalfar roba al microones i surt ben calenteta.
+Bé, li posarem el gorret per evitar la pèrdua de calor pel cap i això és de màxima importància, evitar la hipotèrmia del nadó.
+Si plora o respira amb normalitat, el deixarem en contacte pell amb pell, mantenint una vigilància estreta per la nostra part.
+A continuació, realitzarem el pinçament tardà del cordó umbilical.
+És entre un i tres minuts després del naixement o quan deixe de bategar. No tenim pressa.
+Per a fer-ho, pinçarem el cordó al voltant de 4 centímetres de l'abdomen del nadó, col·locarem una altra pinça a un centímetre d'aquesta en direcció cap a la mare i tallarem pel mig de les dues.
+No té més misteri.
+Recordar que si no disposem de tisores estèrils, no tallarem el cordó.
+També realitzarem el test d'Apgar al minut i al 5 minuts de vida i només en cas que el nadó no respire a normalitat, 
+tinga un baix to muscular, freqüència cardíaca alterada i no responga a l'eixugat ni a la estimulació, pinçarem-ho de manera immediata i passarem a mesures de suport vital. 
+I una vegada atès el nadó, passem a la tercera etapa del part, que és el deslliurament.
+Aquesta fase es produeix després del naixement i consisteix en l'expulsió de la placenta, el cordó i les membranes.
+El més habitual és que es produïsca espontàniament entre 10 i 30 minuts després de l'eixida del nounat.
+Per a prevenir l'hemorràgia postpart, prendrem diverses mesures.
+En primer lloc, realitzarem un maneig actiu del deslliurament, mitjançant l'administració d'uterotònics, com ara l'oxitocina o la carbetocina.
+Les anomene perquè a nosaltres ara, en el nostre servei, ens han llevat l'oxitocina i ens han posat carbetocina.
+Aleshores, cal tindre en compte que la tracció controlada de cordó no hauria de fer-se per personal no experimentat, perquè correm el risc de trencar el cordó, i això sí que és un problema.
+I com sabrem si la placenta s'ha després?
+Doncs buscarem els signes de despreniment placentari.
+Colocarem, per exemple, una pinça a nivell de la forqueta vulvar i si es produeix un descens d'aquesta pinça ens indicarà que la placenta està desprenent.
+Podem aplicar també la maniobra de Küstner, que consisteix en pressió suprapúbica cap avall i cap amunt.
+I si observem que aquesta pinça puja i baixa quan nosaltres pressionem, serà senyal que encara no s'ha després la placenta.
+En canvi, si no es mou la pinça quan jo pressione, és senyal que s'ha després la placenta.
+Altres signes orientatius poden ser sagnat, sobtat i autolimitat, i que la dona presenti una altra vegada ganes d'espentar.
+Quan la placenta es trobe ja a la vagina, traccionarem lleugerament per a facilitar-ne l'extracció, al mateix temps que la fem girar sobre sí mateixa, deixant-la eixir per gravetat.
+Tot seguit, reservarem la placenta per a la seua comprovació i ens l'emportarem a l'hospital.
+Finalment, realitzarem massatge uterí per a comprovar que l'úter es troba contret.
+A uns dos dies per damunt del melic haurem de palpar l'úter dur com una pilota de tennis.
+Això és senyal de què està contret.
+Els fàrmacs que has comentat, els uterotònics aquests, sempre els posarem?
+Sempre. Això és el maneig actiu del deslliurament.
+I el maneig actiu consisteix en l'administració d'uterotònics, el massatge uterí i és per a prevenir la hemorràgia postpart.
+També podem fer un maneig que el deslliurament siga espontani, però està demostrat que això prevén la hemorràgia postpart.
+Per això se recomana en totes les guies.
+Continuem.
+Una vegada realitzat tot això, ens prepararem per a l'evacuació de la mare i el nadó a l'hospital.
+Traslladarem el nounat i la mare, preferiblement en contacte pell amb pell i amb totes les mesures de seguretat possibles.
+En aquest sentit i sense tindre jo cap conflicte d'interès, perquè no cobre res.
+Des de fa un any, en el nostre servei s'està implantant un dispositiu anomenat kangoofix, que és de la casa Ferno, i consisteix en un sac per al nadó que incorpora unes corretges per ancorar-lo a la llitera, 
+de manera que la mare i el nounat poden viatjar junts i amb els cinturons de seguretat posats. 
+També durant el trasllat farem un preavís hospitalari i mantindrem la continuïtat de cures tant de la mare com del nounat.
+A més, si és el desig de la mare, afavorirem l'inici de la lactància materna.
+Tot i que durant el trajecte pot resultar un poc complicat, si es donen les circumstàncies adequades, és molt recomanable intentar-ho.
+I res, després d'això arribarem a l'hospital, ens farem una foto i estarem tots molt feliços, perquè és de veres que si l'avís va bé i tot ix bé, són avisos molt bonics.
+Comparat amb el que veiem cada dia, estos són avisos bonics.
+Sí, sí. Aquest no és morralla, no és misèria humana contínuament.
+Això del kangoofix m'ha agradat. Això dius que ho teniu a la comunitat valenciana?
+Un moment, un moment. Vaig a puntualitzar, l'estan implantant.
+Han posat set o vuit unitats per provar, perquè em pareix que és costós. I a la nostra unitat, sí, el portem i, de fet, al part que vaig fer fa 6 mesos, el vam posar.
+Es va estrenar. Molt bé.
+No pell amb pell perquè el nadó va dins del sac, però, clar, hem de prioritzar també la seguretat.
+I abans de tenir això, què fèieu servir?
+El xiquet damunt la mare. I la mare, sí, amb el cinturó, però el xiquet, res.
+I això serveix per nounats només o per lactants també?
+O sigui, va per pes?
+Realment el dispositiu és per a parts, per a trasllat amb contacte pell amb pell, perquè per a nadons i xiquets tenim un altre dispositiu, que no se si el dueu vosaltres, que se denomina KiddieSafe.
+Sí, nosaltres tenim alguna cosa d'aquestes. Ara, amb el nou concurs, ens han posat un que té talles diferents i tot.
+Estic pensant que, de forma, igual el petit, quan vagi a treballar el proper dia, ho miraré.
+Que el petit igual té una forma i una forma de fixar molt semblant a això que ens has comentat.
+A les notes de l'episodi posarem una presentació i diferents imatges del que ens va explicant la Sílvia.
+I allà podreu veure aquest dispositiu, que bàsicament és com ho explica ella, és un sac que té unes diferents corretges que es lliguen.
+Jo tinc un dubte, m'ha quedat un dubte.
+El moment de mirar si té una volta cordó en el coll, és just quan el nadó ja ha tret el cap, però necessito posar el dit per palpar el cordó o ja el veuré sense jo manipular res?
+Em pensava que ja ho veuria espontàniament, que té el cordó en el coll, però he entès que explicaves que s'havia de fer un tacte i palpar el cordó i dir, d'acord, sí, està aquí... i està tens i està apretat.
+És així?
+De vegades no es veu.
+Si és una volta de cordó que està molt fluixa pot ser que mentre està rotant potser la veiem.
+Si està molt apretada i impedix l'eixida, de vegades hem de posar el disc per palpar un poquet per veure si està o no.
+I si hi és i està apretat, ho notaré fàcilment que allà hi ha una cosa que és patològica?
+Clar, tu notaràs el cordó que és una cosa redona, molt blaneta, com una gelatina i el palparàs.
+I si poses el dit i sense estirar molt, pots posar dos dits o moure'l un poquet, és que està fluix.
+Si tu poses el dit i veus que està molt estreta, potser haurem de tallar.
+És molt controvertit perquè una vegada has tallat, ha d'eixir. 
+Ja, ja.
+I encara hem de treure el nen. És controvertit.
+Però si creus que pot eixir, que la majoria de vegades hi han voltes de cordó, no passa res.
+Si veig que no pot eixir, es col·loca i no treure els muscles, doncs talla i fa l'acompanyament cap a baix per a treure'l.
+I per tallar-ho, per on ho tallo això?
+Si me poso amb unes estisores com pugui al costat del coll i tallo?
+Sí, de la mateixa manera que tallareu quan ha eixit.
+Ja, però quan està fora tinc dos pams de cordó per tallar libremente.
+Clar, és que el lloc és petit.
+Si has passat el dit, per davall passes una pinça i al costat passes l'altra. I al mig talles.
+O sigui, ho haig de fer igualment amb les dues pinces i després tallar pel mig.
+Sí, sí, sí. Si no, el sagnat pot ser... Sempre amb dues pinces, d'acord?
+Clar, clar, clar. És veritat.
+Ara m'has posat més nerviós i tot, eh?
+No, no. És complicat que si té una circular apretada, és molt raro que vaja tan bé i isca tan pronte.
+No isca, sinó baixe, perquè el nadó, després de la dilatació, ha de baixar pels plans del tot.
+D'acord? Aleshores, quan el té molt apretat, li costa més baixar o se queda en un tercer pla i no pot baixar.
+Jo volia donar-vos tranquil·litat, eh?
+Jo crec que ens has posat més nerviosos perquè com més saps més por tens de totes les complicacions que pots tenir.
+Home, però clar, és que estem assumint que anirà... Mira, gran diferència de metges i infermeres.
+Hòstia, les infermeres quan hi ha un part ens posem contentes i no passa res.
+En canvi, els metges senten un part i es caguen a sobre, que només pensen en les complicacions.
+Hòstia, que la majoria van bé, tu.
+Que sí, que sí, no...
+Ja, ja, però si tens la sort de ser la gafe del teu equip... et tocaran a tu totes estes coses.
+Però això me dóna tanta por, perquè jo sóc una de les gafes del meu servei.
+Això passa amb el temps, eh? No pateixis que ja vindrà algú més gafe que tu, tranquil·la.
+Això espere.
+En el meu equip, quan anem a un part, van tots feliços, eh?
+Sí, és clar. Jo també hi aniria amb tu, feliç, saps?
+Home, clar.
+Bé, continue?
+Sí, sí, sí.
+Doncs fins aquí han anat tot bé encara que tingueu por.
+Però ara ve lo pitjor.
+Ara hem d'estar preparats per si ocorre qualsevol de les complicacions del part.
+He fet un resum de les més importants i en primer lloc ens trobarem la hemorràgia postpart.
+La hemorràgia postpart es definix com la pèrdua de 500 mil·lilitres de sang després del part o durant les primeres 24 hores.
+Les causes principals segueixen una regla mnemotècnica molt fàcil de recordar, que és la regla de les quatre T's.
+La primera és la T de to, és a dir, l'atonia uterina.
+La segona és la T de traumatismes del canal del part, com poden ser la episiotomia, els esquinçaments, la inversió uterina.
+La tercera és la T de teixit, és a dir, retenció de restes placentàries.
+I la última és la T de trombina. on s'inclouen els trastorns de la coagulació de la mare.
+Bé, per a tractar hemorràgia postpart per atonia uterina, que és la més comuna que trobarem, actuarem de manera escalonada començant, com he dit abans, pel deslliurament.
+En el deslliurament farem mesures preventives, que són l'administració d'oxitocina, 5 unitats intravenoses o 10 unitats intramusculars o carbetocina.
+Farem el massatge uterí i, una vegada fet això, podem deixar una perfusió de manteniment amb oxitocina i cristal·loides.
+Si, malgrat aquestes mesures preventives es produeix la hemorràgia, que no pots controlar, l'ordre de actuació serà el següent.
+Massatge uterí.
+En segon lloc, sondatge vesical, ja que, si la bufeta està plena, pot impedir que l'úter es contraga correctament. Per això hem de buidar-la.
+En tercer lloc, posarem una segona dosis d'oxitocina si l'hem posada d'entrada. Administrarem una segona dosis de cinc unitats.
+En canvi, si havíem utilitzat la carbetocina o si aquesta segona dosis d'oxitocina no és efectiva, passarem directe als fàrmacs de segona opció.
+Àcid tranexàmic, igual que en el xoc hemorràgic, administrarem un gram intravenós.
+Uterotónics de segona línia.
+Començarem amb la metilergometrina intramuscular,  sempre recordant que està contraindicada si hi ha tensió arterial elevada, la dona ha tingut eclàmpsia o preeclàmpsia o si en eixe moment té la tensió alta.
+O bé, ja passarem a altres opcions com el carboprost intramuscular o el misoprostol sublingual.
+Nosaltres en el nostre servei arribem fins a la metilergometrina. Fins ahí.
+No sé vosaltres, però podrem administrar fins all meterghin.
+Pots fer una descripció de com ha de ser aquest massatge uterí, pels que fa dies que no en veiem?
+Sí. El pots fer bimanual.
+Posem un o dos dits per damunt del melic, posem les mans i fem com si fórem a sarpa.
+Com si fóra què, perdona?
+Com a amassar pa.
+No sé si es diu així, en català.
+Fem cercles, cercles. I farem, i farem. i per davall notarem com una pilota de tennis que està dura.
+Això, l'úter està contret. Si no notem això i notem el ventre bla, és que l'úter no està contret. Està amb una atonia.
+Ok. I fent el massatge uterí, l'objectiu seria que notés aquesta pilota de tennis?
+Sí. Eixa estimulació és per a que es contraga.
+I haig de fer... És una pressió que haig de fer força, de veritat, o és un massatge, per dir-ho de manera?
+Has de fer un poquet de força.
+De fet, haurem de dir-li a la dona perquè farem un poquet de mal.
+O sigui, s'ha de fer amb una intensitat important, eh?
+Sí, sí, no és com donar un massatge a la pell. Hem de aprofundir un poquet.
+Val, val. Perfecte.
+L'oxitocina endovenosa, aquesta l'hem de diluir en una bosseta i anar fent, o embolada, o com va això?
+El primer bol l'hem de posar sense diluir.
+I després podem posar, sí, una perfusió. Entre 10 i 40 unitats d'oxitocina més 500 de cristal·loides, sèrum fisiològic o ringer lactat, a 125 mil·lilitres hora. I eixa la deixem que vaja passant.
+Molt bé.
+De fet, Sílvia, l'hemorràgia postpart és un dels criteris de transfusió massiva, no?
+Ara en l'hemorràgia postpart, si fóssim serveis d'emergències ultramoderns,
+podríem transfondre i merdes vàries que aquí segurament queden molt lluny del que s'ha de fer en primera instància, perquè un cop ha sortit el crio ja et pots començar a bellugar.
+Ja... Part de la feina ja la tens feta.
+I a més, és una urgència que a la llarga és quirúrgica.
+Hi ha altres coses que fan en el paritori i al quiròfan, que poden tallar l'hemorràgia, però nosaltres no disposem de res més, però a nosaltres és una emergència quirúrgica.
+És un xoc hemorràgic. Hem de traslladar ràpidament.
+Que són estes dones, no? Que al final acaben, moltes vegades, en una histerectomia si no podem controlar la hemorràgia.
+Una embolització, una histerectomia, sí.
+Una embolització, vale, clar.
+Estem parlant d'una situació molt greu i és el que diu Albert, si no portem sang és... Fer coses, anar ràpid i... 
+Una pregunta, això ho veuré jo després del deslliurament o abans també puc veure que sagna més de l'habitual?
+Potser que abans comence a sagnar, però la majoria de vegades és després del deslliurament perquè l'úter no s'ha contret.
+Una vegada es desprèn la placenta, les lligadures de Pinard fan que l'úter es contraga, ràpidament.
+Si això no funciona, és quan l'úter no es contrau. Aleshores, comença a sagnar. Eixa és la causa d'atonia uterina.
+Hi ha altres causes, com he dit, la retenció placentària de teixits, que si haja quedat un tros de placenta o de membranes dins, una inversió uterina.
+Una episiotomia també pot fer una hemorràgia postpart, però ara estàvem parlant de la atonia uterina. 
+És la més comú, per això l'explicat en profunditat.
+Fantàstic, molt bé.
+D'acord, passem a una altra complicació.
+Una altra.
+Vinga.
+Una altra complicació que ens podem trobar una vegada ja ha eixit el cap fetal és la distòcia de muscles. 
+Aquesta consistix en el encaixament dels muscles en els ossos de la pelvis materna.
+I el més habitual és que el muscle anterior xoque contra el pubis i no puga eixir.
+Per a solucionar aquest problema disposarem d'una sèrie de maniobres que dividirem en maniobres de primer i de segon nivell.
+En el primer nivell tenim la maniobra de McRoberts, combinada amb pressió suprapúbica.
+Consistix a realitzar un hiperflexió dels genolls i dels malucs de la mare cap al seu pit, mentre s'exercís una pressió suprapúbica moderada sobre el muscle anterior per tal d'alliberar-lo.
+Potser, si no veieu la foto, és molt difícil d'entendre, però és hiperflexionar les cames. Ho enteneu?
+Sí, sí, o sigui, flexionar les cames de la gestant i fer pressió suprapúbica, eh?
+Sí.
+Amb la gestant estirada panxa enlaire.
+Sí, sí, sí.
+Si amb això no hi ha prou, passarem a la maniobra de Gaskin, que és de segon nivell.
+Consistix a col·locar a la mare en quadrupèdia amb l'objectiu de modificar els diàmetres pelvians i afavorir l'eixida del muscle posterior.
+És molt important perquè, si després d'un minut aplicant una maniobra aquesta no resulta efectiva, haurem de canviar a la següent.
+Això hi ha moltes dones que en el moment del part, quan ja no t'escolten i simplement ja estan fent, adopten aquestes posicions de... La posició aquesta d'estirades panxa enlaire, poques dones els agrada parir així. 
+Les obliguem moltes vegades, però en els llocs on es fan parts més o menys respectuosos, les posicions aquestes no estirades panxa enlaire, vaja, 
+aquí aquesta en quadrupèdia no ho sé ben bé, però és una posició que acostumen a adoptar de forma natural moltes mares quan pareixen. 
+De fet, el mes fisiològic no és posició de litotomia, és de costat, en quadrupèdia, en cuclillas, no sé com es diu.
+Per això he dit quan estàvem parlant de la preparació del part, quan ateníem l'expulsiu, que buscarem una postura còmoda, tant per nosaltres com per la mare. Si la mare vol posar-se de costat, la posarem de costat.
+ Hi ha menys distòcies quan la mare adopta la postura que vol que si la posem en litotomia.
+D'acord? Continuem amb una altra complicació.
+El prolapse de cordó, d'acord?
+És una altra complicació en què podem trobar una nansa de cordó palpable i pulsativa localitzada per davant de la presentació a bossa trencada i es produeix la eixida per l'introit vaginal de la nansa de cordó.
+Ens trobem davant d'una emergència quirúrgica, ja que caldrà practicar una cesària urgent.
+Per això, haurem de traslladar a la dona ràpidament a l'hospital, aplicant unes mesures de suport específiques.
+Traslladarem a la dona en posició de Trendelenburg o genupectoral amb l'objectiu d'alleujar la pressió del cap fetal sobre el cordó gràcies a la gravetat.
+La posició genupectoral és molt bona alternativa, tot i que resulta complicada de mantenir a la llitera durant el trajecte.
+I això i tot haurem de fer un tacte vaginal durant tot el trasllat per a pressionar la presentació cap amunt. i evitar que comprimisca el cordó.
+La posició d'aquesta genupectoral me l'estic imaginant. És com si estigués... Com una posició d'oració musulmana?
+Sí, exactament. Sí, sí.
+El que volem és que la gravetat espente la presentació cap a l'altre costat, no cap al pubis. No sé si ho explicat bé. 
+Sí, sí, sí.
+Animarem a la dona a no espentar. I si disposem de tocolítics com la ritodrina la podrem administrar per a frenar les contraccions.
+Nosaltres, al nostre servei no portem tocolítics. És el prepar.
+Bé, el part de natges és la darrera complicació que volia comentar.
+En qualsevol cas, no haurem de retardar el trasllat.
+Però, si detectem un peu, una cama o un braç per davant de la presentació, estarem davant d'una emergència quirúrgica que requerirà evacuació immediata a l'hospital.
+Només atendrem el part al lloc si les natges ja estan fora, amb una dinàmica uterina instaurada i desig d'empentar per part de la mare.
+En cas d'haver d'assistir-lo perquè les natges estan fora, recordem que en aquest part el cap serà l'última part a eixir, al contrari del que passa en el part cefàlic.
+Per això aplicarem unes maniobres específiques molt concretes.
+La maniobra de Rojas rotant suaument la pelvis del nadó per alliberar primer un braç i després l'altre.
+És difícil d'explicar sense veure la imatge.
+Una vegada tenim els muscles fora, utilitzarem la maniobra de Bracht, portant el cos del nadó cap a l'abdomen de la mare per ajudar a que el cap isca en flexió.
+Si amb això no hi ha prou, passarem a la maniobra de Mauriceau que és aguantar el nadó sobre el nostre avantbraç per ajudar-lo a flexionar el cap fins que isca. És a dir, cap amunt també.
+És difícil d'imaginar això. Podeu veure les imatges o algun vídeo de YouTube.
+De totes maneres, el part de natges, si no sé res... Pot ser que la mare t'ho expliqui que va anar a un control fa dos dies i li van dir que venia de natges o no pot ser això?
+Sí, sí, en les ecografies, el que he dit abans, la informació de l'ecografia és molt important, en perquè l'ecografia del tercer trimestre diran si és un part en cefàlica o en podàlica.
+Pesa tant. La placenta està... normoinserta, d'inserció baixa, hi ha molta informació. I la dona ho sap.
+La dona ho sap i tothom ho sap, perquè en els hospitals no fan part de natges.
+Si un xiquet ve de natges o bé programen una cesària o bé fan la versió cefàlica.
+A veure si es pega la volta o no.
+Per tant, si m'avisen per una gestant que està en treball de part i m'explica que li van dir que venia de natges, correm cap a l'hospital i punto.
+No cal entretenir-se a fer...
+Correr, correr.
+És el que dit al principi, que és una urgència de traslladar.
+I que només l'atendrem si ja les té fora, doncs tindré que atendre.
+Sí, o sigui, ja veig les natges, ho hem de solucionar-ho allà mateix. Si no, no.
+Fantàstic! Ostres, avui dormiré tranquil, eh?
+Per acabar, volia remarcar tres conclusions finals a manera de resum.
+Primer, que el part extrahospitalari es considera sempre urgent per les possibles complicacions que poden sortir tant per a la mare com per al nounat.
+Per això no retardarem mai el trasllat a l'hospital i només actuarem al lloc quan el part siga imminent.
+En segon lloc, és fonamental previndre la pèrdua de calor del nadó, ja que la hipotèrmia pot desestabilitzar-lo ràpidament i fer necessari l'aplicació de mesures de suport vital.
+I per últim, no oblidarem mai l'administració d'uterotònics després del part per previndre la hemorràgia postpart,
+així com aplicar el tractament escalonat en cas que es produïsca una hemorragia activa.
+I bé fins ací.
+Però jo vull que vos quedeu tranquils, que la majoria de vegades no farem res.
+Eixirà sol.
+Sí, sí, sí. Molt bé. Està molt bé. Molt bé, molt bé.
+Tenim moltes ferramentes, però ara és lo típic que dones o estudies un tema i a la següent guàrdia te toca.
+Per aix ja esteu preparats!
+Bueno, bueno.
+Val a dir que si... A València no sé si ho feu igual, però aquí si fas extrahospitalària amb el SEM sempre pots trucar al centre coordinador i te passen amb el ginecòleg.
+Bé, amb el ginecòleg no ho sé ara, amb el pediatre segur.
+A la central de coordinació sanitària no hi ha ginecòleg.
+En València tampoc.
+Però vaja, m'imagino que trucada a tres amb algú i els que tenim la sort o la desgràcia de ser bases col·laboradores que sortim d'hospitals, al nostre hospital hi tenim algú al qui podem demanar auxili, si fa falta.
+Sí, sí.
+Almenys per recomanacions, encara que no estiguin allà presents, segurament te poden donar alguna recomanació més encertada de la que jo pugui fer de forma, no sé, pel que me surti a mi o el que sàpiga jo, no sé.
+Vull dir que tenim aquesta opció sempre de trucar a algú i preguntar, escolta'm, estic veient això, què faig?
+Tallo, no tallo?
+No sé si vosaltres des de València podeu trucar al centre coordinador. Teniu...
+Sí.
+Nosaltres podem trucar al centre coordinador.
+Que es pose amb un ginecòleg portarà el seu temps, perquè hauran de cridar a l'hospital de referència, buscar el servei, que es pose.
+A mi, una vegada, però no va ser a la comunitat valenciana, també vaig treballar en Castilla la Manxa.
+Una vegada em toca un avís d'una dona amb un embaràs... Com es diu, de "gemelos".
+Me fastidiaràs l'UrgemMot.
+Però sí, un embaràs amb dos fetus.
+D'acord.
+En un poble a una hora i escaig del hospital amb UCI neonatal.
+I quan arribem i li faig el tacte vaginal, està en completa.
+Osti.
+Eixe dia vaig haver de trucar al ginecòleg.
+Per sort, la bolsa no estava trencada i vam arribar a l'hospital.
+Però, molt difícil. De fet, no desvelaré el resultat.
+Pero va a arribar a l'hospital. Això si que és un CAGO.
+Un CAGO, CAGO.
+Per dos o per tres, perquè aquí n'hi han tres.
+Aquí hi ha el tema també de la gestió de l'escenari, que crec que és bastant important perquè això és caòtic segur.
+Necessitem aconseguir una situació d'intimitat en un moment que tothom està cagat a sobre.
+I aquí la gestió de l'escenari, els tècnics que intenten a vegades portar-nos en aquesta gestió adequada, tenir una feinada de Déu en aconseguir això, perquè... és una de les coses que veig més difícils.
+La broma aquesta que he fet d'enviar l'home a escalfar l'aigua perquè no toqui els pebrots té més a veure amb el control de l'escenari que amb la utilitat.
+Fora, no emprenyeu, perquè si ja ens apreten per marxar quan té 80 anys, doncs imagina't si ha de parir la dona.
+Que no t'apretin per marxar és bastant difícil.
+En el part que vaig fer jo fa 6 mesos, quan... Jo vaig parlar amb el meu equip, vaig fer el tacte vaginal i vaig veure que ens quedaven allà.
+I li vaig dir al meu equip, traieu el kit de part que anem a parir aquí.
+I el pare me mira, mira i li dic que va a néixer a casa.
+Va quedar blanc. No va parlar més. No va dir res més.
+Clar, en eixe moment ja teniu dos víctimes. El pare que se sincoparia i la mare.
+No, no, no. Va estar bé, però no va parlar més.
+Ai, pobret.
+És bona tècnica aquesta.
+Molt bé.
+Doncs moltes gràcies, Sílvia.
+Està molt bé.
+Espere que us haja servit i que us haja agradat i que perdeu un poc la por al part.
+ Molt bé.
+Sí, el problema és que ho veiem poc sovint, saps?
+I com que és tan poc freqüent, per això estàs sempre acollonit, almenys jo.
+Sí, sí, sí, sí.
+Després podríem parlar del perquè els serveis d'obstetrícia sempre són tancats i costa molt d'entrar i tal.
+Però això és un altre tema que potser deixarem per un altre dia.
+Perquè si poguéssim anar a veure algun part normal de tant en tant, doncs potser no ens espantaria tant.
+Però si no n'has vist mai cap i els dels teus fills... Deixem-ho estar, perquè estàs per un altre tema.
+Què vols que fem ara, Adriana?
+Fem els... No sé.
+Tu, Sílvia, et vols quedar... Et vols quedar? Nosaltres, com vulguis, eh?
+Si et vols quedar i posar-hi cullerada, endavant, eh? I si ja n'estàs fins al monyo de nosaltres, doncs també endavant.
+Jo, em quede, si em deixeu, em quede,
+Sisplau. I participa tant com vulguis. Va, què toca ara?
+Doncs farem el Menys és Més, Xavi, te pareix?
+Me pareix molt bé.
+Jo de Menys és Més, he pensat que estaria bé aprofitar que teníem la Sílvia aquí, que parlàvem del part, i he pensat, buscaré un Menys és Més que vagi relacionat amb el tema del part.
+Però m'ha sigut difícil.
+Tot i això, haig de dir que en la nostra pàgina de referència d'aquestes iniciatives per adequar la nostra pràctica sanitària en els pacients, 
+la nostra pàgina de referència, la que sempre recomanem, perquè és molt fàcil de buscar i hi ha molta informació, és dianasalud.com, que significa Divulgación de Iniciativas para analizar la adequación en salud. 
+Això ho gestiona l'Hospital de Sant Pau.
+I aquí, és un metacercador on tu li poses paraules clau i li dius el que estàs buscant i ell és un metacercador i busca moltes iniciatives de tot arreu, angleses, americanes, catalanes, espanyoles, de Nova Zelanda, del que sigui, 
+i et busca articles, publicacions que parlin sobre quines accions fem sobre els pacients que no aporten res de bo i fins i tot alguna vegada són perjudicials si les fem de forma rutinària i de forma sistemàtica.
+No vol dir que en alguna ocasió concreta i particular aquell pacient just necessiti allò, per tant, ho farem.
+Però de forma sistemàtica i rutinària s'ha vist que és una cosa que fem des de fa molts anys i segurament no aporta res o és perjudicial.
+Doncs li he dit que me busqués totes les iniciatives d'aquestes que anessin relacionades amb obstetrícia els últims anys, i la veritat és que me n'ha trobat 52 des del 2020, o sigui, des dels últims 6 anys.
+I parlaven de coses que de vegades em costa fins i tot entendre-les, de no recomanar l'ús rutinari de la desimpactación cefálica con balón en una cesárea d'emergéncia, que no sé exactament què vol dir, 
+no recomanar l'administració de líquids orals o intravenosos per tractar la cetonúria en dones embarassades no diabètiques,
+se recomienda una dosis de 200 mg de progesterona vaginal al dia en embarazos gemelares i no sé què més, la pinça del cordó umbilical... en el primer minuto de vida, que no ho facis. 
+N'hi havia de l'Essencial. L'Essencial és una iniciativa del CatSalut, que ho gestiona l'AQUAS i que donen aquestes recomanacions de no fer.
+I aquesta era que no es recomanava l'ús de valproat en persones que es poden quedar embarassades si no tenen un sistema de prevenció de l'embaràs, etc.
+I de totes aquestes 52 volia parlar d'una que parla sobre el part a l'aigua.
+És una guia de la NICE.
+Són unes guies que ja ho hem dit alguna vegada. Són metodològicament de les millors guies que es fan en Ciències de la Salut.
+Per tant, si teniu algun dubte i teniu una guia NICE que ho explica, doncs fes-li cas.
+Aleshores, hi ha una guia NICE que parla de les cures intrapart.
+És la guia 235 de la NICE. Intrapartum Care.
+I dintre de l'Intrapartum Care hi ha una secció que parla del part a l'aigua, tant sigui a domicili com a unitats específiques que porteu les llevadores o obstetres o qui sigui.
+I tot i que estava dintre del dianasalud com un Menys és Més no, t'especificen exactament: No feu això de forma sistemàtica perquè no serveix de res.
+Sinó que primer te diuen que sobre aquest tema hi ha molt baixa evidència de tot.
+És a dir, que només hi ha estudis de cohorts observacionals, és a dir, que no són assajos clínics aleatoritzats i que per tant seguint la gradació del nivell d'evidència amb el GRADE,
+tot el que et puguin dir en aquest apartat es considera de confiança baixa o molt baixa. 
+Amb aquestes limitacions, et poden dir que els riscos que pot tindre el part, que puguis tindre confiança que realment existeixen, és el trencament del cordó umbilical abans del pinçament.
+Això és l'única cosa, alguna complicació específica del part en l'aigua, que és més prevalent o hi ha més incidència en l'aigua que fora de l'aigua.
+Tot i que no em sembla específicament rellevant clínicament perquè, per exemple, en l'aigua hi ha 10 de cada 1.000 nadons que tenen aquest problema del trencament del cordó umbilical abans del pinçament i a fora de l'aigua són 3 de cada 1.000.
+Home, sí, la diferència és important, de 10 a 3, però clar, són 10 o 3 de cada 1.000. 
+Això és en un estudi i després hi havia un altre estudi que era de l'any 22 que la diferència era entre 6 i 4 o sigui 6 de cada mil tenien aquest problema en l'aigua i 4 de cada mil fora de l'aigua.
+I jo no sé realment la complicació que té això, però pel que veig el tractament només és pinçar el cordó immediatament.
+I després la resta ja no era gens concloent. O sigui no podem dir res sobre si, a igualtat de condicions, estem parlant de parts que no siguin complicats amb un bon seguiment de la gestació, etc. 
+O sigui, amb condicions ideals, tant a l'aigua com a fora de l'aigua, la mortalitat fetal i neonatal no hi ha diferències i altres complicacions tampoc.
+Potser sí que parlaven, però no està gens clar, del tema de lesions del perineu, dels estrips perineals i tot això, en multípares podria ser que fos una miqueta menys o l'hemorràgia postpart, però tot això no es podia concloure res.
+En resum, era això, que no... Home, jo no m'hi he trobat mai i tampoc ho sé que es faci de forma sistemàtica, però bé, ens podem trobar algun servei, ja és estrany perquè ja ens hi trobem en condicions normals, no, però amb un part a l'aigua a domicili.
+Això vol dir que ja és un part previst, esperem que assistit per algun professional.
+Sí. Segons aquesta guia, si es fa ben fet, un part a l'aigua a domicili ben fet i amb la gestant amb condicions i prèviament amb un seguiment correcte i els professionals correctes i l'ambient correcte i el material correcte i tot,
+no hauria de portar més risc que un part que no sigui l'aigua a dins de l'hospital o fora de l'hospital, però si es fa ben fet no hauria d'haver-hi més risc.
+Per tant, mentre anem cap allà, si ens diuen que és un part a l'aigua, doncs anem tranquils que no passarà res.
+Assumirem que hi ha algú que se'n cuida.
+Exacte, que ja et trobaràs allà, la llevadora i qui sigui, i que ens ajudaran si hi ha... O sigui, cap problema, cap.
+Molt bé.
+Doncs passarem a l'UrgemMot, si vos pareix.
+Oi, sí, sí, sí, que és molt interessant avui. Avui em sembla que riurem encara més de l'habitual.
+Va, fantàstic.
+Hui tinc tres paraules que m'han paregut una meravella, tan sonorament com per a utilitzar-les.
+El que és la paraula, bueno, el castellanisme de pujo, vosaltres com el dieu?
+Un apretón? Apretón? No.
+Ho diem malament. Ho diem malament. Ganes d'empènyer.
+Té una paraula totalment clara per a utilitzar-la que és espoderament. Espoderaments, realment en plural.
+Que al final és la contracció violenta de la zona abdominal,que acompanya la contracció uterina durant l'expulsió del fetus.
+No me digueu que no és perfecta esta paraula. M'encanta.
+Espoderament.
+Em sembla.. Les feministes ja triguem a canviar els cartells que diuen empoderament de la dona i li fotem espoderament de la dona.
+Em sembla... Quan l'he llegit he pensat "això és boníssim".
+Qui diu que la llengua... Són precioses les llengües, per favor. Mira, aquesta paraula que és meravellosa i no la coneixíem. Terrible, terrible.
+Sí, l'únic roí és que també s'utilitza per la contracció dolorosa del recte per a evacuar.
+Però bé, ens quedarem en la primera accepció, que em pareix preciosa.
+Molt bona aquesta, molt bona.
+I l'altre que també m'ha paregut molt bonica i per això l'havia dit a Sílvia "no te vaig a dir la paraula" que és quan tenim un embaràs múltiple de dos embrions o fetus es diu embaràs geminat.
+Geminat.
+Geminat...
+Que seria l'embaràs gemelar però geminat. M'encanta.
+Molt bé, molt bé, embaràs geminat.
+Molt maco també. 
+I després vaig a donar una correcció en quant a paraules que jo crec que malusem, que seria... Jo crec que tots diguem menopàusia. Pot ser?
+O vosaltres ja ho feu correctament, que teniu el C2.
+Jo no el tinc, el C2, eh? En l'anterior el vaig perdre.
+Jo no sé quin tinc. Jo ho haig de pensar-ho. Cada vegada que haig de dir la menopausa, ho haig de pensar-ho i dic, hòstia, ara no me'n recordo si és menopausia o menopausa.
+Ho haig de pensar-ho cada vegada, eh? La veritat. No em surt espontani.
+Jo la dic bé perquè estem en aquesta fase a casa i la coneixem bé, la menopausa.
+Sí, sí. Ho coneixem bé, ho coneixem bé.
+Menopausa.
+Doncs al final, l'accepció correcta és menopausa.
+que també és molt sonora i al final, si fas la divisió en síl·labes té més sentit la pausa que la pausia, 
+però la menopausa al final, imagine que no tinc d'explicar-la, però l'explique per si de cas, que és la desaparició permanent de la menstruació produïda per la detenció del cicle ovàric. 
+I res, volia explicar que és menopausa.
+Bé, estes són els UrgemMots d'aquest episodi.
+Que no hem dit que és el 60. He fet la presentació i no he dit ja que este número rodó, però bueno, és el 60.
+Ah, l'episodi 60. Molt bé, molt bé.
+Molt bé. De les tres em quedo amb espoderament, eh? Si me n'haig quedar amb una.
+Aquesta m'ha semblat... Bé, em sembla que parlar amb els feministes de casa a veure els cartells que tenim per anar a les manis, que ens torna a tocar aviat.
+Igual farem aquest cartell i que la gent pregunti: "està mal escrit".
+I diem, "ah! no. No, està mal escrit, és un altre tema".
+Sí.
+Jo l'inclouré en el diccionari de l'Urgent Mot, perquè no el tenia, ni el coneixia, ni se m'havia passat pel cap, eh?
+O sigui que tindré una entrada més al diccionari. Fantàstic. Gràcies, Adriana.
+En tens unes quantes, eh?
+Sí, sí, sí.
+Molt bé, molt bé.
+Què més?
+I a sobre n'hem passat via.
+Encara m'agrada més, tu, perquè normalment ens enrotllem com persianes i aquí no.
+Molt bé. Què toca ara, va?
+Doncs les recomanacions.
+Jo he portat una. No sé si vosaltres teniu alguna per aquest episodi.
+Jo no.
+I jo, com que sabia que la feies tu, ja m'he apalancat també. Perdó.
+Bé, perquè aixina mos guardem, perquè si no, si cada episodi hem de recomanar alguna cosa, n'hi ha algun moment que ja no podem recomanar res.
+Sí, sí, sí.
+Però bueno, vaig a recomanar un curs.
+He de dir que no és publicitat. O sigui, vaig fer el curs i el vaig pagar.
+I és un curs de tècniques invasives en urgències i emergències que el vaig fer a l'IVAFER, que és l'Institut Valencià de Formació en Emergències.
+I és un curs que és teòric, però fonamentalment pràctic, dirigit tant a infermeria com a medicina i és sobre les tècniques invasives a l'emergència sanitària. 
+És a dir, situacions que podem descriure com a esdeveniments CAGO.
+Com pot ser un maneig quirúrgic de la via aèria, una toracocentesi, un accés venós ecoguiat... Bueno, això no seria tan CAGO.
+La pericardiocentesi, la finestra pericàrdica, agafar una via central, una toracotomia de ressuscitació...
+I el millor de tot el curs és que no es fa en un maniquí de plàstic, que ja està super-foradat, sinó que es fa en un model viu.
+No és una persona, és un porquet que està sedat i analgesiat i es corrobora que totes les mesures ètiques s'estiguen fent i, al final el porquet se sacrifica, pel que realment no pateix.
+És el de sempre en aquestes situacions. Millor fer-ho en un animal, que el primer pacient que et toqui fer-ho sigui un xiquet de dos anys.
+Aixina que és molt, molt, molt útil i fas totes les tècniques.
+Està molt bé de preu per a tot el que hi ha per ahí, i es fa a València i a Bilbao.
+Si hi esteu interessats, inscriu-vos quan pugau perquè són places molt limitades i només es fan dues vegades a l'any.
+I a mi em va encantar. Ho he recomanat a tot el món que fa fonamentalment atenció extrahospitalària.
+Perquè estes situacions és veritat que a la urgència hospitalària, normalment, tens més mans i altres especialistes que tenen més experiència.
+Però clar, si estàs tu a soles en una avançada, potser si has practicat i no només és el coneixement teòric, tens més tranquil·litat en plantejar les diferents actuacions.
+I eixa és la meva recomanació d'aquest episodi.
+Una pregunta, quants dies eren el curs aquest?
+Doncs hi ha una part teòrica que són 20 dies, que tu vas fent-lo en vídeos i en test i després són dos dies on estan les diferents estacions.
+És en cap de setmana, com pràcticament tots els cursos.
+Són crec que 20 hores. No, no sé exactament quantes, però són dos dies. El seu matí i la seva vesprada.
+Sí, sí, o sigui, haig de pensar que són dos dies complets que hauré d'anar, on te dius? A València i a Bilbao.
+Sí.
+Molt bé.
+Interessant, interessant.
+Això seria interessant saber... Ara seré dolent, si els llocs que fan formació sanitària especialitzada d'urgències i emergències, als seus residents els fan això o els envien a fer cursos a fora?
+Això no ho sabem.
+Ara mateix m'he fet uns quants enemics, això ho esborraré perquè si hem d'anar a demanar que ens vinguin a explicar coses després d'haver fet aquesta petita polèmica.
+Perquè hi ha llocs del planeta que fan els cursos amb cadàvers humans. No és un recurs gaire fàcil de tenir aquí, però també estaria allà.
+Penso que és important aquestes coses, sobretot, més que per la tècnica en si, perquè en molts d'aquests casos CAGO, el problema no és la dificultat tècnica de fer-lo, sinó la decisió de fer-ho.
+I si tu ja has punxat una vegada, la següent tens bastants menys impediments per repetir-ho, encara que sigui en un model, en aquest cas un model animal o un model cadavèric.
+Perquè penso que el principal problema que tenim justament amb això és decidir-ho, decidir que ho faràs.
+Clar, és superar eixa barrera.
+Sí, sí.
+M'estava mirant el que fan i realment és totes les barbaritats CAGO que se'm acudeixen, llevat de la histerotomia de ressuscitació, que clar, evidentment això només ho pots fer amb models, perquè ja estem parlant de complicar-ho.
+Que això seria un tema per parlar-ne algun altre dia, perquè aquest també té tela. Si de parts n'hi ha pocs, d'això altre encara n'hi ha menys.
+Però ara, Albert, hem de deixar passar uns quants episodis abans de continuar parlant de les complicacions de la gestació, eh?
+Ui, mare de Déu, si en tenim de coses a parlar.
+També de criatures també tenim la reanimació neonatal, que no n'hem parlat, que també tocarà algun dia, que justament van sortir ara el 2025 les guies, tot i que no hi ha hagut masses canvis, però bé, allà estan.
+Molt bé, doncs, fantàstic.
+Molt bé.
+Doncs ja ho tenim tot, no? O què?
+Jo crec que sí.
+Doncs va, anem tancant paradeta.
+Ens veiem a l'episodi número 61.
+Bé, agraïm-li a la Sílvia que ens hagi acompanyat.
+Això, sí, sí.
+Gràcies, Sílvia. Esperem trobar-nos a la propera.
+Sí, sí, moltes gràcies, moltes gràcies, Sílvia.
+Ens veiem al pròxim episodi.
+Està molt bé, està molt bé això. Gent del sud, ja ens agrada, que els del nord ja... En fi, ens mereixem que ens rebaixin una miqueta els fums.

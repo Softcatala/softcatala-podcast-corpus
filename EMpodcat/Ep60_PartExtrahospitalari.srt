@@ -1,0 +1,2836 @@
+1
+00:00:00,860 --> 00:00:05,580
+EMPodCat, el pòdcast d'urgències i emergències mèdiques en València.
+
+2
+00:00:10,620 --> 00:00:16,880
+Bon dia a tothom. Un altre dia més, ací a l'EMPodCat, on estem ja els tres habituals.
+
+3
+00:00:17,120 --> 00:00:27,820
+Per una banda tenim a Xavi Basurto, metge d'urgències a l'Hospital de Figueres, autor del blog UrgemCat i el podem trobar a Twitter i a Facebook com UrgemCat.
+
+4
+00:00:28,300 --> 00:00:28,900
+Què tal, Xavi?
+
+5
+00:00:29,300 --> 00:00:34,180
+Hola, bon dia. Bé, molt bé, amb moltes ganes d'explicar algunes coses interessants. Aviam què surt avui.
+
+6
+00:00:34,380 --> 00:00:46,520
+Per l'altra banda tenim l'Albert, Albert Homs, @emermedpirineus a Twitter i Mastodon, que és infermera d'urgències de l'Hospital Transfronterer de Cerdanya i també de l'avançada Alfa 202. 
+
+7
+00:00:46,520 --> 00:00:47,080
+Sí senyora.
+
+8
+00:00:47,460 --> 00:00:48,440
+Què tal, Albert?
+
+9
+00:00:48,740 --> 00:00:49,800
+Molt bé, molt bé, molt bé.
+
+10
+00:00:49,900 --> 00:00:56,960
+Avui amb molt merder intentant fer funcionar tota la plataforma tècnica. Això comença a ser un clàssic ja, sempre merders, en fi.
+
+11
+00:00:57,280 --> 00:01:13,300
+I per l'altra banda... Jo soc Adriana Delgado, metgessa d'Urgències Hospitalàries a l'Hospital de Xàtiva, el Lluís Alcanyís i em podeu trobar en el meu blog Urgente y crónico i també a Twitter com @kubobinsky
+
+12
+00:01:13,840 --> 00:01:26,240
+Però bé, a banda dels tres habituals tenim ui d'invitada una companya que aprecie molt, que es diu Sílvia Navarro, que és infermera del Servei d'Emergències Sanitàries de la Comunitat Valenciana.
+
+13
+00:01:26,820 --> 00:01:32,000
+I és especialista via EIR en obstetrícia i ginecologia, <i>Aka</i> Comare.
+
+14
+00:01:33,080 --> 00:01:33,700
+Què tal, Sílvia?
+
+15
+00:01:33,840 --> 00:01:34,880
+Hola Adriana, molt bé.
+
+16
+00:01:35,240 --> 00:01:38,160
+Gràcies per presentar-me. M'has presentat molt bé.
+
+17
+00:01:39,180 --> 00:01:46,000
+Actualment, Sílvia treballa a la Unitat de Suport Vital Avançat de Xàtiva i és el motiu pel què ens coneguem.
+
+18
+00:01:46,360 --> 00:01:47,740
+Ens veiem per les urgències.
+
+19
+00:01:47,920 --> 00:01:53,060
+I, bé, hui de que parlarem? Començarem per la novetat i actualitat, no?
+
+20
+00:01:53,980 --> 00:01:54,620
+Què mos porteu?
+
+21
+00:01:55,120 --> 00:02:01,520
+Sí, de fet, és actualitat, però ja era actualitat quan vam gravar l'episodi anterior, el que passa que la vam gravar just l'endemà que va sortir.
+
+22
+00:02:01,780 --> 00:02:05,500
+És un tema que a mi personalment m'interessa molt, però alhora soc molt escèptic.
+
+23
+00:02:05,960 --> 00:02:15,560
+Mireu, resulta que el 26 d'octubre el <i>Ministerio de Sanidad del Reino de España</i> va fer públic que iniciava els tràmits per crear l'especialitat d'infermeria de malalt crític, urgències i emergències.
+
+24
+00:02:15,860 --> 00:02:26,640
+Ara aquí posaré una fanfàrria i  se sentirà... Perquè és una cosa que els metges ja teniu la vostra, que a més a més em consta que alguns d'aquí ja teniu el paperot i tot, pot ser?
+
+25
+00:02:27,020 --> 00:02:28,000
+Sí, sí. Ja fa...
+
+26
+00:02:28,240 --> 00:02:29,920
+Jo encara no, desgraciadament.
+
+27
+00:02:31,400 --> 00:02:39,940
+Amb la seva polèmica també, no ho deixaré estar, però en el cas d'infermeria jo la veritat és que no l'esperava i de fet m'ha sorprès molt positivament aquesta notícia.
+
+28
+00:02:40,420 --> 00:02:52,680
+També haig de dir que hi ha hagut una miqueta de safareig, perquè resulta que tant la nostra societat, la SEMES, bé, la nostra, en aquest cas, jo soc soci de la SoCMUE, que alhora és soci de la SEMES, de la <i>Sociedad Española de Medicina de Urgéncias</i>, 
+
+29
+00:02:52,680 --> 00:03:03,740
+sembla que no li mola massa la idea que aquesta especialitat, que és l'especialitat d'infermeria de malalt crític, urgències i emergències, que ens barregem amb els de crítics. 
+
+30
+00:03:03,740 --> 00:03:15,140
+Es veu que els que van fer aquesta petició o la van gestionar o als que el Ministeri ha fet cas és una societat, la <i>Sociedad Española de Enfermeria de Urgéncias y Emergéncias</i> i una societat més o menys semblant de malalt crític.
+
+31
+00:03:15,600 --> 00:03:26,860
+Diria que a la <i>Sociedad Española de Medicina Intensiva y Crítica</i> tampoc li mola massa aquesta idea que aquests dos anys de l'especialitat infermera siguin compartits entre crítics i urgències.
+
+32
+00:03:27,640 --> 00:03:34,080
+No ho sé, veurem. Jo ara, després del resultat de les últimes eleccions al <i>Reino de España</i>, si ja era escèptic abans, ara encara ho soc més.
+
+33
+00:03:34,600 --> 00:03:43,340
+Em sembla que això passarà com aquella famosa setena especialitat d'infermeria, aprovada l'any no sé quin, especialitat de mèdico-quirúrgica.
+
+34
+00:03:44,120 --> 00:03:50,300
+Les altres sis estan totes en marxa i cada any s'hi presenta gent a les proves de formació sanitària especialitzada.
+
+35
+00:03:50,800 --> 00:03:55,220
+Per totes les especialitats d'infermeria, menys per aquesta, la mèdico-quirúrgica, que ni és ni se l'espera.
+
+36
+00:03:55,560 --> 00:03:56,500
+O sigui que no sé, veurem.
+
+37
+00:03:56,680 --> 00:04:01,740
+Això que comencen els tràmits, ho especifiquen que significa això? Perquè ho veig molt ambigu, no?
+
+38
+00:04:02,140 --> 00:04:03,800
+Per això dic que soc molt escèptic.
+
+39
+00:04:04,500 --> 00:04:08,380
+Tinc alguns companys una miqueta més ben connectats que jo, que diuen això anirà de pressa.
+
+40
+00:04:08,960 --> 00:04:09,580
+No ho tinc gens clar.
+
+41
+00:04:09,780 --> 00:04:12,240
+Després hi ha un altre tema que és que no tinc gens clar llavors, com quedarà...
+
+42
+00:04:12,820 --> 00:04:23,480
+Ara que comencem a tenir infermeres de pràctica avançada al territori, tot i que legalment la cosa és una miqueta així tèrbola, però sí que hi ha gent que s'està formant com una infermera de pràctica avançada.
+
+43
+00:04:24,040 --> 00:04:25,200
+No sé massa bé com encaixarà això.
+
+44
+00:04:25,860 --> 00:04:33,900
+Haig de dir que d'infermeria de pràctica avançada en urgències, que jo sàpiga, a Espanya no n'hi ha, però haig de dir que a França hi són i treballen ja.
+
+45
+00:04:34,180 --> 00:04:40,400
+Nosaltres ja hem tingut algun servei amb helicòpter, que ha vingut l'helicòpter amb una infermera de pràctica avançada en comptes d'un metge per fer un trasllat.
+
+46
+00:04:40,640 --> 00:04:46,480
+A França és una miqueta diferent el tema, és a dir, allà la llei va per davant de la formació, aquí al nostre país gairebé sempre és al revés.
+
+47
+00:04:46,620 --> 00:04:50,720
+Primer fem les coses i després ja mirem si això ja, si la llei ens deixa i tal.
+
+48
+00:04:51,380 --> 00:04:56,600
+M'ha semblat interessant comentar aquesta part. Les infermeres que ens escolteu tenim esperances.
+
+49
+00:04:57,100 --> 00:05:01,660
+Soc escèptic, però alhora estic esperançat que això pugui tirar endavant. Ja ho veurem.
+
+50
+00:05:02,060 --> 00:05:05,380
+N'anirem parlant. Jo només volia comentar això d'actualitat.
+
+51
+00:05:05,440 --> 00:05:07,340
+Jo crec que podem anar al tema, ja, si vols, Adriana.
+
+52
+00:05:11,820 --> 00:05:12,360
+Perfecte.
+
+53
+00:05:12,920 --> 00:05:17,940
+Doncs el tema del que parlarem hui és l'assistència al part extrahospitalari.
+
+54
+00:05:18,920 --> 00:05:28,280
+I per això de convidada ha vingut Sílvia perquè és la persona ideal per comentar-nos com és l'assistència en este ambient.
+
+55
+00:05:28,740 --> 00:05:33,200
+Perquè la majoria dels parts, al final, es donen en un ambient hospitalari, controlat, 
+
+56
+00:05:33,200 --> 00:05:49,900
+però moltes vegades tenim la situació que hem d'atendre una dona que comença un treball de part fora de l'hospital i normalment no estem preparats perquè és una situació un poquet especial. 
+
+57
+00:05:49,900 --> 00:06:00,340
+Ja no és només com a metges i infermeres d'assistència extrahospitalària, sinó que alguns companys d'atenció primària també tenen eixa sort d'atendre parts.
+
+58
+00:06:00,360 --> 00:06:12,960
+I ara que diem això d'extrahospitalari, ja que has dit d'entorn diferent, controlat i tal, penso que un servei d'urgències en què no hi ha una porta separada per l'obstetrícia i la ginecologia gairebé entraria en aquesta categoria.
+
+59
+00:06:13,560 --> 00:06:19,080
+Un nostre servei ens passa, per exemple, més o menys ens neixen entre un i dos nadons cada any al servei d'urgències.
+
+60
+00:06:19,860 --> 00:06:27,620
+i per molt hospital que siguem gairebé el considero un part extrahospitalari, perquè com et trobis allà que encara no ha arribat ningú, passes una estona interessant.
+
+61
+00:06:27,880 --> 00:06:31,300
+Sí, això ha de ser com un malson, però bueno.
+
+62
+00:06:31,540 --> 00:06:34,840
+A mi m'agraden, però és un moment interessant, sí.
+
+63
+00:06:35,500 --> 00:06:39,500
+Bé, doncs, si voleu comence a parlar un poc del tema.
+
+64
+00:06:39,860 --> 00:06:40,380
+Fantàstic, sí.
+
+65
+00:06:41,000 --> 00:06:48,420
+Doncs, per començar a parlar del tema, volia fer una breu introducció per a definir què és un part normal o fisiològic.
+
+66
+00:06:48,820 --> 00:06:57,520
+Un part normal es tracta d'aquell en què el treball de part s'inicia de forma espontània entre les setmanes 37 i 42 de la gestació, 
+
+67
+00:06:57,520 --> 00:07:09,820
+el nounat naix en posició cefàlica i tot el procés es desenvolupa i acaba sense complicacions, ni per a la mare ni per al nadó, de manera que no requereix intervencions mèdiques rutinàries.
+
+68
+00:07:09,820 --> 00:07:16,420
+En canvi, el part extrahospitalari és aquell en què el naixement es presenta de forma imprevista i no planificada.
+
+69
+00:07:16,980 --> 00:07:28,860
+Per tant, no l'hem de confondre amb el part a casa, que sí que està planificat, compta amb personal qualificat i disposa d'un pla per a resoldre possibles complicacions o per a traslladar a la dona a l'hospital si fora necessari.
+
+70
+00:07:29,980 --> 00:07:41,040
+A més, en el part extrahospitalari que ocorre fora de l'entorn hospitalari ens trobem sense el suport tecnològic ni els recursos materials i humans necessaris per a fer front a possibles complicacions.
+
+71
+00:07:42,020 --> 00:07:49,060
+Per aquest motiu, sempre es considerarà un part urgent, ja que pot derivar en urgències vitals tant per a la mare com per al nounat.
+
+72
+00:07:50,080 --> 00:07:54,420
+Així, doncs, un part extrahospitalari pot ser perfectament un part fisiològic.
+
+73
+00:07:54,960 --> 00:07:58,200
+De fet, la majoria de vegades no haurem d'intervindre per a res.
+
+74
+00:07:59,080 --> 00:08:07,360
+Tot i això l'hem de tractar sempre com una urgència perquè, si sorgixen complicacions, són molt difícils de solucionar en eixe entorn.
+
+75
+00:08:08,140 --> 00:08:12,700
+Aquesta situació exigix prendre decisions ràpides amb recursos limitats.
+
+76
+00:08:13,560 --> 00:08:19,000
+Cal garantir la seguretat, preservar la intimitat de la dona, i valorar l'estat del nounat, 
+
+77
+00:08:19,000 --> 00:08:28,700
+i per tot això, sempre que el temps i les condicions ho permeten, la prioritat serà el trasllat segur de la gestant a un centre hospitalari. 
+
+78
+00:08:28,700 --> 00:08:37,820
+Bé, jo he tractat de buscar dades de la incidència del part extrahospitalari a la comunitat valenciana, però no ho he aconseguit, encara que les he demanades no m'han arribat.
+
+79
+00:08:39,260 --> 00:08:47,840
+En lloc d'utilitzar dades oficials, utilitzaré dades personals per a parlar d'aquesta incidència, com són la meva experiència i les vostres.
+
+80
+00:08:48,920 --> 00:08:59,600
+Jo volia preguntar-vos, en la vostra trajectòria professional, quants avisos heu fet en què el motiu de la consulta ha sigut part en curs i, de tots ells, quants n'heu assistit al part?
+
+81
+00:08:59,680 --> 00:09:08,080
+Jo et diria que he tingut molt mala sort i no he fet cap part extrahospitalari amb 25 anys.
+
+82
+00:09:09,260 --> 00:09:15,440
+Sí que he anat a gent que estava amb treball de part i sí que semblava que estigués a punt de parir o gent que ja havia parit,
+
+83
+00:09:15,440 --> 00:09:24,680
+però que jo hagués d'estar allà present mentre paria, diria que per desgràcia, perquè si tot va bé ha de ser xulo, però no m'ha tocat mai. 
+
+84
+00:09:24,680 --> 00:09:25,500
+Què vols que et digui? No ho sé.
+
+85
+00:09:25,540 --> 00:09:27,880
+Bé, i l'Albert o l'Adriana?
+
+86
+00:09:27,900 --> 00:09:32,020
+A mi igual, a fora, en tots els anys d'ambulància no m'han tocat cap.
+
+87
+00:09:32,200 --> 00:09:37,580
+A dins l'hospital, a dins del servei d'urgències aquest nostre que és partit i tal, doncs uns quants, però a fora no.
+
+88
+00:09:38,060 --> 00:09:57,400
+Jo només en treball de part i varen ser dos casos de parts criptogènics o això deia la xiqueta, i clar, no sabíem de quant de temps estaven els dos casos, que m'han tocat a més en atenció primària.
+
+89
+00:09:57,400 --> 00:10:08,220
+I estava ja dilatada, no em va tocar fer tot el procés sinó que van vindre els companys de l'avançada i la dona se'n va anar. 
+
+90
+00:10:08,220 --> 00:10:15,960
+<i>Bueno</i>, les dues dones. I ja va parir a l'hospital per lo que realment no va ser d'un part extrahospitalari, sinó en un procés de part i se va desplaçar.
+
+91
+00:10:16,060 --> 00:10:18,140
+Aixina que, per sort, jo ninguna
+
+92
+00:10:18,880 --> 00:10:20,080
+Molt bé. Bé.
+
+93
+00:10:20,540 --> 00:10:25,960
+Jo haig de dir que en el meu servei sí que sé de gent que n'ha tingut de parts extrahospitalaris i més d'un, eh?
+
+94
+00:10:26,000 --> 00:10:33,100
+I algun part complicat, de preterme, de natges i que s'ha de fer reanimació i <i>xungo</i> de veritat.
+
+95
+00:10:33,640 --> 00:10:35,920
+Però la resta crec que tots han anat bé.
+
+96
+00:10:36,260 --> 00:10:39,200
+Doncs, més o menys, estem tots en el mateix nombre.
+
+97
+00:10:39,500 --> 00:10:46,800
+En la meva experiència, jo he anat a nou avisos de part en quinze anys, sense comptar els de comare, en el carrer, 
+
+98
+00:10:46,800 --> 00:10:55,700
+dels quals quatre ja estava el xiquet fora, altres quatre la dona va a parir a l'hospital i només hem atès un part. 
+
+99
+00:10:55,700 --> 00:10:59,800
+I va ser fa sis mesos, doncs està calentet.
+
+100
+00:10:59,800 --> 00:11:03,440
+Recorde eixe dia que us vaig veure.
+
+101
+00:11:03,440 --> 00:11:06,120
+Però si que ocorre rarament.
+
+102
+00:11:06,120 --> 00:11:18,160
+ Això sumat al fet que mai atenem ni tan sols a les urgències de l'hospital, ja que els paritoris ho assumeixen tot, excepte en el hospital d'Albert, però en teoria els paritoris...
+
+103
+00:11:18,160 --> 00:11:23,620
+A Catalunya en molts hospitals comarcals la porta d'entrada és comuna.
+
+104
+00:11:24,080 --> 00:11:31,080
+Sí que hi ha hospitals grans on hi ha dues portes, la porta d'obstètrica i ginecologia, però el triatge, diguéssim, la primera porta és comuna.
+
+105
+00:11:31,340 --> 00:11:38,380
+Com que no tenim presència del personal obstètric, tenen 20 minuts per arribar, doncs aquests primers 20 minuts, si la cosa s'accelera, et toquen a tu.
+
+106
+00:11:39,000 --> 00:11:40,680
+Que no passa gaire sovint, però bé, sí, sí.
+
+107
+00:11:40,940 --> 00:11:48,080
+Dic el meu, però no és només el meu, altres del país que estan igual, no sé quants devem ser, una quinzena, una vintena, potser que estem igual.
+
+108
+00:11:48,500 --> 00:11:49,020
+Sí, pot ser.
+
+109
+00:11:49,040 --> 00:11:55,780
+Al nostre hospital són dues entrades diferents, però pot passar que per la mateixa entrada nasca el xiquet.
+
+110
+00:11:56,920 --> 00:12:07,340
+Aleshores, per tot això i perquè està involucrat un xiquet en aquest tipus d'avisos, fa que com a poc siga un avís que genera molta inquietud.
+
+111
+00:12:07,740 --> 00:12:12,280
+Per això us explicaré què hem de fer a l'hora d'enfrontar-nos a l'assistència d'un part.
+
+112
+00:12:12,880 --> 00:12:20,560
+En primer lloc, és molt important saber de quin tipus de part es tracta i per això és imprescindible fer una bona anamnesi.
+
+113
+00:12:20,940 --> 00:12:24,280
+Haurem de recollir tota la informació possible, tant de la mare com del fetus.
+
+114
+00:12:24,760 --> 00:12:32,080
+Per a fer-ho disposem d'un document com és la cartilla del embaràs, on podrem trobar totes les dades disponibles del control gestacional.
+
+115
+00:12:32,720 --> 00:12:39,560
+Però, si no disposem de la cartilla o si no estem acostumats al seu maneig, haurem de fer les preguntes directament a la mare.
+
+116
+00:12:40,300 --> 00:12:49,020
+Una de les dades més importants serà la fórmula gestacional, és a dir, els embarassos, parts, avortaments i cesàries prèvies,
+
+117
+00:12:49,440 --> 00:12:51,960
+perquè és important saber si la dona és primípara o multípara.
+
+118
+00:12:52,540 --> 00:13:04,360
+I, d'altra banda, l'edat gestacional serà determinant a l'hora de prendre decisions, ja que ens indicarà si el fetus és a terme, és a dir, si està entre la setmana 37 i 42 de gestació,
+
+119
+00:13:04,360 --> 00:13:17,740
+que seran nadons amb un procés de reanimació molt més senzill, o, si és preterme, menys de 37 setmanes de gestació, que seran nadons que requeriran majors mesures de suport. 
+
+120
+00:13:17,740 --> 00:13:21,940
+A més, l'edat gestacional ens marcarà el límit de la viabilitat.
+
+121
+00:13:22,680 --> 00:13:28,220
+És a dir, en fetus amb menys de 23 setmanes de gestació, no caldrà reanimar.
+
+122
+00:13:28,800 --> 00:13:34,620
+Entre les 23 i les 24 setmanes de gestació, haurem d'individualitzar cada cas.
+
+123
+00:13:35,060 --> 00:13:41,360
+Tindrem en compte possibilitat de reanimació, la vitalitat del nounat i la distància a l'hospital.
+
+124
+00:13:42,080 --> 00:13:47,140
+I sempre, sempre informarem els pares i ho consensuarem amb ells, la reanimació.
+
+125
+00:13:47,920 --> 00:13:52,360
+i en fetus amb més de 24 setmanes, haurem de reanimar sempre.
+
+126
+00:13:53,080 --> 00:14:00,700
+Si per qualsevol motiu desconeixem les setmanes de gestació, podrem fer-ne una estimació mitjançant l'altura del fons uterí.
+
+127
+00:14:01,480 --> 00:14:12,780
+Així, mesurarem amb una cinta mètrica des de la símfisi del pubis fins al fons uterí i el nombre de centímetres coincidirà aproximadament amb les setmanes de gestació, aproximadament.
+
+128
+00:14:13,740 --> 00:14:26,160
+Però també ens servirà de manera orientativa saber que quan el fons uterí es troba a l'altura del melic, correspon aproximadament a 22 setmanes de gestació, per això de la viabilitat.
+
+129
+00:14:27,800 --> 00:14:35,440
+I per acabar l'anamnesi, i si tenim accés a les ecografies, aquestes ens poden aportar informació molt rellevant.
+
+130
+00:14:35,900 --> 00:14:45,260
+Per exemple, el pes fetal estimat, la placenta, si és d'inserció baixa o normoinserta, el líquid amniòtic o la presentació, entre d'altres.
+
+131
+00:14:45,420 --> 00:14:48,880
+Quan parles de la placenta, ara diré una bestiesa, segurament.
+
+132
+00:14:49,240 --> 00:14:54,560
+La placenta baixa és quan la placenta la tenim per sota, més o menys, de la meitat uterina cap avall.
+
+133
+00:14:54,840 --> 00:15:00,180
+Això, quan és el principi de l'embaràs, no és massa preocupant, però quan és el final, probablement, aquí hagis d'anar molt amb compte, no?
+
+134
+00:15:00,540 --> 00:15:03,280
+I si és una placenta prèvia, ja no pot sortir per baix, per tant, no...
+
+135
+00:15:03,720 --> 00:15:12,140
+Si tenim aquesta informació, és molt important, perquè si és una placenta prèvia o una placenta d'inserció baixa no hem de retardar el traslladar.
+
+136
+00:15:12,360 --> 00:15:17,100
+Hem d'anar a l'hospital. Eixa dona no parirà. Hauran de fer-li una cesària. D'acord?
+
+137
+00:15:17,500 --> 00:15:25,240
+Per això és molt important tota la informació que hi hagi a les ecografies, que està a la cartilla del embaràs, però hem de saber buscar-ho.
+
+138
+00:15:25,860 --> 00:15:28,680
+Una vegada feta l'anamnesi podem passar a l'exploració.
+
+139
+00:15:29,300 --> 00:15:37,800
+Dins de l'exploració de la gestant, la realització dels maniobres de Leopold mitjançant la palpació abdominal es pot orientar sobre la estàtica fetal.
+
+140
+00:15:38,220 --> 00:15:50,880
+Podrem obtindre informació sobre la situació del fetus respecte de la dona, és a dir, si està longitudinal, obliqua o transversa, la posició del dors fetal, si està a la dreta o a l'esquerra, 
+
+141
+00:15:50,960 --> 00:15:56,800
+la presentació, si està en cefàlica o en podàlica i el grau d'encaixament.
+
+142
+00:15:57,440 --> 00:16:04,980
+I una vegada completades tant l'anamnesi com l'exploració, ja podem fer-nos una ullada del part al qual ens enfrontem.
+
+143
+00:16:05,320 --> 00:16:09,560
+Seguidament, haurem de preguntar-nos: la dona està de part o no està de part.
+
+144
+00:16:10,400 --> 00:16:16,520
+Per això hem de saber que el part passa per tres etapes, la dilatació, l'expulsiu i el deslliurament.
+
+145
+00:16:17,400 --> 00:16:27,580
+El període dur de part, és a dir, quan la dona realment està de part, començarà quan hi haja una dilatació de 4 centímetres i una dinàmica regular establida.
+
+146
+00:16:28,500 --> 00:16:35,380
+Des que comença aquest període actiu fins a la dilatació completa tindrem marge per traslladar la dona.
+
+147
+00:16:35,740 --> 00:16:41,560
+Per tant, per a veure si estem de part haurem de valorar la dinàmica uterina i la dilatació.
+
+148
+00:16:42,200 --> 00:16:43,680
+Començarem per la dinàmica uterina.
+
+149
+00:16:44,240 --> 00:16:51,740
+D'una banda, analitzarem la freqüència i la regularitat de les contraccions. I de l'altra, la intensitat i la duració.
+
+150
+00:16:52,540 --> 00:16:59,320
+La contracció funciona, a mesura que avança la contracció notarem que l'abdomen cada vegada és més dur, especialment al fons uterí.
+
+151
+00:17:00,100 --> 00:17:04,640
+Augmentaran progressivament la intensitat i el dolor fins arribar a un pic màxim.
+
+152
+00:17:04,980 --> 00:17:11,140
+I a partir d'aquí, descendirà el dolor i la duresa i es produirà un període de repòs entre contracció i contracció.
+
+153
+00:17:12,000 --> 00:17:22,260
+Així, doncs, tindre tres contraccions cada deu minuts de manera regular i que aquestes tenen una duració d'almenys un minut és un indicatiu que el procés de part ja està establit.
+
+154
+00:17:23,060 --> 00:17:30,680
+Amb tota aquesta informació que hem recopilat, des de l'anamnesi fins a com està la dinàmica uterina, podem fer servir el test de Malinas, 
+
+155
+00:17:30,680 --> 00:17:39,580
+que es tracta d'un test orientatiu que ens servirà per a prendre la decisió de si hi ha marge per al trasllat o si haurem d'atendre el part en el lloc
+
+156
+00:17:39,580 --> 00:17:49,520
+Aquest valora 5 ítems, que són la paritat, si es primípara, secundípara, la duració del part, quant de temps porta la dona amb contraccions, 
+
+157
+00:17:49,520 --> 00:18:03,580
+la duració de les contraccions, és a dir, si duren un minut, més o menys, l'interval entre contraccions, el que hem parlat de tres contraccions cada deu minuts, i si s'ha produït ja el trencament de la bossa o no.
+
+158
+00:18:03,580 --> 00:18:16,380
+Tot això s'avalua amb una puntuació de 0, 1 i 2 i, si obtenim menys de cinc punts, ens donarà marge per a fer un trasllat segur, fins i tot en una unitat bàsica.
+
+159
+00:18:16,980 --> 00:18:24,640
+Entre 5 i 7 punts haurem de prestar especial atenció a la paritat, al temps de trasllat a l'hospital o a les ganes d'espentar de la dona.
+
+160
+00:18:25,180 --> 00:18:27,220
+I, amb eixes dades, decidirem.
+
+161
+00:18:27,760 --> 00:18:32,860
+I més de 7 punts. sumat a que la dona tingui ganes d'espentar, serà un part imminent.
+
+162
+00:18:33,400 --> 00:18:44,760
+Sílvia, és la mateixa escala o eina que fan servir intrahospitalàriament per saber si una dona pot marxar cap a casa mentre està amb contraccions i ja tornarà d'aquí a sis hores, o fan servir uns altres paràmetres?
+
+163
+00:18:45,160 --> 00:18:48,240
+No, el test de Malinas és enfocat a l'extrahospitalària.
+
+164
+00:18:48,360 --> 00:18:51,500
+Dins de l'hospital tenen més ferramentes.
+
+165
+00:18:51,900 --> 00:18:59,800
+Fan també tacte vaginal, tenen un cardiotocògraf que registra la dinàmica uterina, si és regular, si no és regular, 
+
+166
+00:18:59,800 --> 00:19:12,400
+no estàs tu amb la mà posada a veure, i comptant amb el rellotge, posen el monitor i veuen si té contracció, si no, i després de l'exploració vaginal, decideixen si pot anar a casa o no.
+
+167
+00:19:12,820 --> 00:19:18,820
+I la teva impressió és que aquest, el Malinas, hi podem confiar-hi o no? O et sembla així, així?
+
+168
+00:19:19,680 --> 00:19:27,380
+Jo crec, com he dit, si té menys de 5 punts està tot molt clar. I si té més de 7, està molt clar, també.
+
+169
+00:19:28,620 --> 00:19:31,760
+Però entre 5 i 7 punts hem de valorar.
+
+170
+00:19:31,840 --> 00:19:39,400
+Hem de valorar quan tenim fins a l'hospital. Si són 5 minuts o és una hora, el que he dit tot açò.
+
+171
+00:19:39,620 --> 00:19:44,060
+Si la dona té ganes d'espentar o no, si té ganes d'espentar, pot ser que no hi haja molt de marge.
+
+172
+00:19:44,160 --> 00:19:50,800
+Jo tinc un dubte del test de Malinas, Sílvia. Quan parla de paritat, és paritat en general o és part vaginal previ?
+
+173
+00:19:51,600 --> 00:19:52,380
+És part vaginal.
+
+174
+00:19:52,600 --> 00:19:57,120
+Si el part anterior ha estat per cesària, seria una paritat, doncs...
+
+175
+00:19:57,120 --> 00:19:58,080
+Zero, sí.
+
+176
+00:19:58,080 --> 00:19:59,080
+D'acord, perfecte
+
+177
+00:19:59,080 --> 00:20:13,260
+Ara bé, si arribem a aquest punt, que és el que m'esteu preguntant, i encara no tenim clar si estem de part o no, o si el part és imminent o no, haurem de realitzar l'exploració vaginal, d'acord?
+
+178
+00:20:13,360 --> 00:20:15,780
+Que és més fiable que el test.
+
+179
+00:20:17,220 --> 00:20:25,060
+Aleshores, el tacte vaginal és una tècnica que consisteix en la introducció de dos dits per la vagina de la gestant per a buscar el coll uterí.
+
+180
+00:20:26,060 --> 00:20:35,360
+En tot moment, serà molt important preservar la intimitat de la dona, demanar-li permís i consentiment verbal i utilitzar guants estèrils.
+
+181
+00:20:36,200 --> 00:20:43,420
+Una vegada trobat el coll de l'úter, en valorarem la posició, la consistència, l'esborrament i la dilatació.
+
+182
+00:20:44,800 --> 00:20:59,280
+Un coll de consistència dura, posterior, d'entre 1 i 2 centímetres de longitud i amb una dilatació d'entre 1 i 4 centímetres indicarà que la dona encara no està en període actiu de part i que tenim molt de marge.
+
+183
+00:21:00,000 --> 00:21:09,160
+En canvi, un coll uterí centrat, bla, esborrat i amb una dilatació d'entre 5 i 10 centímetres ens confirma que estem en fase activa de part.
+
+184
+00:21:09,600 --> 00:21:11,320
+És a dir, que la dona sí està de part.
+
+185
+00:21:12,140 --> 00:21:19,460
+I si tenim 10 centímetres de dilatació més deixos d'espentar per part de la mare, estarem davant d'un part imminent.
+
+186
+00:21:20,260 --> 00:21:30,840
+Cal recordar, que no s'oblide, que no farem mai un tacte vaginal si sospitem de placenta prèvia, si hi ha un sagnat important o si no tenim clar com fer-ho.
+
+187
+00:21:31,940 --> 00:21:38,480
+Aleshores, l'exploració vaginal és el <i>gold</i> estàndard per a veure quan, més o menys, ens queda.
+
+188
+00:21:38,660 --> 00:21:39,140
+Una pregunta.
+
+189
+00:21:39,340 --> 00:21:41,140
+Dius si sospitem placenta prèvia?
+
+190
+00:21:41,460 --> 00:21:43,640
+O sigui, la sospitarem perquè està escrita en algun lloc?
+
+191
+00:21:43,940 --> 00:21:46,860
+O tinc alguna altra informació que em pugui fer pensar que té una placenta prèvia?
+
+192
+00:21:47,460 --> 00:21:49,720
+La informació de la mare, que ho sap tot.
+
+193
+00:21:49,980 --> 00:21:54,600
+La mare sap tot el que l'hi ha passat durant la gestació o les ecografies.
+
+194
+00:21:55,140 --> 00:21:57,380
+Si no, no hi ha manera de saber-ho.
+
+195
+00:21:57,420 --> 00:22:06,340
+Si hi ha un sagnat, molt important. Un sagnat, ho podem sospitar, per això he posat si hi ha un sagnat no fer-ho.
+
+196
+00:22:06,540 --> 00:22:12,800
+I Sílvia, a títol personal, perquè imagine que cada situació no està posada en una guia clínica, però, 
+
+197
+00:22:12,800 --> 00:22:24,060
+per exemple, que és una de les coses que més por me fa, és... en els embarassos críptics o estes persones que no porten res de control, tu creus que val la pena fer l'exploració o no? 
+
+198
+00:22:24,060 --> 00:22:26,340
+No s'ha controlat, no? Entenc que és açò.
+
+199
+00:22:26,540 --> 00:22:39,760
+Exacte, perquè ara veiem situacions paregudes, doncs, de dones sobretot migrants, que baixen a fer la temporada de la fruita i se'n van i o no porten dades o no hi ha comunicació.
+
+200
+00:22:39,800 --> 00:22:43,020
+En estos casos, tu què has fet o què creus que val la pena fer?
+
+201
+00:22:43,400 --> 00:22:46,340
+Si no estem segurs, no el farem. d'acord?
+
+202
+00:22:46,800 --> 00:22:57,180
+Si la dona està de part imminent, té ganes d'espentar i el nadó ja està en un tercer o quart pla, tenim altres senyals.
+
+203
+00:22:57,700 --> 00:23:02,540
+El perineu no s'abombarà, començarà a veure's un poquet el cap.
+
+204
+00:23:03,940 --> 00:23:05,580
+Si no ho tenim clar, no ho fem.
+
+205
+00:23:06,060 --> 00:23:07,060
+<i>Vale</i>, moltes gràcies.
+
+206
+00:23:08,360 --> 00:23:15,500
+Ara sí, tenim una dona amb 10 centímetres amb ganes d'espantar i ha arribat el moment d'atendre l'expulsiu.
+
+207
+00:23:16,020 --> 00:23:16,960
+I com l'atendrem?
+
+208
+00:23:17,980 --> 00:23:25,520
+Doncs com si fora el part número 100 que atenc. No podem mostrar ni por, ni inseguretat.
+
+209
+00:23:26,120 --> 00:23:28,740
+Tenim els coneixements, estem preparats per a fer-ho.
+
+210
+00:23:29,800 --> 00:23:34,940
+Aleshores, buscarem un lloc còmode, tranquil i, si és possible, amb bona temperatura.
+
+211
+00:23:35,580 --> 00:23:42,780
+Preservarem sempre la intimitat de la dona i respectarem la seua voluntat i a més transmetrem tranquil·litat.
+
+212
+00:23:43,700 --> 00:23:45,880
+I què necessitem per atendre el part?
+
+213
+00:23:46,500 --> 00:23:50,200
+Sempre portarem a mà el kit de parts i el material de reanimació.
+
+214
+00:23:50,620 --> 00:23:57,980
+En el meu servei tenim una motxilla pediàtrica on tenim tot el material de reanimació i un kit que està dins.
+
+215
+00:23:58,280 --> 00:24:00,340
+Aleshores, sempre el portem tot junt.
+
+216
+00:24:01,100 --> 00:24:06,800
+I per asistir-lo, doncs, adoptarem una postura còmoda, tant per a nosaltres com per a la dona.
+
+217
+00:24:07,960 --> 00:24:13,740
+L'ajudarem a controlar la respiració durant les contraccions i veurem que espenta espontàniament.
+
+218
+00:24:14,900 --> 00:24:20,140
+Visualitzarem com el perineu s'abomba i veurem eixir el cap fetal.
+
+219
+00:24:21,120 --> 00:24:25,900
+En eixe moment, protegirem el perineu amb una compresa. Si pot ser calenta, millor.
+
+220
+00:24:26,600 --> 00:24:32,800
+I només, només acompanyarem el cap durant la deflexió per evitar possibles esquinçaments vaginals.
+
+221
+00:24:33,380 --> 00:24:38,880
+Una vegada tenim el cap fora, deixarem que ell continuï fent la rotació externa.
+
+222
+00:24:39,740 --> 00:24:44,540
+Mentre introduïm un dit, per a comprovar que no hi haja voltes circulars de cordó.
+
+223
+00:24:45,540 --> 00:24:52,200
+No tocarem res, tret que hi haja una volta circular molt estreta que impedisca l'eixida del fetus.
+
+224
+00:24:52,840 --> 00:25:02,620
+En aquest cas, si és necessari, tallarem el cordó i finalitzarem el part, com més pronte millor perquè una vegada tallem el cordó hem tallat el subministrament d'oxigen.
+
+225
+00:25:03,960 --> 00:25:13,100
+Només tallarem el cordó en aquesta situació, si té una volta circular i no està molt estreta, podrà eixir la circular.
+
+226
+00:25:13,160 --> 00:25:21,760
+Després de treure el cap, el fetus realitzarà una rotació interna dels muscles per presentar el millor diàmetre i permetre'n la eixida.
+
+227
+00:25:22,780 --> 00:25:32,420
+Acompanyarem la eixida del muscle anterior sense traccionar amb un moviment cap avall i seguidament eixirà el muscle posterior amb un moviment cap amunt.
+
+228
+00:25:33,360 --> 00:25:36,540
+I després d'això, la resta del cos eixirà sense problemes.
+
+229
+00:25:36,580 --> 00:25:38,660
+I aquí és on haurem d'anar amb compte, que no ens caiguin.
+
+230
+00:25:38,680 --> 00:25:40,760
+Estan <i>resbaladizos</i>.
+
+231
+00:25:40,780 --> 00:25:42,960
+Un cop s'ha sortit la segona espatlla, això va de pressa.
+
+232
+00:25:43,200 --> 00:25:48,080
+T'imagines? O fas tot bé i se te cau. Això ja és...
+
+233
+00:25:48,800 --> 00:25:51,320
+Ja ha passat, ja ha passat. Ha passat més d'una vegada i més de dues, això.
+
+234
+00:25:52,180 --> 00:25:56,780
+Ara he vist, allò típic de les pel·lícules de posar els homes a escalfar aigua perquè no donin pel cul,
+
+235
+00:25:57,220 --> 00:25:59,280
+ai, perdó, ara ens trauran de l'Spotify per dir paraulotes,
+
+236
+00:26:00,120 --> 00:26:01,100
+Almenys té una utilitat.
+
+237
+00:26:01,140 --> 00:26:06,460
+O sigui, no és només que l'home l'enviïs allà perquè no molesti, sinó que si t'escalfen les compreses, doncs mira, almenys ha fet alguna cosa útil.
+
+238
+00:26:06,620 --> 00:26:08,540
+La compresa calenta aquesta que has de posar el perineu.
+
+239
+00:26:08,760 --> 00:26:17,000
+Està demostrat que amb compreses calentes el perineu es disten millor i prevé els esquinçaments vaginals.
+
+240
+00:26:18,020 --> 00:26:18,880
+Bé, continue, eh?
+
+241
+00:26:19,440 --> 00:26:25,640
+Una vegada s'ha produït el naixement, anotarem l'hora i aplicarem les cures necessàries al nounat.
+
+242
+00:26:26,540 --> 00:26:31,920
+En primer lloc, l'eixugarem i l'estimularem, amb l'objectiu que comenci a respirar per si mateix.
+
+243
+00:26:32,740 --> 00:26:35,100
+Retirarem draps o la roba banyada.
+
+244
+00:26:35,360 --> 00:26:37,340
+L'envoltarem en teixit secs,
+
+245
+00:26:37,840 --> 00:26:42,800
+si és possible, prèviament calfats, com hem dit. L'home que vaja a calfar draps.
+
+246
+00:26:43,080 --> 00:26:44,360
+Això es pot escalfar al microones?
+
+247
+00:26:44,540 --> 00:26:47,800
+Pregunto. Podem fotre una tovallola al microones i escalfar-la allà?
+
+248
+00:26:47,960 --> 00:26:49,380
+Això funciona? No ho he provat mai.
+
+249
+00:26:49,700 --> 00:26:52,300
+Jo tampoc, però potser sí. Haurem de provar-ho.
+
+250
+00:26:52,900 --> 00:26:56,600
+Si no explota el microones, jo no sé si es pot posar roba...
+
+251
+00:26:56,800 --> 00:26:58,080
+Un calefactor.
+
+252
+00:26:58,080 --> 00:27:00,560
+En fi, idees de bomber, no em feu gaire cas.
+
+253
+00:27:01,000 --> 00:27:11,880
+Si algun dels oients vol provar-ho, que mos ho comente i... Potser ens denuncien perquè fem un incendi, però bé.
+
+254
+00:27:14,020 --> 00:27:18,880
+Bé, no cal que ho proveu. Ho acabo de provar i sí, efectivament, podem escalfar roba al microones i surt ben calenteta.
+
+255
+00:27:20,120 --> 00:27:27,460
+Bé, li posarem el gorret per evitar la pèrdua de calor pel cap i això és de màxima importància, evitar la hipotèrmia del nadó.
+
+256
+00:27:28,060 --> 00:27:35,000
+Si plora o respira amb normalitat, el deixarem en contacte pell amb pell, mantenint una vigilància estreta per la nostra part.
+
+257
+00:27:35,660 --> 00:27:40,260
+A continuació, realitzarem el pinçament tardà del cordó umbilical.
+
+258
+00:27:40,680 --> 00:27:46,880
+És entre un i tres minuts després del naixement o quan deixe de bategar. No tenim pressa.
+
+259
+00:27:47,340 --> 00:27:58,600
+Per a fer-ho, pinçarem el cordó al voltant de 4 centímetres de l'abdomen del nadó, col·locarem una altra pinça a un centímetre d'aquesta en direcció cap a la mare i tallarem pel mig de les dues.
+
+260
+00:27:59,660 --> 00:28:01,160
+No té més misteri.
+
+261
+00:28:02,340 --> 00:28:06,300
+Recordar que si no disposem de tisores estèrils, no tallarem el cordó.
+
+262
+00:28:07,300 --> 00:28:15,640
+També realitzarem el test d'Apgar al minut i al 5 minuts de vida i només en cas que el nadó no respire a normalitat, 
+
+263
+00:28:15,640 --> 00:28:27,160
+tinga un baix to muscular, freqüència cardíaca alterada i no responga a l'eixugat ni a la estimulació, pinçarem-ho de manera immediata i passarem a mesures de suport vital. 
+
+264
+00:28:28,040 --> 00:28:33,220
+I una vegada atès el nadó, passem a la tercera etapa del part, que és el deslliurament.
+
+265
+00:28:33,920 --> 00:28:40,460
+Aquesta fase es produeix després del naixement i consisteix en l'expulsió de la placenta, el cordó i les membranes.
+
+266
+00:28:41,300 --> 00:28:46,440
+El més habitual és que es produïsca espontàniament entre 10 i 30 minuts després de l'eixida del nounat.
+
+267
+00:28:47,220 --> 00:28:50,760
+Per a prevenir l'hemorràgia postpart, prendrem diverses mesures.
+
+268
+00:28:51,520 --> 00:29:00,500
+En primer lloc, realitzarem un maneig actiu del deslliurament, mitjançant l'administració d'uterotònics, com ara l'oxitocina o la carbetocina.
+
+269
+00:29:00,800 --> 00:29:06,780
+Les anomene perquè a nosaltres ara, en el nostre servei, ens han llevat l'oxitocina i ens han posat carbetocina.
+
+270
+00:29:07,500 --> 00:29:20,360
+Aleshores, cal tindre en compte que la tracció controlada de cordó no hauria de fer-se per personal no experimentat, perquè correm el risc de trencar el cordó, i això sí que és un problema.
+
+271
+00:29:20,940 --> 00:29:23,780
+I com sabrem si la placenta s'ha després?
+
+272
+00:29:24,240 --> 00:29:27,720
+Doncs buscarem els signes de despreniment placentari.
+
+273
+00:29:28,820 --> 00:29:37,820
+Colocarem, per exemple, una pinça a nivell de la forqueta vulvar i si es produeix un descens d'aquesta pinça ens indicarà que la placenta està desprenent.
+
+274
+00:29:38,360 --> 00:29:44,760
+Podem aplicar també la maniobra de Küstner, que consisteix en pressió suprapúbica cap avall i cap amunt.
+
+275
+00:29:45,440 --> 00:29:52,980
+I si observem que aquesta pinça puja i baixa quan nosaltres pressionem, serà senyal que encara no s'ha després la placenta.
+
+276
+00:29:54,000 --> 00:30:00,500
+En canvi, si no es mou la pinça quan jo pressione, és senyal que s'ha després la placenta.
+
+277
+00:30:01,200 --> 00:30:09,100
+Altres signes orientatius poden ser sagnat, sobtat i autolimitat, i que la dona presenti una altra vegada ganes d'espentar.
+
+278
+00:30:09,800 --> 00:30:21,320
+Quan la placenta es trobe ja a la vagina, traccionarem lleugerament per a facilitar-ne l'extracció, al mateix temps que la fem girar sobre sí mateixa, deixant-la eixir per gravetat.
+
+279
+00:30:21,780 --> 00:30:27,820
+Tot seguit, reservarem la placenta per a la seua comprovació i ens l'emportarem a l'hospital.
+
+280
+00:30:28,600 --> 00:30:33,260
+Finalment, realitzarem massatge uterí per a comprovar que l'úter es troba contret.
+
+281
+00:30:33,700 --> 00:30:39,260
+A uns dos dies per damunt del melic haurem de palpar l'úter dur com una pilota de tennis.
+
+282
+00:30:40,080 --> 00:30:42,380
+Això és senyal de què està contret.
+
+283
+00:30:42,420 --> 00:30:46,480
+Els fàrmacs que has comentat, els uterotònics aquests, sempre els posarem?
+
+284
+00:30:46,720 --> 00:30:51,000
+Sempre. Això és el maneig actiu del deslliurament.
+
+285
+00:30:51,420 --> 00:30:58,680
+I el maneig actiu consisteix en l'administració d'uterotònics, el massatge uterí i és per a prevenir la hemorràgia postpart.
+
+286
+00:30:59,160 --> 00:31:07,820
+També podem fer un maneig que el deslliurament siga espontani, però està demostrat que això prevén la hemorràgia postpart.
+
+287
+00:31:07,980 --> 00:31:10,120
+Per això se recomana en totes les guies.
+
+288
+00:31:11,380 --> 00:31:11,900
+Continuem.
+
+289
+00:31:11,960 --> 00:31:16,800
+Una vegada realitzat tot això, ens prepararem per a l'evacuació de la mare i el nadó a l'hospital.
+
+290
+00:31:17,200 --> 00:31:24,100
+Traslladarem el nounat i la mare, preferiblement en contacte pell amb pell i amb totes les mesures de seguretat possibles.
+
+291
+00:31:24,780 --> 00:31:29,700
+En aquest sentit i sense tindre jo cap conflicte d'interès, perquè no cobre res.
+
+292
+00:31:30,380 --> 00:31:43,840
+Des de fa un any, en el nostre servei s'està implantant un dispositiu anomenat kangoofix, que és de la casa Ferno, i consisteix en un sac per al nadó que incorpora unes corretges per ancorar-lo a la llitera, 
+
+293
+00:31:43,840 --> 00:31:50,240
+de manera que la mare i el nounat poden viatjar junts i amb els cinturons de seguretat posats. 
+
+294
+00:31:50,240 --> 00:31:57,080
+També durant el trasllat farem un preavís hospitalari i mantindrem la continuïtat de cures tant de la mare com del nounat.
+
+295
+00:31:57,760 --> 00:32:02,640
+A més, si és el desig de la mare, afavorirem l'inici de la lactància materna.
+
+296
+00:32:03,360 --> 00:32:11,360
+Tot i que durant el trajecte pot resultar un poc complicat, si es donen les circumstàncies adequades, és molt recomanable intentar-ho.
+
+297
+00:32:12,200 --> 00:32:24,700
+I res, després d'això arribarem a l'hospital, ens farem una foto i estarem tots molt feliços, perquè és de veres que si l'avís va bé i tot ix bé, són avisos molt bonics.
+
+298
+00:32:25,200 --> 00:32:29,840
+Comparat amb el que veiem cada dia, estos són avisos bonics.
+
+299
+00:32:29,840 --> 00:32:33,260
+Sí, sí. Aquest no és morralla, no és misèria humana contínuament.
+
+300
+00:32:33,920 --> 00:32:37,800
+Això del kangoofix m'ha agradat. Això dius que ho teniu a la comunitat valenciana?
+
+301
+00:32:37,980 --> 00:32:41,800
+Un moment, un moment. Vaig a puntualitzar, l'estan implantant.
+
+302
+00:32:42,320 --> 00:32:54,680
+Han posat set o vuit unitats per provar, perquè em pareix que és costós. I a la nostra unitat, sí, el portem i, de fet, al part que vaig fer fa 6 mesos, el vam posar.
+
+303
+00:32:54,740 --> 00:32:55,980
+Es va estrenar. Molt bé.
+
+304
+00:32:55,980 --> 00:33:03,220
+No pell amb pell perquè el nadó va dins del sac, però, clar, hem de prioritzar també la seguretat.
+
+305
+00:33:03,620 --> 00:33:05,360
+I abans de tenir això, què fèieu servir?
+
+306
+00:33:05,740 --> 00:33:10,120
+El xiquet damunt la mare. I la mare, sí, amb el cinturó, però el xiquet, res.
+
+307
+00:33:10,240 --> 00:33:13,340
+I això serveix per nounats només o per lactants també?
+
+308
+00:33:13,720 --> 00:33:14,460
+O sigui, va per pes?
+
+309
+00:33:14,900 --> 00:33:29,360
+Realment el dispositiu és per a parts, per a trasllat amb contacte pell amb pell, perquè per a nadons i xiquets tenim un altre dispositiu, que no se si el dueu vosaltres, que se denomina KiddieSafe.
+
+310
+00:33:29,360 --> 00:33:33,900
+Sí, nosaltres tenim alguna cosa d'aquestes. Ara, amb el nou concurs, ens han posat un que té talles diferents i tot.
+
+311
+00:33:34,160 --> 00:33:38,560
+Estic pensant que, de forma, igual el petit, quan vagi a treballar el proper dia, ho miraré.
+
+312
+00:33:38,640 --> 00:33:42,740
+Que el petit igual té una forma i una forma de fixar molt semblant a això que ens has comentat.
+
+313
+00:33:43,040 --> 00:33:47,820
+A les notes de l'episodi posarem una presentació i diferents imatges del que ens va explicant la Sílvia.
+
+314
+00:33:48,300 --> 00:33:53,240
+I allà podreu veure aquest dispositiu, que bàsicament és com ho explica ella, és un sac que té unes diferents corretges que es lliguen.
+
+315
+00:33:53,400 --> 00:33:55,060
+Jo tinc un dubte, m'ha quedat un dubte.
+
+316
+00:33:55,660 --> 00:34:07,560
+El moment de mirar si té una volta cordó en el coll, és just quan el nadó ja ha tret el cap, però necessito posar el dit per palpar el cordó o ja el veuré sense jo manipular res?
+
+317
+00:34:08,300 --> 00:34:18,980
+Em pensava que ja ho veuria espontàniament, que té el cordó en el coll, però he entès que explicaves que s'havia de fer un tacte i palpar el cordó i dir, d'acord, sí, està aquí... i està tens i està apretat.
+
+318
+00:34:19,260 --> 00:34:20,020
+És així?
+
+319
+00:34:20,080 --> 00:34:21,800
+De vegades no es veu.
+
+320
+00:34:21,820 --> 00:34:30,260
+Si és una volta de cordó que està molt fluixa pot ser que mentre està rotant potser la veiem.
+
+321
+00:34:31,150 --> 00:34:39,320
+Si està molt apretada i impedix l'eixida, de vegades hem de posar el disc per palpar un poquet per veure si està o no.
+
+322
+00:34:39,480 --> 00:34:43,980
+I si hi és i està apretat, ho notaré fàcilment que allà hi ha una cosa que és patològica?
+
+323
+00:34:45,080 --> 00:34:54,400
+Clar, tu notaràs el cordó que és una cosa redona, molt blaneta, com una gelatina i el palparàs.
+
+324
+00:34:54,900 --> 00:35:03,240
+I si poses el dit i sense estirar molt, pots posar dos dits o moure'l un poquet, és que està fluix.
+
+325
+00:35:03,780 --> 00:35:08,600
+Si tu poses el dit i veus que està molt estreta, potser haurem de tallar.
+
+326
+00:35:08,640 --> 00:35:12,880
+És molt controvertit perquè una vegada has tallat, ha d'eixir. 
+
+327
+00:35:12,880 --> 00:35:13,600
+Ja, ja.
+
+328
+00:35:13,600 --> 00:35:17,540
+I encara hem de treure el nen. És controvertit.
+
+329
+00:35:18,160 --> 00:35:23,980
+Però si creus que pot eixir, que la majoria de vegades hi han voltes de cordó, no passa res.
+
+330
+00:35:24,540 --> 00:35:34,400
+Si veig que no pot eixir, es col·loca i no treure els muscles, doncs talla i fa l'acompanyament cap a baix per a treure'l.
+
+331
+00:35:35,040 --> 00:35:36,400
+I per tallar-ho, per on ho tallo això?
+
+332
+00:35:36,860 --> 00:35:40,080
+Si me poso amb unes estisores com pugui al costat del coll i tallo?
+
+333
+00:35:41,320 --> 00:35:44,040
+Sí, de la mateixa manera que tallareu quan ha eixit.
+
+334
+00:35:44,440 --> 00:35:47,840
+Ja, però quan està fora tinc dos pams de cordó per tallar <i>libremente</i>.
+
+335
+00:35:48,060 --> 00:35:51,140
+Clar, és que el lloc és petit.
+
+336
+00:35:51,700 --> 00:35:57,820
+Si has passat el dit, per davall passes una pinça i al costat passes l'altra. I al mig talles.
+
+337
+00:35:57,980 --> 00:36:01,140
+O sigui, ho haig de fer igualment amb les dues pinces i després tallar pel mig.
+
+338
+00:36:01,540 --> 00:36:07,180
+Sí, sí, sí. Si no, el sagnat pot ser... Sempre amb dues pinces, d'acord?
+
+339
+00:36:07,260 --> 00:36:08,480
+Clar, clar, clar. És veritat.
+
+340
+00:36:08,920 --> 00:36:10,560
+Ara m'has posat més nerviós i tot, eh?
+
+341
+00:36:10,880 --> 00:36:22,220
+No, no. És complicat que si té una circular apretada, és molt raro que vaja tan bé i isca tan pronte.
+
+342
+00:36:22,860 --> 00:36:29,460
+No isca, sinó baixe, perquè el nadó, després de la dilatació, ha de baixar pels plans del tot.
+
+343
+00:36:29,480 --> 00:36:37,440
+D'acord? Aleshores, quan el té molt apretat, li costa més baixar o se queda en un tercer pla i no pot baixar.
+
+344
+00:36:37,840 --> 00:36:40,160
+Jo volia donar-vos tranquil·litat, eh?
+
+345
+00:36:40,840 --> 00:36:49,020
+Jo crec que ens has posat més nerviosos perquè com més saps més por tens de totes les complicacions que pots tenir.
+
+346
+00:36:49,120 --> 00:36:55,720
+Home, però clar, és que estem assumint que anirà... Mira, gran diferència de metges i infermeres.
+
+347
+00:36:55,760 --> 00:36:58,500
+Hòstia, les infermeres quan hi ha un part ens posem contentes i no passa res.
+
+348
+00:36:58,660 --> 00:37:01,940
+En canvi, els metges senten un part i es caguen a sobre, que només pensen en les complicacions.
+
+349
+00:37:01,980 --> 00:37:03,160
+Hòstia, que la majoria van bé, tu.
+
+350
+00:37:03,480 --> 00:37:04,120
+Que sí, que sí, no...
+
+351
+00:37:04,460 --> 00:37:12,580
+Ja, ja, però si tens la sort de ser la <i>gafe</i> del teu equip... et tocaran a tu totes estes coses.
+
+352
+00:37:14,040 --> 00:37:17,920
+Però això me dóna tanta por, perquè jo sóc una de les gafes del meu servei.
+
+353
+00:37:18,320 --> 00:37:21,340
+Això passa amb el temps, eh? No pateixis que ja vindrà algú més gafe que tu, tranquil·la.
+
+354
+00:37:22,220 --> 00:37:22,760
+Això espere.
+
+355
+00:37:24,180 --> 00:37:28,180
+En el meu equip, quan anem a un part, van tots feliços, eh?
+
+356
+00:37:28,220 --> 00:37:30,220
+Sí, és clar. Jo també hi aniria amb tu, feliç, saps?
+
+357
+00:37:30,240 --> 00:37:31,960
+Home, clar.
+
+358
+00:37:34,640 --> 00:37:35,620
+Bé, continue?
+
+359
+00:37:35,940 --> 00:37:36,280
+Sí, sí, sí.
+
+360
+00:37:36,660 --> 00:37:40,560
+Doncs fins aquí han anat tot bé encara que tingueu por.
+
+361
+00:37:40,980 --> 00:37:42,720
+Però ara ve lo pitjor.
+
+362
+00:37:43,280 --> 00:37:47,740
+Ara hem d'estar preparats per si ocorre qualsevol de les complicacions del part.
+
+363
+00:37:48,240 --> 00:37:53,460
+He fet un resum de les més importants i en primer lloc ens trobarem la hemorràgia postpart.
+
+364
+00:37:54,040 --> 00:38:01,540
+La hemorràgia postpart es definix com la pèrdua de 500 mil·lilitres de sang després del part o durant les primeres 24 hores.
+
+365
+00:38:02,060 --> 00:38:08,640
+Les causes principals segueixen una regla mnemotècnica molt fàcil de recordar, que és la regla de les quatre T's.
+
+366
+00:38:09,180 --> 00:38:12,980
+La primera és la T de to, és a dir, l'atonia uterina.
+
+367
+00:38:13,680 --> 00:38:20,340
+La segona és la T de traumatismes del canal del part, com poden ser la episiotomia, els esquinçaments, la inversió uterina.
+
+368
+00:38:20,660 --> 00:38:25,480
+La tercera és la T de teixit, és a dir, retenció de restes placentàries.
+
+369
+00:38:26,240 --> 00:38:31,540
+I la última és la T de trombina. on s'inclouen els trastorns de la coagulació de la mare.
+
+370
+00:38:32,280 --> 00:38:42,360
+Bé, per a tractar hemorràgia postpart per atonia uterina, que és la més comuna que trobarem, actuarem de manera escalonada començant, com he dit abans, pel deslliurament.
+
+371
+00:38:43,080 --> 00:38:53,680
+En el deslliurament farem mesures preventives, que són l'administració d'oxitocina, 5 unitats intravenoses o 10 unitats intramusculars o carbetocina.
+
+372
+00:38:54,380 --> 00:39:03,140
+Farem el massatge uterí i, una vegada fet això, podem deixar una perfusió de manteniment amb oxitocina i cristal·loides.
+
+373
+00:39:04,560 --> 00:39:13,400
+Si, malgrat aquestes mesures preventives es produeix la hemorràgia, que no pots controlar, l'ordre de actuació serà el següent.
+
+374
+00:39:14,520 --> 00:39:15,160
+Massatge uterí.
+
+375
+00:39:16,280 --> 00:39:25,420
+En segon lloc, sondatge vesical, ja que, si la bufeta està plena, pot impedir que l'úter es contraga correctament. Per això hem de buidar-la.
+
+376
+00:39:26,380 --> 00:39:34,680
+En tercer lloc, posarem una segona dosis d'oxitocina si l'hem posada d'entrada. Administrarem una segona dosis de cinc unitats.
+
+377
+00:39:35,580 --> 00:39:46,240
+En canvi, si havíem utilitzat la carbetocina o si aquesta segona dosis d'oxitocina no és efectiva, passarem directe als fàrmacs de segona opció.
+
+378
+00:39:46,600 --> 00:39:51,960
+Àcid tranexàmic, igual que en el xoc hemorràgic, administrarem un gram intravenós.
+
+379
+00:39:52,980 --> 00:39:54,500
+Uterotónics de segona línia.
+
+380
+00:39:54,940 --> 00:40:08,220
+Començarem amb la metilergometrina intramuscular,  sempre recordant que està contraindicada si hi ha tensió arterial elevada, la dona ha tingut eclàmpsia o preeclàmpsia o si en eixe moment té la tensió alta.
+
+381
+00:40:09,800 --> 00:40:15,740
+O bé, ja passarem a altres opcions com el carboprost intramuscular o el misoprostol sublingual.
+
+382
+00:40:16,660 --> 00:40:22,460
+Nosaltres en el nostre servei arribem fins a la metilergometrina. Fins <i>ahí</i>.
+
+383
+00:40:22,760 --> 00:40:27,320
+No sé vosaltres, però podrem administrar fins all meterghin.
+
+384
+00:40:28,300 --> 00:40:32,740
+Pots fer una descripció de com ha de ser aquest massatge uterí, pels que fa dies que no en veiem?
+
+385
+00:40:32,960 --> 00:40:37,200
+Sí. El pots fer bimanual.
+
+386
+00:40:37,560 --> 00:40:45,000
+Posem un o dos dits per damunt del melic, posem les mans i fem com si fórem a sarpa.
+
+387
+00:40:45,240 --> 00:40:46,300
+Com si fóra què, perdona?
+
+388
+00:40:46,780 --> 00:40:47,640
+Com a amassar pa.
+
+389
+00:40:48,160 --> 00:40:50,360
+No sé si es diu així, en català.
+
+390
+00:40:50,380 --> 00:40:58,440
+Fem cercles, cercles. I farem, i farem. i per davall notarem com una pilota de tennis que està dura.
+
+391
+00:40:59,240 --> 00:41:07,880
+Això, l'úter està contret. Si no notem això i notem el ventre bla, és que l'úter no està contret. Està amb una atonia.
+
+392
+00:41:08,140 --> 00:41:12,900
+Ok. I fent el massatge uterí, l'objectiu seria que notés aquesta pilota de tennis?
+
+393
+00:41:13,260 --> 00:41:16,720
+Sí. Eixa estimulació és per a que es contraga.
+
+394
+00:41:17,080 --> 00:41:21,700
+I haig de fer... És una pressió que haig de fer força, de veritat, o és un massatge, per dir-ho de manera?
+
+395
+00:41:22,240 --> 00:41:23,940
+Has de fer un poquet de força.
+
+396
+00:41:24,300 --> 00:41:28,240
+De fet, haurem de dir-li a la dona perquè farem un poquet de mal.
+
+397
+00:41:28,380 --> 00:41:30,920
+O sigui, s'ha de fer amb una intensitat important, eh?
+
+398
+00:41:30,940 --> 00:41:35,320
+Sí, sí, no és com donar un massatge a la pell. Hem de aprofundir un poquet.
+
+399
+00:41:35,560 --> 00:41:36,620
+<i>Val, val</i>. Perfecte.
+
+400
+00:41:36,920 --> 00:41:42,920
+L'oxitocina endovenosa, aquesta l'hem de diluir en una bosseta i anar fent, o embolada, o com va això?
+
+401
+00:41:43,280 --> 00:41:46,280
+El primer bol l'hem de posar sense diluir.
+
+402
+00:41:46,960 --> 00:42:02,640
+I després podem posar, sí, una perfusió. Entre 10 i 40 unitats d'oxitocina més 500 de cristal·loides, sèrum fisiològic o ringer lactat, a 125 mil·lilitres hora. I eixa la deixem que vaja passant.
+
+403
+00:42:02,640 --> 00:42:03,560
+Molt bé.
+
+404
+00:42:03,560 --> 00:42:09,580
+De fet, Sílvia, l'hemorràgia postpart és un dels criteris de transfusió massiva, no?
+
+405
+00:42:10,240 --> 00:42:14,240
+Ara en l'hemorràgia postpart, si fóssim serveis d'emergències ultramoderns,
+
+406
+00:42:14,240 --> 00:42:22,900
+podríem transfondre i merdes vàries que aquí segurament queden molt lluny del que s'ha de fer en primera instància, perquè un cop ha sortit el crio ja et pots començar a bellugar.
+
+407
+00:42:23,380 --> 00:42:24,760
+Ja... Part de la feina ja la tens feta.
+
+408
+00:42:25,320 --> 00:42:30,040
+I a més, és una urgència que a la llarga és quirúrgica.
+
+409
+00:42:30,440 --> 00:42:41,740
+Hi ha altres coses que fan en el paritori i al quiròfan, que poden tallar l'hemorràgia, però nosaltres no disposem de res més, però a nosaltres és una emergència quirúrgica.
+
+410
+00:42:41,800 --> 00:42:45,480
+És un xoc hemorràgic. Hem de traslladar ràpidament.
+
+411
+00:42:45,740 --> 00:42:51,840
+Que són estes dones, no? Que al final acaben, moltes vegades, en una histerectomia si no podem controlar la hemorràgia.
+
+412
+00:42:52,180 --> 00:42:54,440
+Una embolització, una histerectomia, sí.
+
+413
+00:42:54,440 --> 00:42:56,440
+Una embolització, <i>vale</i>, clar.
+
+414
+00:42:56,440 --> 00:43:04,920
+Estem parlant d'una situació molt greu i és el que diu Albert, si no portem sang és... Fer coses, anar ràpid i... 
+
+415
+00:43:05,180 --> 00:43:11,840
+Una pregunta, això ho veuré jo després del deslliurament o abans també puc veure que sagna més de l'habitual?
+
+416
+00:43:12,120 --> 00:43:20,380
+Potser que abans comence a sagnar, però la majoria de vegades és després del deslliurament perquè l'úter no s'ha contret.
+
+417
+00:43:20,400 --> 00:43:26,660
+Una vegada es desprèn la placenta, les lligadures de Pinard fan que l'úter es contraga, ràpidament.
+
+418
+00:43:27,280 --> 00:43:34,900
+Si això no funciona, és quan l'úter no es contrau. Aleshores, comença a sagnar. Eixa és la causa d'atonia uterina.
+
+419
+00:43:34,980 --> 00:43:45,360
+Hi ha altres causes, com he dit, la retenció placentària de teixits, que si haja quedat un tros de placenta o de membranes dins, una inversió uterina.
+
+420
+00:43:45,360 --> 00:43:53,440
+Una episiotomia també pot fer una hemorràgia postpart, però ara estàvem parlant de la atonia uterina. 
+
+421
+00:43:53,440 --> 00:43:56,920
+És la més comú, per això l'explicat en profunditat.
+
+422
+00:43:57,600 --> 00:43:58,440
+Fantàstic, molt bé.
+
+423
+00:43:58,760 --> 00:44:00,500
+D'acord, passem a una altra complicació.
+
+424
+00:44:00,980 --> 00:44:01,380
+Una altra.
+
+425
+00:44:02,920 --> 00:44:03,260
+Vinga.
+
+426
+00:44:03,360 --> 00:44:09,740
+Una altra complicació que ens podem trobar una vegada ja ha eixit el cap fetal és la distòcia de muscles. 
+
+427
+00:44:09,740 --> 00:44:14,840
+Aquesta consistix en el encaixament dels muscles en els ossos de la pelvis materna.
+
+428
+00:44:15,220 --> 00:44:19,440
+I el més habitual és que el muscle anterior xoque contra el pubis i no puga eixir.
+
+429
+00:44:19,740 --> 00:44:26,160
+Per a solucionar aquest problema disposarem d'una sèrie de maniobres que dividirem en maniobres de primer i de segon nivell.
+
+430
+00:44:26,920 --> 00:44:31,800
+En el primer nivell tenim la maniobra de McRoberts, combinada amb pressió suprapúbica.
+
+431
+00:44:32,380 --> 00:44:44,660
+Consistix a realitzar un hiperflexió dels genolls i dels malucs de la mare cap al seu pit, mentre s'exercís una pressió suprapúbica moderada sobre el muscle anterior per tal d'alliberar-lo.
+
+432
+00:44:45,300 --> 00:44:52,700
+Potser, si no veieu la foto, és molt difícil d'entendre, però és hiperflexionar les cames. Ho enteneu?
+
+433
+00:44:53,540 --> 00:44:58,300
+Sí, sí, o sigui, flexionar les cames de la gestant i fer pressió suprapúbica, eh?
+
+434
+00:44:58,300 --> 00:44:58,560
+Sí.
+
+435
+00:44:58,560 --> 00:45:00,380
+Amb la gestant estirada panxa enlaire.
+
+436
+00:45:00,620 --> 00:45:01,380
+Sí, sí, sí.
+
+437
+00:45:02,000 --> 00:45:06,160
+Si amb això no hi ha prou, passarem a la maniobra de Gaskin, que és de segon nivell.
+
+438
+00:45:06,280 --> 00:45:15,040
+Consistix a col·locar a la mare en quadrupèdia amb l'objectiu de modificar els diàmetres pelvians i afavorir l'eixida del muscle posterior.
+
+439
+00:45:15,080 --> 00:45:22,560
+És molt important perquè, si després d'un minut aplicant una maniobra aquesta no resulta efectiva, haurem de canviar a la següent.
+
+440
+00:45:22,700 --> 00:45:37,180
+Això hi ha moltes dones que en el moment del part, quan ja no t'escolten i simplement ja estan fent, adopten aquestes posicions de... La posició aquesta d'estirades panxa enlaire, poques dones els agrada parir així. 
+
+441
+00:45:37,180 --> 00:45:45,840
+Les obliguem moltes vegades, però en els llocs on es fan parts més o menys respectuosos, les posicions aquestes no estirades panxa enlaire, vaja, 
+
+442
+00:45:45,840 --> 00:45:52,000
+aquí aquesta en quadrupèdia no ho sé ben bé, però és una posició que acostumen a adoptar de forma natural moltes mares quan pareixen. 
+
+443
+00:45:52,000 --> 00:46:01,600
+De fet, el mes fisiològic no és posició de litotomia, és de costat, en quadrupèdia, en <i>cuclillas</i>, no sé com es diu.
+
+444
+00:46:01,600 --> 00:46:16,280
+Per això he dit quan estàvem parlant de la preparació del part, quan ateníem l'expulsiu, que buscarem una postura còmoda, tant per nosaltres com per la mare. Si la mare vol posar-se de costat, la posarem de costat.
+
+445
+00:46:16,280 --> 00:46:25,260
+ Hi ha menys distòcies quan la mare adopta la postura que vol que si la posem en litotomia.
+
+446
+00:46:25,260 --> 00:46:28,040
+D'acord? Continuem amb una altra complicació.
+
+447
+00:46:29,220 --> 00:46:31,060
+El prolapse de cordó, d'acord?
+
+448
+00:46:31,120 --> 00:46:45,740
+És una altra complicació en què podem trobar una nansa de cordó palpable i pulsativa localitzada per davant de la presentació a bossa trencada i es produeix la eixida per l'introit vaginal de la nansa de cordó.
+
+449
+00:46:46,580 --> 00:46:52,100
+Ens trobem davant d'una emergència quirúrgica, ja que caldrà practicar una cesària urgent.
+
+450
+00:46:52,560 --> 00:46:58,720
+Per això, haurem de traslladar a la dona ràpidament a l'hospital, aplicant unes mesures de suport específiques.
+
+451
+00:46:59,240 --> 00:47:09,840
+Traslladarem a la dona en posició de Trendelenburg o genupectoral amb l'objectiu d'alleujar la pressió del cap fetal sobre el cordó gràcies a la gravetat.
+
+452
+00:47:10,500 --> 00:47:18,760
+La posició genupectoral és molt bona alternativa, tot i que resulta complicada de mantenir a la llitera durant el trajecte.
+
+453
+00:47:19,160 --> 00:47:27,120
+I això i tot haurem de fer un tacte vaginal durant tot el trasllat per a pressionar la presentació cap amunt. i evitar que comprimisca el cordó.
+
+454
+00:47:27,480 --> 00:47:34,380
+La posició d'aquesta genupectoral me l'estic imaginant. És com si estigués... Com una posició d'oració musulmana?
+
+455
+00:47:34,600 --> 00:47:37,020
+Sí, exactament. Sí, sí.
+
+456
+00:47:37,020 --> 00:47:45,720
+El que volem és que la gravetat espente la presentació cap a l'altre costat, no cap al pubis. No sé si ho explicat bé. 
+
+457
+00:47:45,720 --> 00:47:46,360
+Sí, sí, sí.
+
+458
+00:47:46,420 --> 00:47:53,760
+Animarem a la dona a no espentar. I si disposem de tocolítics com la ritodrina la podrem administrar per a frenar les contraccions.
+
+459
+00:47:53,820 --> 00:47:57,000
+Nosaltres, al nostre servei no portem tocolítics. És el prepar.
+
+460
+00:47:58,280 --> 00:48:02,180
+Bé, el part de natges és la darrera complicació que volia comentar.
+
+461
+00:48:03,100 --> 00:48:06,120
+En qualsevol cas, no haurem de retardar el trasllat.
+
+462
+00:48:06,860 --> 00:48:17,240
+Però, si detectem un peu, una cama o un braç per davant de la presentació, estarem davant d'una emergència quirúrgica que requerirà evacuació immediata a l'hospital.
+
+463
+00:48:18,440 --> 00:48:26,980
+Només atendrem el part al lloc si les natges ja estan fora, amb una dinàmica uterina instaurada i desig d'empentar per part de la mare.
+
+464
+00:48:27,880 --> 00:48:39,140
+En cas d'haver d'assistir-lo perquè les natges estan fora, recordem que en aquest part el cap serà l'última part a eixir, al contrari del que passa en el part cefàlic.
+
+465
+00:48:39,620 --> 00:48:43,240
+Per això aplicarem unes maniobres específiques molt concretes.
+
+466
+00:48:44,160 --> 00:48:51,020
+La maniobra de Rojas rotant suaument la pelvis del nadó per alliberar primer un braç i després l'altre.
+
+467
+00:48:51,080 --> 00:48:55,200
+És difícil d'explicar sense veure la imatge.
+
+468
+00:48:55,720 --> 00:49:05,980
+Una vegada tenim els muscles fora, utilitzarem la maniobra de Bracht, portant el cos del nadó cap a l'abdomen de la mare per ajudar a que el cap isca en flexió.
+
+469
+00:49:06,740 --> 00:49:19,240
+Si amb això no hi ha prou, passarem a la maniobra de Mauriceau que és aguantar el nadó sobre el nostre avantbraç per ajudar-lo a flexionar el cap fins que isca. És a dir, cap amunt també.
+
+470
+00:49:20,360 --> 00:49:26,820
+És difícil d'imaginar això. Podeu veure les imatges o algun vídeo de YouTube.
+
+471
+00:49:27,020 --> 00:49:35,020
+De totes maneres, el part de natges, si no sé res... Pot ser que la mare t'ho expliqui que va anar a un control fa dos dies i li van dir que venia de natges o no pot ser això?
+
+472
+00:49:35,280 --> 00:49:44,240
+Sí, sí, en les ecografies, el que he dit abans, la informació de l'ecografia és molt important, en perquè l'ecografia del tercer trimestre diran si és un part en cefàlica o en podàlica.
+
+473
+00:49:44,360 --> 00:49:52,280
+Pesa tant. La placenta està... normoinserta, d'inserció baixa, hi ha molta informació. I la dona ho sap.
+
+474
+00:49:52,520 --> 00:49:57,000
+La dona ho sap i tothom ho sap, perquè en els hospitals no fan part de natges.
+
+475
+00:49:57,380 --> 00:50:04,900
+Si un xiquet ve de natges o bé programen una cesària o bé fan la versió cefàlica.
+
+476
+00:50:04,960 --> 00:50:07,000
+A veure si es pega la volta o no.
+
+477
+00:50:07,360 --> 00:50:14,380
+Per tant, si m'avisen per una gestant que està en treball de part i m'explica que li van dir que venia de natges, correm cap a l'hospital i <i>punto</i>.
+
+478
+00:50:14,600 --> 00:50:15,680
+No cal entretenir-se a fer...
+
+479
+00:50:15,780 --> 00:50:16,460
+Correr, correr.
+
+480
+00:50:17,180 --> 00:50:20,500
+És el que dit al principi, que és una urgència de traslladar.
+
+481
+00:50:20,900 --> 00:50:24,440
+I que només l'atendrem si ja les té fora, doncs tindré que atendre.
+
+482
+00:50:24,480 --> 00:50:27,860
+Sí, o sigui, ja veig les natges, ho hem de solucionar-ho allà mateix. Si no, no.
+
+483
+00:50:28,760 --> 00:50:30,420
+Fantàstic! Ostres, avui dormiré tranquil, eh?
+
+484
+00:50:33,740 --> 00:50:38,480
+Per acabar, volia remarcar tres conclusions finals a manera de resum.
+
+485
+00:50:39,020 --> 00:50:46,320
+Primer, que el part extrahospitalari es considera sempre urgent per les possibles complicacions que poden sortir tant per a la mare com per al nounat.
+
+486
+00:50:46,900 --> 00:50:53,280
+Per això no retardarem mai el trasllat a l'hospital i només actuarem al lloc quan el part siga imminent.
+
+487
+00:50:53,860 --> 00:51:04,000
+En segon lloc, és fonamental previndre la pèrdua de calor del nadó, ja que la hipotèrmia pot desestabilitzar-lo ràpidament i fer necessari l'aplicació de mesures de suport vital.
+
+488
+00:51:04,860 --> 00:51:11,440
+I per últim, no oblidarem mai l'administració d'uterotònics després del part per previndre la hemorràgia postpart,
+
+489
+00:51:11,480 --> 00:51:16,460
+així com aplicar el tractament escalonat en cas que es produïsca una hemorragia activa.
+
+490
+00:51:17,640 --> 00:51:19,160
+I bé fins ací.
+
+491
+00:51:19,560 --> 00:51:26,780
+Però jo vull que vos quedeu tranquils, que la majoria de vegades no farem res.
+
+492
+00:51:27,720 --> 00:51:28,400
+Eixirà sol.
+
+493
+00:51:29,320 --> 00:51:33,660
+Sí, sí, sí. Molt bé. Està molt bé. Molt bé, molt bé.
+
+494
+00:51:33,960 --> 00:51:42,100
+Tenim moltes ferramentes, però ara és lo típic que dones o estudies un tema i a la següent guàrdia te toca.
+
+495
+00:51:42,940 --> 00:51:44,460
+Per aix ja esteu preparats!
+
+496
+00:51:44,920 --> 00:51:46,120
+<i>Bueno, bueno.</i>
+
+497
+00:51:46,180 --> 00:51:56,260
+Val a dir que si... A València no sé si ho feu igual, però aquí si fas extrahospitalària amb el SEM sempre pots trucar al centre coordinador i te passen amb el ginecòleg.
+
+498
+00:51:56,900 --> 00:51:59,140
+Bé, amb el ginecòleg no ho sé ara, amb el pediatre segur.
+
+499
+00:52:00,340 --> 00:52:02,920
+A la central de coordinació sanitària no hi ha ginecòleg.
+
+500
+00:52:03,000 --> 00:52:03,880
+En València tampoc.
+
+501
+00:52:03,900 --> 00:52:17,040
+Però vaja, m'imagino que trucada a tres amb algú i els que tenim la sort o la desgràcia de ser bases col·laboradores que sortim d'hospitals, al nostre hospital hi tenim algú al qui podem demanar auxili, si fa falta.
+
+502
+00:52:17,520 --> 00:52:17,660
+Sí, sí.
+
+503
+00:52:17,860 --> 00:52:28,840
+Almenys per recomanacions, encara que no estiguin allà presents, segurament te poden donar alguna recomanació més encertada de la que jo pugui fer de forma, no sé, pel que me surti a mi o el que sàpiga jo, no sé.
+
+504
+00:52:29,480 --> 00:52:34,300
+Vull dir que tenim aquesta opció sempre de trucar a algú i preguntar, escolta'm, estic veient això, què faig?
+
+505
+00:52:34,880 --> 00:52:35,580
+Tallo, no tallo?
+
+506
+00:52:36,320 --> 00:52:40,160
+No sé si vosaltres des de València podeu trucar al centre coordinador. Teniu...
+
+507
+00:52:40,160 --> 00:52:41,060
+Sí.
+
+508
+00:52:42,560 --> 00:52:45,040
+Nosaltres podem trucar al centre coordinador.
+
+509
+00:52:45,520 --> 00:52:54,860
+Que es pose amb un ginecòleg portarà el seu temps, perquè hauran de cridar a l'hospital de referència, buscar el servei, que es pose.
+
+510
+00:52:55,920 --> 00:53:02,140
+A mi, una vegada, però no va ser a la comunitat valenciana, també vaig treballar en Castilla la Manxa.
+
+511
+00:53:02,780 --> 00:53:09,900
+Una vegada em toca un avís d'una dona amb un embaràs... Com es diu, de "<i>gemelos</i>".
+
+512
+00:53:10,000 --> 00:53:11,400
+Me <i>fastidiaràs</i> l'UrgemMot.
+
+513
+00:53:14,160 --> 00:53:16,680
+Però sí, un embaràs amb dos fetus.
+
+514
+00:53:16,980 --> 00:53:17,340
+D'acord.
+
+515
+00:53:22,860 --> 00:53:28,420
+En un poble a una hora i escaig del hospital amb UCI neonatal.
+
+516
+00:53:29,220 --> 00:53:32,760
+I quan arribem i li faig el tacte vaginal, està en completa.
+
+517
+00:53:32,960 --> 00:53:33,760
+Osti.
+
+518
+00:53:33,800 --> 00:53:36,400
+Eixe dia vaig haver de trucar al ginecòleg.
+
+519
+00:53:37,280 --> 00:53:41,520
+Per sort, la bolsa no estava trencada i vam arribar a l'hospital.
+
+520
+00:53:42,040 --> 00:53:45,940
+Però, molt difícil. De fet, no desvelaré el resultat.
+
+521
+00:53:46,140 --> 00:53:48,780
+Pero va a arribar a l'hospital. Això si que és un CAGO.
+
+522
+00:53:49,200 --> 00:53:50,040
+Un CAGO, CAGO.
+
+523
+00:53:52,880 --> 00:53:55,020
+Per dos o per tres, perquè aquí n'hi han tres.
+
+524
+00:53:57,780 --> 00:54:02,460
+Aquí hi ha el tema també de la gestió de l'escenari, que crec que és bastant important perquè això és caòtic segur.
+
+525
+00:54:02,940 --> 00:54:06,560
+Necessitem aconseguir una situació d'intimitat en un moment que tothom està cagat a sobre.
+
+526
+00:54:07,140 --> 00:54:17,260
+I aquí la gestió de l'escenari, els tècnics que intenten a vegades portar-nos en aquesta gestió adequada, tenir una feinada de Déu en aconseguir això, perquè... és una de les coses que veig més difícils.
+
+527
+00:54:18,000 --> 00:54:24,500
+La broma aquesta que he fet d'enviar l'home a escalfar l'aigua perquè no toqui els pebrots té més a veure amb el control de l'escenari que amb la utilitat.
+
+528
+00:54:25,600 --> 00:54:30,940
+Fora, no emprenyeu, perquè si ja ens apreten per marxar quan té 80 anys, doncs imagina't si ha de parir la dona.
+
+529
+00:54:31,180 --> 00:54:32,820
+Que no t'apretin per marxar és bastant difícil.
+
+530
+00:54:32,960 --> 00:54:42,840
+En el part que vaig fer jo fa 6 mesos, quan... Jo vaig parlar amb el meu equip, vaig fer el tacte vaginal i vaig veure que ens quedaven allà.
+
+531
+00:54:42,840 --> 00:54:47,240
+I li vaig dir al meu equip, traieu el kit de part que anem a parir aquí.
+
+532
+00:54:47,800 --> 00:54:51,580
+I el pare me mira, mira i li dic que va a néixer a casa.
+
+533
+00:54:52,180 --> 00:54:55,800
+Va quedar blanc. No va parlar més. No va dir res més.
+
+534
+00:54:55,980 --> 00:55:02,420
+Clar, en eixe moment ja teniu dos víctimes. El pare que se sincoparia i la mare.
+
+535
+00:55:03,560 --> 00:55:07,560
+No, no, no. Va estar bé, però no va parlar més.
+
+536
+00:55:07,680 --> 00:55:08,920
+Ai, pobret.
+
+537
+00:55:10,240 --> 00:55:11,200
+És bona tècnica aquesta.
+
+538
+00:55:13,880 --> 00:55:14,120
+Molt bé.
+
+539
+00:55:14,140 --> 00:55:15,520
+Doncs moltes gràcies, Sílvia.
+
+540
+00:55:15,540 --> 00:55:16,220
+Està molt bé.
+
+541
+00:55:16,240 --> 00:55:24,080
+Espere que us haja servit i que us haja agradat i que perdeu un poc la por al part.
+
+542
+00:55:24,080 --> 00:55:24,840
+ Molt bé.
+
+543
+00:55:24,920 --> 00:55:27,020
+Sí, el problema és que ho veiem poc sovint, saps?
+
+544
+00:55:27,260 --> 00:55:30,820
+I com que és tan poc freqüent, per això estàs sempre acollonit, almenys jo.
+
+545
+00:55:31,460 --> 00:55:32,320
+Sí, sí, sí, sí.
+
+546
+00:55:33,240 --> 00:55:40,180
+Després podríem parlar del perquè els serveis d'obstetrícia sempre són tancats i costa molt d'entrar i tal.
+
+547
+00:55:40,220 --> 00:55:43,060
+Però això és un altre tema que potser deixarem per un altre dia.
+
+548
+00:55:43,800 --> 00:55:47,780
+Perquè si poguéssim anar a veure algun part normal de tant en tant, doncs potser no ens espantaria tant.
+
+549
+00:55:48,240 --> 00:55:53,660
+Però si no n'has vist mai cap i els dels teus fills... Deixem-ho estar, perquè estàs per un altre tema.
+
+550
+00:55:54,620 --> 00:55:55,760
+Què vols que fem ara, Adriana?
+
+551
+00:55:55,800 --> 00:55:57,260
+Fem els... No sé.
+
+552
+00:55:57,600 --> 00:56:01,560
+Tu, Sílvia, et vols quedar... Et vols quedar? Nosaltres, com vulguis, eh?
+
+553
+00:56:01,580 --> 00:56:07,080
+Si et vols quedar i posar-hi cullerada, endavant, eh? I si ja n'estàs fins al monyo de nosaltres, doncs també endavant.
+
+554
+00:56:07,340 --> 00:56:09,900
+Jo, em quede, si em deixeu, em quede,
+
+555
+00:56:10,340 --> 00:56:13,520
+Sisplau. I participa tant com vulguis. Va, què toca ara?
+
+556
+00:56:13,540 --> 00:56:19,320
+Doncs farem el Menys és Més, Xavi, te pareix?
+
+557
+00:56:19,380 --> 00:56:20,240
+Me pareix molt bé.
+
+558
+00:56:20,780 --> 00:56:31,080
+Jo de Menys és Més, he pensat que estaria bé aprofitar que teníem la Sílvia aquí, que parlàvem del part, i he pensat, buscaré un Menys és Més que vagi relacionat amb el tema del part.
+
+559
+00:56:31,380 --> 00:56:32,740
+Però m'ha sigut difícil.
+
+560
+00:56:33,480 --> 00:56:43,920
+Tot i això, haig de dir que en la nostra pàgina de referència d'aquestes iniciatives per adequar la nostra pràctica sanitària en els pacients, 
+
+561
+00:56:43,920 --> 00:56:56,800
+la nostra pàgina de referència, la que sempre recomanem, perquè és molt fàcil de buscar i hi ha molta informació, és dianasalud.com, que significa <i>Divulgación de Iniciativas para analizar la adequación en salud</i>. 
+
+562
+00:56:56,800 --> 00:57:00,080
+Això ho gestiona l'Hospital de Sant Pau.
+
+563
+00:57:00,860 --> 00:57:15,120
+I aquí, és un metacercador on tu li poses paraules clau i li dius el que estàs buscant i ell és un metacercador i busca moltes iniciatives de tot arreu, angleses, americanes, catalanes, espanyoles, de Nova Zelanda, del que sigui, 
+
+564
+00:57:15,120 --> 00:57:29,660
+i et busca articles, publicacions que parlin sobre quines accions fem sobre els pacients que no aporten res de bo i fins i tot alguna vegada són perjudicials si les fem de forma rutinària i de forma sistemàtica.
+
+565
+00:57:29,740 --> 00:57:35,460
+No vol dir que en alguna ocasió concreta i particular aquell pacient just necessiti allò, per tant, ho farem.
+
+566
+00:57:35,860 --> 00:57:42,780
+Però de forma sistemàtica i rutinària s'ha vist que és una cosa que fem des de fa molts anys i segurament no aporta res o és perjudicial.
+
+567
+00:57:43,600 --> 00:57:56,120
+Doncs li he dit que me busqués totes les iniciatives d'aquestes que anessin relacionades amb obstetrícia els últims anys, i la veritat és que me n'ha trobat 52 des del 2020, o sigui, des dels últims 6 anys.
+
+568
+00:57:56,660 --> 00:58:07,680
+I parlaven de coses que de vegades em costa fins i tot entendre-les, de no recomanar l'ús rutinari de la <i>desimpactación cefálica con balón en una cesárea d'emergéncia</i>, que no sé exactament què vol dir, 
+
+569
+00:58:07,680 --> 00:58:15,320
+no recomanar l'administració de líquids orals o intravenosos per tractar la cetonúria en dones embarassades no diabètiques,
+
+570
+00:58:15,320 --> 00:58:26,020
+<i>se recomienda una dosis de 200 mg de progesterona vaginal al dia en embarazos gemelares</i> i no sé què més, la pinça del cordó umbilical... en el <i>primer minuto de vida</i>, que no ho facis. 
+
+571
+00:58:26,640 --> 00:58:35,040
+N'hi havia de l'Essencial. L'Essencial és una iniciativa del CatSalut, que ho gestiona l'AQUAS i que donen aquestes recomanacions de no fer.
+
+572
+00:58:35,440 --> 00:58:44,920
+I aquesta era que no es recomanava l'ús de valproat en persones que es poden quedar embarassades si no tenen un sistema de prevenció de l'embaràs, etc.
+
+573
+00:58:45,120 --> 00:58:52,060
+I de totes aquestes 52 volia parlar d'una que parla sobre el part a l'aigua.
+
+574
+00:58:52,080 --> 00:58:54,080
+És una guia de la NICE.
+
+575
+00:58:54,620 --> 00:59:01,160
+Són unes guies que ja ho hem dit alguna vegada. Són metodològicament de les millors guies que es fan en Ciències de la Salut.
+
+576
+00:59:01,320 --> 00:59:07,720
+Per tant, si teniu algun dubte i teniu una guia NICE que ho explica, doncs fes-li cas.
+
+577
+00:59:08,280 --> 00:59:11,440
+Aleshores, hi ha una guia NICE que parla de les cures intrapart.
+
+578
+00:59:11,760 --> 00:59:16,640
+És la guia 235 de la NICE. <i>Intrapartum Care</i>.
+
+579
+00:59:17,300 --> 00:59:27,380
+I dintre de l'<i>Intrapartum Care</i> hi ha una secció que parla del part a l'aigua, tant sigui a domicili com a unitats específiques que porteu les llevadores o obstetres o qui sigui.
+
+580
+00:59:27,780 --> 00:59:35,240
+I tot i que estava dintre del <i>dianasalud</i> com un Menys és Més no, t'especificen exactament: No feu això de forma sistemàtica perquè no serveix de res.
+
+581
+00:59:35,240 --> 00:59:40,460
+Sinó que primer te diuen que sobre aquest tema hi ha molt baixa evidència de tot.
+
+582
+00:59:40,860 --> 00:59:50,520
+És a dir, que només hi ha estudis de cohorts observacionals, és a dir, que no són assajos clínics aleatoritzats i que per tant seguint la gradació del nivell d'evidència amb el GRADE,
+
+583
+00:59:50,520 --> 00:59:55,180
+tot el que et puguin dir en aquest apartat es considera de confiança baixa o molt baixa. 
+
+584
+00:59:55,180 --> 01:00:06,980
+Amb aquestes limitacions, et poden dir que els riscos que pot tindre el part, que puguis tindre confiança que realment existeixen, és el trencament del cordó umbilical abans del pinçament.
+
+585
+01:00:07,380 --> 01:00:16,680
+Això és l'única cosa, alguna complicació específica del part en l'aigua, que és més prevalent o hi ha més incidència en l'aigua que fora de l'aigua.
+
+586
+01:00:17,140 --> 01:00:30,280
+Tot i que no em sembla específicament rellevant clínicament perquè, per exemple, en l'aigua hi ha 10 de cada 1.000 nadons que tenen aquest problema del trencament del cordó umbilical abans del pinçament i a fora de l'aigua són 3 de cada 1.000.
+
+587
+01:00:30,920 --> 01:00:35,760
+Home, sí, la diferència és important, de 10 a 3, però clar, són 10 o 3 de cada 1.000. 
+
+588
+01:00:35,760 --> 01:00:46,920
+Això és en un estudi i després hi havia un altre estudi que era de l'any 22 que la diferència era entre 6 i 4 o sigui 6 de cada mil tenien aquest problema en l'aigua i 4 de cada mil fora de l'aigua.
+
+589
+01:00:46,920 --> 01:00:54,520
+I jo no sé realment la complicació que té això, però pel que veig el tractament només és pinçar el cordó immediatament.
+
+590
+01:00:54,520 --> 01:01:07,420
+I després la resta ja no era gens concloent. O sigui no podem dir res sobre si, a igualtat de condicions, estem parlant de parts que no siguin complicats amb un bon seguiment de la gestació, etc. 
+
+591
+01:01:07,420 --> 01:01:16,300
+O sigui, amb condicions ideals, tant a l'aigua com a fora de l'aigua, la mortalitat fetal i neonatal no hi ha diferències i altres complicacions tampoc.
+
+592
+01:01:16,480 --> 01:01:29,140
+Potser sí que parlaven, però no està gens clar, del tema de lesions del perineu, dels estrips perineals i tot això, en multípares podria ser que fos una miqueta menys o l'hemorràgia postpart, però tot això no es podia concloure res.
+
+593
+01:01:29,380 --> 01:01:42,440
+En resum, era això, que no... Home, jo no m'hi he trobat mai i tampoc ho sé que es faci de forma sistemàtica, però bé, ens podem trobar algun servei, ja és estrany perquè ja ens hi trobem en condicions normals, no, però amb un part a l'aigua a domicili.
+
+594
+01:01:42,540 --> 01:01:46,300
+Això vol dir que ja és un part previst, esperem que assistit per algun professional.
+
+595
+01:01:46,540 --> 01:01:57,900
+Sí. Segons aquesta guia, si es fa ben fet, un part a l'aigua a domicili ben fet i amb la gestant amb condicions i prèviament amb un seguiment correcte i els professionals correctes i l'ambient correcte i el material correcte i tot,
+
+596
+01:01:58,320 --> 01:02:04,620
+no hauria de portar més risc que un part que no sigui l'aigua a dins de l'hospital o fora de l'hospital, però si es fa ben fet no hauria d'haver-hi més risc.
+
+597
+01:02:04,700 --> 01:02:09,760
+Per tant, mentre anem cap allà, si ens diuen que és un part a l'aigua, doncs anem tranquils que no passarà res.
+
+598
+01:02:09,960 --> 01:02:11,100
+Assumirem que hi ha algú que se'n cuida.
+
+599
+01:02:11,260 --> 01:02:16,560
+Exacte, que ja et trobaràs allà, la llevadora i qui sigui, i que ens ajudaran si hi ha... O sigui, cap problema, cap.
+
+600
+01:02:16,860 --> 01:02:17,080
+Molt bé.
+
+601
+01:02:17,120 --> 01:02:21,520
+Doncs passarem a l'UrgemMot, si vos pareix.
+
+602
+01:02:21,760 --> 01:02:25,040
+Oi, sí, sí, sí, que és molt interessant avui. Avui em sembla que riurem encara més de l'habitual.
+
+603
+01:02:25,220 --> 01:02:25,900
+Va, fantàstic.
+
+604
+01:02:28,200 --> 01:02:36,220
+Hui tinc tres paraules que m'han paregut una meravella, tan sonorament com per a utilitzar-les.
+
+605
+01:02:37,000 --> 01:02:42,240
+El que és la paraula, <i>bueno</i>, el castellanisme de <i>pujo</i>, vosaltres com el dieu?
+
+606
+01:02:43,800 --> 01:02:45,160
+Un <i>apretón</i>? <i>Apretón</i>? No.
+
+607
+01:02:46,160 --> 01:02:49,480
+Ho diem malament. Ho diem malament. Ganes d'empènyer.
+
+608
+01:02:50,660 --> 01:02:57,900
+Té una paraula totalment clara per a utilitzar-la que és espoderament. Espoderaments, realment en plural.
+
+609
+01:02:58,520 --> 01:03:05,140
+Que al final és la contracció violenta de la zona abdominal,que acompanya la contracció uterina durant l'expulsió del fetus.
+
+610
+01:03:05,960 --> 01:03:09,360
+No me digueu que no és perfecta esta paraula. M'encanta.
+
+611
+01:03:09,780 --> 01:03:10,420
+Espoderament.
+
+612
+01:03:11,140 --> 01:03:19,260
+Em sembla.. Les feministes ja triguem a canviar els cartells que diuen empoderament de la dona i li fotem espoderament de la dona.
+
+613
+01:03:20,980 --> 01:03:23,940
+Em sembla... Quan l'he llegit he pensat "això és boníssim".
+
+614
+01:03:24,420 --> 01:03:31,520
+Qui diu que la llengua... Són precioses les llengües, per favor. Mira, aquesta paraula que és meravellosa i no la coneixíem. Terrible, terrible.
+
+615
+01:03:33,580 --> 01:03:38,900
+Sí, l'únic roí és que també s'utilitza per la contracció dolorosa del recte per a evacuar.
+
+616
+01:03:40,440 --> 01:03:44,560
+Però bé, ens quedarem en la primera accepció, que em pareix preciosa.
+
+617
+01:03:44,960 --> 01:03:46,140
+Molt bona aquesta, molt bona.
+
+618
+01:03:46,540 --> 01:03:58,520
+I l'altre que també m'ha paregut molt bonica i per això l'havia dit a Sílvia "no te vaig a dir la paraula" que és quan tenim un embaràs múltiple de dos embrions o fetus es diu embaràs geminat.
+
+619
+01:03:59,060 --> 01:03:59,520
+Geminat.
+
+620
+01:03:59,880 --> 01:04:00,440
+Geminat...
+
+621
+01:04:00,820 --> 01:04:04,000
+Que seria l'embaràs <i>gemelar</i> però geminat. M'encanta.
+
+622
+01:04:04,000 --> 01:04:05,360
+Molt bé, molt bé, embaràs geminat.
+
+623
+01:04:05,360 --> 01:04:06,800
+Molt maco també. 
+
+624
+01:04:07,000 --> 01:04:16,960
+I després vaig a donar una correcció en quant a paraules que jo crec que malusem, que seria... Jo crec que tots diguem menopàusia. Pot ser?
+
+625
+01:04:18,160 --> 01:04:20,280
+O vosaltres ja ho feu correctament, que teniu el C2.
+
+626
+01:04:20,660 --> 01:04:22,800
+Jo no el tinc, el C2, eh? En l'anterior el vaig perdre.
+
+627
+01:04:24,540 --> 01:04:31,380
+Jo no sé quin tinc. Jo ho haig de pensar-ho. Cada vegada que haig de dir la menopausa, ho haig de pensar-ho i dic, hòstia, ara no me'n recordo si és menopausia o menopausa.
+
+628
+01:04:31,600 --> 01:04:34,660
+Ho haig de pensar-ho cada vegada, eh? La veritat. No em surt espontani.
+
+629
+01:04:34,820 --> 01:04:39,280
+Jo la dic bé perquè estem en aquesta fase a casa i la coneixem bé, la menopausa.
+
+630
+01:04:39,680 --> 01:04:41,000
+Sí, sí. Ho coneixem bé, ho coneixem bé.
+
+631
+01:04:42,580 --> 01:04:43,080
+Menopausa.
+
+632
+01:04:43,440 --> 01:04:45,920
+Doncs al final, l'accepció correcta és menopausa.
+
+633
+01:04:46,560 --> 01:04:52,360
+que també és molt sonora i al final, si fas la divisió en síl·labes té més sentit la pausa que la pausia, 
+
+634
+01:04:52,360 --> 01:05:01,440
+però la menopausa al final, imagine que no tinc d'explicar-la, però l'explique per si de cas, que és la desaparició permanent de la menstruació produïda per la detenció del cicle ovàric. 
+
+635
+01:05:01,680 --> 01:05:05,820
+I res, volia explicar que és menopausa.
+
+636
+01:05:07,260 --> 01:05:09,960
+Bé, estes són els UrgemMots d'aquest episodi.
+
+637
+01:05:11,000 --> 01:05:18,480
+Que no hem dit que és el 60. He fet la presentació i no he dit ja que este número rodó, però <i>bueno</i>, és el 60.
+
+638
+01:05:19,200 --> 01:05:24,500
+Ah, l'episodi 60. Molt bé, molt bé.
+
+639
+01:05:24,560 --> 01:05:27,540
+Molt bé. De les tres em quedo amb espoderament, eh? Si me n'haig quedar amb una.
+
+640
+01:05:27,740 --> 01:05:35,140
+Aquesta m'ha semblat... Bé, em sembla que parlar amb els feministes de casa a veure els cartells que tenim per anar a les manis, que ens torna a tocar aviat.
+
+641
+01:05:35,560 --> 01:05:37,960
+Igual farem aquest cartell i que la gent pregunti: "està mal escrit".
+
+642
+01:05:37,980 --> 01:05:40,980
+I diem, "ah! no. No, està mal escrit, és un altre tema".
+
+643
+01:05:40,980 --> 01:05:42,440
+Sí.
+
+644
+01:05:42,440 --> 01:05:48,500
+Jo l'inclouré en el diccionari de l'Urgent Mot, perquè no el tenia, ni el coneixia, ni se m'havia passat pel cap, eh?
+
+645
+01:05:48,860 --> 01:05:52,380
+O sigui que tindré una entrada més al diccionari. Fantàstic. Gràcies, Adriana.
+
+646
+01:05:52,500 --> 01:05:53,840
+En tens unes quantes, eh?
+
+647
+01:05:54,000 --> 01:05:54,320
+Sí, sí, sí.
+
+648
+01:05:54,720 --> 01:05:55,080
+Molt bé, molt bé.
+
+649
+01:05:55,600 --> 01:05:55,920
+Què més?
+
+650
+01:05:56,400 --> 01:05:57,280
+I a sobre n'hem passat via.
+
+651
+01:05:57,300 --> 01:06:00,100
+Encara m'agrada més, tu, perquè normalment ens enrotllem com persianes i aquí no.
+
+652
+01:06:00,300 --> 01:06:01,340
+Molt bé. Què toca ara, va?
+
+653
+01:06:01,360 --> 01:06:02,860
+Doncs les recomanacions.
+
+654
+01:06:04,900 --> 01:06:08,100
+Jo he portat una. No sé si vosaltres teniu alguna per aquest episodi.
+
+655
+01:06:08,940 --> 01:06:09,260
+Jo no.
+
+656
+01:06:09,880 --> 01:06:13,160
+I jo, com que sabia que la feies tu, ja m'he apalancat també. Perdó.
+
+657
+01:06:14,600 --> 01:06:22,200
+Bé, perquè aixina mos guardem, perquè si no, si cada episodi hem de recomanar alguna cosa, n'hi ha algun moment que ja no podem recomanar res.
+
+658
+01:06:22,940 --> 01:06:23,520
+Sí, sí, sí.
+
+659
+01:06:23,580 --> 01:06:25,940
+Però bueno, vaig a recomanar un curs.
+
+660
+01:06:26,120 --> 01:06:30,320
+He de dir que no és publicitat. O sigui, vaig fer el curs i el vaig pagar.
+
+661
+01:06:30,880 --> 01:06:39,720
+I és un curs de tècniques invasives en urgències i emergències que el vaig fer a l'IVAFER, que és l'Institut Valencià de Formació en Emergències.
+
+662
+01:06:39,720 --> 01:06:50,420
+I és un curs que és teòric, però fonamentalment pràctic, dirigit tant a infermeria com a medicina i és sobre les tècniques invasives a l'emergència sanitària. 
+
+663
+01:06:50,420 --> 01:06:53,560
+És a dir, situacions que podem descriure com a esdeveniments CAGO.
+
+664
+01:06:53,900 --> 01:07:00,540
+Com pot ser un maneig quirúrgic de la via aèria, una toracocentesi, un accés venós ecoguiat... Bueno, això no seria tan CAGO.
+
+665
+01:07:00,760 --> 01:07:08,520
+La pericardiocentesi, la finestra pericàrdica, agafar una via central, una toracotomia de ressuscitació...
+
+666
+01:07:08,520 --> 01:07:17,720
+I el millor de tot el curs és que no es fa en un maniquí de plàstic, que ja està super-foradat, sinó que es fa en un model viu.
+
+667
+01:07:18,060 --> 01:07:31,180
+No és una persona, és un porquet que està sedat i analgesiat i es corrobora que totes les mesures ètiques s'estiguen fent i, al final el porquet se sacrifica, pel que realment no pateix.
+
+668
+01:07:32,540 --> 01:07:40,180
+És el de sempre en aquestes situacions. Millor fer-ho en un animal, que el primer pacient que et toqui fer-ho sigui un xiquet de dos anys.
+
+669
+01:07:40,380 --> 01:07:45,380
+Aixina que és molt, molt, molt útil i fas totes les tècniques.
+
+670
+01:07:46,360 --> 01:07:53,740
+Està molt bé de preu per a tot el que hi ha per <i>ahí</i>, i es fa a València i a Bilbao.
+
+671
+01:07:54,420 --> 01:08:01,580
+Si hi esteu interessats, inscriu-vos quan pugau perquè són places molt limitades i només es fan dues vegades a l'any.
+
+672
+01:08:02,000 --> 01:08:09,000
+I a mi em va encantar. Ho he recomanat a tot el món que fa fonamentalment atenció extrahospitalària.
+
+673
+01:08:09,440 --> 01:08:17,600
+Perquè estes situacions és veritat que a la urgència hospitalària, normalment, tens més mans i altres especialistes que tenen més experiència.
+
+674
+01:08:17,760 --> 01:08:30,240
+Però clar, si estàs tu a soles en una avançada, potser si has practicat i no només és el coneixement teòric, tens més tranquil·litat en plantejar les diferents actuacions.
+
+675
+01:08:30,420 --> 01:08:33,420
+I eixa és la meva recomanació d'aquest episodi.
+
+676
+01:08:33,620 --> 01:08:35,160
+Una pregunta, quants dies eren el curs aquest?
+
+677
+01:08:35,200 --> 01:08:46,020
+Doncs hi ha una part teòrica que són 20 dies, que tu vas fent-lo en vídeos i en test i després són dos dies on estan les diferents estacions.
+
+678
+01:08:46,520 --> 01:08:49,200
+És en cap de setmana, com pràcticament tots els cursos.
+
+679
+01:08:50,140 --> 01:08:58,270
+Són crec que 20 hores. No, no sé exactament quantes, però són dos dies. El seu matí i la seva vesprada.
+
+680
+01:08:58,300 --> 01:09:03,350
+Sí, sí, o sigui, haig de pensar que són dos dies complets que hauré d'anar, on te dius? A València i a Bilbao.
+
+681
+01:09:03,390 --> 01:09:03,920
+Sí.
+
+682
+01:09:04,260 --> 01:09:04,690
+Molt bé.
+
+683
+01:09:04,760 --> 01:09:05,540
+Interessant, interessant.
+
+684
+01:09:05,560 --> 01:09:17,120
+Això seria interessant saber... Ara seré dolent, si els llocs que fan formació sanitària especialitzada d'urgències i emergències, als seus residents els fan això o els envien a fer cursos a fora?
+
+685
+01:09:18,970 --> 01:09:19,920
+Això no ho sabem.
+
+686
+01:09:20,200 --> 01:09:27,060
+Ara mateix m'he fet uns quants enemics, això ho esborraré perquè si hem d'anar a demanar que ens vinguin a explicar coses després d'haver fet aquesta petita polèmica.
+
+687
+01:09:27,460 --> 01:09:35,040
+Perquè hi ha llocs del planeta que fan els cursos amb cadàvers humans. No és un recurs gaire fàcil de tenir aquí, però també estaria allà.
+
+688
+01:09:35,300 --> 01:09:44,420
+Penso que és important aquestes coses, sobretot, més que per la tècnica en si, perquè en molts d'aquests casos CAGO, el problema no és la dificultat tècnica de fer-lo, sinó la decisió de fer-ho.
+
+689
+01:09:45,180 --> 01:09:55,340
+I si tu ja has punxat una vegada, la següent tens bastants menys impediments per repetir-ho, encara que sigui en un model, en aquest cas un model animal o un model cadavèric.
+
+690
+01:09:55,580 --> 01:09:59,760
+Perquè penso que el principal problema que tenim justament amb això és decidir-ho, decidir que ho faràs.
+
+691
+01:09:59,900 --> 01:10:01,400
+Clar, és superar eixa barrera.
+
+692
+01:10:01,760 --> 01:10:01,940
+Sí, sí.
+
+693
+01:10:02,240 --> 01:10:15,060
+M'estava mirant el que fan i realment és totes les barbaritats CAGO que se'm acudeixen, llevat de la histerotomia de ressuscitació, que clar, evidentment això només ho pots fer amb models, perquè ja estem parlant de complicar-ho.
+
+694
+01:10:15,080 --> 01:10:22,280
+Que això seria un tema per parlar-ne algun altre dia, perquè aquest també té tela. Si de parts n'hi ha pocs, d'això altre encara n'hi ha menys.
+
+695
+01:10:22,380 --> 01:10:29,960
+Però ara, Albert, hem de deixar passar uns quants episodis abans de continuar parlant de les complicacions de la gestació, eh?
+
+696
+01:10:30,000 --> 01:10:31,480
+Ui, mare de Déu, si en tenim de coses a parlar.
+
+697
+01:10:31,800 --> 01:10:40,780
+També de criatures també tenim la reanimació neonatal, que no n'hem parlat, que també tocarà algun dia, que justament van sortir ara el 2025 les guies, tot i que no hi ha hagut masses canvis, però bé, allà estan.
+
+698
+01:10:41,260 --> 01:10:42,700
+Molt bé, doncs, fantàstic.
+
+699
+01:10:42,980 --> 01:10:43,100
+Molt bé.
+
+700
+01:10:43,680 --> 01:10:44,700
+Doncs ja ho tenim tot, no? O què?
+
+701
+01:10:45,020 --> 01:10:45,420
+Jo crec que sí.
+
+702
+01:10:45,700 --> 01:10:46,820
+Doncs va, anem tancant paradeta.
+
+703
+01:10:47,300 --> 01:10:49,140
+Ens veiem a l'episodi número 61.
+
+704
+01:10:49,260 --> 01:10:51,440
+Bé, agraïm-li a la Sílvia que ens hagi acompanyat.
+
+705
+01:10:51,860 --> 01:10:52,500
+Això, sí, sí.
+
+706
+01:10:52,780 --> 01:10:54,960
+Gràcies, Sílvia. Esperem trobar-nos a la propera.
+
+707
+01:10:55,320 --> 01:10:56,940
+Sí, sí, moltes gràcies, moltes gràcies, Sílvia.
+
+708
+01:10:57,400 --> 01:10:58,480
+Ens veiem al pròxim episodi.
+
+709
+01:10:59,600 --> 01:11:06,840
+Està molt bé, està molt bé això. Gent del sud, ja ens agrada, que els del nord ja... En fi, ens mereixem que ens rebaixin una miqueta els fums.
+
