@@ -1,983 +1,983 @@
-EMPodCat, el pòdcast d'urgències i emergències mèdiques en català.
+EMPodCat, el pÃ²dcast d'urgÃ¨ncies i emergÃ¨ncies mÃ¨diques en catalÃ .
 Benvinguts de nou a l'EMPodCat, que com tots ja sabeu,
-és un espai en el qual conversem una miqueta i expliquem alguna cosa
-sobre les urgències i emergències sanitàries.
-Un pòdcast conduït per un equip multidisciplinari i multicèntric.
+Ã©s un espai en el qual conversem una miqueta i expliquem alguna cosa
+sobre les urgÃ¨ncies i emergÃ¨ncies sanitÃ ries.
+Un pÃ²dcast conduÃ¯t per un equip multidisciplinari i multicÃ¨ntric.
 Per un costat tenim l'Albert. Hola, Albert, bon dia.
 Bon dia, bona nit, bona tarda, bon el que sigui.
 Explica'ns alguna cosa d'on treballes i per la gent que ens segueix per primera vegada,
 que fins i tot ens coneixen una miqueta.
 Si hi ha nous oients, sempre benvinguts, benvinguts nous oients.
-Jo soc l'Albert Om, soc infermer d'urgències i emergències.
+Jo soc l'Albert Om, soc infermer d'urgÃ¨ncies i emergÃ¨ncies.
 Treballo ara mateix a l'Hospital de Cerdanya, un centre binacional.
 Que hi ha a la Cerdanya, a la Cerdanya catalana, als Pirineus catalans.
-I tinc un blog que es diu MRmedpirineus, l'urgència mèdica al Pirineu,
-mrmedpirineus.cat i també les xarxes socials corresponents.
+I tinc un blog que es diu MRmedpirineus, l'urgÃ¨ncia mÃ¨dica al Pirineu,
+mrmedpirineus.cat i tambÃ© les xarxes socials corresponents.
 El Twitter, Mastodon, per qui no el conegui,
 quan Twitter acabi de petar del tot, no n'hi anireu per a tots.
 Jo estic a Mastodon.cat.
 Jo de moment no he trobat cap canvi especial amb Twitter.
-Podries dir que no hi estic molt posat, però no ho sé.
-Que deus fer servir l'aplicació oficial de Twitter, no?
-Bueno, home, quan estic en el telèfon sí, i en l'ordinador, la pàgina web,
-no ho sé, suposo que sí que deu ser l'oficial, no ho sé.
-Ah, perquè tots els que fèiem servir aplicacions per enviar piulets
+Podries dir que no hi estic molt posat, perÃ² no ho sÃ©.
+Que deus fer servir l'aplicaciÃ³ oficial de Twitter, no?
+Bueno, home, quan estic en el telÃ¨fon sÃ­, i en l'ordinador, la pÃ gina web,
+no ho sÃ©, suposo que sÃ­ que deu ser l'oficial, no ho sÃ©.
+Ah, perquÃ¨ tots els que fÃ¨iem servir aplicacions per enviar piulets
 que no eren la de Twitter, ens hem quedat amb els murs.
-Ah, sí? No funcionen ara?
+Ah, sÃ­? No funcionen ara?
 El senyor Elon Musk ho ha tancat tot.
 Ostres, no ho sabia.
-I després hi ha tot un altre tema de discurs de l'odi
-i d'algoritmes que fan coses lleiges i tal, però això és una altra història.
-Va, i a l'altra banda té el Xavi Basurto.
+I desprÃ©s hi ha tot un altre tema de discurs de l'odi
+i d'algoritmes que fan coses lleiges i tal, perÃ² aixÃ² Ã©s una altra histÃ²ria.
+Va, i a l'altra banda tÃ© el Xavi Basurto.
 Va, explica qui ets tu i d'on vens i on vas.
-Jo sóc en Xavi Basurto, que sóc metge d'urgències a l'Hospital de Figueres
-i també estic amb la USBA del SEM, el 606,
-i tenim un blog que és l'Urgem.cat
-i a Twitter és arroba Urgemcat
-i allà també expliquem quan tenim temps
-perquè ara últimament anem una miqueta atrafegats
-i estem publicant poques coses, però bueno.
-A Twitter és més fàcil perquè la cosa és més curta i tal
-i anem fent cosetes, però al blog li costa una miqueta.
-Però bueno, ja hi ha coses interessants i de tant en tant hi ha...
-I anem posant coses que després us expliquem a l'EMPodCat.
-O sigui que d'una manera o l'altra, si esteu interessats, és fàcil d'arribar-hi.
-Per cert, l'altre dia, un d'aquests últims pòdcast que hem posat,
-vam parlar sobre la fibrinòlogia del TEP
-i vam fer també una sessió a l'hospital i tot això
-i no sé si és la Lleida, no sé qui,
-però va ser fer la sessió d'aquesta
+Jo sÃ³c en Xavi Basurto, que sÃ³c metge d'urgÃ¨ncies a l'Hospital de Figueres
+i tambÃ© estic amb la USBA del SEM, el 606,
+i tenim un blog que Ã©s l'Urgem.cat
+i a Twitter Ã©s arroba Urgemcat
+i allÃ  tambÃ© expliquem quan tenim temps
+perquÃ¨ ara Ãºltimament anem una miqueta atrafegats
+i estem publicant poques coses, perÃ² bueno.
+A Twitter Ã©s mÃ©s fÃ cil perquÃ¨ la cosa Ã©s mÃ©s curta i tal
+i anem fent cosetes, perÃ² al blog li costa una miqueta.
+PerÃ² bueno, ja hi ha coses interessants i de tant en tant hi ha...
+I anem posant coses que desprÃ©s us expliquem a l'EMPodCat.
+O sigui que d'una manera o l'altra, si esteu interessats, Ã©s fÃ cil d'arribar-hi.
+Per cert, l'altre dia, un d'aquests Ãºltims pÃ²dcast que hem posat,
+vam parlar sobre la fibrinÃ²logia del TEP
+i vam fer tambÃ© una sessiÃ³ a l'hospital i tot aixÃ²
+i no sÃ© si Ã©s la Lleida, no sÃ© qui,
+perÃ² va ser fer la sessiÃ³ d'aquesta
 i al cap de quatre dies vam tindre un TEP xocat
 i que feia pinta d'estar-se morint
-i els que estaven de guàrdia van dir
-Ostres, que fa poc que vam fer la sessió del TEP de fibrinòlogia i no sé què
-i sí, sí, al cap d'un rato el pacient estava superbé,
-havia millorat les tensions i va arribar a l'hospital que havia d'arribar superbé
-i no sé, que té una bona experiència, que de vegades fas aquestes coses
+i els que estaven de guÃ rdia van dir
+Ostres, que fa poc que vam fer la sessiÃ³ del TEP de fibrinÃ²logia i no sÃ© quÃ¨
+i sÃ­, sÃ­, al cap d'un rato el pacient estava superbÃ©,
+havia millorat les tensions i va arribar a l'hospital que havia d'arribar superbÃ©
+i no sÃ©, que tÃ© una bona experiÃ¨ncia, que de vegades fas aquestes coses
 i sembla que no hagi de servir de res,
-però mira, si t'enganxa que al cap de pocs dies tens un cas interessant com aquest,
-doncs, diu-vos la gràcia.
-No sé si t'ha passat mai que et repasses algun tema així,
-és a dir, vaig a repassar-me el pneumòtor, extratensió, no sé què, no sé quantos, pum,
-i al cap de quatre dies t'apareix allà el pacient que et diu
+perÃ² mira, si t'enganxa que al cap de pocs dies tens un cas interessant com aquest,
+doncs, diu-vos la grÃ cia.
+No sÃ© si t'ha passat mai que et repasses algun tema aixÃ­,
+Ã©s a dir, vaig a repassar-me el pneumÃ²tor, extratensiÃ³, no sÃ© quÃ¨, no sÃ© quantos, pum,
+i al cap de quatre dies t'apareix allÃ  el pacient que et diu
 i dius, mira, sort que m'ho vaig repassar fa dos dies.
 Evidentment que ha passat.
 El que explicaves tu un dia dels esdeveniments de baixa probabilitat,
-no te'n recordes allò que hi havia aquell acrònim que no me'n recordo?
-Sí, sí, sí, els CAGO, els casos d'alta gravetat ocasionals.
+no te'n recordes allÃ² que hi havia aquell acrÃ²nim que no me'n recordo?
+SÃ­, sÃ­, sÃ­, els CAGO, els casos d'alta gravetat ocasionals.
 Exacte.
-Sí, sí.
-Gran acrònim aquest.
-Sí, sí, sí, els CAGO.
-Molt bé, és que m'hi he recordat ara.
-Molt bé, molt bé, doncs, avui en l'episodi d'avui teníem un pòdcast
-que és del OnePage UCA o alguna cosa així, no?
-Que parlàveu de... es parlava de la pulsio-oximetria
-i havies fet una traducció d'aquest pòdcast i tot això.
-No, no, no és un pòdcast, és una...
-de no sé quin episodi ho vaig fer com una recomanació.
-El OnePage ACU és d'un senyor, Nick Mark,
-també el teniu a nickmark arroba medmasterdon.com,
+SÃ­, sÃ­.
+Gran acrÃ²nim aquest.
+SÃ­, sÃ­, sÃ­, els CAGO.
+Molt bÃ©, Ã©s que m'hi he recordat ara.
+Molt bÃ©, molt bÃ©, doncs, avui en l'episodi d'avui tenÃ­em un pÃ²dcast
+que Ã©s del OnePage UCA o alguna cosa aixÃ­, no?
+Que parlÃ veu de... es parlava de la pulsio-oximetria
+i havies fet una traducciÃ³ d'aquest pÃ²dcast i tot aixÃ².
+No, no, no Ã©s un pÃ²dcast, Ã©s una...
+de no sÃ© quin episodi ho vaig fer com una recomanaciÃ³.
+El OnePage ACU Ã©s d'un senyor, Nick Mark,
+tambÃ© el teniu a nickmark arroba medmasterdon.com,
 que el que fa un resum d'algun tema en concret amb un sol full.
-Per això el OnePage.
-Sí, fa com una infografia o com una... bé, un resum en una sola pàgina, no?
+Per aixÃ² el OnePage.
+SÃ­, fa com una infografia o com una... bÃ©, un resum en una sola pÃ gina, no?
 Exactament.
-Això es diu OnePage.
-OnePage, ACU, perquè parla de temes de cures intensives.
-I em vaig traduir un, en tinc un parell més allà al calaix,
-esperant... no sé exactament què espero,
-algun dia els acabaré de traduir, de moment tinc aquest.
-I com que és un tema que és molt bàsic,
-bàsic en el sentit de... no perquè sigui senzill,
-sinó perquè és àmpliament utilitzat per moltíssima gent en moltíssims entorns,
-hi ha molta informació a donar per fer-lo servir bé.
-I penso que, mira, és una bona manera de fer-ho en format pòdcast,
-també pot servir.
+AixÃ² es diu OnePage.
+OnePage, ACU, perquÃ¨ parla de temes de cures intensives.
+I em vaig traduir un, en tinc un parell mÃ©s allÃ  al calaix,
+esperant... no sÃ© exactament quÃ¨ espero,
+algun dia els acabarÃ© de traduir, de moment tinc aquest.
+I com que Ã©s un tema que Ã©s molt bÃ sic,
+bÃ sic en el sentit de... no perquÃ¨ sigui senzill,
+sinÃ³ perquÃ¨ Ã©s Ã mpliament utilitzat per moltÃ­ssima gent en moltÃ­ssims entorns,
+hi ha molta informaciÃ³ a donar per fer-lo servir bÃ©.
+I penso que, mira, Ã©s una bona manera de fer-ho en format pÃ²dcast,
+tambÃ© pot servir.
 O sigui, avui parlarem de la pulsio-oximetria,
 aprofitant aquesta infografia.
-Parlem d'això i després tenim el dels apartats de sempre,
-que si els urs i mots, les recomanacions, i el menys és més.
-Si et sembla, si vols començar, hi ha Albert.
+Parlem d'aixÃ² i desprÃ©s tenim el dels apartats de sempre,
+que si els urs i mots, les recomanacions, i el menys Ã©s mÃ©s.
+Si et sembla, si vols comenÃ§ar, hi ha Albert.
 Vinga, parlem de la pulsio-oximetria.
-El primer que potser hauríem de parlar de la pulsio-oximetria és què carai és, no?
-Què és la pulsio-oximetria?
-La pulsio-oximetria és la mesura contínua i no invasiva
-de la saturació d'oxigen de l'hemoglobina.
+El primer que potser haurÃ­em de parlar de la pulsio-oximetria Ã©s quÃ¨ carai Ã©s, no?
+QuÃ¨ Ã©s la pulsio-oximetria?
+La pulsio-oximetria Ã©s la mesura contÃ­nua i no invasiva
+de la saturaciÃ³ d'oxigen de l'hemoglobina.
 Deu paraules seguides i ara potser comencem a desgranar-les una mica.
-Parlaré primer una miqueta de què és això de la saturació d'oxigen de l'hemoglobina,
-perquè si tenim una miqueta clar això, podem entendre moltes coses darrere.
-L'hemoglobina és una proteïna que té un ferro dins
-que serveix per captar l'oxigen que hi ha dins una solució i poder-lo transportar.
-L'hemoglobina està continguda dins dels glòbuls vermells
-i el que fa aquesta hemoglobina és això que acabo de dir.
-És a dir, troba les molécules d'oxigen molecular, d'O2, que circulen dins el líquid, plasma en aquest cas,
-les captura, se les queda dins, es transporta a distància,
-aquesta proteïna dins del glòbul vermell, i quan arriba on convingui, als teixits,
-aquesta molècula d'oxigen es desprèn i es difon pel camí invers.
-Se'n va al plasma i del plasma se'n va cap a les cèl·lules veïnes.
-Això, que sona senzill, de senzill no en té absolutament res,
-i fa servir un principi fisiològic molt interessant
+ParlarÃ© primer una miqueta de quÃ¨ Ã©s aixÃ² de la saturaciÃ³ d'oxigen de l'hemoglobina,
+perquÃ¨ si tenim una miqueta clar aixÃ², podem entendre moltes coses darrere.
+L'hemoglobina Ã©s una proteÃ¯na que tÃ© un ferro dins
+que serveix per captar l'oxigen que hi ha dins una soluciÃ³ i poder-lo transportar.
+L'hemoglobina estÃ  continguda dins dels glÃ²buls vermells
+i el que fa aquesta hemoglobina Ã©s aixÃ² que acabo de dir.
+Ã‰s a dir, troba les molÃ©cules d'oxigen molecular, d'O2, que circulen dins el lÃ­quid, plasma en aquest cas,
+les captura, se les queda dins, es transporta a distÃ ncia,
+aquesta proteÃ¯na dins del glÃ²bul vermell, i quan arriba on convingui, als teixits,
+aquesta molÃ¨cula d'oxigen es desprÃ¨n i es difon pel camÃ­ invers.
+Se'n va al plasma i del plasma se'n va cap a les cÃ¨lÂ·lules veÃ¯nes.
+AixÃ², que sona senzill, de senzill no en tÃ© absolutament res,
+i fa servir un principi fisiolÃ²gic molt interessant
 que queda registrat en una cosa que tots els que heu fet carrera us heu de recordar,
-que és la famosíssima corba de dissociació de l'hemoglobina.
-Perquè aquesta captació d'oxigen la fa els capil·lars alveolars, evidentment,
-que és on arriba l'oxigen de l'aire ambient,
-l'alveol està ple d'oxigen que difon i s'equilibra la quantitat d'oxigen que hi ha a l'aire dins de l'alveol,
+que Ã©s la famosÃ­ssima corba de dissociaciÃ³ de l'hemoglobina.
+PerquÃ¨ aquesta captaciÃ³ d'oxigen la fa els capilÂ·lars alveolars, evidentment,
+que Ã©s on arriba l'oxigen de l'aire ambient,
+l'alveol estÃ  ple d'oxigen que difon i s'equilibra la quantitat d'oxigen que hi ha a l'aire dins de l'alveol,
 l'aire alveolar s'intenta equilibrar amb el que hi ha dins del plasma sanguini,
-i aquí la molècula d'hemoglobina s'emporta la molècula d'oxigen.
-En funció de la quantitat d'oxigen que hi ha dissolta en el plasma,
-doncs l'hemoglobina se n'emportarà més o menys.
-Quan parlem de saturació de l'hemoglobina, el que estem parlant és
-de totes les molècules d'hemoglobina que hi ha dins dels gòbuls vermells,
-quin percentatge queden saturats, quin percentatge capta l'oxigen i, per tant, ja no en pot agafar més.
-La saturació vol dir que ja no hi ha més hemoglobina lliure per captar més molècules d'oxigen.
-Si és un 100% de saturació, vol dir que no queda cap molècula d'hemoglobina que no hagi captat un oxigen.
-Aquesta corba de dissociació de l'hemoglobina, que l'intentaré descriure bàsicament,
-és una corba que comença molt avall, al zero,
+i aquÃ­ la molÃ¨cula d'hemoglobina s'emporta la molÃ¨cula d'oxigen.
+En funciÃ³ de la quantitat d'oxigen que hi ha dissolta en el plasma,
+doncs l'hemoglobina se n'emportarÃ  mÃ©s o menys.
+Quan parlem de saturaciÃ³ de l'hemoglobina, el que estem parlant Ã©s
+de totes les molÃ¨cules d'hemoglobina que hi ha dins dels gÃ²buls vermells,
+quin percentatge queden saturats, quin percentatge capta l'oxigen i, per tant, ja no en pot agafar mÃ©s.
+La saturaciÃ³ vol dir que ja no hi ha mÃ©s hemoglobina lliure per captar mÃ©s molÃ¨cules d'oxigen.
+Si Ã©s un 100% de saturaciÃ³, vol dir que no queda cap molÃ¨cula d'hemoglobina que no hagi captat un oxigen.
+Aquesta corba de dissociaciÃ³ de l'hemoglobina, que l'intentarÃ© descriure bÃ sicament,
+Ã©s una corba que comenÃ§a molt avall, al zero,
 de seguida puja amb un pendent molt pronunciat i, a partir de cert moment,
-aquesta pendent s'aplana i llavors segueix una línia plana fins que arriba pràcticament plana
-i es queda en aquesta mena d'altiplà, aquesta mena de masseta.
-Això el que vol dir és que, amb els números, és a dir, el 100% de saturació és la part de dalt d'aquesta corba
-i amb l'altre veieix, és en funció de la quantitat d'oxigen que hi ha d'isol en plasma,
-és zero a la nostra esquerra i va augmentant fins a la dreta,
-com més oxigen hi ha, més molècules d'hemoglobina queden saturades per aquest ús.
-Però amb aquesta forma que us he explicat de la corba,
-és a dir, que inicialment puja amb un pendent molt dret, no diré que vertical, però gairebé,
-i després s'aplana, vol dir que quan tenim moltíssima quantitat d'oxigen dins el plasma,
-arriba un moment en què l'hemoglobina queda saturada i per més oxigen que posis al plasma
-ja no en podrà transportar més.
-I a l'inversa, és a dir, en un moment en què baixem d'una certa quantitat d'oxigen d'isol en el plasma,
-que en tenim pressió parcial d'oxigen,
-es desploma brutalment la quantitat de molècules d'hemoglobina que queden saturades
+aquesta pendent s'aplana i llavors segueix una lÃ­nia plana fins que arriba prÃ cticament plana
+i es queda en aquesta mena d'altiplÃ , aquesta mena de masseta.
+AixÃ² el que vol dir Ã©s que, amb els nÃºmeros, Ã©s a dir, el 100% de saturaciÃ³ Ã©s la part de dalt d'aquesta corba
+i amb l'altre veieix, Ã©s en funciÃ³ de la quantitat d'oxigen que hi ha d'isol en plasma,
+Ã©s zero a la nostra esquerra i va augmentant fins a la dreta,
+com mÃ©s oxigen hi ha, mÃ©s molÃ¨cules d'hemoglobina queden saturades per aquest Ãºs.
+PerÃ² amb aquesta forma que us he explicat de la corba,
+Ã©s a dir, que inicialment puja amb un pendent molt dret, no dirÃ© que vertical, perÃ² gairebÃ©,
+i desprÃ©s s'aplana, vol dir que quan tenim moltÃ­ssima quantitat d'oxigen dins el plasma,
+arriba un moment en quÃ¨ l'hemoglobina queda saturada i per mÃ©s oxigen que posis al plasma
+ja no en podrÃ  transportar mÃ©s.
+I a l'inversa, Ã©s a dir, en un moment en quÃ¨ baixem d'una certa quantitat d'oxigen d'isol en el plasma,
+que en tenim pressiÃ³ parcial d'oxigen,
+es desploma brutalment la quantitat de molÃ¨cules d'hemoglobina que queden saturades
 i per tant la capacitat de transportar aquest oxigen.
-Per què l'evolució ens ha portat a transportar l'oxigen a l'hemoglobina i no a d'isolar-lo al plasma?
-Com ens hi ha portat? L'evolució no segueix cap norma,
-simplement allò que funciona progressa i allò que no funciona no,
-però la gràcia és justament aquesta corba.
-És a dir, nosaltres captem l'oxigen allà on és disponible
-i allà on és menys disponible el perdem.
-I el perdem gràcies a aquesta corba.
-Això donaria per dues o tres classes de fisiologia
-i quines coses fan que la corba vagi cap aquí, vagi cap allà,
-i a la dreta, la desviació a la dreta i a l'esquerra de la corba a l'hemoglobina.
+Per quÃ¨ l'evoluciÃ³ ens ha portat a transportar l'oxigen a l'hemoglobina i no a d'isolar-lo al plasma?
+Com ens hi ha portat? L'evoluciÃ³ no segueix cap norma,
+simplement allÃ² que funciona progressa i allÃ² que no funciona no,
+perÃ² la grÃ cia Ã©s justament aquesta corba.
+Ã‰s a dir, nosaltres captem l'oxigen allÃ  on Ã©s disponible
+i allÃ  on Ã©s menys disponible el perdem.
+I el perdem grÃ cies a aquesta corba.
+AixÃ² donaria per dues o tres classes de fisiologia
+i quines coses fan que la corba vagi cap aquÃ­, vagi cap allÃ ,
+i a la dreta, la desviaciÃ³ a la dreta i a l'esquerra de la corba a l'hemoglobina.
 I em sembla que he fotut massa rotllo i hi ha d'haver gent que ja s'ha perdut,
-o sigui que ho deixarem aquí.
-Bàsicament la idea és que la relació entre la quantitat d'oxigen que hi ha dins el plasma
-no és lineal respecte a la saturació d'oxigen.
-Això és important per coses que explicarem després.
-La gràcia de la pulsioximetria, que hem dit que és la mesura de la saturació d'oxigen de l'hemoglobina,
-la part que és important és que és no invasiu.
+o sigui que ho deixarem aquÃ­.
+BÃ sicament la idea Ã©s que la relaciÃ³ entre la quantitat d'oxigen que hi ha dins el plasma
+no Ã©s lineal respecte a la saturaciÃ³ d'oxigen.
+AixÃ² Ã©s important per coses que explicarem desprÃ©s.
+La grÃ cia de la pulsioximetria, que hem dit que Ã©s la mesura de la saturaciÃ³ d'oxigen de l'hemoglobina,
+la part que Ã©s important Ã©s que Ã©s no invasiu.
 No necessitem punxar el malalt i fer-li una gasometria,
 no necessitem que porti un cateter arterial per anar-li traient gasometries
-ni anar-ho mesurant amb una màquina, sinó que disposem d'un element extern,
+ni anar-ho mesurant amb una mÃ quina, sinÃ³ que disposem d'un element extern,
 no cruent, no fa mal, que ens permet mesurar-ho.
-I a sobre ens permet mesurar-ho de forma contínua,
-que és l'altra paraula que sortia en la definició d'aquesta llargota que he llançat al vídeo.
-I com ho podem fer de forma no invasiva detectar això?
-Física, companys, física.
-La que odiàvem profundament a l'institut, la física aquí surt.
-Parat de fisiologia i ara parlarem de física, eh?
+I a sobre ens permet mesurar-ho de forma contÃ­nua,
+que Ã©s l'altra paraula que sortia en la definiciÃ³ d'aquesta llargota que he llanÃ§at al vÃ­deo.
+I com ho podem fer de forma no invasiva detectar aixÃ²?
+FÃ­sica, companys, fÃ­sica.
+La que odiÃ vem profundament a l'institut, la fÃ­sica aquÃ­ surt.
+Parat de fisiologia i ara parlarem de fÃ­sica, eh?
 Correcte.
-És que tinc fills adolescents i els haig de fotre a cagar-la perquè estudin,
-perquè si no tot és una merda, tot és una merda, tot és una merda.
+Ã‰s que tinc fills adolescents i els haig de fotre a cagar-la perquÃ¨ estudin,
+perquÃ¨ si no tot Ã©s una merda, tot Ã©s una merda, tot Ã©s una merda.
 Home, serveixen, les coses serveixen.
-No t'hauràs equivocat de pòdcast, no?
+No t'haurÃ s equivocat de pÃ²dcast, no?
 No? Vaja, espero que no.
 Va, seguim.
-Un dels principis físics és que les molècules són capaces de captar
-una part de la reacció electromagnètica entre la qual la llum és absorbida per la molècula.
+Un dels principis fÃ­sics Ã©s que les molÃ¨cules sÃ³n capaces de captar
+una part de la reacciÃ³ electromagnÃ¨tica entre la qual la llum Ã©s absorbida per la molÃ¨cula.
 I per tant, si tu llences tot un espectre,
-una llum de múltiples longituds dona, de moltes freqüències diferents,
-hi ha una part que no arriba, perquè és absorbida,
+una llum de mÃºltiples longituds dona, de moltes freqÃ¼Ã¨ncies diferents,
+hi ha una part que no arriba, perquÃ¨ Ã©s absorbida,
 a la que t'interessa en aquest moment.
 A nosaltres, en el nostre cas, ens interessa per l'hemoglobina saturada,
-però si ets astrofísic, t'interessarà per la pols interestel·lar, per dir-ho.
+perÃ² si ets astrofÃ­sic, t'interessarÃ  per la pols interestelÂ·lar, per dir-ho.
 Una bestiesa.
-Com ho mesurem, això?
-Mira, bàsicament el que tenim és un aparell que midrem sonda,
+Com ho mesurem, aixÃ²?
+Mira, bÃ sicament el que tenim Ã©s un aparell que midrem sonda,
 el dispositiu que es connecta al malalt, que acostuma a ser un didal.
 Escolteu, cosa de l'Urgent Mote.
-El didal és una cosa que feien servir les iaies per no punxar-se quan cosien.
-Cosir, allò, crea una agulla amb un fil i tal, que ja no fa ningú.
-El didal era això.
+El didal Ã©s una cosa que feien servir les iaies per no punxar-se quan cosien.
+Cosir, allÃ², crea una agulla amb un fil i tal, que ja no fa ningÃº.
+El didal era aixÃ².
 Ara ja, quan li dius a un nen el didal,
-jo crec que dibuixant un didal dibuixarà un pulsióscímetre,
-perquè no hem vist un didal en sa vida.
-Aquest aquí, el comentari de vell.
-Tenim aquest didal, aquesta sonda, que el que fa és té un emissor, un diode,
-que emet llum que travessa el teixit i és rebut per el receptor que hi ha a l'altra banda de la pinta.
-Llavors, la gràcia és que la nostra hemoglobina absorbeix la llum d'una determinada longitud d'ona.
+jo crec que dibuixant un didal dibuixarÃ  un pulsiÃ³scÃ­metre,
+perquÃ¨ no hem vist un didal en sa vida.
+Aquest aquÃ­, el comentari de vell.
+Tenim aquest didal, aquesta sonda, que el que fa Ã©s tÃ© un emissor, un diode,
+que emet llum que travessa el teixit i Ã©s rebut per el receptor que hi ha a l'altra banda de la pinta.
+Llavors, la grÃ cia Ã©s que la nostra hemoglobina absorbeix la llum d'una determinada longitud d'ona.
 Llavors, realment no tenim un led, en tenim dos.
 Tenim un led que emet amb llum vermella i un altre led que emet amb llum infrarroja,
-que nosaltres no podem veure, però que la emet.
-Les dues llums travessen el teixit i són absorbides de forma diferent.
-La llum vermella, diguem que travessa més el teixit, diguem-ho així,
-i la llum infrarroja és més absorbida per l'hemoglobina saturada d'oxigen.
-Llavors, el que tenim és una màquina que sap quanta llum emet d'una banda
+que nosaltres no podem veure, perÃ² que la emet.
+Les dues llums travessen el teixit i sÃ³n absorbides de forma diferent.
+La llum vermella, diguem que travessa mÃ©s el teixit, diguem-ho aixÃ­,
+i la llum infrarroja Ã©s mÃ©s absorbida per l'hemoglobina saturada d'oxigen.
+Llavors, el que tenim Ã©s una mÃ quina que sap quanta llum emet d'una banda
 i mesura a l'altre costat quanta llum ha rebut.
-I aquí ve una de les coses que és important per després,
-interpretant amb uns algoritmes que cada màquina són els seus,
-amb uns càlculs que cada fabricant s'ha tret de la màniga,
-en base a la diferència que hi ha entre el que he emès en una freqüència
-i el que he rebut d'aquesta freqüència,
-del menys de les dues freqüències de llum que hi ha a més,
-et dona un número que correspon a la saturació,
+I aquÃ­ ve una de les coses que Ã©s important per desprÃ©s,
+interpretant amb uns algoritmes que cada mÃ quina sÃ³n els seus,
+amb uns cÃ lculs que cada fabricant s'ha tret de la mÃ niga,
+en base a la diferÃ¨ncia que hi ha entre el que he emÃ¨s en una freqÃ¼Ã¨ncia
+i el que he rebut d'aquesta freqÃ¼Ã¨ncia,
+del menys de les dues freqÃ¼Ã¨ncies de llum que hi ha a mÃ©s,
+et dona un nÃºmero que correspon a la saturaciÃ³,
 quina quantitat de l'hemoglobina que hi ha dins la sang d'aquest pacient
-està agafant oxigen i quina part no.
-És a dir, tenim llum que travessa un teixit i la màquina fa màgia i et diu un número.
-I aquí comencem, anem aquí ara, ja anem a rajar de la tècnica,
-perquè la tècnica és molt ben parida, però té mancances,
+estÃ  agafant oxigen i quina part no.
+Ã‰s a dir, tenim llum que travessa un teixit i la mÃ quina fa mÃ gia i et diu un nÃºmero.
+I aquÃ­ comencem, anem aquÃ­ ara, ja anem a rajar de la tÃ¨cnica,
+perquÃ¨ la tÃ¨cnica Ã©s molt ben parida, perÃ² tÃ© mancances,
 i les mancances aquestes.
-És important tenir-les clares, de fet, és gairebé més important saber
+Ã‰s important tenir-les clares, de fet, Ã©s gairebÃ© mÃ©s important saber
 quan te'n pots refiar i quan no.
-Llavors tenim els fabricants, ens han donat aquestes màquines tan ben parides,
-perquè ens han donat la tecnica, però també ens han donat la màquina,
+Llavors tenim els fabricants, ens han donat aquestes mÃ quines tan ben parides,
+perquÃ¨ ens han donat la tecnica, perÃ² tambÃ© ens han donat la mÃ quina,
 i hem de saber quan hem de refiar-la.
-I la màquina, si la fem bé, ens ha de donar la saturació d'oxigen.
-Però també passa una altra cosa.
-Al nostre cos, la sang no flueix de forma lineal, sinó que flueix de forma pulsativa.
-Tenim el cor que cada segon fa la seva contracció
+I la mÃ quina, si la fem bÃ©, ens ha de donar la saturaciÃ³ d'oxigen.
+PerÃ² tambÃ© passa una altra cosa.
+Al nostre cos, la sang no flueix de forma lineal, sinÃ³ que flueix de forma pulsativa.
+Tenim el cor que cada segon fa la seva contracciÃ³
 i empeny la sang en forma d'una ona.
 La sang arterial ve en forma d'ona.
-Sí que quan torna de forma venosa acostuma a ser més lineal,
-però no és així.
-La màquina ens mesura quina part de la sang que circula de forma pulsativa
-està saturada amb hemoglobina,
-és a dir, quants de les molècules d'hemoglobina porten oxigen,
+SÃ­ que quan torna de forma venosa acostuma a ser mÃ©s lineal,
+perÃ² no Ã©s aixÃ­.
+La mÃ quina ens mesura quina part de la sang que circula de forma pulsativa
+estÃ  saturada amb hemoglobina,
+Ã©s a dir, quants de les molÃ¨cules d'hemoglobina porten oxigen,
 i alhora ens mesura cada quant arriba a aquesta onada.
 Per tant, en un mateix aparell tenim dues coses.
-Ens mesura una freqüència cardíaca,
+Ens mesura una freqÃ¼Ã¨ncia cardÃ­aca,
 i alhora ens mesura quin percentatge d'aquesta hemoglobina ve saturada amb oxigen
 i quina no.
-Això és el que diu el puls i oximetri.
+AixÃ² Ã©s el que diu el puls i oximetri.
 Tenim aquestes dues coses, aquestes dues parts,
 el puls i l'oximetria.
 Si de cas ens dediquem ara una miqueta a parlar d'aquesta oximetria,
-realment si això que t'inventen ben perit,
+realment si aixÃ² que t'inventen ben perit,
 que ara pots comprar als xinos...
-Jo recordo el primer puls i oxímetre de butxaca que vaig comprar,
+Jo recordo el primer puls i oxÃ­metre de butxaca que vaig comprar,
 vaig haver de comprar a l'eBay fa 10 anys.
 Ja era barat llavors, ara amb el Covid,
-ara penso que és que més puls i oximetria...
-Ens vénen pacients que el puls i oxímetre de casa,
-oh, Déu meu, terrible, estic a 94, oh, horrorós, no?
+ara penso que Ã©s que mÃ©s puls i oximetria...
+Ens vÃ©nen pacients que el puls i oxÃ­metre de casa,
+oh, DÃ©u meu, terrible, estic a 94, oh, horrorÃ³s, no?
 Segur que tots anem viciats.
 Hi ha alguns que et venen a... que diuen que estan a 60 i dius,
-d'acord, llenci el puls i oxímetre, ho fàcieu bé.
-Perquè, com totes les màquines, té les seves mancances.
+d'acord, llenci el puls i oxÃ­metre, ho fÃ cieu bÃ©.
+PerquÃ¨, com totes les mÃ quines, tÃ© les seves mancances.
 I si us sembla, dediquem una estona a parlar de
-què ens afecta la mesura de la puls i oximetria
+quÃ¨ ens afecta la mesura de la puls i oximetria
 i amb quines coses ens hem de fixar.
 Vinga, primera cosa que tothom se'ns ha dit
-del dret del revés i tal.
+del dret del revÃ©s i tal.
 El pintat d'ungles, les mal d'ungles.
 Terrible, si tens les ungles pintades, el saturador, no funciona.
-Doncs és veritat a mitges.
-És a dir, s'ha vist que la pintura d'ungles
-sí que pot disminuir la precisió de la puls i oxímetria,
-però no tots els colors, només els colors foscos.
-I tampoc és una cosa excessiva i tampoc és per tots els fabricants.
-Perquè, aniré insistint, cada fabricant
-té el seu programa, el seu algoritme, la seva forma de calcular
-aquesta diferència de la llum emesa a la llum rebuda
-a quina saturació correspon.
+Doncs Ã©s veritat a mitges.
+Ã‰s a dir, s'ha vist que la pintura d'ungles
+sÃ­ que pot disminuir la precisiÃ³ de la puls i oxÃ­metria,
+perÃ² no tots els colors, nomÃ©s els colors foscos.
+I tampoc Ã©s una cosa excessiva i tampoc Ã©s per tots els fabricants.
+PerquÃ¨, anirÃ© insistint, cada fabricant
+tÃ© el seu programa, el seu algoritme, la seva forma de calcular
+aquesta diferÃ¨ncia de la llum emesa a la llum rebuda
+a quina saturaciÃ³ correspon.
 Per tant, colors d'ungles especialment foscos,
-no te'n refiïs gaire.
+no te'n refiÃ¯s gaire.
 Hi ha la trampa aquesta que funciona d'aquella manera,
-perquè tampoc hauríem de fer-ho, però tots ho fem,
-que és girar el didal del saturador, girar-lo en 90 graus,
-és a dir, en comptes d'anar de l'ungle al pulpell del dit,
+perquÃ¨ tampoc haurÃ­em de fer-ho, perÃ² tots ho fem,
+que Ã©s girar el didal del saturador, girar-lo en 90 graus,
+Ã©s a dir, en comptes d'anar de l'ungle al pulpell del dit,
 que vagi de costat a costat.
-Perquè si no, atreveix la ungla pintada.
-Això d'aquella manera, perquè realment és tot el conjunt
-de la llum que arriba, llavors hi ha una part que serà absorbida.
-Però bueno, ens ho creiem i ja està.
-Una altra cosa que no és gaire sabuda i que penso que és important
+PerquÃ¨ si no, atreveix la ungla pintada.
+AixÃ² d'aquella manera, perquÃ¨ realment Ã©s tot el conjunt
+de la llum que arriba, llavors hi ha una part que serÃ  absorbida.
+PerÃ² bueno, ens ho creiem i ja estÃ .
+Una altra cosa que no Ã©s gaire sabuda i que penso que Ã©s important
 i que pot fer quedar bastant malament els fabricants,
-és que no només és el color de les ungles el que pot disminuir
-la precisió, és també el color de la pell.
-És a dir, a pells més fosques, com que l'absorció de la llum
-és diferent, a pells més fosques el que se sap és que se sobreestima
-la saturació.
-Per aquí hi ha un estudi que cita la traducció que diu que els pacients
-de raça negra tenen tres vegades més possibilitats de tenir una hipoxèmia
-que no considerarem perquè la lectura del pulsioximetre ens la dona
-més elevada del que tocaria.
-Pel que he llegit, no és molt gran, podríem estar parlant de l'ordre
-del 3 al 5%, però és clar, la decisió de posar oxigen moltes vegades
-depèn d'aquest 3 al 5%.
-Tu a un tio a 95% no li posaràs oxigen.
-Però al 92%, no ho sé.
-Però és que si et dona 92% no n'hi poses, però si està a 89% probablement sí.
-I a aquest senyor de raça negra pot ser que no li estiguis posant oxigen
-per culpa que t'està dient 92%.
-Motiu d'això?
+Ã©s que no nomÃ©s Ã©s el color de les ungles el que pot disminuir
+la precisiÃ³, Ã©s tambÃ© el color de la pell.
+Ã‰s a dir, a pells mÃ©s fosques, com que l'absorciÃ³ de la llum
+Ã©s diferent, a pells mÃ©s fosques el que se sap Ã©s que se sobreestima
+la saturaciÃ³.
+Per aquÃ­ hi ha un estudi que cita la traducciÃ³ que diu que els pacients
+de raÃ§a negra tenen tres vegades mÃ©s possibilitats de tenir una hipoxÃ¨mia
+que no considerarem perquÃ¨ la lectura del pulsioximetre ens la dona
+mÃ©s elevada del que tocaria.
+Pel que he llegit, no Ã©s molt gran, podrÃ­em estar parlant de l'ordre
+del 3 al 5%, perÃ² Ã©s clar, la decisiÃ³ de posar oxigen moltes vegades
+depÃ¨n d'aquest 3 al 5%.
+Tu a un tio a 95% no li posarÃ s oxigen.
+PerÃ² al 92%, no ho sÃ©.
+PerÃ² Ã©s que si et dona 92% no n'hi poses, perÃ² si estÃ  a 89% probablement sÃ­.
+I a aquest senyor de raÃ§a negra pot ser que no li estiguis posant oxigen
+per culpa que t'estÃ  dient 92%.
+Motiu d'aixÃ²?
 Doncs que els senyors fabricants, quan van fer els seus estudis
-de validació, feien servir voluntaris.
-I els voluntaris sempre són homes blancs de raça blanca de mitjan.
-La sort que tenim és que, com que això s'afecta pel color de la pell,
+de validaciÃ³, feien servir voluntaris.
+I els voluntaris sempre sÃ³n homes blancs de raÃ§a blanca de mitjan.
+La sort que tenim Ã©s que, com que aixÃ² s'afecta pel color de la pell,
 les dones, que sempre estan infra-representades a tot arreu,
 el color de la pell el tenim si fan o fot igual,
-els homes i les dones de qualsevol raça.
-Però aquí tenim una mostra de racisme, d'aquest viatge intrínsec
-de moltes coses de la vida, que en aquest cas és un racisme
-que ningú s'esperava trobar, doncs ha sortit.
-Això s'ha vist molt amb el Covid, i amb el Covid sabem que l'oxigen era necessari,
-segurament hi hauria hagut molts pacients de raça negra
+els homes i les dones de qualsevol raÃ§a.
+PerÃ² aquÃ­ tenim una mostra de racisme, d'aquest viatge intrÃ­nsec
+de moltes coses de la vida, que en aquest cas Ã©s un racisme
+que ningÃº s'esperava trobar, doncs ha sortit.
+AixÃ² s'ha vist molt amb el Covid, i amb el Covid sabem que l'oxigen era necessari,
+segurament hi hauria hagut molts pacients de raÃ§a negra
 que no se'ls ha posat oxigen quan potser l'haguessin necessitat,
-o se'ls ha posat més tard del que tocava.
-Això suposo que ve de si molts estudis es fan en països
-on el sistema sanitari no és públic,
-fa que gent de raça negra que potser tenen menys capacitat econòmica
+o se'ls ha posat mÃ©s tard del que tocava.
+AixÃ² suposo que ve de si molts estudis es fan en paÃ¯sos
+on el sistema sanitari no Ã©s pÃºblic,
+fa que gent de raÃ§a negra que potser tenen menys capacitat econÃ²mica
 estan menys representats en els estudis.
-I això passa amb això i passa amb molts estudis de medicaments,
-que es dissenyen pensant que representen la població global,
-però a l'hora de la veritat no,
-perquè la gent amb menys capacitats econòmiques estan menys representats.
-I si això correspon a una raça o una no sé què,
+I aixÃ² passa amb aixÃ² i passa amb molts estudis de medicaments,
+que es dissenyen pensant que representen la poblaciÃ³ global,
+perÃ² a l'hora de la veritat no,
+perquÃ¨ la gent amb menys capacitats econÃ²miques estan menys representats.
+I si aixÃ² correspon a una raÃ§a o una no sÃ© quÃ¨,
 doncs clar, ja pot ser que els estiguem posant menys oxigen en un seu grup.
-Doncs aquest és un dels casos.
-Més coses que poden afectar la pulsiusimetria.
-Un altre que també ens han explicat, i aquest sisplau, aquest graveu-vos-ho,
-per favor, aquest sí que ha de quedar clar.
-Això mesura la saturació de l'hemoglobina en oxigen.
-Però ni totes les hemoglobines són normals,
-ni tot el gas que arriba al plasma és oxigen.
+Doncs aquest Ã©s un dels casos.
+MÃ©s coses que poden afectar la pulsiusimetria.
+Un altre que tambÃ© ens han explicat, i aquest sisplau, aquest graveu-vos-ho,
+per favor, aquest sÃ­ que ha de quedar clar.
+AixÃ² mesura la saturaciÃ³ de l'hemoglobina en oxigen.
+PerÃ² ni totes les hemoglobines sÃ³n normals,
+ni tot el gas que arriba al plasma Ã©s oxigen.
 Ens podem trobar, a causa habitualment de problemes amb els efectes secundaris
-de medicaments en l'entorn en què ens movem, però també hi ha altres causes,
-que l'hemoglobina no sigui una hemoglobina capaç de captar oxigen.
-Per aquí hi ha una cosa que diuen la sulfhemoglobina,
-que dius, no sé pas què és això.
-També això de l'HBAUC, que ens sembla que és una d'aquestes hemoglobines glicosilades,
-una d'aquestes coses estranyes, també es veu afectada.
+de medicaments en l'entorn en quÃ¨ ens movem, perÃ² tambÃ© hi ha altres causes,
+que l'hemoglobina no sigui una hemoglobina capaÃ§ de captar oxigen.
+Per aquÃ­ hi ha una cosa que diuen la sulfhemoglobina,
+que dius, no sÃ© pas quÃ¨ Ã©s aixÃ².
+TambÃ© aixÃ² de l'HBAUC, que ens sembla que Ã©s una d'aquestes hemoglobines glicosilades,
+una d'aquestes coses estranyes, tambÃ© es veu afectada.
 Ens podem trobar que, si per exemple tenim aquesta hemoglobina en un sofre
-que hi ha un envoltes porai, ens doni una saturació baixa.
-El nostre didal ens mesura una saturació baixa i diem, no sé què està passant.
-El cas més evident és la carboxi-hemoglobina.
-És a dir, l'hemoglobina pot ser normal, però tenim un gas diferent a l'oxigen
-que ha arribat al plasma, en aquest cas el monòxid de carboni, el CO.
-El monòxid de carboni li encanta l'hemoglobina i s'enganxa a l'hemoglobina i no es deixa anar.
-I com que els saturadors normals són incapaços de diferenciar una hemoglobina saturada d'oxigen
-d'una hemoglobina saturada de monòxid de carboni, tenim saturacions del 100%,
-perquè s'enganxa allà a l'hemoglobina el monòxid de carboni i no hi ha manera que es desenganxi.
-I el nostre saturador no ens diu cap mentida, ens diu aquesta hemoglobina està saturada,
-però està saturada de monòxid de carboni, no d'oxigen.
-Per tant, la víctima d'una intoxicació pel monòxid de carboni,
-el saturador marca un 100% preciós, però no porta oxigen, la hemoglobina porta el que sigui.
-Una part sí, evidentment, perquè si no estaria mort, i una altra part no.
-És a dir, amb un saturador normal no ens podem refiar del número que dóna
-en potencials víctimes d'una intoxicació pel monòxid de carboni.
-La més habitual en el nostre medi no són els incendis, que també, sinó les males combustions,
+que hi ha un envoltes porai, ens doni una saturaciÃ³ baixa.
+El nostre didal ens mesura una saturaciÃ³ baixa i diem, no sÃ© quÃ¨ estÃ  passant.
+El cas mÃ©s evident Ã©s la carboxi-hemoglobina.
+Ã‰s a dir, l'hemoglobina pot ser normal, perÃ² tenim un gas diferent a l'oxigen
+que ha arribat al plasma, en aquest cas el monÃ²xid de carboni, el CO.
+El monÃ²xid de carboni li encanta l'hemoglobina i s'enganxa a l'hemoglobina i no es deixa anar.
+I com que els saturadors normals sÃ³n incapaÃ§os de diferenciar una hemoglobina saturada d'oxigen
+d'una hemoglobina saturada de monÃ²xid de carboni, tenim saturacions del 100%,
+perquÃ¨ s'enganxa allÃ  a l'hemoglobina el monÃ²xid de carboni i no hi ha manera que es desenganxi.
+I el nostre saturador no ens diu cap mentida, ens diu aquesta hemoglobina estÃ  saturada,
+perÃ² estÃ  saturada de monÃ²xid de carboni, no d'oxigen.
+Per tant, la vÃ­ctima d'una intoxicaciÃ³ pel monÃ²xid de carboni,
+el saturador marca un 100% preciÃ³s, perÃ² no porta oxigen, la hemoglobina porta el que sigui.
+Una part sÃ­, evidentment, perquÃ¨ si no estaria mort, i una altra part no.
+Ã‰s a dir, amb un saturador normal no ens podem refiar del nÃºmero que dÃ³na
+en potencials vÃ­ctimes d'una intoxicaciÃ³ pel monÃ²xid de carboni.
+La mÃ©s habitual en el nostre medi no sÃ³n els incendis, que tambÃ©, sinÃ³ les males combustions,
 de calderes, de brasers, d'allars de foc, de qualsevol cosa que cremi.
-Quina sort tenim? Doncs que tenim aparells nous, més moderns,
-que en comptes de fer servir dues freqüències de llum per llegir la oximetria, en fan servir vàries.
-I poden detectar d'aquesta manera no només l'hemoglobina saturada amb oxigen,
-sinó l'hemoglobina saturada amb altres coses.
+Quina sort tenim? Doncs que tenim aparells nous, mÃ©s moderns,
+que en comptes de fer servir dues freqÃ¼Ã¨ncies de llum per llegir la oximetria, en fan servir vÃ ries.
+I poden detectar d'aquesta manera no nomÃ©s l'hemoglobina saturada amb oxigen,
+sinÃ³ l'hemoglobina saturada amb altres coses.
 I ens poden dir quina carboxi-hemoglobina tenen, quina meta-hemoglobina,
-ara em sortirà la paraula a tu, meta-hemoglobinèmia,
-és a dir, quines hemoglobines ineficaces també tenim.
-El CEM de Catalunya, per exemple, fa servir els monitors còrpuls,
-que en la tecnologia és el màxim, que és un infernitalià, crec,
-que et dona la mesura de la saturació d'oxigen, la saturació de monòxid de carboni
-i la saturació de la meta-hemoglobina, el percentatge de meta-hemoglobina que tens al cel.
-Però en el cas aquest quedem-nos amb la idea aquesta.
-Monòxid de carboni, la saturació no val.
+ara em sortirÃ  la paraula a tu, meta-hemoglobinÃ¨mia,
+Ã©s a dir, quines hemoglobines ineficaces tambÃ© tenim.
+El CEM de Catalunya, per exemple, fa servir els monitors cÃ²rpuls,
+que en la tecnologia Ã©s el mÃ xim, que Ã©s un infernitaliÃ , crec,
+que et dona la mesura de la saturaciÃ³ d'oxigen, la saturaciÃ³ de monÃ²xid de carboni
+i la saturaciÃ³ de la meta-hemoglobina, el percentatge de meta-hemoglobina que tens al cel.
+PerÃ² en el cas aquest quedem-nos amb la idea aquesta.
+MonÃ²xid de carboni, la saturaciÃ³ no val.
 El que deia la meta-hemoglobina, una tonteria, si ens trobem amb saturacions
-al voltant entre el 85-88%, que li fots oxigen i allò no es belluga,
-i es queda 85-88, 85-88, i després t'hi foten una mascareta de flux,
-i no puja, i no puja de cap manera, i sempre està a 85-88,
-potser el problema el tenim en que tenim una meta-hemoglobina donant voltes per allà
-que ens està alterant el resultat del nostre saturant.
-Més coses que ens poden complicar l'existència amb la pulsioximetria.
-La més habitual, especialment els que tenim la gran sort de viure a llocs on fa fresca,
-és la vasoconstricció.
-És a dir, tu perquè puguis detectar, amb un dit per exemple,
-puguis detectar la pulsioximetria necessites bàsicament que hi arribi sang,
-de forma pulsativa, perquè si no, no hi ha res a mesurar.
-I esclar, si fa fred, que tens una vasoconstricció perifèrica,
-doncs hi arriba poca sang, per això tenim els dits enrets, perquè hi arriba menys sang.
-Ja li podem posar el didàlia, que allà poc que mesurarà.
-També pot passar si la causa d'aquesta poca sang que arriba a les extremitats
-no és el fred, sinó qualsevol altra cosa que ho causa.
-Per exemple, un xoc, una hipotensió, una baixada del dèbit cardíac,
-farà que la nostra senyal pulsativa arterial sigui molt baixa.
-Després, quan parlem de la part de pulsi, explicarem alguna cosa d'aquestes també.
-També pot passar una cosa, això passarà en els llocs moderns que fan aquestes coses estranyes,
-si tenim algun malalt que no té un flux pulsatiu de sang,
-bàsicament porta un ECMO, del qual vam parlar a l'episodi interior,
+al voltant entre el 85-88%, que li fots oxigen i allÃ² no es belluga,
+i es queda 85-88, 85-88, i desprÃ©s t'hi foten una mascareta de flux,
+i no puja, i no puja de cap manera, i sempre estÃ  a 85-88,
+potser el problema el tenim en que tenim una meta-hemoglobina donant voltes per allÃ 
+que ens estÃ  alterant el resultat del nostre saturant.
+MÃ©s coses que ens poden complicar l'existÃ¨ncia amb la pulsioximetria.
+La mÃ©s habitual, especialment els que tenim la gran sort de viure a llocs on fa fresca,
+Ã©s la vasoconstricciÃ³.
+Ã‰s a dir, tu perquÃ¨ puguis detectar, amb un dit per exemple,
+puguis detectar la pulsioximetria necessites bÃ sicament que hi arribi sang,
+de forma pulsativa, perquÃ¨ si no, no hi ha res a mesurar.
+I esclar, si fa fred, que tens una vasoconstricciÃ³ perifÃ¨rica,
+doncs hi arriba poca sang, per aixÃ² tenim els dits enrets, perquÃ¨ hi arriba menys sang.
+Ja li podem posar el didÃ lia, que allÃ  poc que mesurarÃ .
+TambÃ© pot passar si la causa d'aquesta poca sang que arriba a les extremitats
+no Ã©s el fred, sinÃ³ qualsevol altra cosa que ho causa.
+Per exemple, un xoc, una hipotensiÃ³, una baixada del dÃ¨bit cardÃ­ac,
+farÃ  que la nostra senyal pulsativa arterial sigui molt baixa.
+DesprÃ©s, quan parlem de la part de pulsi, explicarem alguna cosa d'aquestes tambÃ©.
+TambÃ© pot passar una cosa, aixÃ² passarÃ  en els llocs moderns que fan aquestes coses estranyes,
+si tenim algun malalt que no tÃ© un flux pulsatiu de sang,
+bÃ sicament porta un ECMO, del qual vam parlar a l'episodi interior,
 o porta un dispositiu ventricular de llarga durada, aquests tenen fluxos laminars,
-no són pulsatius, i realment el pulsioximetre no detectarà aquesta pulsació.
-Si la perfusió és bona, ens donarà un número, però esclar, la màquina es tornarà boja,
-aquí haig de donar un número i una pulsació, i aquí no hi ha cap pulsació,
-només donaria el número de la llum que arriba i la llum que no ve.
-Podríem trobar-nos amb alguna màquina que digui no sé de què va,
-i jo dic que això no va.
-Suposo que les màquines no són tan ruques, però a saber.
-I lligat amb el tema aquest de la baixa perfusió, de la baixa constricció i demés,
-entraríem també en on hem de posar els didals, que si és un didal val dit.
+no sÃ³n pulsatius, i realment el pulsioximetre no detectarÃ  aquesta pulsaciÃ³.
+Si la perfusiÃ³ Ã©s bona, ens donarÃ  un nÃºmero, perÃ² esclar, la mÃ quina es tornarÃ  boja,
+aquÃ­ haig de donar un nÃºmero i una pulsaciÃ³, i aquÃ­ no hi ha cap pulsaciÃ³,
+nomÃ©s donaria el nÃºmero de la llum que arriba i la llum que no ve.
+PodrÃ­em trobar-nos amb alguna mÃ quina que digui no sÃ© de quÃ¨ va,
+i jo dic que aixÃ² no va.
+Suposo que les mÃ quines no sÃ³n tan ruques, perÃ² a saber.
+I lligat amb el tema aquest de la baixa perfusiÃ³, de la baixa constricciÃ³ i demÃ©s,
+entrarÃ­em tambÃ© en on hem de posar els didals, que si Ã©s un didal val dit.
 Si un nom indica, didal, dit.
-Quin dit? Qualsevol. Sembla que el polsa, diuen que és el més precís.
+Quin dit? Qualsevol. Sembla que el polsa, diuen que Ã©s el mÃ©s precÃ­s.
 Bueno, qualsevol que tingui un flux rebonable.
-De fet, fa uns dies vam tenir un xicot que va venir per una congelació,
-una miqueta de congelació amb un dit, i una tonteria.
-Havíem de posar el didal de pulsioximetre en aquell dit,
-i tenia un puls bastant digne. Per tant, aquell dit estava relativament ben perfós.
-Si fots el didal allà, i aquell didal no dona res, doncs és que no està perfós.
-Però també hi ha altres sensors. Tenim sensors que podem posar als dits,
-però també els podem posar al palmell de la mà, per exemple, amb els nadons,
-si hem de fer un preducte a la mà dreta, que bàsicament és un sensor adhesiu,
+De fet, fa uns dies vam tenir un xicot que va venir per una congelaciÃ³,
+una miqueta de congelaciÃ³ amb un dit, i una tonteria.
+HavÃ­em de posar el didal de pulsioximetre en aquell dit,
+i tenia un puls bastant digne. Per tant, aquell dit estava relativament ben perfÃ³s.
+Si fots el didal allÃ , i aquell didal no dona res, doncs Ã©s que no estÃ  perfÃ³s.
+PerÃ² tambÃ© hi ha altres sensors. Tenim sensors que podem posar als dits,
+perÃ² tambÃ© els podem posar al palmell de la mÃ , per exemple, amb els nadons,
+si hem de fer un preducte a la mÃ  dreta, que bÃ sicament Ã©s un sensor adhesiu,
 que en el cas de fer-se encarar tant l'emissor com el receptor,
 que quedin encarats l'un amb l'altre.
-Aquests els podem fer servir a les orelles, també.
-Si tenim algú que tenim dificultats per posar-li el pulsioximetre a la mà,
+Aquests els podem fer servir a les orelles, tambÃ©.
+Si tenim algÃº que tenim dificultats per posar-li el pulsioximetre a la mÃ ,
 doncs li podem enganxar a l'orella.
-I llavors hi ha altres sensors, un de front, és a dir,
-un sensor que té la llum lament, rebota per entendre'ns,
-això ho estic dient molt malament, però espero que s'entengui.
-La llum rebota contra la pell i és captat pel sensor del costat.
-Si en comptes de fer la transil·luminació, si en comptes que la llum travessa el teixit,
-el que fa és, m'ho diuen, retrodispersió. L'envia i el rep.
-Això és menys precís, però pot anar bé si la perfusió és més dolenta.
-Quines són de mà millor? Doncs no ho sabem.
-Perquè el nostre pacient en concret ens interessi.
-Més coses que ens interessen de la pulsioximetria estan per la mà.
-Hi ha una cosa, això és una xorrada, però com que surt aquí en el paperot la diré,
-que és que si et donen medicaments que modifiquen molt molt moltíssim el teu color,
-precisament el color intravascular, doncs es veurà alterat la mesura.
-Aquí parlen del blau de matiler, que això sí que alguna UCI fa servir alguna vegada
-quan està en una situació desesperada de vasoplegia que no poden resoldre amb vasopressors ordinaris.
-Hi ha altres colorants d'aquests, doncs et pots trobar que tinguis unes saturacions raríssimes
-perquè clar, el color canvia i l'absorció dels nostres emissors, doncs la màquina es fot un riu.
-I com a última cosa per comentar de la pulsioximetria,
-i aquesta també és important penso jo, i torna a anar en contra,
-en aquest cas no és culpa seva, torna a anar en contra dels fabricants,
-és que la precisió d'aquest càlcul que fan les seves màquines,
-clar, ells només l'han pogut verificar amb voluntaris.
-I tu a un voluntarissar el pots emprenyar una miqueta, però no el pots protegir molt.
-Ens trobem que les saturacions són bastant fiables en valors, diguem-ne, alts, en valors relativament normals.
-Però a partir de que, si us sona aquella corba que hem parlat de la dissociació de l'hemoglobina,
+I llavors hi ha altres sensors, un de front, Ã©s a dir,
+un sensor que tÃ© la llum lament, rebota per entendre'ns,
+aixÃ² ho estic dient molt malament, perÃ² espero que s'entengui.
+La llum rebota contra la pell i Ã©s captat pel sensor del costat.
+Si en comptes de fer la transilÂ·luminaciÃ³, si en comptes que la llum travessa el teixit,
+el que fa Ã©s, m'ho diuen, retrodispersiÃ³. L'envia i el rep.
+AixÃ² Ã©s menys precÃ­s, perÃ² pot anar bÃ© si la perfusiÃ³ Ã©s mÃ©s dolenta.
+Quines sÃ³n de mÃ  millor? Doncs no ho sabem.
+PerquÃ¨ el nostre pacient en concret ens interessi.
+MÃ©s coses que ens interessen de la pulsioximetria estan per la mÃ .
+Hi ha una cosa, aixÃ² Ã©s una xorrada, perÃ² com que surt aquÃ­ en el paperot la dirÃ©,
+que Ã©s que si et donen medicaments que modifiquen molt molt moltÃ­ssim el teu color,
+precisament el color intravascular, doncs es veurÃ  alterat la mesura.
+AquÃ­ parlen del blau de matiler, que aixÃ² sÃ­ que alguna UCI fa servir alguna vegada
+quan estÃ  en una situaciÃ³ desesperada de vasoplegia que no poden resoldre amb vasopressors ordinaris.
+Hi ha altres colorants d'aquests, doncs et pots trobar que tinguis unes saturacions rarÃ­ssimes
+perquÃ¨ clar, el color canvia i l'absorciÃ³ dels nostres emissors, doncs la mÃ quina es fot un riu.
+I com a Ãºltima cosa per comentar de la pulsioximetria,
+i aquesta tambÃ© Ã©s important penso jo, i torna a anar en contra,
+en aquest cas no Ã©s culpa seva, torna a anar en contra dels fabricants,
+Ã©s que la precisiÃ³ d'aquest cÃ lcul que fan les seves mÃ quines,
+clar, ells nomÃ©s l'han pogut verificar amb voluntaris.
+I tu a un voluntarissar el pots emprenyar una miqueta, perÃ² no el pots protegir molt.
+Ens trobem que les saturacions sÃ³n bastant fiables en valors, diguem-ne, alts, en valors relativament normals.
+PerÃ² a partir de que, si us sona aquella corba que hem parlat de la dissociaciÃ³ de l'hemoglobina,
 a partir de que ho encem anar a la part baixa de la corba, que llavors es desploma brutalment,
-clar, aquí no hem agafat un voluntari a dir, ara li fotrem una pressió parcial d'oxigen de 40.
-Home, és molt justet 40, eh? No, però ara a més a més li fotrem de 20.
-Molt justet, això no ho pots fer.
-Les seves mesures en valors baixos de saturació d'oxigen són poc fiables.
+clar, aquÃ­ no hem agafat un voluntari a dir, ara li fotrem una pressiÃ³ parcial d'oxigen de 40.
+Home, Ã©s molt justet 40, eh? No, perÃ² ara a mÃ©s a mÃ©s li fotrem de 20.
+Molt justet, aixÃ² no ho pots fer.
+Les seves mesures en valors baixos de saturaciÃ³ d'oxigen sÃ³n poc fiables.
 Quin valor per sota del qual no et refiaries?
 Bueno, el paper parla del 75%.
-Jo em quedaria amb que per sota del número aquell és un desastre, no saps quin és.
-Ja està. Per sota d'aquí ja hauries d'estar fent coses fa una estona, ja va estar.
-Vols dir, Albert, que si els fabricants haguessin fet estudis amb gent voluntària
-sotmesos a baixes pressions d'oxigen i haguessin pogut fer els seus càlculs,
-podríem tindre unes bones saturacions ara o no?
-Doncs la veritat no ho sé, però és que fins i tot per sota del 75,
-fins i tot aquells que deuen, no sé quines saturacions gasten els que se'n van a expedicions amb altitud,
-però vaja.
+Jo em quedaria amb que per sota del nÃºmero aquell Ã©s un desastre, no saps quin Ã©s.
+Ja estÃ . Per sota d'aquÃ­ ja hauries d'estar fent coses fa una estona, ja va estar.
+Vols dir, Albert, que si els fabricants haguessin fet estudis amb gent voluntÃ ria
+sotmesos a baixes pressions d'oxigen i haguessin pogut fer els seus cÃ lculs,
+podrÃ­em tindre unes bones saturacions ara o no?
+Doncs la veritat no ho sÃ©, perÃ² Ã©s que fins i tot per sota del 75,
+fins i tot aquells que deuen, no sÃ© quines saturacions gasten els que se'n van a expedicions amb altitud,
+perÃ² vaja.
 Estava pensant en aquests, eh?
-Ara s'està adaptant, llavors ja no et val tampoc, no? Hauríem d'haver agafat els xerpes.
-Sí, no, no. Estava pensant en això, la gent que puja, no?
+Ara s'estÃ  adaptant, llavors ja no et val tampoc, no? HaurÃ­em d'haver agafat els xerpes.
+SÃ­, no, no. Estava pensant en aixÃ², la gent que puja, no?
 Que te'n vas als Andes o te'n vagis on vulguis i puges a 5.000 metres o 6.000 metres
-i estàs sa però s'atures baixet.
-Però has d'estar, per aguantar això i no morir has d'estar adaptat.
-Sí, sí, sí.
-Llavors si ets un voluntari sa, però ets d'una població de voluntaris
-que no és representativa dels pacients que tindràs.
-És una miqueta...
-Sí, sí, sí.
+i estÃ s sa perÃ² s'atures baixet.
+PerÃ² has d'estar, per aguantar aixÃ² i no morir has d'estar adaptat.
+SÃ­, sÃ­, sÃ­.
+Llavors si ets un voluntari sa, perÃ² ets d'una poblaciÃ³ de voluntaris
+que no Ã©s representativa dels pacients que tindrÃ s.
+Ã‰s una miqueta...
+SÃ­, sÃ­, sÃ­.
 Agafem la gent i els asfixiem. Lleig, lleig.
-Sí, sí, no, no.
-No es pot fer, vaja, ja està.
-A partir d'aquí tot són extrapolacions.
-Aquí el que sí que es podria fer és amb malalts.
-És agafar i dir malalts de...
+SÃ­, sÃ­, no, no.
+No es pot fer, vaja, ja estÃ .
+A partir d'aquÃ­ tot sÃ³n extrapolacions.
+AquÃ­ el que sÃ­ que es podria fer Ã©s amb malalts.
+Ã‰s agafar i dir malalts de...
 Quan els tens a saturacions que et diu 60,
 dir, doncs, traiem-li una gasometria i ho mesurem.
-I ho portem, clar, logísticament és un infern per fer això.
-I a més a més no portaràs malalts a 60 perquè...
-Per tant, sapiguem això.
-I a més a més, a mesura que hi hagi un resultat de cert número,
-podríem fer servir aquesta referència del 75%,
-a mi no em sembla pas un número descabellat.
-A mesura que hi ha aquest número saps que estàs molt avall però no s'ha sortit.
+I ho portem, clar, logÃ­sticament Ã©s un infern per fer aixÃ².
+I a mÃ©s a mÃ©s no portarÃ s malalts a 60 perquÃ¨...
+Per tant, sapiguem aixÃ².
+I a mÃ©s a mÃ©s, a mesura que hi hagi un resultat de cert nÃºmero,
+podrÃ­em fer servir aquesta referÃ¨ncia del 75%,
+a mi no em sembla pas un nÃºmero descabellat.
+A mesura que hi ha aquest nÃºmero saps que estÃ s molt avall perÃ² no s'ha sortit.
 I el mateix ens passa si ens anem per sobre.
-És a dir, a partir del moment en què tota la nostra hemoglobina està saturada,
-la pressió parcial d'oxigen que hi ha a la sang no la podem saber.
-Si la dissucim de la hemoglobina, podem tenir una pressió parcial d'oxigen,
-en comptes de 100, que seria una pressió normal de 100 mil·limetres de mercut.
+Ã‰s a dir, a partir del moment en quÃ¨ tota la nostra hemoglobina estÃ  saturada,
+la pressiÃ³ parcial d'oxigen que hi ha a la sang no la podem saber.
+Si la dissucim de la hemoglobina, podem tenir una pressiÃ³ parcial d'oxigen,
+en comptes de 100, que seria una pressiÃ³ normal de 100 milÂ·limetres de mercut.
 La tenim a 1.000, seguirem saturant-se.
-I si la tenim a 10.000, no s'hi pot arribar però no és igual, seguirem al 100%.
-Això no seria un problema si no fos perquè la hiperòxia és la ziva.
-Per tant, sapiguem que 100% probablement tampoc sigui un número que ens interessi,
-perquè no sabem si estem passats.
-Quedar-nos amb un número al voltant del 95 és una bona idea.
-I sembla que és una bona idea, perquè hi ha diversos estudis que en donen moltes porai,
-sobretot en posaturada cardíaca.
-Sembla que és una bona idea quedar-se amb el 95-96 i no buscar més.
-Jugant amb aquest mateix principi, si tu has d'intubar algú que saps que necessitaràs,
-deixaràs el mal una estona amb amnia,
-però t'interessa anar molt amunt, per tant has d'arribar al 100% perquè saps que estaràs molt amunt.
-No saps on, però estaràs molt amunt.
-T'interessa justament per això, perquè la poca quantitat d'oxigen que tindràs en plasma,
-que tampoc és molta, però allà la tens, és una referència que et dona.
-Sé que he arribat a 100, sé que estic molt amunt, ara el meu malalt té més temps per resistir l'amnia.
-I això que acabo d'explicar ara ens porta a una altra qüestió que també és interessant,
-que és que el que jo veig amb el meu pulsioximetre m'està ensenyant el passat del meu pacient.
-Per què dic això?
-La saturació de l'oxigen de la sang que estic mesurant en aquell moment
-és la sang que s'ha oxigenat uns quants batecs enrere.
-Si recordem el circuit de la circulació sanguínia, tenim el circuit menor de la circulació pulmonar,
-el nostre hematia està a l'alveol, amb el següent batec se'n va a l'aurícula esquerra,
-amb el següent batec se'n va a l'entricula esquerra, amb el següent batec s'obre l'entricula esquerra
-i x batecs després que ha passat per l'alveol arriba a ser detectat pel nostre sensor.
-Per tant, en funció de la freqüència cardíaca del pacient,
+I si la tenim a 10.000, no s'hi pot arribar perÃ² no Ã©s igual, seguirem al 100%.
+AixÃ² no seria un problema si no fos perquÃ¨ la hiperÃ²xia Ã©s la ziva.
+Per tant, sapiguem que 100% probablement tampoc sigui un nÃºmero que ens interessi,
+perquÃ¨ no sabem si estem passats.
+Quedar-nos amb un nÃºmero al voltant del 95 Ã©s una bona idea.
+I sembla que Ã©s una bona idea, perquÃ¨ hi ha diversos estudis que en donen moltes porai,
+sobretot en posaturada cardÃ­aca.
+Sembla que Ã©s una bona idea quedar-se amb el 95-96 i no buscar mÃ©s.
+Jugant amb aquest mateix principi, si tu has d'intubar algÃº que saps que necessitarÃ s,
+deixarÃ s el mal una estona amb amnia,
+perÃ² t'interessa anar molt amunt, per tant has d'arribar al 100% perquÃ¨ saps que estarÃ s molt amunt.
+No saps on, perÃ² estarÃ s molt amunt.
+T'interessa justament per aixÃ², perquÃ¨ la poca quantitat d'oxigen que tindrÃ s en plasma,
+que tampoc Ã©s molta, perÃ² allÃ  la tens, Ã©s una referÃ¨ncia que et dona.
+SÃ© que he arribat a 100, sÃ© que estic molt amunt, ara el meu malalt tÃ© mÃ©s temps per resistir l'amnia.
+I aixÃ² que acabo d'explicar ara ens porta a una altra qÃ¼estiÃ³ que tambÃ© Ã©s interessant,
+que Ã©s que el que jo veig amb el meu pulsioximetre m'estÃ  ensenyant el passat del meu pacient.
+Per quÃ¨ dic aixÃ²?
+La saturaciÃ³ de l'oxigen de la sang que estic mesurant en aquell moment
+Ã©s la sang que s'ha oxigenat uns quants batecs enrere.
+Si recordem el circuit de la circulaciÃ³ sanguÃ­nia, tenim el circuit menor de la circulaciÃ³ pulmonar,
+el nostre hematia estÃ  a l'alveol, amb el segÃ¼ent batec se'n va a l'aurÃ­cula esquerra,
+amb el segÃ¼ent batec se'n va a l'entricula esquerra, amb el segÃ¼ent batec s'obre l'entricula esquerra
+i x batecs desprÃ©s que ha passat per l'alveol arriba a ser detectat pel nostre sensor.
+Per tant, en funciÃ³ de la freqÃ¼Ã¨ncia cardÃ­aca del pacient,
 ens podem trobar que la mesura d'oximetria d'aquell moment correspon a uns quants segons enrere.
-Això vol dir, en el cas que explicava de la intubació,
-si jo veig un 94, aquest 94 és com tenia la saturació al meu pacient fa 4, 5, 6 segons.
-Si no faig res, baixarà durant els següents segons.
-Si faig alguna cosa al cap de 5, 6 segons, veuré el canvi.
-Això és un dels motius pel qual si intuem algú,
-això ho haurem d'explicar el dia que parlem de la intubació,
-si intuem algú i la saturació ens baixa, no hem d'esperar que estigui molt baixa,
-perquè vol dir que encara baixarà més després.
-Si recordeu de la coorba de dissociació de l'hemoglobina, cau de forma molt brusca a partir d'aquest punt d'inflexió,
-que és als 80 pocs.
-És a dir, 80 ja és un número en què ja s'està desplomant i la cosa va de mal.
+AixÃ² vol dir, en el cas que explicava de la intubaciÃ³,
+si jo veig un 94, aquest 94 Ã©s com tenia la saturaciÃ³ al meu pacient fa 4, 5, 6 segons.
+Si no faig res, baixarÃ  durant els segÃ¼ents segons.
+Si faig alguna cosa al cap de 5, 6 segons, veurÃ© el canvi.
+AixÃ² Ã©s un dels motius pel qual si intuem algÃº,
+aixÃ² ho haurem d'explicar el dia que parlem de la intubaciÃ³,
+si intuem algÃº i la saturaciÃ³ ens baixa, no hem d'esperar que estigui molt baixa,
+perquÃ¨ vol dir que encara baixarÃ  mÃ©s desprÃ©s.
+Si recordeu de la coorba de dissociaciÃ³ de l'hemoglobina, cau de forma molt brusca a partir d'aquest punt d'inflexiÃ³,
+que Ã©s als 80 pocs.
+Ã‰s a dir, 80 ja Ã©s un nÃºmero en quÃ¨ ja s'estÃ  desplomant i la cosa va de mal.
 I em sembla que per la banda de l'oximetria jo ja he fotut un rotllo.
-Jo crec que aquí, la banda de l'oximetria, ja podríem acabar-ho.
-No sé si tens algun dubte.
+Jo crec que aquÃ­, la banda de l'oximetria, ja podrÃ­em acabar-ho.
+No sÃ© si tens algun dubte.
 Si els nostres avions tenen algun dubte, envieu-ho a un grup de Telegram
 o ens ho envieu d'alguna manera i el contestarem en un altre episodi.
-Ok. Bé, doncs molt bé.
+Ok. BÃ©, doncs molt bÃ©.
 I deixem la banda de l'oximetria, passem a la banda de la pulsi.
-La banda del puls, que és l'altra cosa que ens permet mesurar aquests aparells, els puls i oxímetres.
-He explicat que tinc un puls i oxímetre que vaig comprar a l'eBay fa molts anys.
-Aquest puls i oxímetre que tinc no tenia una representació gràfica de l'ona de puls.
+La banda del puls, que Ã©s l'altra cosa que ens permet mesurar aquests aparells, els puls i oxÃ­metres.
+He explicat que tinc un puls i oxÃ­metre que vaig comprar a l'eBay fa molts anys.
+Aquest puls i oxÃ­metre que tinc no tenia una representaciÃ³ grÃ fica de l'ona de puls.
 Tenia unes barretes que pujaven i baixaven
-en funció de la seva valoració, diguem-ne,
-anava a dir numèrica però no sé com dir-ho,
-de la seva valoració de la intensitat del puls era aquesta pujadeta i baixadeta.
+en funciÃ³ de la seva valoraciÃ³, diguem-ne,
+anava a dir numÃ¨rica perÃ² no sÃ© com dir-ho,
+de la seva valoraciÃ³ de la intensitat del puls era aquesta pujadeta i baixadeta.
 La majoria d'aparells moderns, fins i tot aquests de dit dels xinos,
-tenen una ona, aquesta n'hi diem l'ona platismogràfica.
-Aquesta ona el que mesura és aquesta pulsativitat de la sang que ve.
-Hi ha una línia basal, ve la ona pulsativa, puja i baixa.
+tenen una ona, aquesta n'hi diem l'ona platismogrÃ fica.
+Aquesta ona el que mesura Ã©s aquesta pulsativitat de la sang que ve.
+Hi ha una lÃ­nia basal, ve la ona pulsativa, puja i baixa.
 Cada vegada que el puls detecta un pic prou prominent ho considera un batec i els mesura.
-Com els mesura? Doncs no ho sé, la majoria d'emitors que tenim acostumen a fer una mitjana
-dels tres últims batecs, tant per la freqüència cardíaca com en aquest cas el puls perifèric.
-Si tens tres de seguits molt seguits, et donaran una freqüència molt alta.
-Si estan molt separats, perquè has tingut una pausa sinusal o el que sigui,
-o fas una mica de bradicàrdia, llavors això canvia.
-Això fa també que si tens una rítmia, la teva freqüència cardíaca mesurada pel puls i oxímetre
-sigui poc fiable, perquè n'hi ha pujant i baixant.
-No et pots quedar amb un número puntual, sinó que has d'agafar-te una idea global.
-Està a 130, 140, 120, 130, 140, 120, aquest tio va a 130, perquè més o menys és el número que ens queda.
-La forma d'aquesta ona platismogràfica, és a dir, de com puja i com baixa,
-ens dona una certa informació. De fet, mireu si ens dona informació que si la ona no és bona,
-si no tens una ona ben dibuixada, no et creus la saturació que t'està donant,
-perquè no tens clar que estiguis mesurant el que has de mesurar.
-Si la ona és bona, és a dir, tu veus un bon puls, saps que aquella persona està ben perfosa
-i com que baixa perfusió és un dels motius d'imprecisió de la mesura,
+Com els mesura? Doncs no ho sÃ©, la majoria d'emitors que tenim acostumen a fer una mitjana
+dels tres Ãºltims batecs, tant per la freqÃ¼Ã¨ncia cardÃ­aca com en aquest cas el puls perifÃ¨ric.
+Si tens tres de seguits molt seguits, et donaran una freqÃ¼Ã¨ncia molt alta.
+Si estan molt separats, perquÃ¨ has tingut una pausa sinusal o el que sigui,
+o fas una mica de bradicÃ rdia, llavors aixÃ² canvia.
+AixÃ² fa tambÃ© que si tens una rÃ­tmia, la teva freqÃ¼Ã¨ncia cardÃ­aca mesurada pel puls i oxÃ­metre
+sigui poc fiable, perquÃ¨ n'hi ha pujant i baixant.
+No et pots quedar amb un nÃºmero puntual, sinÃ³ que has d'agafar-te una idea global.
+EstÃ  a 130, 140, 120, 130, 140, 120, aquest tio va a 130, perquÃ¨ mÃ©s o menys Ã©s el nÃºmero que ens queda.
+La forma d'aquesta ona platismogrÃ fica, Ã©s a dir, de com puja i com baixa,
+ens dona una certa informaciÃ³. De fet, mireu si ens dona informaciÃ³ que si la ona no Ã©s bona,
+si no tens una ona ben dibuixada, no et creus la saturaciÃ³ que t'estÃ  donant,
+perquÃ¨ no tens clar que estiguis mesurant el que has de mesurar.
+Si la ona Ã©s bona, Ã©s a dir, tu veus un bon puls, saps que aquella persona estÃ  ben perfosa
+i com que baixa perfusiÃ³ Ã©s un dels motius d'imprecisiÃ³ de la mesura,
 doncs aquest l'elimines.
-Però si tens una ona platismogràfica molt dolenta, no saps què estàs mesurant.
-I això és una de les coses que ens ha de fer por quan tenim un malalt en mal estat.
-Si el teu saturador és incapaç de mesurar o la ona és dolentíssima,
-jo em preocuparia bastant poc de la saturació i em preocuparia bastant més de la perfusió d'aquest malalt.
-És una altra idea. La ona aquesta, dius, és que no sé quina saturació té,
-clar que em preocupa, evidentment que em preocupa, però no sé quina té.
-Jo el que sé és que tenim un problema de perfusió, perquè el meu saturador,
-a pesar d'haver-lo canviat d'allò, a pesar d'haver provat les 1.001,
-segueix mesurant una corba dolentíssima. Anem a resoldre el problema.
-El pulsosímetre no ho vam pensar per mesurar això, però també ens és útil.
-Amb això el que he fet és he fet una anàlisi de la forma de la ona,
-que és una altra de les coses que podem valorar en la pulsosimetria.
-Aquí hi ha una part també, no sé fins a quin punt això és molt, molt fiable,
-algunes de les coses que diré ara.
-Jo no hi tinc una fecega, en algunes sí, en d'altres no.
-Coses que sí que podem veure. L'amplitud, és a dir, com de gran és aquesta corba,
-aquest pic que puja i després baixa, com de gran és,
+PerÃ² si tens una ona platismogrÃ fica molt dolenta, no saps quÃ¨ estÃ s mesurant.
+I aixÃ² Ã©s una de les coses que ens ha de fer por quan tenim un malalt en mal estat.
+Si el teu saturador Ã©s incapaÃ§ de mesurar o la ona Ã©s dolentÃ­ssima,
+jo em preocuparia bastant poc de la saturaciÃ³ i em preocuparia bastant mÃ©s de la perfusiÃ³ d'aquest malalt.
+Ã‰s una altra idea. La ona aquesta, dius, Ã©s que no sÃ© quina saturaciÃ³ tÃ©,
+clar que em preocupa, evidentment que em preocupa, perÃ² no sÃ© quina tÃ©.
+Jo el que sÃ© Ã©s que tenim un problema de perfusiÃ³, perquÃ¨ el meu saturador,
+a pesar d'haver-lo canviat d'allÃ², a pesar d'haver provat les 1.001,
+segueix mesurant una corba dolentÃ­ssima. Anem a resoldre el problema.
+El pulsosÃ­metre no ho vam pensar per mesurar aixÃ², perÃ² tambÃ© ens Ã©s Ãºtil.
+Amb aixÃ² el que he fet Ã©s he fet una anÃ lisi de la forma de la ona,
+que Ã©s una altra de les coses que podem valorar en la pulsosimetria.
+AquÃ­ hi ha una part tambÃ©, no sÃ© fins a quin punt aixÃ² Ã©s molt, molt fiable,
+algunes de les coses que dirÃ© ara.
+Jo no hi tinc una fecega, en algunes sÃ­, en d'altres no.
+Coses que sÃ­ que podem veure. L'amplitud, Ã©s a dir, com de gran Ã©s aquesta corba,
+aquest pic que puja i desprÃ©s baixa, com de gran Ã©s,
 quin volum hi ha a sota d'aquesta corba, de forma indirecta ens mesura
-quina quantitat de sang, quin volum sistòlic s'ha ejectat.
-Això, per exemple, és bastant divertit de veure quan tens, per exemple,
-un extracístole, que després de l'extracístole tens una pausa compensatòria,
-al següent batec veus com l'amplitud és molt més gran.
-Estem parlant de la corba del pulsioximetre. Per què és més gran?
-Al següent batec ha emès un volum més gran de sang i ha desplaçat un volum més gran de sang,
-perquè ha tingut més temps d'omplir-se l'aurícula i després ha passat més sang al ventricle
-i ha fet un volum sistòlic més gran. Té la seva gràcia.
-Veus això i dius mira, amplitud, amplitud.
-A més a més també és divertit de veure com des del batec que veus amb l'electro
+quina quantitat de sang, quin volum sistÃ²lic s'ha ejectat.
+AixÃ², per exemple, Ã©s bastant divertit de veure quan tens, per exemple,
+un extracÃ­stole, que desprÃ©s de l'extracÃ­stole tens una pausa compensatÃ²ria,
+al segÃ¼ent batec veus com l'amplitud Ã©s molt mÃ©s gran.
+Estem parlant de la corba del pulsioximetre. Per quÃ¨ Ã©s mÃ©s gran?
+Al segÃ¼ent batec ha emÃ¨s un volum mÃ©s gran de sang i ha desplaÃ§at un volum mÃ©s gran de sang,
+perquÃ¨ ha tingut mÃ©s temps d'omplir-se l'aurÃ­cula i desprÃ©s ha passat mÃ©s sang al ventricle
+i ha fet un volum sistÃ²lic mÃ©s gran. TÃ© la seva grÃ cia.
+Veus aixÃ² i dius mira, amplitud, amplitud.
+A mÃ©s a mÃ©s tambÃ© Ã©s divertit de veure com des del batec que veus amb l'electro
 passa una mica de temps i es detecta en el pulsi.
 Una de les coses del retat.
-No té per què correspondre el batec que t'arriba, o sigui, la sang que t'arriba,
-no té per què ser la del batec que ha detectat el deixonsis electrocardiograma.
-Això també és nou.
-Aquí en el document, que jo us recomano que llegiu,
-és molt més ràpid llegir-lo que escoltar-nos, però bueno, tampoc és tan divertit.
+No tÃ© per quÃ¨ correspondre el batec que t'arriba, o sigui, la sang que t'arriba,
+no tÃ© per quÃ¨ ser la del batec que ha detectat el deixonsis electrocardiograma.
+AixÃ² tambÃ© Ã©s nou.
+AquÃ­ en el document, que jo us recomano que llegiu,
+Ã©s molt mÃ©s rÃ pid llegir-lo que escoltar-nos, perÃ² bueno, tampoc Ã©s tan divertit.
 Hi ha diferents formes d'aquesta ona.
-La ona aquesta de pulsioximetria que us dic, la ona de pols, té la pujada de quan comença la sístole,
-és a dir, quan s'obre la vàlvula òrtica, comença a sortir tota la sang,
-i hi ha un moment de màxima pressió que és quan tota la sang està sortint.
-A partir d'aquí comença a créixer la pressió fins que es tanca la vàlvula òrtica
+La ona aquesta de pulsioximetria que us dic, la ona de pols, tÃ© la pujada de quan comenÃ§a la sÃ­stole,
+Ã©s a dir, quan s'obre la vÃ lvula Ã²rtica, comenÃ§a a sortir tota la sang,
+i hi ha un moment de mÃ xima pressiÃ³ que Ã©s quan tota la sang estÃ  sortint.
+A partir d'aquÃ­ comenÃ§a a crÃ©ixer la pressiÃ³ fins que es tanca la vÃ lvula Ã²rtica
 i llavors acaba de caure del tot.
-Doncs quan s'obre la vàlvula és quan comença la pujada
-i quan es tanca ja està en la baixada i llavors és una muntanyeta que ve darrere.
+Doncs quan s'obre la vÃ lvula Ã©s quan comenÃ§a la pujada
+i quan es tanca ja estÃ  en la baixada i llavors Ã©s una muntanyeta que ve darrere.
 Jo el que he vist una vegada, vaig veure en el seu moment fa bastants anys,
-amb un aparell no molt precís, que no mesurava la forma de la corba,
-és una taquicàrdia ventricular de 200 i escaig, un pagès,
-i la màquina mesurava 100 de pols,
-perquè assumia que el segon pic que detectava
-corresponia a aquest pic que es fa quan es tanca la vàlvula.
-Ara ja la majoria de saturadors van amb la ONA, ens hi podríem fixar,
-però no està de més corroborar amb un pols perifèric
-que aquell número que t'està donant la maquineta
+amb un aparell no molt precÃ­s, que no mesurava la forma de la corba,
+Ã©s una taquicÃ rdia ventricular de 200 i escaig, un pagÃ¨s,
+i la mÃ quina mesurava 100 de pols,
+perquÃ¨ assumia que el segon pic que detectava
+corresponia a aquest pic que es fa quan es tanca la vÃ lvula.
+Ara ja la majoria de saturadors van amb la ONA, ens hi podrÃ­em fixar,
+perÃ² no estÃ  de mÃ©s corroborar amb un pols perifÃ¨ric
+que aquell nÃºmero que t'estÃ  donant la maquineta
 correspon a la realitat que tu pots mesurar.
-En aquest cas era, segurament, la màquina interpretava aquesta segona pujadeta,
-com que no devia tenir temps, acabava de baixar del tot i ja arribava a la següent,
-no arribava a la línia basal, ho entenia com aquest pic diastòlic que se'n diu,
-que és el tancament de la vàlvula òrtica.
-Una corba normal és això, tens una pujada molt vertical,
-comença a baixar i abans d'arribar a baixar del tot
+En aquest cas era, segurament, la mÃ quina interpretava aquesta segona pujadeta,
+com que no devia tenir temps, acabava de baixar del tot i ja arribava a la segÃ¼ent,
+no arribava a la lÃ­nia basal, ho entenia com aquest pic diastÃ²lic que se'n diu,
+que Ã©s el tancament de la vÃ lvula Ã²rtica.
+Una corba normal Ã©s aixÃ², tens una pujada molt vertical,
+comenÃ§a a baixar i abans d'arribar a baixar del tot
 tenim aquest segon pic petitet.
-I aquí hi ha diferents estudis que ens dibuixen diferents altres formes,
+I aquÃ­ hi ha diferents estudis que ens dibuixen diferents altres formes,
 altres formes d'aquesta ONA.
-Per exemple, ens diu que si està molt vasoconstrenyit aquest pacient
-tenim que el pic diastòlic, és a dir, aquí on se'ns tanca la vàlvula òrtica,
-està molt elevada respecte al pic sistòlic,
-és a dir, allà on arriba des que s'obre la vàlvula.
-És a dir, l'espai que queda entre els dos pics és molt petitet.
-A mi em sembla, aquí això jo no m'hi fixaria massa perquè realment a mi em costa veure-ho.
+Per exemple, ens diu que si estÃ  molt vasoconstrenyit aquest pacient
+tenim que el pic diastÃ²lic, Ã©s a dir, aquÃ­ on se'ns tanca la vÃ lvula Ã²rtica,
+estÃ  molt elevada respecte al pic sistÃ²lic,
+Ã©s a dir, allÃ  on arriba des que s'obre la vÃ lvula.
+Ã‰s a dir, l'espai que queda entre els dos pics Ã©s molt petitet.
+A mi em sembla, aquÃ­ aixÃ² jo no m'hi fixaria massa perquÃ¨ realment a mi em costa veure-ho.
 Porto temps que amb els meus, quan estic a l'hospital,
-que tenim una central de monitorització, allà a la nit que estàs allà rebentat
+que tenim una central de monitoritzaciÃ³, allÃ  a la nit que estÃ s allÃ  rebentat
 i veus les zones de puls i dels teus pacients,
-miro, a veure aquest, a veure aquest, i sóc incapaç de diferenciar una cosa de l'altra.
-Si algú és capaç de fer-ho i ens ho pot explicar bé, jo estaria encantat d'escoltar.
-I no ho sé, jo, per la meva banda, podria emmatar aquí.
-De tota la pulsi, em sembla que tot el que és, això ho podríem dir en pulsioximetria,
-tot el que necessites saber i més.
-Jo el meu pulsi portàtil sí que et fa una petita gràfica de puntets que pugen i que baixen,
-però no em dóna tanta informació, eh, el meu portàtil, eh.
-Això vol dir que fa temps que el tens.
-Sí, sí, sí, sí.
-Sí, sí, i cau a terra.
+miro, a veure aquest, a veure aquest, i sÃ³c incapaÃ§ de diferenciar una cosa de l'altra.
+Si algÃº Ã©s capaÃ§ de fer-ho i ens ho pot explicar bÃ©, jo estaria encantat d'escoltar.
+I no ho sÃ©, jo, per la meva banda, podria emmatar aquÃ­.
+De tota la pulsi, em sembla que tot el que Ã©s, aixÃ² ho podrÃ­em dir en pulsioximetria,
+tot el que necessites saber i mÃ©s.
+Jo el meu pulsi portÃ til sÃ­ que et fa una petita grÃ fica de puntets que pugen i que baixen,
+perÃ² no em dÃ³na tanta informaciÃ³, eh, el meu portÃ til, eh.
+AixÃ² vol dir que fa temps que el tens.
+SÃ­, sÃ­, sÃ­, sÃ­.
+SÃ­, sÃ­, i cau a terra.
 Els models aquests que es compren als xinos.
-Sí, cau a terra, es desmunta, el torno a muntar i segueix funcionant.
-No ho sé.
-És resistent, és resistent.
-És resistent, sí.
-Bé, molt bé, no ho sé, aviam, això penso que sí que ens pot ajudar.
+SÃ­, cau a terra, es desmunta, el torno a muntar i segueix funcionant.
+No ho sÃ©.
+Ã‰s resistent, Ã©s resistent.
+Ã‰s resistent, sÃ­.
+BÃ©, molt bÃ©, no ho sÃ©, aviam, aixÃ² penso que sÃ­ que ens pot ajudar.
 Almenys sapiguer quan li podem fer cas, quan no li hem de fer cas.
-I si no ens agrada, doncs què podem fer, no? Per millorar-ho.
-Sí, senyor.
-Molt bé, doncs què et sembla? Continuem amb els altres apartats de l'episodi?
-Sí, ara parla tu, que jo he xerrat massa.
-Doncs tenim un altre, un dels apartats que volíem posar en el NEM pòdcast era el menys és més.
-I un dels exemples d'això era l'Essencial que tenim en el salutgencat.cat,
-que sabeu que n'hi ha, són totes aquestes accions ara que hi ha,
-ara, fa molts anys ja, de veure quines coses fem a nivell assistencial, que les fem de forma sistemàtica
-i que no hauríem de fer-les de forma sistemàtica.
-Hi ha això, l'Essencial, n'hi ha altres americanes que són el do not do, el choosing wisely i n'hi ha altres.
+I si no ens agrada, doncs quÃ¨ podem fer, no? Per millorar-ho.
+SÃ­, senyor.
+Molt bÃ©, doncs quÃ¨ et sembla? Continuem amb els altres apartats de l'episodi?
+SÃ­, ara parla tu, que jo he xerrat massa.
+Doncs tenim un altre, un dels apartats que volÃ­em posar en el NEM pÃ²dcast era el menys Ã©s mÃ©s.
+I un dels exemples d'aixÃ² era l'Essencial que tenim en el salutgencat.cat,
+que sabeu que n'hi ha, sÃ³n totes aquestes accions ara que hi ha,
+ara, fa molts anys ja, de veure quines coses fem a nivell assistencial, que les fem de forma sistemÃ tica
+i que no haurÃ­em de fer-les de forma sistemÃ tica.
+Hi ha aixÃ², l'Essencial, n'hi ha altres americanes que sÃ³n el do not do, el choosing wisely i n'hi ha altres.
 L'altre dia vam parlar d'una Essencial relacionada amb el metamizoleee
-per la febre i el dolor, què és la febre i el dolor, de no donar-la de forma sistemàtica, el metamizoleee.
-I avui volia parlar també d'una altra Essencial que va relacionada amb les proves complementàries
+per la febre i el dolor, quÃ¨ Ã©s la febre i el dolor, de no donar-la de forma sistemÃ tica, el metamizoleee.
+I avui volia parlar tambÃ© d'una altra Essencial que va relacionada amb les proves complementÃ ries
 i concretament sobre la radiografia d'abdomen simple.
-I parla dels pacients que venen urgències amb dolor abdominal agut,
-de no fer de forma sistemàtica la típica placa d'abdomen que ens aporta poca informació.
-Sabem que els pacients amb dolor abdominal poden ser el 5-10% de tots els pacients que consulten amb un servei d'urgències
-i sabem que la radiografia d'abdomen simple té molt poca capacitat diagnòstica si tu no saps ja exactament què estàs buscant.
-És a dir, en poques vegades una radiografia d'abdomen ens farà canviar el diagnòstic o el tractament que li posem.
-A més a més, té el problema de la radiació.
-La radiació d'una radiografia d'abdomen és 35 vegades la que pugui fer una radiografia simple de tòrax.
-Per tant, si sabem que no ha de portar grans canvis en el diagnòstic i en el tractament,
+I parla dels pacients que venen urgÃ¨ncies amb dolor abdominal agut,
+de no fer de forma sistemÃ tica la tÃ­pica placa d'abdomen que ens aporta poca informaciÃ³.
+Sabem que els pacients amb dolor abdominal poden ser el 5-10% de tots els pacients que consulten amb un servei d'urgÃ¨ncies
+i sabem que la radiografia d'abdomen simple tÃ© molt poca capacitat diagnÃ²stica si tu no saps ja exactament quÃ¨ estÃ s buscant.
+Ã‰s a dir, en poques vegades una radiografia d'abdomen ens farÃ  canviar el diagnÃ²stic o el tractament que li posem.
+A mÃ©s a mÃ©s, tÃ© el problema de la radiaciÃ³.
+La radiaciÃ³ d'una radiografia d'abdomen Ã©s 35 vegades la que pugui fer una radiografia simple de tÃ²rax.
+Per tant, si sabem que no ha de portar grans canvis en el diagnÃ²stic i en el tractament,
 doncs potser que ho limitem una miqueta i no fem una radiografia d'abdomen a tot pacient que ve amb dolor abdominal.
-De fet, aquesta recomanació de l'Essencial es basa en les recomanacions de la Societat Catalana de Radiologia
-i de la Societat Catalana de Medicina d'Urgències i Emergències.
-Ens adiu amb les quatre ocasions en què sí que de forma sistemàtica està recomanat,
-perquè sí que et pot ajudar a saber què té el malalt o què li pots fer.
-I són en el malalt que ve per dolor abdominal legut i sospites una oclosió intestinal,
-o que sospites una perforació d'una víscera buida, o que té un còlic nefrític,
-i en casos també, pel que t'expliqui el malalt, que sospitis un cos estrany.
-En aquestes quatre ocasions, doncs sí que tranquil·lament pots demanar una radiografia simple d'abdomen i et pot ajudar.
-Amb la resta de situacions, no és que no la puguis demanar, però no està recomanat de forma sistemàtica.
-I això és la recomanació de l'Essencial que us volíem explicar en aquest episodi.
-La que l'abdomen menges més.
-Bé, i un altre apartat d'aquest episodi de l'EMPodCat és, com sempre, l'Urgent Mot.
-Si recordem, crec que va ser l'últim episodi, vam parlar d'una llista de fàrmacs
-que podríem millorar el nostre català per fer-ne gust, d'aquests fàrmacs.
-I ens quedaven quatre medicaments que teníem en el diccionari per repassar.
-I era un que no és que fem servir nosaltres precisament a urgències,
-però sí que hi ha pacients que el prenen i l'has d'escriure a la història clínica
-o l'has de tenir en compte en ocasions, i és el metotrexat.
-Moltes vegades en podíem dir de forma incorrecta el metotrexate,
-però correctament és metotrexat.
-Què més? També teníem l'undancetró, d'acord?
-En el medicament, els pacients que estan vomitant i tenen nàusees i volem tractar aquest problema,
-doncs el que hem de fer és prescriure i administrar un undancetró.
-I també per temes gàstrics, un inhibidor de la bomba de protons, per exemple, l'homapresola.
+De fet, aquesta recomanaciÃ³ de l'Essencial es basa en les recomanacions de la Societat Catalana de Radiologia
+i de la Societat Catalana de Medicina d'UrgÃ¨ncies i EmergÃ¨ncies.
+Ens adiu amb les quatre ocasions en quÃ¨ sÃ­ que de forma sistemÃ tica estÃ  recomanat,
+perquÃ¨ sÃ­ que et pot ajudar a saber quÃ¨ tÃ© el malalt o quÃ¨ li pots fer.
+I sÃ³n en el malalt que ve per dolor abdominal legut i sospites una oclosiÃ³ intestinal,
+o que sospites una perforaciÃ³ d'una vÃ­scera buida, o que tÃ© un cÃ²lic nefrÃ­tic,
+i en casos tambÃ©, pel que t'expliqui el malalt, que sospitis un cos estrany.
+En aquestes quatre ocasions, doncs sÃ­ que tranquilÂ·lament pots demanar una radiografia simple d'abdomen i et pot ajudar.
+Amb la resta de situacions, no Ã©s que no la puguis demanar, perÃ² no estÃ  recomanat de forma sistemÃ tica.
+I aixÃ² Ã©s la recomanaciÃ³ de l'Essencial que us volÃ­em explicar en aquest episodi.
+La que l'abdomen menges mÃ©s.
+BÃ©, i un altre apartat d'aquest episodi de l'EMPodCat Ã©s, com sempre, l'Urgent Mot.
+Si recordem, crec que va ser l'Ãºltim episodi, vam parlar d'una llista de fÃ rmacs
+que podrÃ­em millorar el nostre catalÃ  per fer-ne gust, d'aquests fÃ rmacs.
+I ens quedaven quatre medicaments que tenÃ­em en el diccionari per repassar.
+I era un que no Ã©s que fem servir nosaltres precisament a urgÃ¨ncies,
+perÃ² sÃ­ que hi ha pacients que el prenen i l'has d'escriure a la histÃ²ria clÃ­nica
+o l'has de tenir en compte en ocasions, i Ã©s el metotrexat.
+Moltes vegades en podÃ­em dir de forma incorrecta el metotrexate,
+perÃ² correctament Ã©s metotrexat.
+QuÃ¨ mÃ©s? TambÃ© tenÃ­em l'undancetrÃ³, d'acord?
+En el medicament, els pacients que estan vomitant i tenen nÃ usees i volem tractar aquest problema,
+doncs el que hem de fer Ã©s prescriure i administrar un undancetrÃ³.
+I tambÃ© per temes gÃ strics, un inhibidor de la bomba de protons, per exemple, l'homapresola.
 De fet, tots aquests medicaments que acaben amb zola, Z-O-L-E,
 com el metamizoleee, el metronidazola, tots aquests acaben amb L-E,
 el mepresola, el metamizoleeea i el metronidazola.
-I després hi ha un medicament que fem servir per fer la paràlisi muscular,
-que fa paràlisi respiratòria, quan fem una intubació.
+I desprÃ©s hi ha un medicament que fem servir per fer la parÃ lisi muscular,
+que fa parÃ lisi respiratÃ²ria, quan fem una intubaciÃ³.
 Parlem del suc-xamatoni.
-El suc-xamatoni és la succinilcolina, el nom correcte.
+El suc-xamatoni Ã©s la succinilcolina, el nom correcte.
 I de fet, hem de parlar, hem de deixar de fer servir la succinilcolina
 i fer servir el suc-xamatoni.
-I amb això és tot. Què et sembla, Albert?
-Suc-xamatoni, sí. O suc-sa, no sé si vols dir.
-Si et sona més fàcil, això és com dir xàbac.
-Si et sona més fàcil, això és com dir xavi o dir-li xavi.
-Correctament, hauríem de parlar de xavi en lloc de xavi,
-com la xocolata. No n'hauríem de dir xcolata, sinó que hauríem de dir xocolata.
-Doncs el suc-xamatoni, correctament, si vols, a més a més, pronunciar-ho de forma correcta,
+I amb aixÃ² Ã©s tot. QuÃ¨ et sembla, Albert?
+Suc-xamatoni, sÃ­. O suc-sa, no sÃ© si vols dir.
+Si et sona mÃ©s fÃ cil, aixÃ² Ã©s com dir xÃ bac.
+Si et sona mÃ©s fÃ cil, aixÃ² Ã©s com dir xavi o dir-li xavi.
+Correctament, haurÃ­em de parlar de xavi en lloc de xavi,
+com la xocolata. No n'haurÃ­em de dir xcolata, sinÃ³ que haurÃ­em de dir xocolata.
+Doncs el suc-xamatoni, correctament, si vols, a mÃ©s a mÃ©s, pronunciar-ho de forma correcta,
 seria el suc-xamatoni.
-Molt bé.
-Veig aquí molta reminiscència francòfona, perquè l'home Prasole...
-És més, ho veus tu, d'origen més francès.
-No, no, ho és, ho és, és com ho escriuen.
+Molt bÃ©.
+Veig aquÃ­ molta reminiscÃ¨ncia francÃ²fona, perquÃ¨ l'home Prasole...
+Ã‰s mÃ©s, ho veus tu, d'origen mÃ©s francÃ¨s.
+No, no, ho Ã©s, ho Ã©s, Ã©s com ho escriuen.
 I de fet, el suc-xamatoni, els n'hi diuen suc-xamatonium.
-O sigui, el nom farmacèutic del medicament, els francesos en diuen suc-xamatoni?
+O sigui, el nom farmacÃ¨utic del medicament, els francesos en diuen suc-xamatoni?
 Suc-xamatonium, em sembla.
-Sí, sí, alguna vegada que hem tingut formulació francesa, dèiem suc-xamatonium.
-Molt bé, doncs això és el que acabàvem...
-Volíem acabar de repassar què eren aquests quatre medicaments.
-No sé si tu tenies, Albert, algun urgemmot per comentar.
-Mira, jo tinc un urgemmot i una altra cosa que vull comentar després.
-L'urgemmot, de fet, és a causa d'aquesta traducció.
-Del pulsi? És del pulsi, això?
-Sí.
-Sí, sí, quan escrivia això...
-Ja m'ho ha semblat, ja m'ho ha semblat, ja m'ha semblat que volies parlar d'això, digues.
-Aniria per aquí la cosa, sí, sí.
-Vaig escriure pulsàtil per traduir el pulsatile a anglès
-i m'ho marcava com una falta d'ortografia, el corrector automàtic.
-I vaig dient, eh, pots comptar el corrector automàtic, que has de saber que et diuen i tal.
-I no surt el diccionari pulsàtil.
+SÃ­, sÃ­, alguna vegada que hem tingut formulaciÃ³ francesa, dÃ¨iem suc-xamatonium.
+Molt bÃ©, doncs aixÃ² Ã©s el que acabÃ vem...
+VolÃ­em acabar de repassar quÃ¨ eren aquests quatre medicaments.
+No sÃ© si tu tenies, Albert, algun urgemmot per comentar.
+Mira, jo tinc un urgemmot i una altra cosa que vull comentar desprÃ©s.
+L'urgemmot, de fet, Ã©s a causa d'aquesta traducciÃ³.
+Del pulsi? Ã‰s del pulsi, aixÃ²?
+SÃ­.
+SÃ­, sÃ­, quan escrivia aixÃ²...
+Ja m'ho ha semblat, ja m'ho ha semblat, ja m'ha semblat que volies parlar d'aixÃ², digues.
+Aniria per aquÃ­ la cosa, sÃ­, sÃ­.
+Vaig escriure pulsÃ til per traduir el pulsatile a anglÃ¨s
+i m'ho marcava com una falta d'ortografia, el corrector automÃ tic.
+I vaig dient, eh, pots comptar el corrector automÃ tic, que has de saber que et diuen i tal.
+I no surt el diccionari pulsÃ til.
 Ostres!
-No hi és. És pulsatiu.
-Has de canviar de diccionari. És pulsatiu?
-No, perdona, és el diccionari de la llengua catalana de l'Institut d'Estudis Catalans.
-Hòstia, és el Pompeu actual. No podem canviar aquest diccionari.
-O sigui que no és pulsàtil, és pulsatiu.
+No hi Ã©s. Ã‰s pulsatiu.
+Has de canviar de diccionari. Ã‰s pulsatiu?
+No, perdona, Ã©s el diccionari de la llengua catalana de l'Institut d'Estudis Catalans.
+HÃ²stia, Ã©s el Pompeu actual. No podem canviar aquest diccionari.
+O sigui que no Ã©s pulsÃ til, Ã©s pulsatiu.
 El pulsatiu. Pulsatiu, eh?
-Pulsatiu, sí senyor. Un altre més, eh?
-Més friquis no podem ser.
+Pulsatiu, sÃ­ senyor. Un altre mÃ©s, eh?
+MÃ©s friquis no podem ser.
 Pulsatiu, va, posa aquest...
-Però, escolta, jo avui no volia parlar de...
-Havia dit l'urgemmot, evidentment, però tinc una cosa...
+PerÃ², escolta, jo avui no volia parlar de...
+Havia dit l'urgemmot, evidentment, perÃ² tinc una cosa...
 Si recordeu, fa uns quants episodis vaig parlar d'una cosa que es deia el projecte AINA,
-que és un projecte que ja existia abans, però en aquest cas la Generalitat de Catalunya el va reimpulsar...
-Per deixar la teva veu, no? Per la intel·ligència artificial, la teva veu en català i tot això, no?
-Exactament. És a dir, la gent gravava, i gravem, encara està obert.
-Especialment ens interessen veus de dones i variants dialectals que no siguin el català central.
-Per gravar àudios, validar-los, que això fa falta a tothom, a validar,
-perquè es necessiten, no recordo quantes vegades més de validar que de gravar.
-I això és un corpus d'entrenament perquè aquestes intel·ligències artificials puguin entendre el català i actuar en conseqüència.
-I per què dic això? Doncs perquè l'episodi anterior vaig decidir invertir un temps preciós de la meva vida
-en intentar fer una transcripció automàtica del que parlàvem.
-Que us podeu imaginar que transcriure una hora d'àudio, doncs evidentment no és una hora d'escriure, és bastant més.
-I és una feina ideal per a una intel·ligència artificial.
-Hi ha molts programes de transcripció d'àudio, hi ha aplicacions específices per transcriure àudios de pòdcast,
-però evidentment en català poca cosa.
-Fins ara. Hi ha un programari que es diu Whisper, que és una intel·ligència artificial,
+que Ã©s un projecte que ja existia abans, perÃ² en aquest cas la Generalitat de Catalunya el va reimpulsar...
+Per deixar la teva veu, no? Per la intelÂ·ligÃ¨ncia artificial, la teva veu en catalÃ  i tot aixÃ², no?
+Exactament. Ã‰s a dir, la gent gravava, i gravem, encara estÃ  obert.
+Especialment ens interessen veus de dones i variants dialectals que no siguin el catalÃ  central.
+Per gravar Ã udios, validar-los, que aixÃ² fa falta a tothom, a validar,
+perquÃ¨ es necessiten, no recordo quantes vegades mÃ©s de validar que de gravar.
+I aixÃ² Ã©s un corpus d'entrenament perquÃ¨ aquestes intelÂ·ligÃ¨ncies artificials puguin entendre el catalÃ  i actuar en conseqÃ¼Ã¨ncia.
+I per quÃ¨ dic aixÃ²? Doncs perquÃ¨ l'episodi anterior vaig decidir invertir un temps preciÃ³s de la meva vida
+en intentar fer una transcripciÃ³ automÃ tica del que parlÃ vem.
+Que us podeu imaginar que transcriure una hora d'Ã udio, doncs evidentment no Ã©s una hora d'escriure, Ã©s bastant mÃ©s.
+I Ã©s una feina ideal per a una intelÂ·ligÃ¨ncia artificial.
+Hi ha molts programes de transcripciÃ³ d'Ã udio, hi ha aplicacions especÃ­fices per transcriure Ã udios de pÃ²dcast,
+perÃ² evidentment en catalÃ  poca cosa.
+Fins ara. Hi ha un programari que es diu Whisper, que Ã©s una intelÂ·ligÃ¨ncia artificial,
 que tu li pots posar el corpus d'entrenament que t'interessa.
-Li vaig posar el corpus d'entrenament del català basat en el projecte Aina,
-és a dir, les veus de tots els que veu gravar coses han servit per entrenar aquesta intel·ligència artificial.
-I vaig treure la transcripció bastant digna, la veritat, de tot l'episodi interior.
-És cert que s'ha de repassar i que llençar-ho tal qual et pots trobar una sorpresa desagradable,
-però vaig pensar, si això és el que s'ha fet, sense tenir totes les hores que fan falta,
-i a més, compte amb aquesta intel·ligència artificial.
-Això de la transcripció, Albert, l'altre dia havia d'estar mirant un pòdcast d'un tema de simulació clínica,
-i és un pòdcast que durava una hora i mitja, i vaig veure que hi havia la transcripció de tot el que es deia,
+Li vaig posar el corpus d'entrenament del catalÃ  basat en el projecte Aina,
+Ã©s a dir, les veus de tots els que veu gravar coses han servit per entrenar aquesta intelÂ·ligÃ¨ncia artificial.
+I vaig treure la transcripciÃ³ bastant digna, la veritat, de tot l'episodi interior.
+Ã‰s cert que s'ha de repassar i que llenÃ§ar-ho tal qual et pots trobar una sorpresa desagradable,
+perÃ² vaig pensar, si aixÃ² Ã©s el que s'ha fet, sense tenir totes les hores que fan falta,
+i a mÃ©s, compte amb aquesta intelÂ·ligÃ¨ncia artificial.
+AixÃ² de la transcripciÃ³, Albert, l'altre dia havia d'estar mirant un pÃ²dcast d'un tema de simulaciÃ³ clÃ­nica,
+i Ã©s un pÃ²dcast que durava una hora i mitja, i vaig veure que hi havia la transcripciÃ³ de tot el que es deia,
 jo ho vaig veure en diferit, eh?
-I la veritat és que estava bé perquè volia veure si parlaven d'una cosa en concret,
-i com que tenia tota la transcripció, li vaig buscar les paraules clau,
-i clar, em deia, doncs mira, d'això en parlen en el minut 54 i 30 segons.
-I vaig poder anar directament allà on m'interessava sense haver d'escoltar tot el pòdcast.
-No sé si això que estàs explicant tu també podria servir per això o no,
+I la veritat Ã©s que estava bÃ© perquÃ¨ volia veure si parlaven d'una cosa en concret,
+i com que tenia tota la transcripciÃ³, li vaig buscar les paraules clau,
+i clar, em deia, doncs mira, d'aixÃ² en parlen en el minut 54 i 30 segons.
+I vaig poder anar directament allÃ  on m'interessava sense haver d'escoltar tot el pÃ²dcast.
+No sÃ© si aixÃ² que estÃ s explicant tu tambÃ© podria servir per aixÃ² o no,
 per identificar una part concreta que t'interessi.
-I tant, i per posar subtítols, per exemple.
+I tant, i per posar subtÃ­tols, per exemple.
 Pots fer servir per subtitular sense invertir moltes hores de la teva vida.
-Aquesta és la gràcia de les intel·ligències artificials, que treballin per tu.
+Aquesta Ã©s la grÃ cia de les intelÂ·ligÃ¨ncies artificials, que treballin per tu.
 Fins ara hem estat treballant nosaltres per elles,
-ara seria interessant que alguna comencés a treballar per nosaltres.
-Vols dir que fàcilment podríem transcriure tot el que anem parlant
-i fer-ho en anglès o francès i així hi hauria més gent que ens el pogués escoltar o què?
-Això ja serien dues intel·ligències artificials, la de transcripció i la de traducció.
-I mira, softcatalà té el traductor automàtic català-anglès, o en cas català,
-que també és... passa amb tecnologia neuronal,
-tecnologia d'intel·ligència artificial, i Déu-n'hi-do, també Déu-n'hi-do.
-Jo per temes de traducció, normalment, a part del Google Translator normal i corrent que feien servir sempre,
+ara seria interessant que alguna comencÃ©s a treballar per nosaltres.
+Vols dir que fÃ cilment podrÃ­em transcriure tot el que anem parlant
+i fer-ho en anglÃ¨s o francÃ¨s i aixÃ­ hi hauria mÃ©s gent que ens el poguÃ©s escoltar o quÃ¨?
+AixÃ² ja serien dues intelÂ·ligÃ¨ncies artificials, la de transcripciÃ³ i la de traducciÃ³.
+I mira, softcatalÃ  tÃ© el traductor automÃ tic catalÃ -anglÃ¨s, o en cas catalÃ ,
+que tambÃ© Ã©s... passa amb tecnologia neuronal,
+tecnologia d'intelÂ·ligÃ¨ncia artificial, i DÃ©u-n'hi-do, tambÃ© DÃ©u-n'hi-do.
+Jo per temes de traducciÃ³, normalment, a part del Google Translator normal i corrent que feien servir sempre,
 recomano el Dipple.
-Sí, però no hi és en català.
-Sí, clar, no hi és en català.
-Però si has de traduir text en anglès al català, o d'anglès a espanyol i espanyol a anglès,
-el Dipple ho fa força bé.
-És molt bo aquest també.
-Molt bé, Albert. Què més?
-Tancem la falca d'intel·ligències artificials.
-I ens faltava parlar... Ah, sí, d'algunes recomanacions,
-d'alguna cosa que haguéssim vist interessants.
-Jo havia estat mirant... És una ajuda que ens dona UpToDate,
-que és aquest llibre electrònic, aquesta guia llibre electrònic que tenim penjat en el Nougool i que hi podem tenir accés molta gent.
-Jo només us volia parlar, en l'UpToDate, els que tingueu ja accés fàcil i sabíeu com entrar-hi,
-hi ha una cosa que són uns gràfics, unes infografies que t'ajuden a fer diagnòstic diferencial.
-No en tenen moltes de moment, les van fent a poc a poc, però són infografies
-en les quals te comparen, per exemple, les característiques d'una faringitis vírica amb una faringitis estreptocòcica,
-una dermatitis per insurgència venosa d'una cel·lulitis,
-una bronquitis aguda d'una pneumònia, una pneumònia viral d'una bacteriana,
-o un vertigen perifèric o un vertigen central.
-I el que fa tafant és uns gràfics molt ben parits i amb tota la informació que puguis trobar tu en l'UpToDate
-t'ho posen així molt esquemàtic, amb una infografia molt ben feta i amb enllaços perquè vagis al text.
-I és una forma fàcil de llegir i que et quedi més en la memòria.
+SÃ­, perÃ² no hi Ã©s en catalÃ .
+SÃ­, clar, no hi Ã©s en catalÃ .
+PerÃ² si has de traduir text en anglÃ¨s al catalÃ , o d'anglÃ¨s a espanyol i espanyol a anglÃ¨s,
+el Dipple ho fa forÃ§a bÃ©.
+Ã‰s molt bo aquest tambÃ©.
+Molt bÃ©, Albert. QuÃ¨ mÃ©s?
+Tancem la falca d'intelÂ·ligÃ¨ncies artificials.
+I ens faltava parlar... Ah, sÃ­, d'algunes recomanacions,
+d'alguna cosa que haguÃ©ssim vist interessants.
+Jo havia estat mirant... Ã‰s una ajuda que ens dona UpToDate,
+que Ã©s aquest llibre electrÃ²nic, aquesta guia llibre electrÃ²nic que tenim penjat en el Nougool i que hi podem tenir accÃ©s molta gent.
+Jo nomÃ©s us volia parlar, en l'UpToDate, els que tingueu ja accÃ©s fÃ cil i sabÃ­eu com entrar-hi,
+hi ha una cosa que sÃ³n uns grÃ fics, unes infografies que t'ajuden a fer diagnÃ²stic diferencial.
+No en tenen moltes de moment, les van fent a poc a poc, perÃ² sÃ³n infografies
+en les quals te comparen, per exemple, les caracterÃ­stiques d'una faringitis vÃ­rica amb una faringitis estreptocÃ²cica,
+una dermatitis per insurgÃ¨ncia venosa d'una celÂ·lulitis,
+una bronquitis aguda d'una pneumÃ²nia, una pneumÃ²nia viral d'una bacteriana,
+o un vertigen perifÃ¨ric o un vertigen central.
+I el que fa tafant Ã©s uns grÃ fics molt ben parits i amb tota la informaciÃ³ que puguis trobar tu en l'UpToDate
+t'ho posen aixÃ­ molt esquemÃ tic, amb una infografia molt ben feta i amb enllaÃ§os perquÃ¨ vagis al text.
+I Ã©s una forma fÃ cil de llegir i que et quedi mÃ©s en la memÃ²ria.
 I per accedir-hi, tu al buscador d'UpToDate normal i corrent li poses la paraula distinguishing,
-distingint o diferenciant, li poses en anglès distinguishing,
-i a sota d'això del buscador et dona diferents opcions,
-anar a buscar un tema, un capítol, un no sé què més, i al final buscar gràfics.
-Tu li poses al buscador distinguishing i busques només gràfics.
-Hi haurà els 10 més o menys que tenen fets fins al moment
+distingint o diferenciant, li poses en anglÃ¨s distinguishing,
+i a sota d'aixÃ² del buscador et dona diferents opcions,
+anar a buscar un tema, un capÃ­tol, un no sÃ© quÃ¨ mÃ©s, i al final buscar grÃ fics.
+Tu li poses al buscador distinguishing i busques nomÃ©s grÃ fics.
+Hi haurÃ  els 10 mÃ©s o menys que tenen fets fins al moment
 i que suposo que aniran ampliant a mesura que els vagin fent.
-I que a més, no sé, Albert, tu tenies alguna altra cosa per recomanar?
-Mira, la meva recomanació per aquest episodi és un lloc web, un lloc web de Suïssa.
-De fet, de la part francòfona de Suïssa, la Suïssa romanda, li diuen d'això.
-El lloc web es diu, ja ho veig aquí, que no m'equivoqui, es diu
+I que a mÃ©s, no sÃ©, Albert, tu tenies alguna altra cosa per recomanar?
+Mira, la meva recomanaciÃ³ per aquest episodi Ã©s un lloc web, un lloc web de SuÃ¯ssa.
+De fet, de la part francÃ²fona de SuÃ¯ssa, la SuÃ¯ssa romanda, li diuen d'aixÃ².
+El lloc web es diu, ja ho veig aquÃ­, que no m'equivoqui, es diu
 bruits.bruits.ch.ca
-Això és de l'associació suïssa romanda, l'associació suïssa francòfona de medicina d'urgències.
-Han creat aquesta pàgina, els joves d'aquesta associació han creat aquesta pàgina
-per fer el que fem nosaltres, l'educació al FUAMED.
-Educació mèdica oberta, d'accés obert a tot arreu, en qualsevol moment i de més.
-I tenen una pàgina web on van penjant un blog, on van penjant els articles d'allò que creuen en portugués.
-Tenen un pòdcast també en francès, la web és en francès, evidentment, també.
-I també tenen juguesques, els quiz aquests, que, per exemple, l'últim que he vist és
-qui s'ha de vacunar de la grip. I et posen allà diferents casos i tu dius,
-si l'has cagada et diu perquè ja l'has cagada i si l'encenes et diu perquè l'has cagada.
+AixÃ² Ã©s de l'associaciÃ³ suÃ¯ssa romanda, l'associaciÃ³ suÃ¯ssa francÃ²fona de medicina d'urgÃ¨ncies.
+Han creat aquesta pÃ gina, els joves d'aquesta associaciÃ³ han creat aquesta pÃ gina
+per fer el que fem nosaltres, l'educaciÃ³ al FUAMED.
+EducaciÃ³ mÃ¨dica oberta, d'accÃ©s obert a tot arreu, en qualsevol moment i de mÃ©s.
+I tenen una pÃ gina web on van penjant un blog, on van penjant els articles d'allÃ² que creuen en portuguÃ©s.
+Tenen un pÃ²dcast tambÃ© en francÃ¨s, la web Ã©s en francÃ¨s, evidentment, tambÃ©.
+I tambÃ© tenen juguesques, els quiz aquests, que, per exemple, l'Ãºltim que he vist Ã©s
+qui s'ha de vacunar de la grip. I et posen allÃ  diferents casos i tu dius,
+si l'has cagada et diu perquÃ¨ ja l'has cagada i si l'encenes et diu perquÃ¨ l'has cagada.
 Una miqueta de l'estil de les juguesques de l'Urgent Mod que pengem al grup de Telegram,
 que per cert avui no hem donat el resultat de cap.
-Hòstia, no me'n recordo quin era... Després quan editi, quan editi l'Urgent Mod,
-ja posaré la falca de la juguesca de l'Urgent Mod que anem penjant a l'episodi 9,
-perquè així els que no ens segueixin al Telegram, mal fet, si no ens seguiu, ho sàpiguen.
+HÃ²stia, no me'n recordo quin era... DesprÃ©s quan editi, quan editi l'Urgent Mod,
+ja posarÃ© la falca de la juguesca de l'Urgent Mod que anem penjant a l'episodi 9,
+perquÃ¨ aixÃ­ els que no ens segueixin al Telegram, mal fet, si no ens seguiu, ho sÃ piguen.
 Doncs no, no ens hem oblidat de la juguesca de l'Urgent Mod.
-De l'últim episodi, la juguesca de l'Urgent Mod que teníem, la definició era la següent.
-Dificultat o cessació del pas d'impulsos a través del sistema específic de conducció del cor.
-Donàvem les quatre opcions, bloqueig, bloc, bloqueig acabat amb X o blocatge.
-I la resposta correcta és blocatge.
-Va, i fem una altra juguesca de l'Urgent Mod per a aquest episodi, que és la següent.
-La definició diu, aparició en l'aurícula cardíaca de 100 transformadors d'impulsos que proporcionen uns 300 estímuls per minut.
-El nòdul no pot conduir els impulsos amb la mateixa rapidesa i la meitat o la quarta part resten blocats en aquesta zona.
-El diagnòstic és fet per electrocardiografia.
+De l'Ãºltim episodi, la juguesca de l'Urgent Mod que tenÃ­em, la definiciÃ³ era la segÃ¼ent.
+Dificultat o cessaciÃ³ del pas d'impulsos a travÃ©s del sistema especÃ­fic de conducciÃ³ del cor.
+DonÃ vem les quatre opcions, bloqueig, bloc, bloqueig acabat amb X o blocatge.
+I la resposta correcta Ã©s blocatge.
+Va, i fem una altra juguesca de l'Urgent Mod per a aquest episodi, que Ã©s la segÃ¼ent.
+La definiciÃ³ diu, apariciÃ³ en l'aurÃ­cula cardÃ­aca de 100 transformadors d'impulsos que proporcionen uns 300 estÃ­muls per minut.
+El nÃ²dul no pot conduir els impulsos amb la mateixa rapidesa i la meitat o la quarta part resten blocats en aquesta zona.
+El diagnÃ²stic Ã©s fet per electrocardiografia.
 Quatre opcions, com sempre.
-Flúter auricular, batec auricular, alateig auricular o fibrilaflúter auricular.
+FlÃºter auricular, batec auricular, alateig auricular o fibrilaflÃºter auricular.
 Com sempre, si voleu saber la resposta de seguida us ho heu de mirar al grup de Telegram.
 I si no, donarem la resposta, si ens en recordem, en el proper episodi.
 Vinga, que hi hagi sort!
-Però això, bruitsdechoc.ch, el pòdcast també és interessant.
-A tu t'agradaria aquest perquè parlen dins els pòdcasts, tenen una sèrie, entre cometes,
-perquè tampoc són tants, que parlen dels mites de la medicina d'urgències.
+PerÃ² aixÃ², bruitsdechoc.ch, el pÃ²dcast tambÃ© Ã©s interessant.
+A tu t'agradaria aquest perquÃ¨ parlen dins els pÃ²dcasts, tenen una sÃ¨rie, entre cometes,
+perquÃ¨ tampoc sÃ³n tants, que parlen dels mites de la medicina d'urgÃ¨ncies.
 Ah, doncs ja li donarem cop d'ull.
-També és interessant.
-Quan explicaves això dels que fan els cuits aquests,
-se m'ha passat pel cap una recomanació que ens vas fer tu un dia,
-que era com anaven passant diferents arrítmies cardíaques greus
+TambÃ© Ã©s interessant.
+Quan explicaves aixÃ² dels que fan els cuits aquests,
+se m'ha passat pel cap una recomanaciÃ³ que ens vas fer tu un dia,
+que era com anaven passant diferents arrÃ­tmies cardÃ­aques greus
 i havies d'anar decidint quina desfibrilaves i quina no.
-Això sí.
+AixÃ² sÃ­.
 Te'n recordes d'aquesta?
-Sí.
-I això m'has recordat.
+SÃ­.
+I aixÃ² m'has recordat.
 M'has recordat.
-Si aneu a la nostra pàgina web, en pot.cat barra recomanacions, i són totes,
-i aquesta que estàs dient tu, Xavi, la tenim allà, ara no recordo el nom.
-Aquesta és de les que...
-Aquesta és xula, sí.
-Aquesta és per fer-la servir, els que tenim estudiants,
-aquesta és per fer-la servir amb els estudiants.
+Si aneu a la nostra pÃ gina web, en pot.cat barra recomanacions, i sÃ³n totes,
+i aquesta que estÃ s dient tu, Xavi, la tenim allÃ , ara no recordo el nom.
+Aquesta Ã©s de les que...
+Aquesta Ã©s xula, sÃ­.
+Aquesta Ã©s per fer-la servir, els que tenim estudiants,
+aquesta Ã©s per fer-la servir amb els estudiants.
 Els hi fots a davant i els hi dius,
-mira noi, fins que no vegis això i no saltis de la cadira,
-tu no estàs fet per la feina, xato.
+mira noi, fins que no vegis aixÃ² i no saltis de la cadira,
+tu no estÃ s fet per la feina, xato.
 I a veure, s'entrenin.
-Sí, sí, sí.
-I la gràcia d'aquest justament és que quan veus la fibril·lació ventricular
-i veus allà, aaaah, on és el botó?
-Serveix bàsicament per això.
-Exacte, molt bé, molt bé.
-Per posar-te nerviós mirant una pantalla.
-Sí, sí, aquesta manera xula, aquesta recomanació.
-Doncs molt bé, Albert, no sé si ens queda alguna cosa,
+SÃ­, sÃ­, sÃ­.
+I la grÃ cia d'aquest justament Ã©s que quan veus la fibrilÂ·laciÃ³ ventricular
+i veus allÃ , aaaah, on Ã©s el botÃ³?
+Serveix bÃ sicament per aixÃ².
+Exacte, molt bÃ©, molt bÃ©.
+Per posar-te nerviÃ³s mirant una pantalla.
+SÃ­, sÃ­, aquesta manera xula, aquesta recomanaciÃ³.
+Doncs molt bÃ©, Albert, no sÃ© si ens queda alguna cosa,
 ja hem fet molts apartats i hem parlat de moltes coses avui.
-Jo crec que si queda algú que ens escolta ja serà emperitori.
-Penso que només ens falta dir allò dels 50 seguidors que hi ha al Telegram.
-Sí, senyor.
+Jo crec que si queda algÃº que ens escolta ja serÃ  emperitori.
+Penso que nomÃ©s ens falta dir allÃ² dels 50 seguidors que hi ha al Telegram.
+SÃ­, senyor.
 Al canal o del grup.
 El grup de Telegram ja som 50.
 Som uns quants, eh?
-Ja som 50, sí, sí.
-Uns quants, sí.
-I estaria bé que algú més portés coses, també, eh?
-Però bueno, ja anem penjant alguna coseta, ja.
+Ja som 50, sÃ­, sÃ­.
+Uns quants, sÃ­.
+I estaria bÃ© que algÃº mÃ©s portÃ©s coses, tambÃ©, eh?
+PerÃ² bueno, ja anem penjant alguna coseta, ja.
 Electros, pengem electros, amics.
 Que jo els meus els tinc molt vistos, vull veure electros dels altres.
-Altres coses que no siguin electros també les podem posar, eh?
-Però ja sabeu que a mi em perd això.
-No, que després estàs una hora xerrant d'aquell electro
-i ja no xerrem de res més, Albert.
-Sí, sí.
-Perdoneu-me, sóc una mica...
+Altres coses que no siguin electros tambÃ© les podem posar, eh?
+PerÃ² ja sabeu que a mi em perd aixÃ².
+No, que desprÃ©s estÃ s una hora xerrant d'aquell electro
+i ja no xerrem de res mÃ©s, Albert.
+SÃ­, sÃ­.
+Perdoneu-me, sÃ³c una mica...
 El trastorn obsessiu-compulsiu que hi fallem.
-No ho sé, ho deixem aquí, Albert?
+No ho sÃ©, ho deixem aquÃ­, Albert?
 Vinga, va, tanquem la paradeta.
 Vinga, fins la propera.
-Que vagi bé.
-He afegit aquí un petit trosset sobre la intel·ligència artificial.
-I de fet aquest tros d'àudio que escolteu a partir d'ara
-està tractat també amb una intel·ligència artificial.
-Ja ens direu a veure què us sembla.
-Si no us interessa ja ho podeu posar aquí.
-Vinga, que vagi bé.
-I ja que parlem d'intel·ligències artificials,
+Que vagi bÃ©.
+He afegit aquÃ­ un petit trosset sobre la intelÂ·ligÃ¨ncia artificial.
+I de fet aquest tros d'Ã udio que escolteu a partir d'ara
+estÃ  tractat tambÃ© amb una intelÂ·ligÃ¨ncia artificial.
+Ja ens direu a veure quÃ¨ us sembla.
+Si no us interessa ja ho podeu posar aquÃ­.
+Vinga, que vagi bÃ©.
+I ja que parlem d'intelÂ·ligÃ¨ncies artificials,
 deixa'm fer una falca friki, va, que en tinc unes quantes.
 A tothom li deu sonar el chat GPT,
-que ha estat de moda les últimes setmanes.
-És una intel·ligència artificial conversacional
-en què tu li demanes coses i ella et contesta.
-Chat GPT està basat en...
-Bé, és una empresa OpenAI,
-és la versió 3, aviat sortirà a la quadra.
+que ha estat de moda les Ãºltimes setmanes.
+Ã‰s una intelÂ·ligÃ¨ncia artificial conversacional
+en quÃ¨ tu li demanes coses i ella et contesta.
+Chat GPT estÃ  basat en...
+BÃ©, Ã©s una empresa OpenAI,
+Ã©s la versiÃ³ 3, aviat sortirÃ  a la quadra.
 Realment jo l'he provat.
-L'administrador de la meva instància, Mastodon,
-és un friki i té muntat un robotet
-que tu li escrius allà el que vols
-i converses amb la intel·ligència artificial.
+L'administrador de la meva instÃ ncia, Mastodon,
+Ã©s un friki i tÃ© muntat un robotet
+que tu li escrius allÃ  el que vols
+i converses amb la intelÂ·ligÃ¨ncia artificial.
 I se'm va acudir preguntar-li una cosa que jo ja sabia.
-I a veure amb què em contestava.
-Li vaig dir, escolta'm, intel·ligència artificial,
-quina és la pressió que ha de tenir un neumont d'apunament
-d'un túpem de tràquil?
-I la intel·ligència artificial no es talla un pèl i diu,
-entre 10 i 20 centímetres d'aigua.
+I a veure amb quÃ¨ em contestava.
+Li vaig dir, escolta'm, intelÂ·ligÃ¨ncia artificial,
+quina Ã©s la pressiÃ³ que ha de tenir un neumont d'apunament
+d'un tÃºpem de trÃ quil?
+I la intelÂ·ligÃ¨ncia artificial no es talla un pÃ¨l i diu,
+entre 10 i 20 centÃ­metres d'aigua.
 I ho ben dit, eh?
-El paio conversa superbé.
-I el pressiu ha de ser entre 10 i 20 centímetres d'aigua.
-No és entre 10 i 20, és entre 20 i 30.
+El paio conversa superbÃ©.
+I el pressiu ha de ser entre 10 i 20 centÃ­metres d'aigua.
+No Ã©s entre 10 i 20, Ã©s entre 20 i 30.
 I vam mantenir una conversa.
 Jo li vaig agafar i li vaig dir, escolta'm,
-d'on ho has tret això?
-D'una pàgina web de la Universitat de Barcelona.
-Molt bé, fem una conversa.
-Passa amb l'enllaç de la web.
-L'enllaç de la web és example.com.
-És que home, m'estàs trobant, xaval.
-El tio és capaç de conversar.
+d'on ho has tret aixÃ²?
+D'una pÃ gina web de la Universitat de Barcelona.
+Molt bÃ©, fem una conversa.
+Passa amb l'enllaÃ§ de la web.
+L'enllaÃ§ de la web Ã©s example.com.
+Ã‰s que home, m'estÃ s trobant, xaval.
+El tio Ã©s capaÃ§ de conversar.
 Vaig quedar francament impressionat.
-Dic, hòstia, la conversa boníssima.
-La informació és un tronyo, però la conversa boníssima.
-Això l'intel·ligència artificial,
-però diguem-ho amb això que he dit del whisper,
+Dic, hÃ²stia, la conversa bonÃ­ssima.
+La informaciÃ³ Ã©s un tronyo, perÃ² la conversa bonÃ­ssima.
+AixÃ² l'intelÂ·ligÃ¨ncia artificial,
+perÃ² diguem-ho amb aixÃ² que he dit del whisper,
 que el whisper m'ha impressionat realment.
-Aquesta transcripció,
-és a dir, és capaç de detectar la veu de 3 persones diferents,
-que érem 3 en aquella metòdica,
+Aquesta transcripciÃ³,
+Ã©s a dir, Ã©s capaÃ§ de detectar la veu de 3 persones diferents,
+que Ã©rem 3 en aquella metÃ²dica,
 cadascuna amb la seva tonalitat, el seu accent i tal.
-A més a més amb llenguatge complex,
-perquè és llenguatge que no és d'ús comú.
+A mÃ©s a mÃ©s amb llenguatge complex,
+perquÃ¨ Ã©s llenguatge que no Ã©s d'Ãºs comÃº.
 I compte, eh?
 Que la va clavar.
-Després t'apareix el xat GPT aquest,
+DesprÃ©s t'apareix el xat GPT aquest,
 que conversa de conya,
 i et posa unes troles que...
 Vull dir que no ens passi res
-amb les intel·ligències artificials de futur.
+amb les intelÂ·ligÃ¨ncies artificials de futur.
 Ja ho has de fer tu.

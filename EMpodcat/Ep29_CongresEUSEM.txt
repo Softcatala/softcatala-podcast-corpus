@@ -1,852 +1,852 @@
-EmPodCat, el pòdcast d'urgències i emergències mèdiques en català.
+EmPodCat, el pÃ²dcast d'urgÃ¨ncies i emergÃ¨ncies mÃ¨diques en catalÃ .
 Benvinguts a un nou episodi de l'EmPodCat.
-Estem ja en l'episodi número 29.
-Aquesta, com ja sabeu, és la tercera temporada que ens podeu sentir
-a través de les diferents plataformes on se senten els pòdcasts.
-I sabeu que l'EmPodCat és un espai en què conversem
-sobre urgències, emergències, sanitàries...
+Estem ja en l'episodi nÃºmero 29.
+Aquesta, com ja sabeu, Ã©s la tercera temporada que ens podeu sentir
+a travÃ©s de les diferents plataformes on se senten els pÃ²dcasts.
+I sabeu que l'EmPodCat Ã©s un espai en quÃ¨ conversem
+sobre urgÃ¨ncies, emergÃ¨ncies, sanitÃ ries...
 I que de moment som un grup de dues persones,
-un grup multidisciplinari, multicèntric.
+un grup multidisciplinari, multicÃ¨ntric.
 Per un costat tenim l'Albert.
-Hola, Albert, bon dia. Fes-te una mica d'autopresentació, va.
-Bon dia, tarda, nit, vesprà, el que sigui.
-Sóc l'Albert Homs, sóc infermer d'urgències i emergències.
+Hola, Albert, bon dia. Fes-te una mica d'autopresentaciÃ³, va.
+Bon dia, tarda, nit, vesprÃ , el que sigui.
+SÃ³c l'Albert Homs, sÃ³c infermer d'urgÃ¨ncies i emergÃ¨ncies.
 Ara mateix treballo a l'Hospital de Cerdanya, als Pirineus Catalans.
-I tinc un blog, que és en emermedpirineus.cat.
-També em trobareu a Twitter, X, o com el senyor Musk li vulgui dir aquesta setmana,
-per emermedpirineus, i també estic a mastodon,
+I tinc un blog, que Ã©s en emermedpirineus.cat.
+TambÃ© em trobareu a Twitter, X, o com el senyor Musk li vulgui dir aquesta setmana,
+per emermedpirineus, i tambÃ© estic a mastodon,
 emermedpirineus, arroba mastodont.cat.
-I jo sóc en Xavi Basurto, que sóc metge d'urgències de l'Hospital de Figueres,
-i també estic a l'USVA de Figueres.
-I tenim un blog, que és l'urgem.cat.
-I a Twitter, també, arroba urgemcat.
-Bé, això ja ho sabeu, perquè a cada episodi expliquem el mateix, qui som i què fem i aquestes coses.
+I jo sÃ³c en Xavi Basurto, que sÃ³c metge d'urgÃ¨ncies de l'Hospital de Figueres,
+i tambÃ© estic a l'USVA de Figueres.
+I tenim un blog, que Ã©s l'urgem.cat.
+I a Twitter, tambÃ©, arroba urgemcat.
+BÃ©, aixÃ² ja ho sabeu, perquÃ¨ a cada episodi expliquem el mateix, qui som i quÃ¨ fem i aquestes coses.
 I avui tenim les seccions habituals de cada episodi.
-I el tema principal, avui l'Albert ens explicarà temes interessants,
-perquè va tindre una reunió molt productiva,
-que va ser el Congrés Europeu de la Societat Europea de Medicina d'Urgències,
-que és l'EUSEM, que va ser a Barcelona entre el 18 i el 20 de setembre.
-I ell va estar allà a primera línia i va assistir totes les sessions i a tots els tallers i tal.
-I ens va semblar molt oportú i interessant,
-doncs que ens fes un petit resum i de les coses més interessants que li van semblar.
-I no sé, Albert, explica'ns coses sobre això, aviam, què ens pots transmetre.
-El primer dir que no vaig anar a tot arreu. El do de la ubiqüitat no el tinc.
+I el tema principal, avui l'Albert ens explicarÃ  temes interessants,
+perquÃ¨ va tindre una reuniÃ³ molt productiva,
+que va ser el CongrÃ©s Europeu de la Societat Europea de Medicina d'UrgÃ¨ncies,
+que Ã©s l'EUSEM, que va ser a Barcelona entre el 18 i el 20 de setembre.
+I ell va estar allÃ  a primera lÃ­nia i va assistir totes les sessions i a tots els tallers i tal.
+I ens va semblar molt oportÃº i interessant,
+doncs que ens fes un petit resum i de les coses mÃ©s interessants que li van semblar.
+I no sÃ©, Albert, explica'ns coses sobre aixÃ², aviam, quÃ¨ ens pots transmetre.
+El primer dir que no vaig anar a tot arreu. El do de la ubiqÃ¼itat no el tinc.
 Home!
-Aquest és un congrés molt gran.
+Aquest Ã©s un congrÃ©s molt gran.
 No pots estar tot arreu.
-No, hi havia com, ara no recordo, si eren sis o set tracks alhora, i clar, podien anar en una, però a totes no.
-Sí que les que vaig anar vaig gravar.
-Si algú té algun interès especial en alguna de les xerrades que vaig anar-hi,
-doncs que m'ho digui i li faré arribar l'àudio amb més o menys qualitat.
-De fet, és que va sortir bastant xurro la gravació, però ho he pogut salvar una miqueta.
-Molt bé.
-Aquest congrés era un congrés a Barcelona, el feien a Barcelona, Societat Europea, home, s'hi ha d'anar, no?
-I, bé, la veritat és que a mi em va agradar.
+No, hi havia com, ara no recordo, si eren sis o set tracks alhora, i clar, podien anar en una, perÃ² a totes no.
+SÃ­ que les que vaig anar vaig gravar.
+Si algÃº tÃ© algun interÃ¨s especial en alguna de les xerrades que vaig anar-hi,
+doncs que m'ho digui i li farÃ© arribar l'Ã udio amb mÃ©s o menys qualitat.
+De fet, Ã©s que va sortir bastant xurro la gravaciÃ³, perÃ² ho he pogut salvar una miqueta.
+Molt bÃ©.
+Aquest congrÃ©s era un congrÃ©s a Barcelona, el feien a Barcelona, Societat Europea, home, s'hi ha d'anar, no?
+I, bÃ©, la veritat Ã©s que a mi em va agradar.
 Feia temps ara que no tenia l'oportunitat d'anar a l'estranger.
-No ho dic perquè baixés a Barcelona, ho dic perquè venien els estrangers aquí.
-Del congrés hi ha coses a destacar.
-De fet, el lloc, això era al Centre de Convencions de Barcelona,
-que està davant del Museu Blau, a la platja, allà el fòrum.
+No ho dic perquÃ¨ baixÃ©s a Barcelona, ho dic perquÃ¨ venien els estrangers aquÃ­.
+Del congrÃ©s hi ha coses a destacar.
+De fet, el lloc, aixÃ² era al Centre de Convencions de Barcelona,
+que estÃ  davant del Museu Blau, a la platja, allÃ  el fÃ²rum.
 Espectacular el lloc, tot molt ben muntat, tot a l'hora.
 Em va sorprendre que hi havia pocs locals.
-Clar, jo quan vaig comprar el tiquet del congrés em va sortir molt barat.
-Per infermeres del país eren 165 euros.
-Però és clar, ho he anat a mirar avui i després s'han posat uns preus que, és clar, que no hi havia ningú.
-Si això no ho vas preveure mig any abans, et sortia un ull de la cara.
-També sorprenent... sorprenent no.
+Clar, jo quan vaig comprar el tiquet del congrÃ©s em va sortir molt barat.
+Per infermeres del paÃ­s eren 165 euros.
+PerÃ² Ã©s clar, ho he anat a mirar avui i desprÃ©s s'han posat uns preus que, Ã©s clar, que no hi havia ningÃº.
+Si aixÃ² no ho vas preveure mig any abans, et sortia un ull de la cara.
+TambÃ© sorprenent... sorprenent no.
 Una cosa que ja passa sovint.
-Si resulta que al gremi la majoria de treballadors de la sanitat són dones,
-doncs aquí la majoria de ponents eren homes.
-Sorprenent no ho és, és una realitat que s'ha d'anar canviant.
-Sí que és cert que hi havia força dones,
-però segueix sent majoria d'homes que no es correspon a la demografia laboral que tenim.
-N'hi havia, eh? Aquí no es pot dir, clar, que només parlaven homes,
-hi havia moltes dones i molt interessants moltes de les xerrades que feien, però hi ha una desproporció.
-Això encara no s'ha resolt.
+Si resulta que al gremi la majoria de treballadors de la sanitat sÃ³n dones,
+doncs aquÃ­ la majoria de ponents eren homes.
+Sorprenent no ho Ã©s, Ã©s una realitat que s'ha d'anar canviant.
+SÃ­ que Ã©s cert que hi havia forÃ§a dones,
+perÃ² segueix sent majoria d'homes que no es correspon a la demografia laboral que tenim.
+N'hi havia, eh? AquÃ­ no es pot dir, clar, que nomÃ©s parlaven homes,
+hi havia moltes dones i molt interessants moltes de les xerrades que feien, perÃ² hi ha una desproporciÃ³.
+AixÃ² encara no s'ha resolt.
 A veure, suposo que amb els anys hauria d'anar millorant, espero.
-Home, suposo que crec que també almenys aquí ho veig així,
-amb els directius i els presidents i sotspresidents i tot això,
+Home, suposo que crec que tambÃ© almenys aquÃ­ ho veig aixÃ­,
+amb els directius i els presidents i sotspresidents i tot aixÃ²,
 almenys a la catalana sempre veig homes.
-Vull dir, els alts càrrecs de les societats crec que encara són homes la majoria.
-És un problema global. De fet en podríem parlar algun dia, eh?
-Buscarem algú que ens parli d'això, d'aquestes bretxes de gènere que hi ha a tot arreu, perquè és un problema...
-És un problema, per molts motius.
-Això, va, deixem-ho veure un altre dia, perquè això també pot ser un tema llarg, eh?
-I parlant de desproporcions, clar, una altra desproporció espectacular és que això es feia tot en anglès,
-menys un track, menys una línia que es feia en castellà,
-i evidentment els anglòfons de naixement,
-clar, les xerrades dels anglòfons molt millors que les de qualsevol altre.
-Sí que hi havia alguns no anglòfons que les xerrades eren comprensibles, però... Déu-n'hi-do, eh?
+Vull dir, els alts cÃ rrecs de les societats crec que encara sÃ³n homes la majoria.
+Ã‰s un problema global. De fet en podrÃ­em parlar algun dia, eh?
+Buscarem algÃº que ens parli d'aixÃ², d'aquestes bretxes de gÃ¨nere que hi ha a tot arreu, perquÃ¨ Ã©s un problema...
+Ã‰s un problema, per molts motius.
+AixÃ², va, deixem-ho veure un altre dia, perquÃ¨ aixÃ² tambÃ© pot ser un tema llarg, eh?
+I parlant de desproporcions, clar, una altra desproporciÃ³ espectacular Ã©s que aixÃ² es feia tot en anglÃ¨s,
+menys un track, menys una lÃ­nia que es feia en castellÃ ,
+i evidentment els anglÃ²fons de naixement,
+clar, les xerrades dels anglÃ²fons molt millors que les de qualsevol altre.
+SÃ­ que hi havia alguns no anglÃ²fons que les xerrades eren comprensibles, perÃ²... DÃ©u-n'hi-do, eh?
 Clar, hi ha un avantatge terrible.
-Els que no són anglòfons estem... en desavantatge aquí, eh? Això...
-I no hi havia traducció simultània i aquestes coses, eh?
-No. O anglès o castellà.
+Els que no sÃ³n anglÃ²fons estem... en desavantatge aquÃ­, eh? AixÃ²...
+I no hi havia traducciÃ³ simultÃ nia i aquestes coses, eh?
+No. O anglÃ¨s o castellÃ .
 Ni digital ni...
 No. Home, el muntatge audiovisual molt ben parit.
-Allò de... Ai, el vídeo no em funciona era una anècdota.
-I l'àudio se sentia molt bé, les sales i això.
-No em mola gens, però això suposo que és política d'aquesta societat científica,
-que el que es va parlar aquí, que gravar-ho era un cost irrisori,
-publicar-ho ja és un esforç,
-però clar, tot el que es va dir aquí no ha sortit enlloc més.
-I home, aquí hi ha contingut interessant, que podria ser lliure i accessible per tothom,
+AllÃ² de... Ai, el vÃ­deo no em funciona era una anÃ¨cdota.
+I l'Ã udio se sentia molt bÃ©, les sales i aixÃ².
+No em mola gens, perÃ² aixÃ² suposo que Ã©s polÃ­tica d'aquesta societat cientÃ­fica,
+que el que es va parlar aquÃ­, que gravar-ho era un cost irrisori,
+publicar-ho ja Ã©s un esforÃ§,
+perÃ² clar, tot el que es va dir aquÃ­ no ha sortit enlloc mÃ©s.
+I home, aquÃ­ hi ha contingut interessant, que podria ser lliure i accessible per tothom,
 l'esperit del FOAMED aquest, del Free Open Access Medical Education,
-però aquí s'ha quedat.
+perÃ² aquÃ­ s'ha quedat.
 Nosaltres ara intentarem difondre el Free Open Access,
-però clar, és passat pel meu filtre.
-Però bé, segur que Google hauria trobat moltes coses interessants que no estan disponibles.
+perÃ² clar, Ã©s passat pel meu filtre.
+PerÃ² bÃ©, segur que Google hauria trobat moltes coses interessants que no estan disponibles.
 O jo mateix, o les xerrades que volia anar i que em coincidien amb una altra,
 doncs no hi he pogut anar.
 I segur que deien coses que m'interessaven.
-Com a tots els congressos també hi havia les paradetes de la indústria.
-Em va sorprendre que hi havia molt poca farmacèutica.
-O sigui, hi havia uns que venien allò, l'andaxanet, l'antídot pels nous anticoagulants orals.
-Uns que venien, aquest em va semblar interessant, uns que venien xeringues precarregades de medicació.
-Venien els del CianoKit també, que vaig pensar, però si per què veniu a vendre això, si vosaltres això ho teniu ja venut.
-El CianoKit, per qui no ho sàpiga, és l'antídot del cianídric, un dels fums dels incendis i això.
+Com a tots els congressos tambÃ© hi havia les paradetes de la indÃºstria.
+Em va sorprendre que hi havia molt poca farmacÃ¨utica.
+O sigui, hi havia uns que venien allÃ², l'andaxanet, l'antÃ­dot pels nous anticoagulants orals.
+Uns que venien, aquest em va semblar interessant, uns que venien xeringues precarregades de medicaciÃ³.
+Venien els del CianoKit tambÃ©, que vaig pensar, perÃ² si per quÃ¨ veniu a vendre aixÃ², si vosaltres aixÃ² ho teniu ja venut.
+El CianoKit, per qui no ho sÃ piga, Ã©s l'antÃ­dot del cianÃ­dric, un dels fums dels incendis i aixÃ².
 Toca parlar-ne algun dia d'aquestes coses.
-Sí que hi havia, que això em va sorprendre, hi havia ben bé mitja dotzena de parades amb
-catxarros de simulació, tota mena d'estris, ninots de tota mena,
-un nadó que movia els braços, una cara fidel a la realitat.
-Allò t'ho foten al llit i allò és una persona, tu li parles espectacular.
+SÃ­ que hi havia, que aixÃ² em va sorprendre, hi havia ben bÃ© mitja dotzena de parades amb
+catxarros de simulaciÃ³, tota mena d'estris, ninots de tota mena,
+un nadÃ³ que movia els braÃ§os, una cara fidel a la realitat.
+AllÃ² t'ho foten al llit i allÃ² Ã©s una persona, tu li parles espectacular.
 Coses superxules.
-També hi havia molta maquineta, d'això que n'hi diuen point of care,
-per fer analítiques al costat del llit.
-Hi havia màquines de bioquímica seca, que això, l'i-stat aquest, que alguns hem vist,
-però no té més drama, però és que hi havia fins i tot la tromboestolografia,
+TambÃ© hi havia molta maquineta, d'aixÃ² que n'hi diuen point of care,
+per fer analÃ­tiques al costat del llit.
+Hi havia mÃ quines de bioquÃ­mica seca, que aixÃ², l'i-stat aquest, que alguns hem vist,
+perÃ² no tÃ© mÃ©s drama, perÃ² Ã©s que hi havia fins i tot la tromboestolografia,
 tromboest...
 Un moment, que hi torno.
 Tromboelastografia,
-que és una forma dinàmica nova de mesurar la coagulació.
-Sí.
-N'hi havia uns que venien a una maquineta més petita que un monitor.
-Clar, deu valer una pasta gansa cada prova que fas, però vaig trobar superportable, carai.
-Bé, evidentment, per fer marcadors cardíacs, el que tu vulguis, per fer troponines en vuit minuts,
+que Ã©s una forma dinÃ mica nova de mesurar la coagulaciÃ³.
+SÃ­.
+N'hi havia uns que venien a una maquineta mÃ©s petita que un monitor.
+Clar, deu valer una pasta gansa cada prova que fas, perÃ² vaig trobar superportable, carai.
+BÃ©, evidentment, per fer marcadors cardÃ­acs, el que tu vulguis, per fer troponines en vuit minuts,
 bueno, invents d'aquests molt ben parits tots.
-No vaig preguntar preus a ningú perquè no volia infartar-me allà mateix.
+No vaig preguntar preus a ningÃº perquÃ¨ no volia infartar-me allÃ  mateix.
 Hauria estat lleig.
-Bé, possibilitats de sobreviure, allà en tenies més que a qualsevol altre lloc.
-Potser un excés de metges i tot, no ho sé.
-No ho sé, eh, sí.
+BÃ©, possibilitats de sobreviure, allÃ  en tenies mÃ©s que a qualsevol altre lloc.
+Potser un excÃ©s de metges i tot, no ho sÃ©.
+No ho sÃ©, eh, sÃ­.
 Normalment dos metges dubten i tres maten, eh.
-Sí, allà n'hi havia uns quants.
-També hi havia molta gent venent ecògrafs de tota mena, colors,
+SÃ­, allÃ  n'hi havia uns quants.
+TambÃ© hi havia molta gent venent ecÃ²grafs de tota mena, colors,
 totes les prestacions que vulgueu.
 Jo vaig flipar amb la quantitat de trastos que hi ha,
-de totes mides, bé, i floritures, una imatge.
-Clar, també és cert que els que estaven allà fotent de model no n'hi havia cap de gras, eh.
-Sí.
-I videolaringoscopis també, tres o quatre.
-Clar, tu veus, jo allà estava flipant molt.
+de totes mides, bÃ©, i floritures, una imatge.
+Clar, tambÃ© Ã©s cert que els que estaven allÃ  fotent de model no n'hi havia cap de gras, eh.
+SÃ­.
+I videolaringoscopis tambÃ©, tres o quatre.
+Clar, tu veus, jo allÃ  estava flipant molt.
 A mi que m'agraden les maquinetes.
-I el pitjor de tot és que hi havia una llibreria que venia llibres.
-I no hi havia ningú.
+I el pitjor de tot Ã©s que hi havia una llibreria que venia llibres.
+I no hi havia ningÃº.
 Estava a petar.
 Ah, vale.
-I jo cada vegada que passava per allà, saps, em tapava els ulls així com si fos un ruc,
-perquè no vull mirar, no vull mirar, perquè a casa meva això dels llibres és un vici.
-I que m'hagués gastat pasta gansa a comprar llibres, que m'haguessin quedat empantanats allà per llegir,
-perquè això de llegir també...
-Llegir llibres és... és cansat.
-I era una cosa que em va fer riure molt, tot i que jo ja estic una miqueta vell per això.
-Hi havia una competició de paramèdics que va passar així una miqueta sense pena ni glòria,
-però és que també hi havia la copa de simulació.
+I jo cada vegada que passava per allÃ , saps, em tapava els ulls aixÃ­ com si fos un ruc,
+perquÃ¨ no vull mirar, no vull mirar, perquÃ¨ a casa meva aixÃ² dels llibres Ã©s un vici.
+I que m'haguÃ©s gastat pasta gansa a comprar llibres, que m'haguessin quedat empantanats allÃ  per llegir,
+perquÃ¨ aixÃ² de llegir tambÃ©...
+Llegir llibres Ã©s... Ã©s cansat.
+I era una cosa que em va fer riure molt, tot i que jo ja estic una miqueta vell per aixÃ².
+Hi havia una competiciÃ³ de paramÃ¨dics que va passar aixÃ­ una miqueta sense pena ni glÃ²ria,
+perÃ² Ã©s que tambÃ© hi havia la copa de simulaciÃ³.
 Que hi havia una paradeta, que una colla de...
-Una associació francesa van muntar allà un xiringuito,
-he posat alguna foto també a les xarxes socials, que feien una competició entre diferents equips,
+Una associaciÃ³ francesa van muntar allÃ  un xiringuito,
+he posat alguna foto tambÃ© a les xarxes socials, que feien una competiciÃ³ entre diferents equips,
 que t'havies d'apuntar abans, equips de quatre persones,
-que al final van acabar sent equip pràcticament nacionals, no?
-I era una competició, et muntaven el mateix escenari per duplicat,
-molt currat, però molt, eh?
-Si era un box d'urgències, doncs tenies un box d'urgències,
-bé, dos, per duplicat.
+que al final van acabar sent equip prÃ cticament nacionals, no?
+I era una competiciÃ³, et muntaven el mateix escenari per duplicat,
+molt currat, perÃ² molt, eh?
+Si era un box d'urgÃ¨ncies, doncs tenies un box d'urgÃ¨ncies,
+bÃ©, dos, per duplicat.
 Si pretenien que fos un escenari prehospitalari, doncs et canviaven el fons,
-fotien unes pancartes que representaven, doncs jo que sé, una carretera,
-i també.
-Una víctima?
-Doncs dues víctimes, eh?
-A terra, i tu anaves amb les teves maletes, que tenies allà, que eren les teves maletes,
-i tenies dos monitors, bueno, cadascú el seu.
-Tot lo realista que pot ser una simulació, diguem-ne, tancada en un espai,
-que era molt guapo de veure, els participants portaven cadascú un micro,
+fotien unes pancartes que representaven, doncs jo que sÃ©, una carretera,
+i tambÃ©.
+Una vÃ­ctima?
+Doncs dues vÃ­ctimes, eh?
+A terra, i tu anaves amb les teves maletes, que tenies allÃ , que eren les teves maletes,
+i tenies dos monitors, bueno, cadascÃº el seu.
+Tot lo realista que pot ser una simulaciÃ³, diguem-ne, tancada en un espai,
+que era molt guapo de veure, els participants portaven cadascÃº un micro,
 ja dic mitjans a punta pala, eh?
-Cadascú dels participants portava un micro, s'anaven parlant,
-tenien fins i tot taula de mescles perquè se sentís, i tu tenies allà unes pantalles que anaves seguint simultàniament, eh?
-Anaves seguint els monitors, les gravacions de vídeo,
-doncs un vídeo zenital sobre el pacient i això, i podies anar sentint el que anaven dient.
-Però és clar, estaven allà, els dos alhora,
-enmig del batibull d'estar a la zona aquesta d'exposició,
-amb l'agravant que, clar, jo només hi anava quan eren les pauses del cafè,
-que també es feien allà.
-Costava de seguir, però ho vaig trobar super ben parit,
-bé la penya s'ho va passar pipa, i jo vaig veure que això mola molt,
+CadascÃº dels participants portava un micro, s'anaven parlant,
+tenien fins i tot taula de mescles perquÃ¨ se sentÃ­s, i tu tenies allÃ  unes pantalles que anaves seguint simultÃ niament, eh?
+Anaves seguint els monitors, les gravacions de vÃ­deo,
+doncs un vÃ­deo zenital sobre el pacient i aixÃ², i podies anar sentint el que anaven dient.
+PerÃ² Ã©s clar, estaven allÃ , els dos alhora,
+enmig del batibull d'estar a la zona aquesta d'exposiciÃ³,
+amb l'agravant que, clar, jo nomÃ©s hi anava quan eren les pauses del cafÃ¨,
+que tambÃ© es feien allÃ .
+Costava de seguir, perÃ² ho vaig trobar super ben parit,
+bÃ© la penya s'ho va passar pipa, i jo vaig veure que aixÃ² mola molt,
 molt, molt, molt xulo, em va semblar molt, molt interessant,
-una eina divertidíssima de currar-s'ho.
-I era una competició això?
-Sí, sí, sí, final...
-Ho feien com a competició, i la finalitat que era, un temps o aconseguir que el pacient...?
-La finalitat era, doncs hi havia quatre participants per equip hi havia quatre tios allà valorant.
-Cadascú de l'equip tenia un a darrere que l'anava valorant.
-Sí.
-Les puntuacions no sé com anaven realment.
-I després feien com una mica de debrífing o no?
-No té res a veure amb simulació això, eh?
+una eina divertidÃ­ssima de currar-s'ho.
+I era una competiciÃ³ aixÃ²?
+SÃ­, sÃ­, sÃ­, final...
+Ho feien com a competiciÃ³, i la finalitat que era, un temps o aconseguir que el pacient...?
+La finalitat era, doncs hi havia quatre participants per equip hi havia quatre tios allÃ  valorant.
+CadascÃº de l'equip tenia un a darrere que l'anava valorant.
+SÃ­.
+Les puntuacions no sÃ© com anaven realment.
+I desprÃ©s feien com una mica de debrÃ­fing o no?
+No tÃ© res a veure amb simulaciÃ³ aixÃ², eh?
 Era un escenari i punto,
-i feien una competició i ja està.
-Mira, la veritat és que no ho sé.
-No et sé dir si quan acabaven després amb els participants
-els deien, mira, nosaltres hem vist això.
+i feien una competiciÃ³ i ja estÃ .
+Mira, la veritat Ã©s que no ho sÃ©.
+No et sÃ© dir si quan acabaven desprÃ©s amb els participants
+els deien, mira, nosaltres hem vist aixÃ².
 Jo diria que no anava per la banda de l'aprenentatge,
-diria que no anava per la banda de fer feedback després als participants.
-Però l'associació aquesta ho fan, eh?
-Es dediquen justament a això, a fer simulacions,
-llavors tu et pots llogar, venen, et foten la cagarel·la, i després et fan els debrífings.
-Però aquí diria que la cosa no anava tant per aquí.
-I els que organitzaven això eren francesos?
-Sí. És una associació que no recordo com es diu.
-UGT, ja no sé com es diu.
+diria que no anava per la banda de fer feedback desprÃ©s als participants.
+PerÃ² l'associaciÃ³ aquesta ho fan, eh?
+Es dediquen justament a aixÃ², a fer simulacions,
+llavors tu et pots llogar, venen, et foten la cagarelÂ·la, i desprÃ©s et fan els debrÃ­fings.
+PerÃ² aquÃ­ diria que la cosa no anava tant per aquÃ­.
+I els que organitzaven aixÃ² eren francesos?
+SÃ­. Ã‰s una associaciÃ³ que no recordo com es diu.
+UGT, ja no sÃ© com es diu.
 Ho posarem al web per qui li interessi.
-A mi em va semblar interessant, jo ja m'he apuntat això,
-per veure si algun dia apareixen calés del no-res i els podem llogar.
-Perquè barat, barat, fa pinta que no és, eh?
-Molt bé.
+A mi em va semblar interessant, jo ja m'he apuntat aixÃ²,
+per veure si algun dia apareixen calÃ©s del no-res i els podem llogar.
+PerquÃ¨ barat, barat, fa pinta que no Ã©s, eh?
+Molt bÃ©.
 Anem a les coses interessants, va.
-Què més, què més?
+QuÃ¨ mÃ©s, quÃ¨ mÃ©s?
 Vinga, xerrades. Una miqueta per...
-Com que no sabia com ordenar-ho, doncs ho he ordenat per ordre cronològic
+Com que no sabia com ordenar-ho, doncs ho he ordenat per ordre cronolÃ²gic
 a mesura que les vaig anar veient.
-El primer dia vaig arribar tard, perquè vaig agafar el bus aquí dalt a Cerdanya
-i vaig arribar quan vaig arribar a Barcelona, és clar.
+El primer dia vaig arribar tard, perquÃ¨ vaig agafar el bus aquÃ­ dalt a Cerdanya
+i vaig arribar quan vaig arribar a Barcelona, Ã©s clar.
 Em pensava que havies anat amb tren.
 Dic, doncs clar que vas arribar tard.
 Uf... R3, Cerdanya, Barcelona, RENFE.
 Home, si ja es pot fer, es pot arribar, clar.
-Arribar es pot arribar, però és una aventura, eh?
-No, a més a més pel meu poble passa bus, llavors hauria hagut d'agafar...
-És igual, vaig anar amb el bus i ja està.
+Arribar es pot arribar, perÃ² Ã©s una aventura, eh?
+No, a mÃ©s a mÃ©s pel meu poble passa bus, llavors hauria hagut d'agafar...
+Ã‰s igual, vaig anar amb el bus i ja estÃ .
 Vaig arribar i em vaig perdre la primera xerrada, que feia pinta de ser molt interessant,
-la feia un tal senyor Paul Pepe, però era americà.
+la feia un tal senyor Paul Pepe, perÃ² era americÃ .
 I anava de... Coses que es podien fer per millorar
-la supervivència neurològicament intacta de les aturades cardíaques.
-Dic que devia ser interessant perquè les preguntes que van fer després vaig pensar... Oh, oh, oh...
-Bàsicament, pel que vaig esbrinar després, és una de les coses que es plantegen
-és fer servir una combinació de RCP amb un cardiocompressor mecànic
-amb el cap lleugerament elevat, que això ja hi ha una màquina,
-entre cometes, que faria les dues coses, això ja seria la plataforma per cardiocompressor
+la supervivÃ¨ncia neurolÃ²gicament intacta de les aturades cardÃ­aques.
+Dic que devia ser interessant perquÃ¨ les preguntes que van fer desprÃ©s vaig pensar... Oh, oh, oh...
+BÃ sicament, pel que vaig esbrinar desprÃ©s, Ã©s una de les coses que es plantegen
+Ã©s fer servir una combinaciÃ³ de RCP amb un cardiocompressor mecÃ nic
+amb el cap lleugerament elevat, que aixÃ² ja hi ha una mÃ quina,
+entre cometes, que faria les dues coses, aixÃ² ja seria la plataforma per cardiocompressor
 i podries elevar el cap, i fer servir un dispositiu
 que n'hi diuen Impedance Threshold Device,
-que vol dir que quan tu fas compressions l'aire va sortint, però impedeix que entri.
-Una miqueta contraintuïtiu.
-Què fan amb això?
-Vas disminuint la pressió intratoràcica i per tant augmenta el retorn venós.
-Això fa temps que se'n parla i no hi ha massa evidència de tot això.
+que vol dir que quan tu fas compressions l'aire va sortint, perÃ² impedeix que entri.
+Una miqueta contraintuÃ¯tiu.
+QuÃ¨ fan amb aixÃ²?
+Vas disminuint la pressiÃ³ intratorÃ cica i per tant augmenta el retorn venÃ³s.
+AixÃ² fa temps que se'n parla i no hi ha massa evidÃ¨ncia de tot aixÃ².
 Quan dius el cap aixecat, vols dir tot el tronc aixecat? Una miqueta?
-Sí, tot el tronc aixecat. Uns 30 graus, tampoc...
-Això del cap aixecat ho van començar a fer perquè a Corea no poden determinar la mort in situ,
-per tant, totes les aturades cardíaques es traslladen a l'hospital.
-Com trasllades una aturada cardíaca d'un 8è pis al carrer?
+SÃ­, tot el tronc aixecat. Uns 30 graus, tampoc...
+AixÃ² del cap aixecat ho van comenÃ§ar a fer perquÃ¨ a Corea no poden determinar la mort in situ,
+per tant, totes les aturades cardÃ­aques es traslladen a l'hospital.
+Com trasllades una aturada cardÃ­aca d'un 8Ã¨ pis al carrer?
 Amb una taula espinal, els fotien drets dins l'ascensor i els baixaven.
-I una circumstància que és pràcticament impossible, què és una RCP en curs des d'un 8è pis.
-Hi ha estudis que diuen que hi ha més mortalitat del 4t pis en amunt que del 4t pis en avall,
-en les aturades cardíaques.
+I una circumstÃ ncia que Ã©s prÃ cticament impossible, quÃ¨ Ã©s una RCP en curs des d'un 8Ã¨ pis.
+Hi ha estudis que diuen que hi ha mÃ©s mortalitat del 4t pis en amunt que del 4t pis en avall,
+en les aturades cardÃ­aques.
 Es veu que els n'hi sobrevivia algun.
-I coi, què ha passat aquí? Van pensar, ves que no sigui com que està el cap amunt...
-O sigui, si no ho he entès malament, mentre fas compressions toràciques amb el cardiocompressor,
-això s'ha de fer amb el tronc a 30 graus?
-Sí, no em facis dir el número.
-Però vull dir, és...
+I coi, quÃ¨ ha passat aquÃ­? Van pensar, ves que no sigui com que estÃ  el cap amunt...
+O sigui, si no ho he entÃ¨s malament, mentre fas compressions torÃ ciques amb el cardiocompressor,
+aixÃ² s'ha de fer amb el tronc a 30 graus?
+SÃ­, no em facis dir el nÃºmero.
+PerÃ² vull dir, Ã©s...
 El que em va semblar entendre era tot el conjunt.
-Aquesta, ei, no la tinc gravada, no hi era. La que sí que vaig gravar i em va semblar molt interessant,
-i de fet era un tema que ja en volia parlar abans, en Pierre Carli, del jefe del SAMU de París,
-parlava d'una cosa que van fer durant la Covid, que són els transports massius de pacients crítics
-per tren o avió. Per TGV, per tren d'alta velocitat, o avió.
+Aquesta, ei, no la tinc gravada, no hi era. La que sÃ­ que vaig gravar i em va semblar molt interessant,
+i de fet era un tema que ja en volia parlar abans, en Pierre Carli, del jefe del SAMU de ParÃ­s,
+parlava d'una cosa que van fer durant la Covid, que sÃ³n els transports massius de pacients crÃ­tics
+per tren o aviÃ³. Per TGV, per tren d'alta velocitat, o aviÃ³.
 Molt interessant.
-Això ho van començar a preparar després dels atemptats del Bataclan de París.
-Doncs se'ls va acudir la possibilitat, davant d'una situació de múltiples víctimes massives totes greus,
+AixÃ² ho van comenÃ§ar a preparar desprÃ©s dels atemptats del Bataclan de ParÃ­s.
+Doncs se'ls va acudir la possibilitat, davant d'una situaciÃ³ de mÃºltiples vÃ­ctimes massives totes greus,
 doncs des de l'entorn arribar al lloc on estan desbordats i emportar-se'ls-hi els pacients per buidar-los.
-Que és el que van fer després amb això del Covid.
-Logísticament és un infern.
-És del que anava a la xerrada, precisament, de la logística, és un infern.
-Els hi va sortir molt bé, els números que tenen, perquè ja ha començat a sortir literatura,
+Que Ã©s el que van fer desprÃ©s amb aixÃ² del Covid.
+LogÃ­sticament Ã©s un infern.
+Ã‰s del que anava a la xerrada, precisament, de la logÃ­stica, Ã©s un infern.
+Els hi va sortir molt bÃ©, els nÃºmeros que tenen, perquÃ¨ ja ha comenÃ§at a sortir literatura,
 i espero que aquest any en pugui parlar, m'ho pugui preparar.
-I jo vaig pensar una miqueta, dic, això ens podria ser útil a nosaltres o no,
-perquè és moure molta gent des de molt lluny.
-No ho sé, ja en parlarem, perquè aquí crec que dóna per parlar. A més a més, logística,
-aquí els tècnics, moltíssima importància, els tècnics portaven
-més o menys un metge per dos pacients, una infermera per pacient, i dos
-socorristes, tècnics, bombers, perquè van moure moltíssima gent per això,
+I jo vaig pensar una miqueta, dic, aixÃ² ens podria ser Ãºtil a nosaltres o no,
+perquÃ¨ Ã©s moure molta gent des de molt lluny.
+No ho sÃ©, ja en parlarem, perquÃ¨ aquÃ­ crec que dÃ³na per parlar. A mÃ©s a mÃ©s, logÃ­stica,
+aquÃ­ els tÃ¨cnics, moltÃ­ssima importÃ ncia, els tÃ¨cnics portaven
+mÃ©s o menys un metge per dos pacients, una infermera per pacient, i dos
+socorristes, tÃ¨cnics, bombers, perquÃ¨ van moure moltÃ­ssima gent per aixÃ²,
 per pacient. Molt interessant, ja en parlarem.
-Què més? Hi havia un track de metges joves.
-Tu t'enrecordes un dia que parlàvem dels metges joves, què vol dir metges joves? No sé, però aquests eren més joves que jo,
+QuÃ¨ mÃ©s? Hi havia un track de metges joves.
+Tu t'enrecordes un dia que parlÃ vem dels metges joves, quÃ¨ vol dir metges joves? No sÃ©, perÃ² aquests eren mÃ©s joves que jo,
 per tant, eren joves.
 Va, doncs, en el track aquest de metges joves hi havia una altra xerrada que parlava
-de la ventilació mecànica durant la reanimació. És un tio que està
-investigant en això, un danès.
-Aquí em vaig quedar que la reanimació, sabem que hi ha dues coses que funcionen, no?
-La ddesfibril·lació precoç, compressions cardíaques de qualitat,
-i la ventilació, que és l'aneguet lleig.
-I, ostres, clar, no hi ha evidència, i justament és el que aquest
-tio està intentant fer, generar evidència, si realment hi ha diferència o no,
-però els arguments que anava donant em fan pensar que
-probablement ens hem passat de no donar-li importància a la ventilació.
-Probablement hi hagi coses a fer aquí, també és cert que aquestes coses
-a fer potser no són les que ens imaginem, potser s'ha de ventilar menys.
-I vaig quedar amb més dubtes que certeses,
-però la idea és que la ventilació és l'aneguet lleig, que no vol dir que no sigui important.
-Llavors, havent dinat, aquí es dinava d'hora, horari europeu, a les dues ja hi tornàvem a ser.
-Sí, clar.
-Xerrada plenària, sala mil i pico persones, va parlar en Josep Brugada,
-un dels... Brugada de la síndrome de Brugada, justament, parlava.
-La història de la síndrome de Brugada.
-Història i coses interessants pels urgentòlegs de la síndrome de Brugada.
-Ens vam passar com uns enanos, jo m'ho vaig passar pipa, una xerrada molt divertida, farcida d'anècdotes, clar.
+de la ventilaciÃ³ mecÃ nica durant la reanimaciÃ³. Ã‰s un tio que estÃ 
+investigant en aixÃ², un danÃ¨s.
+AquÃ­ em vaig quedar que la reanimaciÃ³, sabem que hi ha dues coses que funcionen, no?
+La ddesfibrilÂ·laciÃ³ precoÃ§, compressions cardÃ­aques de qualitat,
+i la ventilaciÃ³, que Ã©s l'aneguet lleig.
+I, ostres, clar, no hi ha evidÃ¨ncia, i justament Ã©s el que aquest
+tio estÃ  intentant fer, generar evidÃ¨ncia, si realment hi ha diferÃ¨ncia o no,
+perÃ² els arguments que anava donant em fan pensar que
+probablement ens hem passat de no donar-li importÃ ncia a la ventilaciÃ³.
+Probablement hi hagi coses a fer aquÃ­, tambÃ© Ã©s cert que aquestes coses
+a fer potser no sÃ³n les que ens imaginem, potser s'ha de ventilar menys.
+I vaig quedar amb mÃ©s dubtes que certeses,
+perÃ² la idea Ã©s que la ventilaciÃ³ Ã©s l'aneguet lleig, que no vol dir que no sigui important.
+Llavors, havent dinat, aquÃ­ es dinava d'hora, horari europeu, a les dues ja hi tornÃ vem a ser.
+SÃ­, clar.
+Xerrada plenÃ ria, sala mil i pico persones, va parlar en Josep Brugada,
+un dels... Brugada de la sÃ­ndrome de Brugada, justament, parlava.
+La histÃ²ria de la sÃ­ndrome de Brugada.
+HistÃ²ria i coses interessants pels urgentÃ²legs de la sÃ­ndrome de Brugada.
+Ens vam passar com uns enanos, jo m'ho vaig passar pipa, una xerrada molt divertida, farcida d'anÃ¨cdotes, clar.
 El tio ens explicava el seu, una malaltia, que ells la descriuen la primera vegada,
 no li posen nom, descriuen el cas d'un nano de tres anys que el van reanimar d'una mort
-sobtada, que li foten un electro i és raro, una germana d'aquest nano
-ja havia mort abans, això no sé quin any era, el 80, em sembla, potser.
+sobtada, que li foten un electro i Ã©s raro, una germana d'aquest nano
+ja havia mort abans, aixÃ² no sÃ© quin any era, el 80, em sembla, potser.
 Descriuen la malaltia, l'any sobre,uns altres diuen, com deien Brugada, o sigui, uns altres li posen nom,
-a partir d'aquí va evolucionant tot, es va creant, al final s'ha creat
+a partir d'aquÃ­ va evolucionant tot, es va creant, al final s'ha creat
 tota una nova categoria de malalties, les can...
 Les canalopaties.
-Canalopaties, gràcies.
-Gràcies al síndrome de Brugada n'han aparegut vàries.
-Això són tres germans, tots són cardiòlegs, però un té una formació genètica,
-després van per aquí, van per allà, bé, molt interessant.
-Aquí podríem parlar, de fet jo em vaig quedar amb les ganes de parlar molt més.
-Em quedaré només amb les coses que m'han semblat interessants.
-Va, de la síndrome de Brugada hi ha tres patrons electrocardiogràfics,
-1, 2 i 3, no entraré ara quin és quin, ho deixarem per quan parlem de la síndrome de Brugada.
-Només el primer és patognomònic.
-I paraules textuals del doctor Brugada és,
-només li pots dir, segur, que un pacient té Brugada si té el tipus 1.
-Que als cinc segons de sortir a la consulta ja estan buscant què és la síndrome de Brugada
+Canalopaties, grÃ cies.
+GrÃ cies al sÃ­ndrome de Brugada n'han aparegut vÃ ries.
+AixÃ² sÃ³n tres germans, tots sÃ³n cardiÃ²legs, perÃ² un tÃ© una formaciÃ³ genÃ¨tica,
+desprÃ©s van per aquÃ­, van per allÃ , bÃ©, molt interessant.
+AquÃ­ podrÃ­em parlar, de fet jo em vaig quedar amb les ganes de parlar molt mÃ©s.
+Em quedarÃ© nomÃ©s amb les coses que m'han semblat interessants.
+Va, de la sÃ­ndrome de Brugada hi ha tres patrons electrocardiogrÃ fics,
+1, 2 i 3, no entrarÃ© ara quin Ã©s quin, ho deixarem per quan parlem de la sÃ­ndrome de Brugada.
+NomÃ©s el primer Ã©s patognomÃ²nic.
+I paraules textuals del doctor Brugada Ã©s,
+nomÃ©s li pots dir, segur, que un pacient tÃ© Brugada si tÃ© el tipus 1.
+Que als cinc segons de sortir a la consulta ja estan buscant quÃ¨ Ã©s la sÃ­ndrome de Brugada
 i als dos minuts ja m'estan escrivint un correu.
-Aquest home deu rebre molts correus de pacients que els hi diuen que és un Brugada
-i després si no és tipus 1, doncs potser ho és o potser no.
-Interessant també que sembla que aquesta canalopatia té molta afectació per temperatura.
-Això més o menys ja sabíem que pots trobar gent que només té l'alteració electrocardiogràfica quan té febre.
-Això s'ha de tenir present.
+Aquest home deu rebre molts correus de pacients que els hi diuen que Ã©s un Brugada
+i desprÃ©s si no Ã©s tipus 1, doncs potser ho Ã©s o potser no.
+Interessant tambÃ© que sembla que aquesta canalopatia tÃ© molta afectaciÃ³ per temperatura.
+AixÃ² mÃ©s o menys ja sabÃ­em que pots trobar gent que nomÃ©s tÃ© l'alteraciÃ³ electrocardiogrÃ fica quan tÃ© febre.
+AixÃ² s'ha de tenir present.
 Les infermeres que sempre quan ens demanen de fer coses estranyes sempre fotem mala cara,
- si et diuen que has de fer un electro amb algú quan té febre i dius, però si ja en tens fet un.
-Potser si és un tio que s'ha sincopat quan tenia febre i després torna a tenir febre i et demanen que facis un electro, potser va per aquí el tema.
-Cosa molt interessant també. Ja sabeu que jo sóc un fanàtic de l'electrocardiografia per segona vegada ho repeteixo
-i faig una angina de PrinzMetal cada vegada que veig elèctrodes mal posats.
-Una de les coses que es fa sempre malament és el que l'Elena Plaza en diu "los electrodos pendientes" perquè els pengen de les orelles.
-Que és V1, V2 els poses molt amunt.
-Resulta que posar aquests elèctrodes molt amunt és una eina que hi ha per afinar el diagnòstic del Brugada.
+ si et diuen que has de fer un electro amb algÃº quan tÃ© febre i dius, perÃ² si ja en tens fet un.
+Potser si Ã©s un tio que s'ha sincopat quan tenia febre i desprÃ©s torna a tenir febre i et demanen que facis un electro, potser va per aquÃ­ el tema.
+Cosa molt interessant tambÃ©. Ja sabeu que jo sÃ³c un fanÃ tic de l'electrocardiografia per segona vegada ho repeteixo
+i faig una angina de PrinzMetal cada vegada que veig elÃ¨ctrodes mal posats.
+Una de les coses que es fa sempre malament Ã©s el que l'Elena Plaza en diu "los electrodos pendientes" perquÃ¨ els pengen de les orelles.
+Que Ã©s V1, V2 els poses molt amunt.
+Resulta que posar aquests elÃ¨ctrodes molt amunt Ã©s una eina que hi ha per afinar el diagnÃ²stic del Brugada.
 En comptes de posar V1, V2 al quart espai intercostal pots posar-los al tercer i al segon.
-O sigui que aquí m'ho estic menjant el que dic jo. També que arriben en agrupacions.
-En el Brugada pots trobar-te que en un període de curt de temps tens diversos episodis que fas arrítmies
-i que després, durant anys, desapareixen. I poden tornar a venir en agrupacions.
-El tractament que tenim fins ara d'això és només posar un desfibril·lador implantable
-i quan tens l'arrítmia et desfibril·la i tornes a la situació normal. No hi ha cap altre tractament.
-Però sembla que s'està plantejant, i podria ser que fos un tractament eficaç,
- que fent un, aviam si ho sabré dir bé, perquè això és electrofisiologia.
-Aquests que passen catèters i després es dediquen a cremar coses dins del cor
-Es veu que hi ha l'opció de fer un tractament d'aquesta mena.
-De socarrimar, ui, perdó, de fer alguna cosa estranya d'aquestes que fan els electrofisiòlegs,
-per eliminar el tros aquest que està afectat de la canalopatia
-Això et va semblar que ja ho estaven investigant?
- Sí, sí, sí, sí. De fet, no tinc clar en quina fase estem d'això.
-Si encara és un tractament experimental o si ja es pot començar a fer
-com una alternativa als que no poden anar amb desfibril·lador o
-d'aquí uns anys directament no caldrà posar desfibril·ladors perquè et socarrimaran això i ja està.
-No ho sé. Em va semblar molt, molt, molt interessant.
-Aquesta xerrada em va fer venir ganes de parlar de la síndrome de Brugada.
-Home, aquesta segurament si busquem a YouTube o així ens trobarem alguna xerrada
-d'en Brugada explicant tot això.
+O sigui que aquÃ­ m'ho estic menjant el que dic jo. TambÃ© que arriben en agrupacions.
+En el Brugada pots trobar-te que en un perÃ­ode de curt de temps tens diversos episodis que fas arrÃ­tmies
+i que desprÃ©s, durant anys, desapareixen. I poden tornar a venir en agrupacions.
+El tractament que tenim fins ara d'aixÃ² Ã©s nomÃ©s posar un desfibrilÂ·lador implantable
+i quan tens l'arrÃ­tmia et desfibrilÂ·la i tornes a la situaciÃ³ normal. No hi ha cap altre tractament.
+PerÃ² sembla que s'estÃ  plantejant, i podria ser que fos un tractament eficaÃ§,
+ que fent un, aviam si ho sabrÃ© dir bÃ©, perquÃ¨ aixÃ² Ã©s electrofisiologia.
+Aquests que passen catÃ¨ters i desprÃ©s es dediquen a cremar coses dins del cor
+Es veu que hi ha l'opciÃ³ de fer un tractament d'aquesta mena.
+De socarrimar, ui, perdÃ³, de fer alguna cosa estranya d'aquestes que fan els electrofisiÃ²legs,
+per eliminar el tros aquest que estÃ  afectat de la canalopatia
+AixÃ² et va semblar que ja ho estaven investigant?
+ SÃ­, sÃ­, sÃ­, sÃ­. De fet, no tinc clar en quina fase estem d'aixÃ².
+Si encara Ã©s un tractament experimental o si ja es pot comenÃ§ar a fer
+com una alternativa als que no poden anar amb desfibrilÂ·lador o
+d'aquÃ­ uns anys directament no caldrÃ  posar desfibrilÂ·ladors perquÃ¨ et socarrimaran aixÃ² i ja estÃ .
+No ho sÃ©. Em va semblar molt, molt, molt interessant.
+Aquesta xerrada em va fer venir ganes de parlar de la sÃ­ndrome de Brugada.
+Home, aquesta segurament si busquem a YouTube o aixÃ­ ens trobarem alguna xerrada
+d'en Brugada explicant tot aixÃ².
 Podria ser.
-Vull dir que la de l'EUSEM no està publicada però segurament la mateixa xerrada
-més o menys segurament si la busquem la trobaríem.
-Doncs si la troba algú que ens passi l'enllaç.
-Vinga, següent. Després hi havia una altra bueno, la següent xerrada era un grup de xerrades i tal de coses a futur.
+Vull dir que la de l'EUSEM no estÃ  publicada perÃ² segurament la mateixa xerrada
+mÃ©s o menys segurament si la busquem la trobarÃ­em.
+Doncs si la troba algÃº que ens passi l'enllaÃ§.
+Vinga, segÃ¼ent. DesprÃ©s hi havia una altra bueno, la segÃ¼ent xerrada era un grup de xerrades i tal de coses a futur.
 Hi havia un paio, un canadenc, en David Carr i ens parlava d'aspectes de coses de...
-tampoc li diria noves indicacions, no sé com dir-ho. És a dir, qüestions interessants de la reanimació.
-de la reanimació. Llavors, la detecció del pols. Això tan famós de cada dos minuts has d'aturar-te im irar pols
-Doncs segurament si les societats, si els que fan les guies no fossin tan conservadors probablement això ja no es faria.
-I segurament ens n'aniríem a detectar el pols, per exemple, amb ecografia.
-Fots l'eco a la caròtide, l'ecògraf, la sonda a la caròtide i pares i mires la caròtide.
-Si batega o no batega. En comptes de buscar el pols allà amb... els dits a la caròtide,
-que després no saps si és el teu, si és el seu, no tens ni punyetera idea. Acabaríem abans.
-Sí. Home, jo et dic que nosaltres ho fem, això, eh? Sempre que hi ha algú que té un interès, però
-nosaltres ho hem fet moltes vegades a urgències i mentre s'està fent reanimació sempre hi ha algú posat amb el transductor a la caròtide
-i cada vegada que es fa ventilació vas veient si la caròtide té flux o no té flux.
-I la veritat és que no tens cap dubte de quan la cosa va bé o quan va malament i t'ajuda bastant.
-Més que no mirar el pols, no sé, a les caròtides, a les femorals o no sé on.
- Per això. Això segurament... no sé si desapareixerà o no, però mirar-ho per aquesta banda segurament millor.
-El tema de la desfibril·lació dual, que és un altre tema, això, el tema del moment.
- La desfibril·lació funciona molt bé quan funciona, però no sempre funciona.
-Després ja parlen de la fibril·lació refractària, que és el si t'han desfibril·lat tres vegades
-i no has aconseguit retorn a circulació espontània, doncs has de canviar d'estratègia.
-I una de les estratègies que es planteja és el que anomenen una desfibril·lació dual, que vol dir que no desfibril·les amb dos pegats, sinó amb quatre.
-Dos pegats vol dir que descarregues en una direcció, entre el pegat A i el pegat B.
-Doncs quatre pegats voldria dir que desfibril·laries en dues direccions, de l'A al B i del C al D, per exemple.
-Ara el que s'està parlant ara n'hi diuen seqüencial, perquè fa molta por de fer-la simultània i que et carreguis els desfibril·ladors,
-tot i que amb els experiments que hi ha ningú s'ha carregat desfibril·lador, però clar, cap fabricant et garanteix que no pugui passar.
-Carregar-te 20.000 euros d'aparell, doncs no li agrada a ningú, oi?
-Doncs sembla que la cosa... també no descartem que d'aquí uns anys
-apareguin venedors venent-te desfibril·ladors amb quatre pegats.
-I que puguis desfibril·lar en dues direccions simultàniament diferents
-i llavors això sembla que augmenta les possibilitats de retorn a circulació espontània.
+tampoc li diria noves indicacions, no sÃ© com dir-ho. Ã‰s a dir, qÃ¼estions interessants de la reanimaciÃ³.
+de la reanimaciÃ³. Llavors, la detecciÃ³ del pols. AixÃ² tan famÃ³s de cada dos minuts has d'aturar-te im irar pols
+Doncs segurament si les societats, si els que fan les guies no fossin tan conservadors probablement aixÃ² ja no es faria.
+I segurament ens n'anirÃ­em a detectar el pols, per exemple, amb ecografia.
+Fots l'eco a la carÃ²tide, l'ecÃ²graf, la sonda a la carÃ²tide i pares i mires la carÃ²tide.
+Si batega o no batega. En comptes de buscar el pols allÃ  amb... els dits a la carÃ²tide,
+que desprÃ©s no saps si Ã©s el teu, si Ã©s el seu, no tens ni punyetera idea. AcabarÃ­em abans.
+SÃ­. Home, jo et dic que nosaltres ho fem, aixÃ², eh? Sempre que hi ha algÃº que tÃ© un interÃ¨s, perÃ²
+nosaltres ho hem fet moltes vegades a urgÃ¨ncies i mentre s'estÃ  fent reanimaciÃ³ sempre hi ha algÃº posat amb el transductor a la carÃ²tide
+i cada vegada que es fa ventilaciÃ³ vas veient si la carÃ²tide tÃ© flux o no tÃ© flux.
+I la veritat Ã©s que no tens cap dubte de quan la cosa va bÃ© o quan va malament i t'ajuda bastant.
+MÃ©s que no mirar el pols, no sÃ©, a les carÃ²tides, a les femorals o no sÃ© on.
+ Per aixÃ². AixÃ² segurament... no sÃ© si desapareixerÃ  o no, perÃ² mirar-ho per aquesta banda segurament millor.
+El tema de la desfibrilÂ·laciÃ³ dual, que Ã©s un altre tema, aixÃ², el tema del moment.
+ La desfibrilÂ·laciÃ³ funciona molt bÃ© quan funciona, perÃ² no sempre funciona.
+DesprÃ©s ja parlen de la fibrilÂ·laciÃ³ refractÃ ria, que Ã©s el si t'han desfibrilÂ·lat tres vegades
+i no has aconseguit retorn a circulaciÃ³ espontÃ nia, doncs has de canviar d'estratÃ¨gia.
+I una de les estratÃ¨gies que es planteja Ã©s el que anomenen una desfibrilÂ·laciÃ³ dual, que vol dir que no desfibrilÂ·les amb dos pegats, sinÃ³ amb quatre.
+Dos pegats vol dir que descarregues en una direcciÃ³, entre el pegat A i el pegat B.
+Doncs quatre pegats voldria dir que desfibrilÂ·laries en dues direccions, de l'A al B i del C al D, per exemple.
+Ara el que s'estÃ  parlant ara n'hi diuen seqÃ¼encial, perquÃ¨ fa molta por de fer-la simultÃ nia i que et carreguis els desfibrilÂ·ladors,
+tot i que amb els experiments que hi ha ningÃº s'ha carregat desfibrilÂ·lador, perÃ² clar, cap fabricant et garanteix que no pugui passar.
+Carregar-te 20.000 euros d'aparell, doncs no li agrada a ningÃº, oi?
+Doncs sembla que la cosa... tambÃ© no descartem que d'aquÃ­ uns anys
+apareguin venedors venent-te desfibrilÂ·ladors amb quatre pegats.
+I que puguis desfibrilÂ·lar en dues direccions simultÃ niament diferents
+i llavors aixÃ² sembla que augmenta les possibilitats de retorn a circulaciÃ³ espontÃ nia.
 El tema de l'adrenalina dins l'aturada,
-que sabem que el ritme no desfibril·lable s'ha de fer tan aviat com sigui possible
-i el ritme desfibril·lable s'ha de fer després de bla, bla, bla, bla, bla...
-Doncs que això de l'adrenalina és probable que a futur veiem que l'adrenalina la fem servir menys
-en els ritmes desfibril·lables que no pas en els no desfibril·lables.
-En els no desfibril·lables té un altre caire això.
-Però coses que podem anar veient aquí.
+que sabem que el ritme no desfibrilÂ·lable s'ha de fer tan aviat com sigui possible
+i el ritme desfibrilÂ·lable s'ha de fer desprÃ©s de bla, bla, bla, bla, bla...
+Doncs que aixÃ² de l'adrenalina Ã©s probable que a futur veiem que l'adrenalina la fem servir menys
+en els ritmes desfibrilÂ·lables que no pas en els no desfibrilÂ·lables.
+En els no desfibrilÂ·lables tÃ© un altre caire aixÃ².
+PerÃ² coses que podem anar veient aquÃ­.
 Escoltant aquest tio, evidentment l'adrenalina poca.
-Després un altre, Mathieu Hediet, un francès que ens parlava d'intel·ligència artificial, drons i ambulàncies volants.
-Miraves això i dius, això és xauxa. Això és xauxa, no?
-Bueno, xauxa i no és tan xauxa.
-L'ús de la intel·ligència artificial sortia diverses vegades, és el tema de moda d'aquest any.
-Ara mateix no hi ha res que puguem dir que, uà, això és trencador, va fent xup-xup, l'olla va bullint aquí.
-Coses que sí que funcionen ja, i jo em vaig flipar bastant, l'entrega de desfibril·ladors per dron.
-Això que és una cosa que estava llegint i jo pensava, buà, pots comptar. Doncs ja ha passat.
-Hi havia un vídeo real de Suècia, nevat tot, un senyor que es va parar
+DesprÃ©s un altre, Mathieu Hediet, un francÃ¨s que ens parlava d'intelÂ·ligÃ¨ncia artificial, drons i ambulÃ ncies volants.
+Miraves aixÃ² i dius, aixÃ² Ã©s xauxa. AixÃ² Ã©s xauxa, no?
+Bueno, xauxa i no Ã©s tan xauxa.
+L'Ãºs de la intelÂ·ligÃ¨ncia artificial sortia diverses vegades, Ã©s el tema de moda d'aquest any.
+Ara mateix no hi ha res que puguem dir que, uÃ , aixÃ² Ã©s trencador, va fent xup-xup, l'olla va bullint aquÃ­.
+Coses que sÃ­ que funcionen ja, i jo em vaig flipar bastant, l'entrega de desfibrilÂ·ladors per dron.
+AixÃ² que Ã©s una cosa que estava llegint i jo pensava, buÃ , pots comptar. Doncs ja ha passat.
+Hi havia un vÃ­deo real de SuÃ¨cia, nevat tot, un senyor que es va parar
 palejant neu al pati de casa, una cosa bastant habitual,
 i li va arribar el DEA via dron, que el va despenjar amb un cable,
-i veies l'altre, el testimoni anant-lo a buscar, que semblava allà un pingüí,
-i va arribar el DEA no sé quants minuts abans que l'ambulància.
-Això ha passat. I és quelcom que... que em sembla que anirem veient.
-Ha d'estar alertat, eh, el que està allà al costat del pacient, perquè si estàs allà
-i veus arribar un aparell que et despenja un altre aparell, deus pensar, hòstia...
-Quan va començar a sortir això dels drons vaig pensar, va, home, va, això, uns flipats.
-Bé, doncs no.
-Clar, també és a Suècia. M'estic imaginant determinats llocs on arriba un dron amb un trasto
+i veies l'altre, el testimoni anant-lo a buscar, que semblava allÃ  un pingÃ¼Ã­,
+i va arribar el DEA no sÃ© quants minuts abans que l'ambulÃ ncia.
+AixÃ² ha passat. I Ã©s quelcom que... que em sembla que anirem veient.
+Ha d'estar alertat, eh, el que estÃ  allÃ  al costat del pacient, perquÃ¨ si estÃ s allÃ 
+i veus arribar un aparell que et despenja un altre aparell, deus pensar, hÃ²stia...
+Quan va comenÃ§ar a sortir aixÃ² dels drons vaig pensar, va, home, va, aixÃ², uns flipats.
+BÃ©, doncs no.
+Clar, tambÃ© Ã©s a SuÃ¨cia. M'estic imaginant determinats llocs on arriba un dron amb un trasto
 jo crec que el dron, el trasto, desapareix tot.
-Però bé, qui sap. És un tema, està allà. Està allà donant voltes.
-Jo diria que ho he vist, suposo que fins també experimental i tal, en tema de...
+PerÃ² bÃ©, qui sap. Ã‰s un tema, estÃ  allÃ . EstÃ  allÃ  donant voltes.
+Jo diria que ho he vist, suposo que fins tambÃ© experimental i tal, en tema de...
 amb socorristes a platges i mars i aquestes coses, no?, que te fan arribar
-alguna cosa flotant on hi ha la víctima.
- Sí, sí. Jo crec que això no trigarem.
-Després, això de l'ambulància voladora, bé, ara vaig pensar el mateix que vaig pensar en el moment amb el dels drons, vaig dir, ah, un flipat.
-Un flipat i tal. Doncs sí, sí, sí. Un flipat, però...
+alguna cosa flotant on hi ha la vÃ­ctima.
+ SÃ­, sÃ­. Jo crec que aixÃ² no trigarem.
+DesprÃ©s, aixÃ² de l'ambulÃ ncia voladora, bÃ©, ara vaig pensar el mateix que vaig pensar en el moment amb el dels drons, vaig dir, ah, un flipat.
+Un flipat i tal. Doncs sÃ­, sÃ­, sÃ­. Un flipat, perÃ²...
 Potser no tant, eh?
-Una ambulància tripulada o sense tripulació?
-Tripulada, però no necessàriament pilotada.
-O sigui, amb sanitaris però sense un tècnic que ho dirigeixi l'aparell? Això fa molta por, eh? Això...
-Moltíssima. Va presentar un parell de dissenys... O sigui, evidentment, hi ha molt powerpoint, eh?, molt disseny així...
-Però ja hi ha taxis... O sigui, potser no seria la paraula taxi,
-però aeronaus per volar dues persones a dins que et porti del punt A al punt B.
-Això ja no diré que existeix, perquè els prototips hi són i es belluguen i mouen gent.
+Una ambulÃ ncia tripulada o sense tripulaciÃ³?
+Tripulada, perÃ² no necessÃ riament pilotada.
+O sigui, amb sanitaris perÃ² sense un tÃ¨cnic que ho dirigeixi l'aparell? AixÃ² fa molta por, eh? AixÃ²...
+MoltÃ­ssima. Va presentar un parell de dissenys... O sigui, evidentment, hi ha molt powerpoint, eh?, molt disseny aixÃ­...
+PerÃ² ja hi ha taxis... O sigui, potser no seria la paraula taxi,
+perÃ² aeronaus per volar dues persones a dins que et porti del punt A al punt B.
+AixÃ² ja no dirÃ© que existeix, perquÃ¨ els prototips hi sÃ³n i es belluguen i mouen gent.
 O sigui, torna a ser una d'aquestes coses, igual que m'estic menjant el que vaig dir que els drons eren flipats,
-aquí ja estic moderant el meu llenguatge i no dic que no pugui passar.
-Clar, avantatges amb això, doncs imagina't.
-Ara quin és el problema que tenim, els helicòpters nostres que tenim són grossos.
-Terriblement capaços, però són grossos i difícils de...
-Bé, difícils. Jo no piloto mai un helicòpter per saber si és difícil o no, però veient com es belluga m'imagino que no ha de ser senzill, eh?
+aquÃ­ ja estic moderant el meu llenguatge i no dic que no pugui passar.
+Clar, avantatges amb aixÃ², doncs imagina't.
+Ara quin Ã©s el problema que tenim, els helicÃ²pters nostres que tenim sÃ³n grossos.
+Terriblement capaÃ§os, perÃ² sÃ³n grossos i difÃ­cils de...
+BÃ©, difÃ­cils. Jo no piloto mai un helicÃ²pter per saber si Ã©s difÃ­cil o no, perÃ² veient com es belluga m'imagino que no ha de ser senzill, eh?
 Portar-lo al lloc on a tu t'interessa.
-I aquí t'estan parlant de coses que són no gaire més grans que un cotxe i que poden arribar a tot arreu.
-No ho sé. No m'atreveixo a dir que no ho veurem. De moment segueixen sent uns flipats, però jo no estic dient que no ho veiem, això.
-Això pels més joves, eh? Pels sanitaris que són més joves, eh?
-Sí, sí. De totes maneres, pensa que cada any ens fan jubilar més tard, eh?
-Sí, sí, però quan en tinguis 69, te diguin que t'has de pujar amb un dron volador...
-No m'hi veig, no m'hi veig, però bé, qui sap, qui sap.
-Vinga, va, seguim. Després... bé, l'experiència del... Ara la cagaré. Del SAMUR de Madrid
-i ara és quan ho han fet els del SUMMA de Madrid i llavors ara, eh? Els de la capital em canegen.
-L'experiència que tenen amb el xoc hemorràgic extrahospitalari.
-Ells tenen capacitat de fer analítica dins de... Cada vegada que hi ha un sidral apareix allà Déu i sa mare
+I aquÃ­ t'estan parlant de coses que sÃ³n no gaire mÃ©s grans que un cotxe i que poden arribar a tot arreu.
+No ho sÃ©. No m'atreveixo a dir que no ho veurem. De moment segueixen sent uns flipats, perÃ² jo no estic dient que no ho veiem, aixÃ².
+AixÃ² pels mÃ©s joves, eh? Pels sanitaris que sÃ³n mÃ©s joves, eh?
+SÃ­, sÃ­. De totes maneres, pensa que cada any ens fan jubilar mÃ©s tard, eh?
+SÃ­, sÃ­, perÃ² quan en tinguis 69, te diguin que t'has de pujar amb un dron volador...
+No m'hi veig, no m'hi veig, perÃ² bÃ©, qui sap, qui sap.
+Vinga, va, seguim. DesprÃ©s... bÃ©, l'experiÃ¨ncia del... Ara la cagarÃ©. Del SAMUR de Madrid
+i ara Ã©s quan ho han fet els del SUMMA de Madrid i llavors ara, eh? Els de la capital em canegen.
+L'experiÃ¨ncia que tenen amb el xoc hemorrÃ gic extrahospitalari.
+Ells tenen capacitat de fer analÃ­tica dins de... Cada vegada que hi ha un sidral apareix allÃ  DÃ©u i sa mare
 i per un pacient tenen 10 tios i 4 cotxes. Una de les coses que poden fer amb tan desplegament,
-Tenen capacitat de fer una analítica ràpida allà al costat.
-I aquí ens parlava del PH i l'excés de base com a predictors de necessitat, de transfusió massiva o no.
-Bé, tenia el seu interès. Jo penso que en prehospitalària no crec que triguem massa anys a portar
+Tenen capacitat de fer una analÃ­tica rÃ pida allÃ  al costat.
+I aquÃ­ ens parlava del PH i l'excÃ©s de base com a predictors de necessitat, de transfusiÃ³ massiva o no.
+BÃ©, tenia el seu interÃ¨s. Jo penso que en prehospitalÃ ria no crec que triguem massa anys a portar
 algun equipament de point of care i poder prendre decisions in situ.
-Això veig més viable.
-El tema de portar sang és una altra de les xerrades d'aquest senyor, del Pepe, d'aquest americà
-de l'ús de sang total de tranexàmic i calci a les ferides exsanguinants.
-Que és un dels temes que vam parlar una miqueta amb la Jordina, en l'episodi que vam parlar de l'hemorràgia exsanguinant, no?, que és el tractament sistèmic.
-Bé, aquí parlen de sang total. Hòstia, la sang total jo ho veig difícil, però és un d'aquests temes que estan donant voltes per aquí.
-Si s'ha de portar sang o no a l'extrahospitalària i com hem de fer servir la sang en el tractament sistèmic de les hemorràgies.
-Calci quant s'ha de posar? Quin calci? El gluconat? El clorur càlcic?
-Això està donant voltes, també és interessant.
-Va, més xerrades.
-Una que em va semblar interessant d'un americà, que es titulava diu, necessitem un protocol d'ecografia
-per als pacients amb febre? Que així d'entrada dius, per què?
-Va semblar interessant. Clar, quan anem amb febre, doncs pensem en el que està constipat, oi?
-Però febres d'origen incert, se'n veuen unes quantes, especialment més en gent gran que en adults joves.
-Amb nens ja sabem que la febre és d'origen incert fins que tu et canses d'esperar i llavors surt per alguna banda.
-Aquest tio plantejava un protocol així, què miraria ell? I de fet ho té escrit en algun lloc.
+AixÃ² veig mÃ©s viable.
+El tema de portar sang Ã©s una altra de les xerrades d'aquest senyor, del Pepe, d'aquest americÃ 
+de l'Ãºs de sang total de tranexÃ mic i calci a les ferides exsanguinants.
+Que Ã©s un dels temes que vam parlar una miqueta amb la Jordina, en l'episodi que vam parlar de l'hemorrÃ gia exsanguinant, no?, que Ã©s el tractament sistÃ¨mic.
+BÃ©, aquÃ­ parlen de sang total. HÃ²stia, la sang total jo ho veig difÃ­cil, perÃ² Ã©s un d'aquests temes que estan donant voltes per aquÃ­.
+Si s'ha de portar sang o no a l'extrahospitalÃ ria i com hem de fer servir la sang en el tractament sistÃ¨mic de les hemorrÃ gies.
+Calci quant s'ha de posar? Quin calci? El gluconat? El clorur cÃ lcic?
+AixÃ² estÃ  donant voltes, tambÃ© Ã©s interessant.
+Va, mÃ©s xerrades.
+Una que em va semblar interessant d'un americÃ , que es titulava diu, necessitem un protocol d'ecografia
+per als pacients amb febre? Que aixÃ­ d'entrada dius, per quÃ¨?
+Va semblar interessant. Clar, quan anem amb febre, doncs pensem en el que estÃ  constipat, oi?
+PerÃ² febres d'origen incert, se'n veuen unes quantes, especialment mÃ©s en gent gran que en adults joves.
+Amb nens ja sabem que la febre Ã©s d'origen incert fins que tu et canses d'esperar i llavors surt per alguna banda.
+Aquest tio plantejava un protocol aixÃ­, quÃ¨ miraria ell? I de fet ho tÃ© escrit en algun lloc.
 Doncs clar, tenim febre, doncs jo aniria a mirar.
 Si tinc febre i tinc les parets de la bufeta del fel gruixuda
-i no sé què i tal, doncs hauria de sospitar que... Em va semblar interessant.
-Als metges que us agrada fer ecografia, jo em plantejaria fer-li un cop d'ull a això.
-No m'atreveixo a dir que això sigui trencador i que a partir d'ara t'entri un pacient amb febre
-i tu ja hi vagis amb l'ecògraf i ja facis diagnòstics així molons, però...
-Bé, és per tindre una sistemàtica de quin profit en pots treure l'eco si et trobes en un cas així.
-Sí, sí.
-Volia anar a veure unes xerrades després de procediments molons en reanimació
-Que si toracocentesi, que si no sé que i tal...
-Evidentment la sala estava plena, vaig arribar dos minuts tard i havien començat, la sala plena, ja no vaig... i vaig anar a veure'n una altra, perquè ja no hi podia entrar.
-Dels metges joves, eh? Jovent, també explicant coses.
-Després, un alemany ens parlava de triatge prehospitalari.
-Em vaig quedar amb la frase que el triatge prehospitalari dura uns minuts i a partir d'aquí se'n va a la merda.
-L'experiència que hi ha és que la gent tria una miqueta al principi, però a partir de cert moment
-és igual el que fas servir,  l'start, que fa servir el ten seconds no sé què, fas servir el ten seconds.
+i no sÃ© quÃ¨ i tal, doncs hauria de sospitar que... Em va semblar interessant.
+Als metges que us agrada fer ecografia, jo em plantejaria fer-li un cop d'ull a aixÃ².
+No m'atreveixo a dir que aixÃ² sigui trencador i que a partir d'ara t'entri un pacient amb febre
+i tu ja hi vagis amb l'ecÃ²graf i ja facis diagnÃ²stics aixÃ­ molons, perÃ²...
+BÃ©, Ã©s per tindre una sistemÃ tica de quin profit en pots treure l'eco si et trobes en un cas aixÃ­.
+SÃ­, sÃ­.
+Volia anar a veure unes xerrades desprÃ©s de procediments molons en reanimaciÃ³
+Que si toracocentesi, que si no sÃ© que i tal...
+Evidentment la sala estava plena, vaig arribar dos minuts tard i havien comenÃ§at, la sala plena, ja no vaig... i vaig anar a veure'n una altra, perquÃ¨ ja no hi podia entrar.
+Dels metges joves, eh? Jovent, tambÃ© explicant coses.
+DesprÃ©s, un alemany ens parlava de triatge prehospitalari.
+Em vaig quedar amb la frase que el triatge prehospitalari dura uns minuts i a partir d'aquÃ­ se'n va a la merda.
+L'experiÃ¨ncia que hi ha Ã©s que la gent tria una miqueta al principi, perÃ² a partir de cert moment
+Ã©s igual el que fas servir,  l'start, que fa servir el ten seconds no sÃ© quÃ¨, fas servir el ten seconds.
 A partir d'un cert moment ja no fas servir res. A partir d'un cert moment vas tirant les etiquetes i vinga, festa.
-Va explicar bastant quins diferents models de triatge que hi ha, perquè no només hi ha l'start, que és el que fem servir.
-Pels que els agrada això dels incidents de múltiples víctimes, aquí haguessin estat contents.
-Una altra xerrada d'un altre metge català expatriat dels Estats Units aquest
-que era les claus per al lideratge exitós.
+Va explicar bastant quins diferents models de triatge que hi ha, perquÃ¨ no nomÃ©s hi ha l'start, que Ã©s el que fem servir.
+Pels que els agrada aixÃ² dels incidents de mÃºltiples vÃ­ctimes, aquÃ­ haguessin estat contents.
+Una altra xerrada d'un altre metge catalÃ  expatriat dels Estats Units aquest
+que era les claus per al lideratge exitÃ³s.
 Evidentment tot molt... paraules rimbombants.
 A mi em va agradar una miqueta la idea. Aquest tio treballa a Harvard
-tio... hauria de dir eminent senyor, perquè per treballar a Harvard, diguem que no pot ser un pelacanyes.
-I explicava una miqueta l'experiència o com s'ho han manegat per un sistema
-estem parlant d'Estats Units, un sistema sanitari d'allà, res a veure amb el nostre,
-com un sistema dispers de molts centres diferents, amb competència entre ells
+tio... hauria de dir eminent senyor, perquÃ¨ per treballar a Harvard, diguem que no pot ser un pelacanyes.
+I explicava una miqueta l'experiÃ¨ncia o com s'ho han manegat per un sistema
+estem parlant d'Estats Units, un sistema sanitari d'allÃ , res a veure amb el nostre,
+com un sistema dispers de molts centres diferents, amb competÃ¨ncia entre ells
 com l'han anat reconvertint en un sistema en xarxa.
 Tenen el mateix problema que tenim nosaltres.
-Hi ha centres grans acadèmics que són els que generen professionals
-i els tenen i els poden anar triant i després d'una sèrie de centres a la comunitat
+Hi ha centres grans acadÃ¨mics que sÃ³n els que generen professionals
+i els tenen i els poden anar triant i desprÃ©s d'una sÃ¨rie de centres a la comunitat
 com que no formen professionals doncs tenen molts problemes per cobrir.
-Cadascú és del seu pare i de la seva mare, cadascú fa les coses d'una manera, t'envien els pacients així i allà...
-I el que han fet és fer una mena d'integració territorial. I explica el que els està costant, perquè els està costant un horror,
-Clar, imagina, ajuntar sis hospitals dels quals quatre són grans i cadascú... és un drama.
-I anava explicant aquí. I això també em va fer pensar vaig pensar, home, el que està dient no és una barbaritat.
-Penso en el sistema català. El sistema català són un gran prestador que és l'Institut Català de la Salut
-que té, em sembla que són set, no sé si són set o vuit grans hospitals de Catalunya tots acadèmics,
-tots molt grans, algun enorme i després hi ha uns quants hospitals
-acadèmics més que són d'altres entitats, totes públiques,
- i després tenim una dispersió de centres sanitaris més petits, cadascú del seu pare i de la seva mare
-i tots sabem que això és un festival.
+CadascÃº Ã©s del seu pare i de la seva mare, cadascÃº fa les coses d'una manera, t'envien els pacients aixÃ­ i allÃ ...
+I el que han fet Ã©s fer una mena d'integraciÃ³ territorial. I explica el que els estÃ  costant, perquÃ¨ els estÃ  costant un horror,
+Clar, imagina, ajuntar sis hospitals dels quals quatre sÃ³n grans i cadascÃº... Ã©s un drama.
+I anava explicant aquÃ­. I aixÃ² tambÃ© em va fer pensar vaig pensar, home, el que estÃ  dient no Ã©s una barbaritat.
+Penso en el sistema catalÃ . El sistema catalÃ  sÃ³n un gran prestador que Ã©s l'Institut CatalÃ  de la Salut
+que tÃ©, em sembla que sÃ³n set, no sÃ© si sÃ³n set o vuit grans hospitals de Catalunya tots acadÃ¨mics,
+tots molt grans, algun enorme i desprÃ©s hi ha uns quants hospitals
+acadÃ¨mics mÃ©s que sÃ³n d'altres entitats, totes pÃºbliques,
+ i desprÃ©s tenim una dispersiÃ³ de centres sanitaris mÃ©s petits, cadascÃº del seu pare i de la seva mare
+i tots sabem que aixÃ² Ã©s un festival.
 I em va fer pensar...
-I el problema és que cadascú mira pel seu, no?
-Sí, sí, sí. Evidentment, no tinc clar que sigui extrapolable el que parlava aquest home aquí, però allà plantejava coses
-coses de... això. De no anar cadascú pel seu compte, de començar a ajuntar.
-Va, xerrada següent també, metges joves, em tiren els metges joves.
-Qüestions digitals totes. Intel·ligència artificial de nou, que si intel·ligència artificial per detectar l'ictus,
-que si com ens ho farem ara que tothom va amb un watch d'aquests de l'Apple que et mira si tens una fibril·lació auricular o no.
-No vaig quedar-me amb cap conclusió clara, vaig anar escoltant coses,
-evidentment a partir d'ara, si tu tens una fibril·lació auricular et compraràs un iWatch de l'Apple
-i et vindrà un dia gent amb el que és que l'iWatch m'ha dit que, i si,
-ens farem un tip de riure amb el que l'iWatch li ha dit que està mort i parla amb tu.
-Sí, sí.
-Però  ens trobarem amb gent que ve amb un electro normal però que el seu watch li diu que ha tingut una fibril·lació auricular.
- O com ho farem amb aquests que estan amb una fibril·lació paroxismal els direm posa't l'iWatch aquest i si veus que...
-Podem arribar a això, podem arribar a dir si veus que fa 12 hores que estàs amb fibril·lació auricular...
+I el problema Ã©s que cadascÃº mira pel seu, no?
+SÃ­, sÃ­, sÃ­. Evidentment, no tinc clar que sigui extrapolable el que parlava aquest home aquÃ­, perÃ² allÃ  plantejava coses
+coses de... aixÃ². De no anar cadascÃº pel seu compte, de comenÃ§ar a ajuntar.
+Va, xerrada segÃ¼ent tambÃ©, metges joves, em tiren els metges joves.
+QÃ¼estions digitals totes. IntelÂ·ligÃ¨ncia artificial de nou, que si intelÂ·ligÃ¨ncia artificial per detectar l'ictus,
+que si com ens ho farem ara que tothom va amb un watch d'aquests de l'Apple que et mira si tens una fibrilÂ·laciÃ³ auricular o no.
+No vaig quedar-me amb cap conclusiÃ³ clara, vaig anar escoltant coses,
+evidentment a partir d'ara, si tu tens una fibrilÂ·laciÃ³ auricular et comprarÃ s un iWatch de l'Apple
+i et vindrÃ  un dia gent amb el que Ã©s que l'iWatch m'ha dit que, i si,
+ens farem un tip de riure amb el que l'iWatch li ha dit que estÃ  mort i parla amb tu.
+SÃ­, sÃ­.
+PerÃ²  ens trobarem amb gent que ve amb un electro normal perÃ² que el seu watch li diu que ha tingut una fibrilÂ·laciÃ³ auricular.
+ O com ho farem amb aquests que estan amb una fibrilÂ·laciÃ³ paroxismal els direm posa't l'iWatch aquest i si veus que...
+Podem arribar a aixÃ², podem arribar a dir si veus que fa 12 hores que estÃ s amb fibrilÂ·laciÃ³ auricular...
  Pren-te les pastilletes.
-Tu mateix, eh? Aquí tens les fleques i et comences a prendre el Pradaxa.
-Coses així, clar, això ens canviarà una miqueta com estem fent les coses.
-Parlo futur perquè no van dir res així que em semblés... que digués Uala! Això ho haig d'apuntar.
-Això de la detecció del l'ictus torna a ser això mateix, eh?
-Intel·ligència artificial per tot arreu però jo no acabo de tenir clar que vagi millor que un humà
-Pot ajudar? No dic que no però no ho acabo de veure encara. D'aquí uns anys en tornarem a parlar probablement, eh?
-Va, després, què més?
-Ja ens anem a l'últim dia. Les últimes xerrades de l'últim dia.
-Ja us podeu imaginar com estava el personal a la primera hora del matí.
+Tu mateix, eh? AquÃ­ tens les fleques i et comences a prendre el Pradaxa.
+Coses aixÃ­, clar, aixÃ² ens canviarÃ  una miqueta com estem fent les coses.
+Parlo futur perquÃ¨ no van dir res aixÃ­ que em semblÃ©s... que diguÃ©s Uala! AixÃ² ho haig d'apuntar.
+AixÃ² de la detecciÃ³ del l'ictus torna a ser aixÃ² mateix, eh?
+IntelÂ·ligÃ¨ncia artificial per tot arreu perÃ² jo no acabo de tenir clar que vagi millor que un humÃ 
+Pot ajudar? No dic que no perÃ² no ho acabo de veure encara. D'aquÃ­ uns anys en tornarem a parlar probablement, eh?
+Va, desprÃ©s, quÃ¨ mÃ©s?
+Ja ens anem a l'Ãºltim dia. Les Ãºltimes xerrades de l'Ãºltim dia.
+Ja us podeu imaginar com estava el personal a la primera hora del matÃ­.
 Els anaves despertant tu, no?
 Doncs mira, algun anava que estava una miqueta afectat, eh?
-Vaig anar a una sessió de toxicologia perquè feien una xerrada de la intoxicació per bolets que la feia un italià.
-Els vas aconsellar que s'escoltessin el nostre pòdcast?
-Hòstia, els hagués hagut de dir que necessitaven un traductor també, eh?
-Però sí que em va cridar l'atenció una cosa, eh? D'aquests italians. Així com nosaltres, l'Àngels, l'episodi anterior,
-El 28, l'especial d'intoxicació per bolets. Ens parlava de la silibinina que...
-si sospites intoxicació per amanitines, vinga silibinina, fot-li ja, i sense por.
-De fet, ja el meu hospital la tinc localitzada, eh? Ja sé on és, a l'armariet, allà a la farmàcia, la foto, que és aquesta caixa, això.
-Doncs aquest, sí, la silibinina sí, però com que sembla que a Itàlia no és un medicament que tinguin tan a l'abast,
-doncs penicil·lina, molta.
-Fan la penicil·lina g-sòdica.
-Crec... No me'n recordo ara quina fan servir. Però vaig pensar, mira, nosaltres tenim silibinina, eh?
-Evidentment no va pas dir que s'hagués de fer penicil·lina, però en el seu historial, diguem, no la tenien tan a l'abast, eh?
-I ja per acabar el dia, doncs mira, l'última sessió de...
-dominar les estratègies fent servir la millor evidència. O sigui, bàsicament,
-venien senyors a dir-te que de tot el que fem, què és millor i què és pitjor.
-Un xicot francès ens parlava de fer servir ecografia
-o altres alternatives d'imatge per aconseguir l'accés intravenós.
-Nosaltres també n'hem parlat, d'això, eh? De l'accés venós ecoguiat. En vam parlar amb la Laia.
-La Laia Salleres, sí.
-Fa... això és la primera temporada, no sé quin episodi, set, em sembla, no me'n recordo, sis o set, ja no me'n recordo.
+Vaig anar a una sessiÃ³ de toxicologia perquÃ¨ feien una xerrada de la intoxicaciÃ³ per bolets que la feia un italiÃ .
+Els vas aconsellar que s'escoltessin el nostre pÃ²dcast?
+HÃ²stia, els haguÃ©s hagut de dir que necessitaven un traductor tambÃ©, eh?
+PerÃ² sÃ­ que em va cridar l'atenciÃ³ una cosa, eh? D'aquests italians. AixÃ­ com nosaltres, l'Ã€ngels, l'episodi anterior,
+El 28, l'especial d'intoxicaciÃ³ per bolets. Ens parlava de la silibinina que...
+si sospites intoxicaciÃ³ per amanitines, vinga silibinina, fot-li ja, i sense por.
+De fet, ja el meu hospital la tinc localitzada, eh? Ja sÃ© on Ã©s, a l'armariet, allÃ  a la farmÃ cia, la foto, que Ã©s aquesta caixa, aixÃ².
+Doncs aquest, sÃ­, la silibinina sÃ­, perÃ² com que sembla que a ItÃ lia no Ã©s un medicament que tinguin tan a l'abast,
+doncs penicilÂ·lina, molta.
+Fan la penicilÂ·lina g-sÃ²dica.
+Crec... No me'n recordo ara quina fan servir. PerÃ² vaig pensar, mira, nosaltres tenim silibinina, eh?
+Evidentment no va pas dir que s'haguÃ©s de fer penicilÂ·lina, perÃ² en el seu historial, diguem, no la tenien tan a l'abast, eh?
+I ja per acabar el dia, doncs mira, l'Ãºltima sessiÃ³ de...
+dominar les estratÃ¨gies fent servir la millor evidÃ¨ncia. O sigui, bÃ sicament,
+venien senyors a dir-te que de tot el que fem, quÃ¨ Ã©s millor i quÃ¨ Ã©s pitjor.
+Un xicot francÃ¨s ens parlava de fer servir ecografia
+o altres alternatives d'imatge per aconseguir l'accÃ©s intravenÃ³s.
+Nosaltres tambÃ© n'hem parlat, d'aixÃ², eh? De l'accÃ©s venÃ³s ecoguiat. En vam parlar amb la Laia.
+La Laia Salleres, sÃ­.
+Fa... aixÃ² Ã©s la primera temporada, no sÃ© quin episodi, set, em sembla, no me'n recordo, sis o set, ja no me'n recordo.
 Ens va parlar... el que ens va comentar la Laia, doncs que si...
-fer servir ecografia per a gent que no és difícil de punxar no té cap sentit,
-i fer-la servir d'entrada amb els que són molt difícils de punxar, doncs sí.
-Va fer servir una escala de valoració de via venosa difícil
-que no és l'ADICAVE que va publicar la Laia. Era una altra, em sembla que també ens ho havia comentat ella.
-Les altres alternatives d'imatge són aquests detectors d'infrarojos, em sembla que són, que després et projecten a sobre el dibuix de...
-de l'arbre venós, no sé si això algú ha vist les imatges et projecta en fosforito allà per on passa la vena.
-Em sembla que això no... et senyala venes que vés a saber quina mida tenen
-i vés a saber quina profunditat estan.
+fer servir ecografia per a gent que no Ã©s difÃ­cil de punxar no tÃ© cap sentit,
+i fer-la servir d'entrada amb els que sÃ³n molt difÃ­cils de punxar, doncs sÃ­.
+Va fer servir una escala de valoraciÃ³ de via venosa difÃ­cil
+que no Ã©s l'ADICAVE que va publicar la Laia. Era una altra, em sembla que tambÃ© ens ho havia comentat ella.
+Les altres alternatives d'imatge sÃ³n aquests detectors d'infrarojos, em sembla que sÃ³n, que desprÃ©s et projecten a sobre el dibuix de...
+de l'arbre venÃ³s, no sÃ© si aixÃ² algÃº ha vist les imatges et projecta en fosforito allÃ  per on passa la vena.
+Em sembla que aixÃ² no... et senyala venes que vÃ©s a saber quina mida tenen
+i vÃ©s a saber quina profunditat estan.
 Em sembla que no acaba de... no acaba de triomfar aquest estri.
-Jo que veient això em veia capaç de posar una via i veig que no serà possible.
-Les fàcils, evidentment, però és que si són fàcils no necessites això.
-Sí, sí.
-I aquí el resum de totes les xerrades, qui tingui algun interès d'alguna d'aquestes
-que he explicat doncs que ens ho digui al grup de Telegram, perquè no ho hem dit, però tenim un grup de Telegram
-i li passaré les xerrades, l'àudio, perquè no hi ha diàpos i tot això.
-Pel que ens has explicat, m'ha cridat l'atenció que hi havia força, per el que has dit, força ponent francès.
-No sé si és per la situació geogràfica a pocs quilòmetres.
-Com a la cursa de motos, igual, de Montmeló.
-I després el... Jo ho vaig intentar seguir una miqueta per les xarxes socials perquè quan hi ha congressos així
-hi ha molta repercussió, per exemple, a Twitter o X, hi ha molta piulada sobre...
-quan hi ha un tema. I d'aquest congrés, la veritat és que... potser no ho vaig mirar quan ho havia de mirar,
-però és que em costava trobar gent que penges imatges, fotos, algun vídeo
+Jo que veient aixÃ² em veia capaÃ§ de posar una via i veig que no serÃ  possible.
+Les fÃ cils, evidentment, perÃ² Ã©s que si sÃ³n fÃ cils no necessites aixÃ².
+SÃ­, sÃ­.
+I aquÃ­ el resum de totes les xerrades, qui tingui algun interÃ¨s d'alguna d'aquestes
+que he explicat doncs que ens ho digui al grup de Telegram, perquÃ¨ no ho hem dit, perÃ² tenim un grup de Telegram
+i li passarÃ© les xerrades, l'Ã udio, perquÃ¨ no hi ha diÃ pos i tot aixÃ².
+Pel que ens has explicat, m'ha cridat l'atenciÃ³ que hi havia forÃ§a, per el que has dit, forÃ§a ponent francÃ¨s.
+No sÃ© si Ã©s per la situaciÃ³ geogrÃ fica a pocs quilÃ²metres.
+Com a la cursa de motos, igual, de MontmelÃ³.
+I desprÃ©s el... Jo ho vaig intentar seguir una miqueta per les xarxes socials perquÃ¨ quan hi ha congressos aixÃ­
+hi ha molta repercussiÃ³, per exemple, a Twitter o X, hi ha molta piulada sobre...
+quan hi ha un tema. I d'aquest congrÃ©s, la veritat Ã©s que... potser no ho vaig mirar quan ho havia de mirar,
+perÃ² Ã©s que em costava trobar gent que penges imatges, fotos, algun vÃ­deo
 i coses, i vaig trobar molt poca cosa.
-No ho sé, aquí no devia haver-hi premi al més piulador de tots, suposo, i no sé, potser no tenien ningú...
-dedicant-se. Si que hi havia algú de les xarxes, perquè cada dia hi havia el compte d'aquesta gent,
-però clar, aquí necessites tenir piuladors compulsius, aquests que van tot el dia fotent-li allà el...
-Sí, perquè, per exemple, aquest resum que ens has fet, jo gairebé, quan hi ha algun congrés
-per aquí o no sé què, jo gairebé el puc anar seguint. Hòstia, està... avui parla no sé qui, avui parla no sé què sobre allò
-i algú penja la diapo de resum de la seva ponència, pum, te la pengen.
-I ja pots anar llegint com ens has explicat tu. Però, en canvi, en aquest congrés europeu a mi em va costar molt, no vaig veure res.
-Doncs mira, això si fóssim de la Junta els hi podríem dir. Nens, què passa?
+No ho sÃ©, aquÃ­ no devia haver-hi premi al mÃ©s piulador de tots, suposo, i no sÃ©, potser no tenien ningÃº...
+dedicant-se. Si que hi havia algÃº de les xarxes, perquÃ¨ cada dia hi havia el compte d'aquesta gent,
+perÃ² clar, aquÃ­ necessites tenir piuladors compulsius, aquests que van tot el dia fotent-li allÃ  el...
+SÃ­, perquÃ¨, per exemple, aquest resum que ens has fet, jo gairebÃ©, quan hi ha algun congrÃ©s
+per aquÃ­ o no sÃ© quÃ¨, jo gairebÃ© el puc anar seguint. HÃ²stia, estÃ ... avui parla no sÃ© qui, avui parla no sÃ© quÃ¨ sobre allÃ²
+i algÃº penja la diapo de resum de la seva ponÃ¨ncia, pum, te la pengen.
+I ja pots anar llegint com ens has explicat tu. PerÃ², en canvi, en aquest congrÃ©s europeu a mi em va costar molt, no vaig veure res.
+Doncs mira, aixÃ² si fÃ³ssim de la Junta els hi podrÃ­em dir. Nens, quÃ¨ passa?
 Que volem un feedback, els hi farem un feedback.
-Doncs ja està, jo ja acabo aquí. M'hagués agradat trobar-me amb més gent coneguda,
-vaig anar-hi amb un company de feina, però realment vaig quedar bastant sorprès amb la poca gent local que hi havia,
-suposo que és això, que quan la gent local se'n va adonar, doncs ja valia una pasta gansa,
-i van dir: saps què? em guardo els calés per anar al Congrés de la Societat Europea de Reanimació que fan a Barcelona.
-De fet, probablement quan publiquem aquest episodi ja l'hauran fet a Barcelona també.
-Suposo que hi haurà més locals
-Molt bé. Molt bé, moltes gràcies.
-Continuem amb la secció següent que és el Menys és Més.
+Doncs ja estÃ , jo ja acabo aquÃ­. M'haguÃ©s agradat trobar-me amb mÃ©s gent coneguda,
+vaig anar-hi amb un company de feina, perÃ² realment vaig quedar bastant sorprÃ¨s amb la poca gent local que hi havia,
+suposo que Ã©s aixÃ², que quan la gent local se'n va adonar, doncs ja valia una pasta gansa,
+i van dir: saps quÃ¨? em guardo els calÃ©s per anar al CongrÃ©s de la Societat Europea de ReanimaciÃ³ que fan a Barcelona.
+De fet, probablement quan publiquem aquest episodi ja l'hauran fet a Barcelona tambÃ©.
+Suposo que hi haurÃ  mÃ©s locals
+Molt bÃ©. Molt bÃ©, moltes grÃ cies.
+Continuem amb la secciÃ³ segÃ¼ent que Ã©s el Menys Ã©s MÃ©s.
 Vinga, va.
-Jo tenia preparat, és un document que es diu No Hacer en Salud Mental,
-i és un document de la SEMFIC, Societat Espanyola de Medicina Familiar i Comunitària,
+Jo tenia preparat, Ã©s un document que es diu No Hacer en Salud Mental,
+i Ã©s un document de la SEMFIC, Societat Espanyola de Medicina Familiar i ComunitÃ ria,
 que van publicar ara, aquest del 2023, em sembla que era l'agost o setembre, ara no me'n recordo,
-i precisament és això, és un recull de recomanacions de coses que no hem de fer en temes de salut mental.
-És un document que tenen penjat públic a la pàgina web de la SEMFIC,
-que ja posarem l'enllaç en el blog de l'EMPodCat,
-i bé, són 15 o 16 recomanacions que lògicament estan orientades a atenció primària,
-però sí que hi ha alguna de les recomanacions, que ara us llegiré el titular,
-i us diré alguna cosa d'algunes d'elles, perquè sí que a nivell d'urgències podríem almenys tindre-ho present,
-i sàpiguer que això és important. Per exemple, la primera que ens diuen, de No Hacer en Salud Mental,
-és no utilitzar etiquetes diagnòstiques de manera inicial en un pacient que consulta per malestar emocional.
-És a dir, quan tenim algú que ve per algun malestar psíquic,
+i precisament Ã©s aixÃ², Ã©s un recull de recomanacions de coses que no hem de fer en temes de salut mental.
+Ã‰s un document que tenen penjat pÃºblic a la pÃ gina web de la SEMFIC,
+que ja posarem l'enllaÃ§ en el blog de l'EMPodCat,
+i bÃ©, sÃ³n 15 o 16 recomanacions que lÃ²gicament estan orientades a atenciÃ³ primÃ ria,
+perÃ² sÃ­ que hi ha alguna de les recomanacions, que ara us llegirÃ© el titular,
+i us dirÃ© alguna cosa d'algunes d'elles, perquÃ¨ sÃ­ que a nivell d'urgÃ¨ncies podrÃ­em almenys tindre-ho present,
+i sÃ piguer que aixÃ² Ã©s important. Per exemple, la primera que ens diuen, de No Hacer en Salud Mental,
+Ã©s no utilitzar etiquetes diagnÃ²stiques de manera inicial en un pacient que consulta per malestar emocional.
+Ã‰s a dir, quan tenim algÃº que ve per algun malestar psÃ­quic,
 un patiment emocional de problemes de la vida quotidiana, anar molt amb compte a posar-hi etiquetes,
-perquè els diagnòstics són necessaris quan són necessaris, però si no és absolutament necessari,
-com tot en la medicina, té els seus efectes secundaris,
-i per tant, anar amb compte quan poses un diagnòstic que estàs posant una etiqueta,
+perquÃ¨ els diagnÃ²stics sÃ³n necessaris quan sÃ³n necessaris, perÃ² si no Ã©s absolutament necessari,
+com tot en la medicina, tÃ© els seus efectes secundaris,
+i per tant, anar amb compte quan poses un diagnÃ²stic que estÃ s posant una etiqueta,
 que si no la necessitava aquella etiqueta, el pacient en pot sortir perjudicat.
-I això passa molt, molt habitualment.
-Això que dius ara, que passa molt, jo, de l'únic diagnòstic que em sé a l'ICD-9, és el 300.00.
-Exacte, jo també, si.
-I de cap altre. És molt sospitós.
-Per alguna cosa saps aquest, i no els altres, clar, perquè l'has vist més vegades.
-En cada una d'aquestes recomanacions, ells te fan un petit resumet de 5 línies,
-i després te l'expliquen, i després hi ha com mig foli que et van explicant per què t'expliquen aquesta recomanació,
-la bibliografia, i bé, en un espai d'un foli t'expliquen aquella recomanació i te queda molt clar.
-Jo us dic només el titular, i ja està. Però que val la pena que qui tingui interès que se'l miri,
-perquè el tema de salut mental sempre ha sigut molt important, i cada vegada ho serà més, i a urgències,
-com tot el que passa a la vida, a urgències també ho veiem, i de vegades accentuat.
-Una altra recomanació va dirigida a la població infanto-juvenil,
-i és de no minimitzar els símptomes i la seva repercussió en salut mental de la població infantojuvenil,
-perquè han vist que moltes vegades no reben el tractament adequat, o no reben l'atenció que cal,
-perquè la forma de presentació dels símptomes en gent jove o nens
-és peculiar, la forma de fer l'entrevista clínica també és peculiar,
-i moltes vegades tenim la tendència de minimitzar aquests símptomes, i això pot tindre repercussions.
-També, per exemple, no obviar el consum de substàncies
+I aixÃ² passa molt, molt habitualment.
+AixÃ² que dius ara, que passa molt, jo, de l'Ãºnic diagnÃ²stic que em sÃ© a l'ICD-9, Ã©s el 300.00.
+Exacte, jo tambÃ©, si.
+I de cap altre. Ã‰s molt sospitÃ³s.
+Per alguna cosa saps aquest, i no els altres, clar, perquÃ¨ l'has vist mÃ©s vegades.
+En cada una d'aquestes recomanacions, ells te fan un petit resumet de 5 lÃ­nies,
+i desprÃ©s te l'expliquen, i desprÃ©s hi ha com mig foli que et van explicant per quÃ¨ t'expliquen aquesta recomanaciÃ³,
+la bibliografia, i bÃ©, en un espai d'un foli t'expliquen aquella recomanaciÃ³ i te queda molt clar.
+Jo us dic nomÃ©s el titular, i ja estÃ . PerÃ² que val la pena que qui tingui interÃ¨s que se'l miri,
+perquÃ¨ el tema de salut mental sempre ha sigut molt important, i cada vegada ho serÃ  mÃ©s, i a urgÃ¨ncies,
+com tot el que passa a la vida, a urgÃ¨ncies tambÃ© ho veiem, i de vegades accentuat.
+Una altra recomanaciÃ³ va dirigida a la poblaciÃ³ infanto-juvenil,
+i Ã©s de no minimitzar els sÃ­mptomes i la seva repercussiÃ³ en salut mental de la poblaciÃ³ infantojuvenil,
+perquÃ¨ han vist que moltes vegades no reben el tractament adequat, o no reben l'atenciÃ³ que cal,
+perquÃ¨ la forma de presentaciÃ³ dels sÃ­mptomes en gent jove o nens
+Ã©s peculiar, la forma de fer l'entrevista clÃ­nica tambÃ© Ã©s peculiar,
+i moltes vegades tenim la tendÃ¨ncia de minimitzar aquests sÃ­mptomes, i aixÃ² pot tindre repercussions.
+TambÃ©, per exemple, no obviar el consum de substÃ ncies
 quan fas una anamnesi del pacient que consulta per problemes de salut mental.
-És a dir, el tema de salut mental i consum de substàncies, de tòxics, té una relació bidireccional,
-vull dir, una cosa està relacionada amb l'altra, i si consumeixes tòxics tens problemes mentals,
-i si tens problemes mentals també està més relacionat amb el consum de tòxics.
+Ã‰s a dir, el tema de salut mental i consum de substÃ ncies, de tÃ²xics, tÃ© una relaciÃ³ bidireccional,
+vull dir, una cosa estÃ  relacionada amb l'altra, i si consumeixes tÃ²xics tens problemes mentals,
+i si tens problemes mentals tambÃ© estÃ  mÃ©s relacionat amb el consum de tÃ²xics.
 Per tant, sempre que et vingui un pacient amb problemes de salut mental,
-no t'oblidis de preguntar i deixar a la història si hi ha algun problema d'abús de substàncies,
-perquè, potser tu en aquell moment, a urgències, a part d'una recomanació ràpida, no pots fer gran cosa més,
-però el seu metge de capçalera sí que ho pot veure i fer-hi alguna cosa.
-Fer-ho sistemàticament, preguntar-ho.
-Per exemple, un altre era no ometre l'abordatge de la ideació suïcida en qualsevol persona que ho consulta per símptomes depressius.
-De fet, ja ho sabem, el suïcidi és la primera causa de mort externa, accidental o no natural a Espanya,
-i se sap que molts dels pacients que acaben suïcidant-se,
-el 50% han consultat el mes previ al seu metge de capçalera o han fet algun tipus d'interacció amb el sistema sanitari.
+no t'oblidis de preguntar i deixar a la histÃ²ria si hi ha algun problema d'abÃºs de substÃ ncies,
+perquÃ¨, potser tu en aquell moment, a urgÃ¨ncies, a part d'una recomanaciÃ³ rÃ pida, no pots fer gran cosa mÃ©s,
+perÃ² el seu metge de capÃ§alera sÃ­ que ho pot veure i fer-hi alguna cosa.
+Fer-ho sistemÃ ticament, preguntar-ho.
+Per exemple, un altre era no ometre l'abordatge de la ideaciÃ³ suÃ¯cida en qualsevol persona que ho consulta per sÃ­mptomes depressius.
+De fet, ja ho sabem, el suÃ¯cidi Ã©s la primera causa de mort externa, accidental o no natural a Espanya,
+i se sap que molts dels pacients que acaben suÃ¯cidant-se,
+el 50% han consultat el mes previ al seu metge de capÃ§alera o han fet algun tipus d'interacciÃ³ amb el sistema sanitari.
 Per tant, sempre que tinguis un pacient  amb problemes depressius,
-no deixis de preguntar-li si ha tingut ideació suïcida.
-Què més?
-Una altra cosa de no fer és no diagnosticar un problema de salut mental sense abans haver descartat prèviament les causes orgàniques.
-Ja ho sabíem, però suposo que tothom té experiències
-i jo n'he vist en primera persona de dir, hòstia, aquesta persona porta un mes
-amb aquest problema d'ansietat i acabar morint a urgències.
-Això ho he vist i segurament deu passar... si ho he vist és que deu passar bastant sovint.
+no deixis de preguntar-li si ha tingut ideaciÃ³ suÃ¯cida.
+QuÃ¨ mÃ©s?
+Una altra cosa de no fer Ã©s no diagnosticar un problema de salut mental sense abans haver descartat prÃ¨viament les causes orgÃ niques.
+Ja ho sabÃ­em, perÃ² suposo que tothom tÃ© experiÃ¨ncies
+i jo n'he vist en primera persona de dir, hÃ²stia, aquesta persona porta un mes
+amb aquest problema d'ansietat i acabar morint a urgÃ¨ncies.
+AixÃ² ho he vist i segurament deu passar... si ho he vist Ã©s que deu passar bastant sovint.
 I no un mes.
 Exacte, i menys dies, clar.
-Jo m'atreviria a dir que el pitjor que et pot passar és tenir una etiqueta de salut mental i que et xunguis.
-Això ha de ser dramàtic perquè tot serà: està ansiós
-i després et sortirà el teu xoc sèptic o el que vingui darrere, perquè...
-Sí, sí, sí, em sembla que en aquest document crec que haver-ho llegit també això de pacients amb trastorns mentals i tal, doncs,
-que moltes vegades és més difícil descartar patologia orgànica i tal perquè s'atribueix molt a temes mentals i no orgànics.
-Què més? Me'n queden un parell.
-No prescriure benzos sense abans considerar la seva semivida i el perfil clínic del pacient.
-Això a urgències ens pot passar molt, no?
-Jo, potser sí a urgències, lògicament, sí que faig una indicació a urgències de benzos,
-però prescriure-ho allò, donar una recepta de benzodiazepines crec que no ho he fet mai a la meva vida
-perquè penso que no tinc la capacitat de conèixer el pacient en aquell moment com per fer una prescripció
-durant 15 dies d'una benzo, com penso que ho ha de fer el seu metge de capçalera.
-Anar amb compte perquè el consum de benzodiazepines i de qualsevol ansiolític a Espanya
-és molt important i cada vegada més, o sigui, molt freqüent
-i això porta... sí que pot ser necessari en molts casos,
-però són medicaments que van associats a moltes efectes secundaris, de caigudes, fractures,
-accidents de tràfic, tenir més risc de deteriorament cognitiu,
-temes de tolerància, dependència, síndromes d'abstinència, és important.
-Què més?
-Ah, sí, el no subestimar el risc cardiovascular
-en pacients que estan en tractament antipsicòtic, perquè sí que s'ha vist que els neurolèptics,
-els fàrmacs aquests s'associen a un augment del risc cardiovascular i de mortalitat global de les persones que el prenen.
-Per tant, bé, és un factor de risc més, no?
-Per tant, si et ve algú amb dolor toràcic o alguna clínica cardiovascular i
-pren neurolèptics antipsicòtics,
-doncs la probabilitat que allò sigui un síndrome coronari pot estar augmentada,
-perquè, òbviament, això hi ha el trombombolisme venós, els accidents cerebrovasculars,
-la mort sobtada d'origen cardíac associada a una prolongació... a un QT llarg,
-això és el que fan... efectes secundaris dels neurolèptics.
-I l'última que us dic és no desprescriure antidepressius de forma abrupta
-per evitar el síndrome de discontinuació, de retirada.
-Això sí que ens pot passar a urgències, no?
-Gent que pren fàrmacs antidepressius i que els ingressem
+Jo m'atreviria a dir que el pitjor que et pot passar Ã©s tenir una etiqueta de salut mental i que et xunguis.
+AixÃ² ha de ser dramÃ tic perquÃ¨ tot serÃ : estÃ  ansiÃ³s
+i desprÃ©s et sortirÃ  el teu xoc sÃ¨ptic o el que vingui darrere, perquÃ¨...
+SÃ­, sÃ­, sÃ­, em sembla que en aquest document crec que haver-ho llegit tambÃ© aixÃ² de pacients amb trastorns mentals i tal, doncs,
+que moltes vegades Ã©s mÃ©s difÃ­cil descartar patologia orgÃ nica i tal perquÃ¨ s'atribueix molt a temes mentals i no orgÃ nics.
+QuÃ¨ mÃ©s? Me'n queden un parell.
+No prescriure benzos sense abans considerar la seva semivida i el perfil clÃ­nic del pacient.
+AixÃ² a urgÃ¨ncies ens pot passar molt, no?
+Jo, potser sÃ­ a urgÃ¨ncies, lÃ²gicament, sÃ­ que faig una indicaciÃ³ a urgÃ¨ncies de benzos,
+perÃ² prescriure-ho allÃ², donar una recepta de benzodiazepines crec que no ho he fet mai a la meva vida
+perquÃ¨ penso que no tinc la capacitat de conÃ¨ixer el pacient en aquell moment com per fer una prescripciÃ³
+durant 15 dies d'una benzo, com penso que ho ha de fer el seu metge de capÃ§alera.
+Anar amb compte perquÃ¨ el consum de benzodiazepines i de qualsevol ansiolÃ­tic a Espanya
+Ã©s molt important i cada vegada mÃ©s, o sigui, molt freqÃ¼ent
+i aixÃ² porta... sÃ­ que pot ser necessari en molts casos,
+perÃ² sÃ³n medicaments que van associats a moltes efectes secundaris, de caigudes, fractures,
+accidents de trÃ fic, tenir mÃ©s risc de deteriorament cognitiu,
+temes de tolerÃ ncia, dependÃ¨ncia, sÃ­ndromes d'abstinÃ¨ncia, Ã©s important.
+QuÃ¨ mÃ©s?
+Ah, sÃ­, el no subestimar el risc cardiovascular
+en pacients que estan en tractament antipsicÃ²tic, perquÃ¨ sÃ­ que s'ha vist que els neurolÃ¨ptics,
+els fÃ rmacs aquests s'associen a un augment del risc cardiovascular i de mortalitat global de les persones que el prenen.
+Per tant, bÃ©, Ã©s un factor de risc mÃ©s, no?
+Per tant, si et ve algÃº amb dolor torÃ cic o alguna clÃ­nica cardiovascular i
+pren neurolÃ¨ptics antipsicÃ²tics,
+doncs la probabilitat que allÃ² sigui un sÃ­ndrome coronari pot estar augmentada,
+perquÃ¨, Ã²bviament, aixÃ² hi ha el trombombolisme venÃ³s, els accidents cerebrovasculars,
+la mort sobtada d'origen cardÃ­ac associada a una prolongaciÃ³... a un QT llarg,
+aixÃ² Ã©s el que fan... efectes secundaris dels neurolÃ¨ptics.
+I l'Ãºltima que us dic Ã©s no desprescriure antidepressius de forma abrupta
+per evitar el sÃ­ndrome de discontinuaciÃ³, de retirada.
+AixÃ² sÃ­ que ens pot passar a urgÃ¨ncies, no?
+Gent que pren fÃ rmacs antidepressius i que els ingressem
 i per algun motiu no els hi prescrivim, o sigui, no els hi pautem
-i al millor hi ingressen i es passen fins que no revisen la teva prescripció a planta i això,  al millor poden passar...
-I moltes vegades coses que fem urgències, encara que les fem malament, després es perpetuen a planta.
-Aleshores, si no prescrius l'antidepressiu, tens el risc que no li prescriguin el dia següent
+i al millor hi ingressen i es passen fins que no revisen la teva prescripciÃ³ a planta i aixÃ²,  al millor poden passar...
+I moltes vegades coses que fem urgÃ¨ncies, encara que les fem malament, desprÃ©s es perpetuen a planta.
+Aleshores, si no prescrius l'antidepressiu, tens el risc que no li prescriguin el dia segÃ¼ent
 i aquella persona que porta anys prenent aquell medicament pot passar una setmana sense aquell medicament
-que s'hauria d'haver retirat de forma molt lenta i això pot generar problemes per al pacient.
-I ja està, llegiu-vos aquest document perquè es llegeix molt ràpid, són, no sé si són quinze pàgines o alguna cosa així,
-i cada una d'aquestes recomanacions de no fer va molt ben explicada, de forma molt fàcil i molt entenedora.
-Doncs ja està, Albert.
-Escolta'm, cuidem-nos molt, eh, que això que se te'n vagi la pilota no és gens difícil, i menys amb els temps que corren.
-Molt bé, doncs va, vinga, anem a la següent secció que tenim, que és l'UrgemMot.
-Va, comences tu, que jo he xerrat ara una estona o què?
-Sí, mira, jo no tinc cap UrgemMot, però tinc un parell de coses que crec que poden ser interessants per la nostra audiència,
-i és el voluntariat lingüístic.
-La qüestió és que el Col·legi de Metges de Barcelona ha començat també un servei, entre cometes, de parelles lingüístiques,
-eh, això del voluntariat lingüístic què és?  És bàsicament una persona
+que s'hauria d'haver retirat de forma molt lenta i aixÃ² pot generar problemes per al pacient.
+I ja estÃ , llegiu-vos aquest document perquÃ¨ es llegeix molt rÃ pid, sÃ³n, no sÃ© si sÃ³n quinze pÃ gines o alguna cosa aixÃ­,
+i cada una d'aquestes recomanacions de no fer va molt ben explicada, de forma molt fÃ cil i molt entenedora.
+Doncs ja estÃ , Albert.
+Escolta'm, cuidem-nos molt, eh, que aixÃ² que se te'n vagi la pilota no Ã©s gens difÃ­cil, i menys amb els temps que corren.
+Molt bÃ©, doncs va, vinga, anem a la segÃ¼ent secciÃ³ que tenim, que Ã©s l'UrgemMot.
+Va, comences tu, que jo he xerrat ara una estona o quÃ¨?
+SÃ­, mira, jo no tinc cap UrgemMot, perÃ² tinc un parell de coses que crec que poden ser interessants per la nostra audiÃ¨ncia,
+i Ã©s el voluntariat lingÃ¼Ã­stic.
+La qÃ¼estiÃ³ Ã©s que el ColÂ·legi de Metges de Barcelona ha comenÃ§at tambÃ© un servei, entre cometes, de parelles lingÃ¼Ã­stiques,
+eh, aixÃ² del voluntariat lingÃ¼Ã­stic quÃ¨ Ã©s?  Ã‰s bÃ sicament una persona
 s'ofereix per ensenyar a una persona que vol aprendre.
-i és una trobada normalment setmanal, d'una horeta, i llavors és una trobada de conversa entre els dos,
+i Ã©s una trobada normalment setmanal, d'una horeta, i llavors Ã©s una trobada de conversa entre els dos,
 entre aquests dos membres de la parella.
-El Col·legi de Metges de Barcelona té obert un programa d'això, amb el qual, que és interessant perquè, és clar, és un professional sanitari,
-un metge, que fa de parella lingüística d'un altre metge.
-Tenen coses en comú, l'ofici. Ho vaig trobar molt interessant.
-En el pòdcast del Col·legi de Metges, Hipòcrates en pijames, diu el pòdcast, molt interessant,
-justament sortien una parella lingüística que parlaven de la seva experiència, i és força interessant.
-Això existeix de fa molts anys, ho està fent el Consorci de Normalització Lingüística, però ara també la Generalitat,
-al Canal Salut, hi podeu anar, i posarem l'enllaç a les notes del programa.
-Això mateix que fa el Col·legi de Metges de Barcelona, ho pretén organitzar el departament.
-Els professionals sanitaris que sabem català i en volem ensenyar els que no en saben, doncs els podem oferir,
-i els professionals sanitaris que no saben català, doncs poden... i llavors farem.
-Aquí, en l'enllaç aquest, et diu més o menys a quina zona estàs, doncs pots buscar-te algú de la teva pròpia zona.
-Penso que és una iniciativa interessant, em puc posar molt polític, però no ho faré,
-el català no morirà perquè el matin, morirà perquè el deixem de fer servir. 
-Jo estic apuntat, però no tinc parella, i potser és que no hi ha ningú que tingui interès al meu territori,
-m'hauré de bellugar i punxar algú a veure què. 
-Però aviam, en el teu lloc de treball habitual, això pots fer-ho
- Sí, sí, sí. 
-Si hi ha algú interessat, vull dir. 
-Preferiria no tibar d'aquest tema perquè tinc una cosa a mitges.
-Pensa que nosaltres, la meva empresa, no som bilingües, som trilingües.
-Ah, és veritat, és veritat, és veritat.
-I el pollo no us el podeu imaginar. És un pollastre que flipes.
-Ja tinc una guerra oberta amb això, que millor no dic gran cosa més.
-Bé, tot són avantatges, com més idiomes parlis... si parles amb un geriatre,
-et dirà que això disminueix el risc de demències i aquestes coses.
-Per tant, podreu treballar fins als 80 anys tranquil·lament, Albert..
-Gràcies. Me l'apunto com a argument.
-Va, què tens de paraules divertides? Vinga.
+El ColÂ·legi de Metges de Barcelona tÃ© obert un programa d'aixÃ², amb el qual, que Ã©s interessant perquÃ¨, Ã©s clar, Ã©s un professional sanitari,
+un metge, que fa de parella lingÃ¼Ã­stica d'un altre metge.
+Tenen coses en comÃº, l'ofici. Ho vaig trobar molt interessant.
+En el pÃ²dcast del ColÂ·legi de Metges, HipÃ²crates en pijames, diu el pÃ²dcast, molt interessant,
+justament sortien una parella lingÃ¼Ã­stica que parlaven de la seva experiÃ¨ncia, i Ã©s forÃ§a interessant.
+AixÃ² existeix de fa molts anys, ho estÃ  fent el Consorci de NormalitzaciÃ³ LingÃ¼Ã­stica, perÃ² ara tambÃ© la Generalitat,
+al Canal Salut, hi podeu anar, i posarem l'enllaÃ§ a les notes del programa.
+AixÃ² mateix que fa el ColÂ·legi de Metges de Barcelona, ho pretÃ©n organitzar el departament.
+Els professionals sanitaris que sabem catalÃ  i en volem ensenyar els que no en saben, doncs els podem oferir,
+i els professionals sanitaris que no saben catalÃ , doncs poden... i llavors farem.
+AquÃ­, en l'enllaÃ§ aquest, et diu mÃ©s o menys a quina zona estÃ s, doncs pots buscar-te algÃº de la teva prÃ²pia zona.
+Penso que Ã©s una iniciativa interessant, em puc posar molt polÃ­tic, perÃ² no ho farÃ©,
+el catalÃ  no morirÃ  perquÃ¨ el matin, morirÃ  perquÃ¨ el deixem de fer servir. 
+Jo estic apuntat, perÃ² no tinc parella, i potser Ã©s que no hi ha ningÃº que tingui interÃ¨s al meu territori,
+m'haurÃ© de bellugar i punxar algÃº a veure quÃ¨. 
+PerÃ² aviam, en el teu lloc de treball habitual, aixÃ² pots fer-ho
+ SÃ­, sÃ­, sÃ­. 
+Si hi ha algÃº interessat, vull dir. 
+Preferiria no tibar d'aquest tema perquÃ¨ tinc una cosa a mitges.
+Pensa que nosaltres, la meva empresa, no som bilingÃ¼es, som trilingÃ¼es.
+Ah, Ã©s veritat, Ã©s veritat, Ã©s veritat.
+I el pollo no us el podeu imaginar. Ã‰s un pollastre que flipes.
+Ja tinc una guerra oberta amb aixÃ², que millor no dic gran cosa mÃ©s.
+BÃ©, tot sÃ³n avantatges, com mÃ©s idiomes parlis... si parles amb un geriatre,
+et dirÃ  que aixÃ² disminueix el risc de demÃ¨ncies i aquestes coses.
+Per tant, podreu treballar fins als 80 anys tranquilÂ·lament, Albert..
+GrÃ cies. Me l'apunto com a argument.
+Va, quÃ¨ tens de paraules divertides? Vinga.
 Jo tenia tres UrgemMots,
-avui seré breu, que són d'espais i situacions 
-que podem trobar a urgències o l'hospital que fem servir també els urgentòlegs, que podrien millorar la forma de dir-ho.
-Per exemple, si parles amb el cirurgià, te'l pots trobar el cirurgià, justament, a la sala d'operacions, en lloc del quiròfan.
-El quiròfan no és correcte, sinó que n'hauríem de dir sala d'operacions.
-Doncs això de sala d'operacions, en francès és igual. El català s'assembla més al francès que no pas al castellà.
-A França no existeixen els quiròfans, hi ha el bloc operatoire, el bloc operatori.
-Exacte, és el mateix. Exacte
-Abans, lògicament, el pacient ha passat per urgències, o ja el tenim a urgències,
-ja sabem que el tenim en un box, però que de vegades veig escrit malament,
-és el seu plural, que el plural seria box amb una S, i moltes vegades ho veig amb el boxes, amb E-S.
-Això ho veig, eh? No és que m'ho estigui ara inventant. Per tant...
- Això dels plurals... Això dels plurals és difícil, eh?
-Sí, sí, la veritat és que sona com estrany. Boxs.
-Però és així. I després, si la cosa acaba anant malament,
-doncs el pacient no va a una morgue, com sempre n'hem dit, que és en castellà, sinó que va al dipòsit de cadàvers.
-I ja està. Així tenim el pacient entra en els boxs.
-No, no, sé què vas a dir, sé què vas a dir, no ho diguis. No ho diguis Perquè tots hem fet una associació mental d'un camí...
-Un camí que no hauria de ser, però mira de vegades passa.
+avui serÃ© breu, que sÃ³n d'espais i situacions 
+que podem trobar a urgÃ¨ncies o l'hospital que fem servir tambÃ© els urgentÃ²legs, que podrien millorar la forma de dir-ho.
+Per exemple, si parles amb el cirurgiÃ , te'l pots trobar el cirurgiÃ , justament, a la sala d'operacions, en lloc del quirÃ²fan.
+El quirÃ²fan no Ã©s correcte, sinÃ³ que n'haurÃ­em de dir sala d'operacions.
+Doncs aixÃ² de sala d'operacions, en francÃ¨s Ã©s igual. El catalÃ  s'assembla mÃ©s al francÃ¨s que no pas al castellÃ .
+A FranÃ§a no existeixen els quirÃ²fans, hi ha el bloc operatoire, el bloc operatori.
+Exacte, Ã©s el mateix. Exacte
+Abans, lÃ²gicament, el pacient ha passat per urgÃ¨ncies, o ja el tenim a urgÃ¨ncies,
+ja sabem que el tenim en un box, perÃ² que de vegades veig escrit malament,
+Ã©s el seu plural, que el plural seria box amb una S, i moltes vegades ho veig amb el boxes, amb E-S.
+AixÃ² ho veig, eh? No Ã©s que m'ho estigui ara inventant. Per tant...
+ AixÃ² dels plurals... AixÃ² dels plurals Ã©s difÃ­cil, eh?
+SÃ­, sÃ­, la veritat Ã©s que sona com estrany. Boxs.
+PerÃ² Ã©s aixÃ­. I desprÃ©s, si la cosa acaba anant malament,
+doncs el pacient no va a una morgue, com sempre n'hem dit, que Ã©s en castellÃ , sinÃ³ que va al dipÃ²sit de cadÃ vers.
+I ja estÃ . AixÃ­ tenim el pacient entra en els boxs.
+No, no, sÃ© quÃ¨ vas a dir, sÃ© quÃ¨ vas a dir, no ho diguis. No ho diguis PerquÃ¨ tots hem fet una associaciÃ³ mental d'un camÃ­...
+Un camÃ­ que no hauria de ser, perÃ² mira de vegades passa.
 Exacte.
-Doncs això són els tres UrgemMots senzillets, 
+Doncs aixÃ² sÃ³n els tres UrgemMots senzillets, 
 i que no costa res de modificar i adaptar-nos al que el Termcat ens recomana.
-I ja està. I no sé, després tenim en el secció de recomanacions, Albert, què ens expliques?
-Jo en tinc una que vaig veure en aquest congrés.
-En no sé quin episodi vam recomanar una web que era CoreUltrasound punt no sé què,
+I ja estÃ . I no sÃ©, desprÃ©s tenim en el secciÃ³ de recomanacions, Albert, quÃ¨ ens expliques?
+Jo en tinc una que vaig veure en aquest congrÃ©s.
+En no sÃ© quin episodi vam recomanar una web que era CoreUltrasound punt no sÃ© quÃ¨,
  punt com em sembla, que era una web de recursos d'ecografia.
-Doncs aquí n'hi ha una que encara m'ha agradat més.
-Bé, no sé si m'ha agradat més, és molt interessant. Es diu showmethepocus.com
+Doncs aquÃ­ n'hi ha una que encara m'ha agradat mÃ©s.
+BÃ©, no sÃ© si m'ha agradat mÃ©s, Ã©s molt interessant. Es diu showmethepocus.com
 Ensenya'm el Point of Care Ultrasound, ensenya'm l'ecografia a peu de llit.
-És molt interessant perquè sí, aquest CoreUltrasound, que vaig recomanar fa un any, ara ja ben bé, 
+Ã‰s molt interessant perquÃ¨ sÃ­, aquest CoreUltrasound, que vaig recomanar fa un any, ara ja ben bÃ©, 
 l'espectre de gent que el podia seguir era molt ample.
-Podies començar des de ser un aprenent fins a un expert.
+Podies comenÃ§ar des de ser un aprenent fins a un expert.
 Aquest el showmethepocus, si existissin els llibres visuals, seria una mena de llibre de text.
-És a dir, és molt extens. Aquí pots arribar a profunditzar molt en els diferents exàmens que tenen a la web.
-Si ja teniu una certa mà per anar a l'ecògraf i sabeu quins botons heu de prémer i sabeu què mireu,
-doncs probablement aquesta pàgina us sigui interessant, 
-perquè podreu anar més enllà de les quatre coses senzilles que els pelacanyes fem habitualment.
+Ã‰s a dir, Ã©s molt extens. AquÃ­ pots arribar a profunditzar molt en els diferents exÃ mens que tenen a la web.
+Si ja teniu una certa mÃ  per anar a l'ecÃ²graf i sabeu quins botons heu de prÃ©mer i sabeu quÃ¨ mireu,
+doncs probablement aquesta pÃ gina us sigui interessant, 
+perquÃ¨ podreu anar mÃ©s enllÃ  de les quatre coses senzilles que els pelacanyes fem habitualment.
 showmethepocus.com
-Molt bé, l'hi donarem un cop d'ull.
-Jo us volia recomanar dues sèries que he vist recentment,
-aquest estiu, que tenen relació... sí, també tenen relació amb urgències
-però tenen més relació amb la indústria farmacèutica
-i hi ha alguns temes importants que es veuen que són Pain Killer,
-que es va traduir aquí... Medicina letal.
-I és una sèrie, és una minisèrie de, jo diria que 6 o 7 episodis, que es veu molt ràpid, que està a Netflix.
-I expliquen el tema de la epidèmia de...
+Molt bÃ©, l'hi donarem un cop d'ull.
+Jo us volia recomanar dues sÃ¨ries que he vist recentment,
+aquest estiu, que tenen relaciÃ³... sÃ­, tambÃ© tenen relaciÃ³ amb urgÃ¨ncies
+perÃ² tenen mÃ©s relaciÃ³ amb la indÃºstria farmacÃ¨utica
+i hi ha alguns temes importants que es veuen que sÃ³n Pain Killer,
+que es va traduir aquÃ­... Medicina letal.
+I Ã©s una sÃ¨rie, Ã©s una minisÃ¨rie de, jo diria que 6 o 7 episodis, que es veu molt rÃ pid, que estÃ  a Netflix.
+I expliquen el tema de la epidÃ¨mia de...
 problema de salut que tenen amb els opiacis als Estats Units des de fa 20 anys, sobretot en gent jove,
-que consumeixen opioides prescrits i la veritat és que hi ha moltes morts,
-t'expliquen com, no sé si eren 300, 400 mil morts des que va començar aquest tema.
-I en aquesta sèrie ve a partir d'un article publicat al The New Yorker
+que consumeixen opioides prescrits i la veritat Ã©s que hi ha moltes morts,
+t'expliquen com, no sÃ© si eren 300, 400 mil morts des que va comenÃ§ar aquest tema.
+I en aquesta sÃ¨rie ve a partir d'un article publicat al The New Yorker
  i d'un llibre que es va publicar i explica el naixement
-a través d'una farmacèutica que es diu Purdue Pharma
-que van fer tota una estratègia de màrqueting important per augmentar
-el nínxol de pacients candidats a prendre aquests medicaments augmentés de forma
-important, que el nom farmacèutic era l'Oxycontin
-i t'expliquen tota la trama que fa l'empresa farmacèutica
-a través dels visitadors mèdics que convencien a metges 
-que no els costava res a canvi del que sigui, prescriure molt més aquest medicament,
-i clar,  és un fentanil i la gent quedava en dependència, 
-en síndromes d'abstinència i lògicament morts per sobredosi.
+a travÃ©s d'una farmacÃ¨utica que es diu Purdue Pharma
+que van fer tota una estratÃ¨gia de mÃ rqueting important per augmentar
+el nÃ­nxol de pacients candidats a prendre aquests medicaments augmentÃ©s de forma
+important, que el nom farmacÃ¨utic era l'Oxycontin
+i t'expliquen tota la trama que fa l'empresa farmacÃ¨utica
+a travÃ©s dels visitadors mÃ¨dics que convencien a metges 
+que no els costava res a canvi del que sigui, prescriure molt mÃ©s aquest medicament,
+i clar,  Ã©s un fentanil i la gent quedava en dependÃ¨ncia, 
+en sÃ­ndromes d'abstinÃ¨ncia i lÃ²gicament morts per sobredosi.
 i milers i milerss de pacients que estan amb aquest problema
-i la veritat és que és una sèrie bastant...
-dius: ostres, això passa, saps? És interessant i és ràpida de veure
-i associada en aquesta després vaig veure
-perquè el tema de les farmacèutiques és un tema que m'agrada seguir-lo, una sèrie que es diu
-The Pharmacist, que és el farmacèutic és com un documental una mica així
-amb els personatges reals i una mica de ficció però és un documental
-també són, no sé si són 6 o 7 episodis que es veu molt ràpid
-i la veritat és que és la història real d'un farmacèutic que treballa en un barri
-del sud de, no sé si era Louisiana... com a Nova Orleans.
-I és un farmacèutic normal i corrent que el seu fil
+i la veritat Ã©s que Ã©s una sÃ¨rie bastant...
+dius: ostres, aixÃ² passa, saps? Ã‰s interessant i Ã©s rÃ pida de veure
+i associada en aquesta desprÃ©s vaig veure
+perquÃ¨ el tema de les farmacÃ¨utiques Ã©s un tema que m'agrada seguir-lo, una sÃ¨rie que es diu
+The Pharmacist, que Ã©s el farmacÃ¨utic Ã©s com un documental una mica aixÃ­
+amb els personatges reals i una mica de ficciÃ³ perÃ² Ã©s un documental
+tambÃ© sÃ³n, no sÃ© si sÃ³n 6 o 7 episodis que es veu molt rÃ pid
+i la veritat Ã©s que Ã©s la histÃ²ria real d'un farmacÃ¨utic que treballa en un barri
+del sud de, no sÃ© si era Louisiana... com a Nova Orleans.
+I Ã©s un farmacÃ¨utic normal i corrent que el seu fil
 mor d'una ferida d'una arma blanca quan s'anava a un barri per aconseguir un opioide
-i el seu pare que és farmacèutic, ostres, no sospitava de cap manera que el seu fill
- pogués tenir aquest tipus de problemes i a partir d'aquí comença a investigar, 
-es comença a adonar que cada vegada més entra gent jove que no sembla que estigui molt malalta,
-amb prescripcions mèdiques legals de fàrmacs que són opioides
-i comença a investigar-ho i comença a veure que hi ha diferents centres de Nova Orleans
-en què es prescriuen centenars i centenars de receptes cada dia per un sol metge
-ho denuncia al col·legi de metges, ho denuncia a la policia, a l'FDA
-i tothom està investigant però com que és legal costa molt que hi puguin fer alguna cosa
+i el seu pare que Ã©s farmacÃ¨utic, ostres, no sospitava de cap manera que el seu fill
+ poguÃ©s tenir aquest tipus de problemes i a partir d'aquÃ­ comenÃ§a a investigar, 
+es comenÃ§a a adonar que cada vegada mÃ©s entra gent jove que no sembla que estigui molt malalta,
+amb prescripcions mÃ¨diques legals de fÃ rmacs que sÃ³n opioides
+i comenÃ§a a investigar-ho i comenÃ§a a veure que hi ha diferents centres de Nova Orleans
+en quÃ¨ es prescriuen centenars i centenars de receptes cada dia per un sol metge
+ho denuncia al colÂ·legi de metges, ho denuncia a la policia, a l'FDA
+i tothom estÃ  investigant perÃ² com que Ã©s legal costa molt que hi puguin fer alguna cosa
 i t'explica tot el que pot fer aquest home o tot el que va fer per intentar posar el seu granet de sorra
-i que això vagi frenant una miqueta.
-Són dos temes interessants, són dues sèries que es veuen super ràpid 
-i que són molt interessants i ja està Albert.
-Molt bé, jo no les veuré, eh!
-tu no les veuràs, perquè no?
-No sóc capaç, perquè veig això i tal com veiés això agafaria llançaflames i sortiria a cremar-ho tot
-que la història aquesta dels Sackler és... en fi, visca el capitalisme
-Va, intentem acabar el programa de bon rotllo, episodi 29, congrés super xulo.
-Saps on és l'any que ve o no? el congrés de l'EUSEM aquest?
-Doncs no, però és fora, jo no hi aniré, jo no agafo avions. Si no és a París, que hi puc anar amb tren, no hi vaig
-Bé, amb tren pots anar a molts llocs.
-Sí, sí, sí.
-Sí, i tant fins a Rússia, fins a la Xina pots anar.
-Si algú que ens està sentint va al congrés de l'any que ve i li sembla interessant i vol fer un resum i tal,
- doncs el convidem aquí a fer un resum com el que ens has fet tu, Albert, i que ens ho expliqui.
-I si algú ha anat al congrés de...
-o el mateix, el del català, l'espanyol o tots aquests.
-Aquest ara d'octubre, l'Europeu de Ressuscitació, el que sigui interessant que ens ho expliqui
-que està bé anar a l'última, aquí és on veus les coses més punteres
+i que aixÃ² vagi frenant una miqueta.
+SÃ³n dos temes interessants, sÃ³n dues sÃ¨ries que es veuen super rÃ pid 
+i que sÃ³n molt interessants i ja estÃ  Albert.
+Molt bÃ©, jo no les veurÃ©, eh!
+tu no les veurÃ s, perquÃ¨ no?
+No sÃ³c capaÃ§, perquÃ¨ veig aixÃ² i tal com veiÃ©s aixÃ² agafaria llanÃ§aflames i sortiria a cremar-ho tot
+que la histÃ²ria aquesta dels Sackler Ã©s... en fi, visca el capitalisme
+Va, intentem acabar el programa de bon rotllo, episodi 29, congrÃ©s super xulo.
+Saps on Ã©s l'any que ve o no? el congrÃ©s de l'EUSEM aquest?
+Doncs no, perÃ² Ã©s fora, jo no hi anirÃ©, jo no agafo avions. Si no Ã©s a ParÃ­s, que hi puc anar amb tren, no hi vaig
+BÃ©, amb tren pots anar a molts llocs.
+SÃ­, sÃ­, sÃ­.
+SÃ­, i tant fins a RÃºssia, fins a la Xina pots anar.
+Si algÃº que ens estÃ  sentint va al congrÃ©s de l'any que ve i li sembla interessant i vol fer un resum i tal,
+ doncs el convidem aquÃ­ a fer un resum com el que ens has fet tu, Albert, i que ens ho expliqui.
+I si algÃº ha anat al congrÃ©s de...
+o el mateix, el del catalÃ , l'espanyol o tots aquests.
+Aquest ara d'octubre, l'Europeu de RessuscitaciÃ³, el que sigui interessant que ens ho expliqui
+que estÃ  bÃ© anar a l'Ãºltima, aquÃ­ Ã©s on veus les coses mÃ©s punteres
 el que estan fent els altres i agafa enveja de tot
-Doncs aviam si tenim algú que ens ve a explicar algun congrés d'aquests d'Urgències que hi vagi.
-i ens el ve a explicar aquí en 15 minutets i serà fantàstic.
+Doncs aviam si tenim algÃº que ens ve a explicar algun congrÃ©s d'aquests d'UrgÃ¨ncies que hi vagi.
+i ens el ve a explicar aquÃ­ en 15 minutets i serÃ  fantÃ stic.
 Doncs vinga, ens veiem a la propera, no?
-Exacte, ens veiem el mes que ve molt bé, Albert, fins la propera.
-Vinga, que vagi bé, adéu
-adéu
-...és l'episodi número 29 i com ja sabeu estem a la segona temporada de l'EMPodCat
+Exacte, ens veiem el mes que ve molt bÃ©, Albert, fins la propera.
+Vinga, que vagi bÃ©, adÃ©u
+adÃ©u
+...Ã©s l'episodi nÃºmero 29 i com ja sabeu estem a la segona temporada de l'EMPodCat
 tercera, tercera
-hòstia estem a la tercera ja?
-sí!
-què dius?
-si és el 29, clar!
+hÃ²stia estem a la tercera ja?
+sÃ­!
+quÃ¨ dius?
+si Ã©s el 29, clar!
 bueno, va, joder...

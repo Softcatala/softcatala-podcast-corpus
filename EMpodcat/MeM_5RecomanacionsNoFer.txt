@@ -1,16 +1,16 @@
-Menys és Més, la secció de bones pràctiques de l'EMPodCat.
-El menys és més d'aquest episodi forma part de la col·lecció Less is More de la revista JAMA, és un article publicat al JAMA el 2014,
-el qual tenia l'objectiu d'identificar o de fer una llista de cinc proves, tractaments o decisions que es prenen a urgències amb molta freqüència, que tenen un cost significatiu i que tenen poc o cap benefici per als pacients.
-Això ho van fer a través d'un procés de consens d'un grup d'experts i després amb una enquesta que es va fer a 283 professionals de sis serveis d'urgències d'Estats Units.
-Les cinc recomanacions que van donar són:
+Menys Ã©s MÃ©s, la secciÃ³ de bones prÃ ctiques de l'EMPodCat.
+El menys Ã©s mÃ©s d'aquest episodi forma part de la colÂ·lecciÃ³ Less is More de la revista JAMA, Ã©s un article publicat al JAMA el 2014,
+el qual tenia l'objectiu d'identificar o de fer una llista de cinc proves, tractaments o decisions que es prenen a urgÃ¨ncies amb molta freqÃ¼Ã¨ncia, que tenen un cost significatiu i que tenen poc o cap benefici per als pacients.
+AixÃ² ho van fer a travÃ©s d'un procÃ©s de consens d'un grup d'experts i desprÃ©s amb una enquesta que es va fer a 283 professionals de sis serveis d'urgÃ¨ncies d'Estats Units.
+Les cinc recomanacions que van donar sÃ³n:
 Una, no demanar tomografies computades de columna cervical en pacients que han tingut un traumatisme i que no compleixen els criteris de NEXUS ni de la regla canadenca de la columna per demanar una tomografia computada.
-Després, no sol·licitar una tomografia computada per diagnosticar un embolisme pulmonar sense abans haver estratificat el risc d'aquest embolisme, sigui la puntuació de Ginebra revisada o els criteris de Wells o amb l'ajuda del dímer-D.
-Després, no sol·licitar una ressonància magnètica de columna lumbar en pacients amb dolor lumbar sense característiques d'alt risc.
-Això ja ho fem perquè és molt difícil demanar una ressonància urgent a urgències, i menys per aquest motiu.
-Després, no sol·licitar una tomografia computada cranial en pacients amb un traumatisme cranial lleu que no compleixin els criteris de New Orleans o de la regla canadenca de tomografia computada. Això ja ho fem.
-I no sol·licitar estudis de coagulació en pacients sense una hemorràgia o sense una sospita d'una coagulopatia... que la sospitem.
-Altres recomanacions era no demanar hemocultius en infeccions cutànies o en infeccions del tracte urinari o de pielonefritis sense una sèpsia.
-També, no receptar antibiòtics de marca en diferents pneumònies, en infeccions de tracte urinari o en cel·lulitis, sinó que féssim servir genèrics.
-Després, no administrar antibiòtics endovenosos en pacients que no estan crítics i que toleren la via oral.
-I finalment, no fer radiografies de tòrax de cribratge a pacients que ingressen a planta.
-I això és tot pel menys és més d'aquest episodi.
+DesprÃ©s, no solÂ·licitar una tomografia computada per diagnosticar un embolisme pulmonar sense abans haver estratificat el risc d'aquest embolisme, sigui la puntuaciÃ³ de Ginebra revisada o els criteris de Wells o amb l'ajuda del dÃ­mer-D.
+DesprÃ©s, no solÂ·licitar una ressonÃ ncia magnÃ¨tica de columna lumbar en pacients amb dolor lumbar sense caracterÃ­stiques d'alt risc.
+AixÃ² ja ho fem perquÃ¨ Ã©s molt difÃ­cil demanar una ressonÃ ncia urgent a urgÃ¨ncies, i menys per aquest motiu.
+DesprÃ©s, no solÂ·licitar una tomografia computada cranial en pacients amb un traumatisme cranial lleu que no compleixin els criteris de New Orleans o de la regla canadenca de tomografia computada. AixÃ² ja ho fem.
+I no solÂ·licitar estudis de coagulaciÃ³ en pacients sense una hemorrÃ gia o sense una sospita d'una coagulopatia... que la sospitem.
+Altres recomanacions era no demanar hemocultius en infeccions cutÃ nies o en infeccions del tracte urinari o de pielonefritis sense una sÃ¨psia.
+TambÃ©, no receptar antibiÃ²tics de marca en diferents pneumÃ²nies, en infeccions de tracte urinari o en celÂ·lulitis, sinÃ³ que fÃ©ssim servir genÃ¨rics.
+DesprÃ©s, no administrar antibiÃ²tics endovenosos en pacients que no estan crÃ­tics i que toleren la via oral.
+I finalment, no fer radiografies de tÃ²rax de cribratge a pacients que ingressen a planta.
+I aixÃ² Ã©s tot pel menys Ã©s mÃ©s d'aquest episodi.

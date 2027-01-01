@@ -1,17 +1,17 @@
-Menys Ès MÈs, la secciÛ de bones pr‡ctiques de l'EMPodCat.
-El Menys Ès MÈs d'aquest episodi parla sobre la quimioprevenciÛ de la malaltia tromboembÚlica en pacients mËdics, no crÌtics, hospitalitzats.
-…s un article publicat a la revista Journal of Hospital Medicine el maig del 2021
-i forma part de la campanya Choosing Wisely de la sËrie Things we do for no reason.
-I ens parla que la malaltia tromboembÚlica Ès una de les principals causes de morbi-mortalitat evitable en el pacient ingressat.
-I sabem que, per revisions sistem‡tiques, que l'heparina de baix pes molecular en pacients d'alt risc Ès una eina beneficiosa,
-sobretot perquË disminueix el risc de malaltia tromboembÚlica, perÚ sobretot de malaltia tromboembÚlica asimptom‡tica.
-El benefici no Ès tan rellevant si el que tenim en compte Ès la prevenciÛ de l'embolisme pulmonar o de la mortalitat associada a aquest embolisme.
-TambÈ cal tenir en compte que aquesta heparina tÈ el risc d'hemorr‡gies majors, que Ès d'una magnitud rellevant,
-i sense menystenir altres efectes adversos de les heparines, com Ès la trombocitopËnia o el dolor associat a la injecciÛ.
-Per tant, la recomanaciÛ en aquest article del Menys Ès MÈs sÛn tres recomanacions.
-Una, que Ès utilitzar escales per estratificar el risc de malaltia tromboembÚlica en aquests pacients mËdics hospitalitzats
-i identificar quins d'aquests sÛn d'alt risc, perquË sÛn els que realment es poden beneficiar d'utilitzar les heparines.
-D'escales, ens en recomanen dues, l'escala de P‡dua i l'escala de Ginebra.
-La segona recomanaciÛ Ès no fer quimioprevenciÛ amb heparines en els pacients considerats de baix risc de malaltia tromboembÚlica.
-I la tercera recomanaciÛ Ès esperonar a tots aquests pacients que s'hospitalitzen de la mobilitzaciÛ precoÁ.
-I aixÚ Ès el resum del Menys Ès MÈs d'aquest episodi.
+Menys √©s M√©s, la secci√≥ de bones pr√†ctiques de l'EMPodCat.
+El Menys √©s M√©s d'aquest episodi parla sobre la quimioprevenci√≥ de la malaltia tromboemb√≤lica en pacients m√®dics, no cr√≠tics, hospitalitzats.
+√âs un article publicat a la revista Journal of Hospital Medicine el maig del 2021
+i forma part de la campanya Choosing Wisely de la s√®rie Things we do for no reason.
+I ens parla que la malaltia tromboemb√≤lica √©s una de les principals causes de morbi-mortalitat evitable en el pacient ingressat.
+I sabem que, per revisions sistem√†tiques, que l'heparina de baix pes molecular en pacients d'alt risc √©s una eina beneficiosa,
+sobretot perqu√® disminueix el risc de malaltia tromboemb√≤lica, per√≤ sobretot de malaltia tromboemb√≤lica asimptom√†tica.
+El benefici no √©s tan rellevant si el que tenim en compte √©s la prevenci√≥ de l'embolisme pulmonar o de la mortalitat associada a aquest embolisme.
+Tamb√© cal tenir en compte que aquesta heparina t√© el risc d'hemorr√†gies majors, que √©s d'una magnitud rellevant,
+i sense menystenir altres efectes adversos de les heparines, com √©s la trombocitop√®nia o el dolor associat a la injecci√≥.
+Per tant, la recomanaci√≥ en aquest article del Menys √©s M√©s s√≥n tres recomanacions.
+Una, que √©s utilitzar escales per estratificar el risc de malaltia tromboemb√≤lica en aquests pacients m√®dics hospitalitzats
+i identificar quins d'aquests s√≥n d'alt risc, perqu√® s√≥n els que realment es poden beneficiar d'utilitzar les heparines.
+D'escales, ens en recomanen dues, l'escala de P√†dua i l'escala de Ginebra.
+La segona recomanaci√≥ √©s no fer quimioprevenci√≥ amb heparines en els pacients considerats de baix risc de malaltia tromboemb√≤lica.
+I la tercera recomanaci√≥ √©s esperonar a tots aquests pacients que s'hospitalitzen de la mobilitzaci√≥ preco√ß.
+I aix√≤ √©s el resum del Menys √©s M√©s d'aquest episodi.

@@ -1,613 +1,613 @@
-EMPodCat, el pòdcast d'urgències i emergències mèdiques en català.
-Benvinguts i benvingudes a l'EMPodCat, que com sabeu és un espai per conversar sobre urgències i emergències sanitàries
-i un cop més el tenim conduït, aquest pòdcast, per un equip multidisciplinari i multicèntric
-que a un costat del fil tenim l'Albert Homs, que el coneixem també com a Emermedprineus.
+EMPodCat, el pÃ²dcast d'urgÃ¨ncies i emergÃ¨ncies mÃ¨diques en catalÃ .
+Benvinguts i benvingudes a l'EMPodCat, que com sabeu Ã©s un espai per conversar sobre urgÃ¨ncies i emergÃ¨ncies sanitÃ ries
+i un cop mÃ©s el tenim conduÃ¯t, aquest pÃ²dcast, per un equip multidisciplinari i multicÃ¨ntric
+que a un costat del fil tenim l'Albert Homs, que el coneixem tambÃ© com a Emermedprineus.
 Hola Albert.
 Hola, bon dia.
-Presenta't, digue'ns alguna cosa perquè la gent que és la primera vegada que ens escolta sàpiga qui ets i a què et dediques.
-Sóc infermer d'urgències i emergències a l'Hospital Transfronterer de Cerdanya i a l'ambulància SEM del territori, com ja hem repetit quaranta no sé quantes vegades.
-I tens alguna xarxa social a la qual et seguim i tot això?
+Presenta't, digue'ns alguna cosa perquÃ¨ la gent que Ã©s la primera vegada que ens escolta sÃ piga qui ets i a quÃ¨ et dediques.
+SÃ³c infermer d'urgÃ¨ncies i emergÃ¨ncies a l'Hospital Transfronterer de Cerdanya i a l'ambulÃ ncia SEM del territori, com ja hem repetit quaranta no sÃ© quantes vegades.
+I tens alguna xarxa social a la qual et seguim i tot aixÃ²?
 Va, quina vols? Mastodon? Mastodont.cat?
 Mastodont.cat.
 @Emermedprineus@mastodont.cat, per exemple.
 I el blog, no?
-Sí, emermedprineus.cat de blog i després ens trobareu a tot arreu on fem el pòdcast a empod.cat.
-I a l'altre costat estic jo, que sóc en Xavi Basurto, del blog d'Urgem.cat i a Twitter també, @urgemcat.
-Sóc metge d'urgències de l'Hospital de Figueres i també a l'USVA que tenim a Figueres.
+SÃ­, emermedprineus.cat de blog i desprÃ©s ens trobareu a tot arreu on fem el pÃ²dcast a empod.cat.
+I a l'altre costat estic jo, que sÃ³c en Xavi Basurto, del blog d'Urgem.cat i a Twitter tambÃ©, @urgemcat.
+SÃ³c metge d'urgÃ¨ncies de l'Hospital de Figueres i tambÃ© a l'USVA que tenim a Figueres.
 Avui Albert, tu ens expliques un tema molt interessant, segurament deu ser un CAGO d'aquests que hem explicat alguna vegada, no?
-Doncs no és tan ocasional, eh?
-Home, ja ens explicaràs la incidència que teniu vosaltres.
-I després tenim les seccions habituals: la del Menys és Més, de les Recomanacions i dels UrgemMots.
-L'UrgemMot, molt divertida sempre, no sé com encara ens aguanten perquè al final ja estem fent massa friquis de la llengua, però bé.
-Bé, són dos minuts.
-Sempre diem que són dos i al final acaben sent deu, eh?
-D'acord. No sé, Albert, per mi ja podem començar, eh?
-Com sempre, primer haig de fer una miqueta de digressió per donar context.
-Això és una entrada que igual quan escolteu el pòdcast ja s'haurà publicat al meu blog i ve induïda per un cas que hi va haver a la meva unitat.
-No puc donar massa detalls a aquest cas en concret perquè no tenim permisos, però vaja, inspirat en el cas.
-Per posar-vos en situació esteu en una RCP avançada una persona jove, sense comorbiditats així grosses.
-RCP telefònica des del moment que detecten l'aturada, que és immediatament quan s'atura.
-el primer DEA que se li posa és ritme desfibril·lable i es comença a fer les desfibril·lacions i la RCP bàsica.
-Fins aquí, aquest és un dels que ha d'anar bé, no?
+Doncs no Ã©s tan ocasional, eh?
+Home, ja ens explicarÃ s la incidÃ¨ncia que teniu vosaltres.
+I desprÃ©s tenim les seccions habituals: la del Menys Ã©s MÃ©s, de les Recomanacions i dels UrgemMots.
+L'UrgemMot, molt divertida sempre, no sÃ© com encara ens aguanten perquÃ¨ al final ja estem fent massa friquis de la llengua, perÃ² bÃ©.
+BÃ©, sÃ³n dos minuts.
+Sempre diem que sÃ³n dos i al final acaben sent deu, eh?
+D'acord. No sÃ©, Albert, per mi ja podem comenÃ§ar, eh?
+Com sempre, primer haig de fer una miqueta de digressiÃ³ per donar context.
+AixÃ² Ã©s una entrada que igual quan escolteu el pÃ²dcast ja s'haurÃ  publicat al meu blog i ve induÃ¯da per un cas que hi va haver a la meva unitat.
+No puc donar massa detalls a aquest cas en concret perquÃ¨ no tenim permisos, perÃ² vaja, inspirat en el cas.
+Per posar-vos en situaciÃ³ esteu en una RCP avanÃ§ada una persona jove, sense comorbiditats aixÃ­ grosses.
+RCP telefÃ²nica des del moment que detecten l'aturada, que Ã©s immediatament quan s'atura.
+el primer DEA que se li posa Ã©s ritme desfibrilÂ·lable i es comenÃ§a a fer les desfibrilÂ·lacions i la RCP bÃ sica.
+Fins aquÃ­, aquest Ã©s un dels que ha d'anar bÃ©, no?
 Has dit, perdona, intrahospitalari o extrahospitalari has dit?
-Extrahospitalari, però en el fons tampoc és rellevant aquí en aquest cas, no?
-La qüestió és que tens aquest que dius, home, el veuen, comencen l'RCP, té ritme desfibril·lable, doncs de totes les aturades aquesta és la que sembla que ja tenim més números de sortir, oi?
-Molt bé, doncs continuem amb la RCP avançada, fem el nostre, però és que ja portem 15-20 minuts seguim amb ritme desfibril·lable.
-Cada dos minuts l'hem anat xispant, tenim una capnografia que prou bé, que puja d'aquells 10 que són els que hem de fer servir per decidir si tirem endavant o no.
-Hem anat posant les adrenes i l'amiodarona, però és que portem 20 minuts i seguim igual que al principi, què fem aquí?
-I aquest cas és el que dic que no és tan ocasional.
-Fem-ho una miqueta més dramàtic encara? Resulta que mentre li estem fent les compressions mossega el tub, se li posa la pell de gallina, les pupil·les no estan midriàtiques.
-Això que la persona mostri signes de vida durant la RCP potser és una miqueta més ocasional però tampoc és una anomalia.
-Diuen les guies allò de què serveix per la RCP? Doncs la desfibril·lació precoç i les compressions cardíaques de qualitat.
-Compressions cardíaques de qualitat que vol dir... ja ho sabeu tots, no?
-Baixar els 4-5 centímetres, el ritme entre 100 i 120, recuperar quan has deixat de comprimir per assegurar que s'omple, tot allò, tot això ho estem fent bé
-Sí, però escolta'm, aquests signes de vida suposo que no anaven acompanyats d'un ritme desfibril·lable.
-Sí senyor,en el moment que pares les compressions... És que ho fem tan bé lo de les compressions ja sigui manual o amb la màquina
-Osti, molt bé
-Perquè la màquina, si la poses bé fa bones compressions.
-De fet hi ha casos descrits de gent apartant-te, i dius, ja està, l'hem recuperat, parar la màquina o parar de fer compressions i tornar-lo a tenir en ritme desfibril·lable i deixar de fer aquests signes de vida.
-Quin és l'objectiu de l'RCP? L'objectiu de l'RCP és generar un cabal cardíac mínim per mantenir els òrgans en vida.
-Si fas una miqueta més d'un mínim, doncs potser a més a més dels òrgans en vida, potser hi ha un cabal suficient com perquè hi hagi activitat d'alguna altra mena que no sigui només la pura subsistència.
-Us he posat un panorama lleig. Qui s'atreveix a parar una reanimació d'algú amb bones capnos i ritme desfibril·lable? És fotut això, eh?
-I què va passar? Què vau fer?
-Què va passar? Va durar molt, el van xispar una infinitat de vegades, adrenes per un tubo i ja està. No puc explicar gran cosa més. Evidentment es va acabar malament, eh?
-Però clar, això m'ha fet pensar que no pot ser que tinguem això i ens quedem en aquest bucle, en aquest cicle infinit que no ens està funcionant.
-I això no se m'ha acudit a mi. Això és una cosa que fa molts anys que se'n parla i de fet té nom.
-D'això n'hi diuen a la fibril·lació ventricular refractària. Això no us ha passat mai a ningú?
- Sí, sí.
-I de fet, si anem a mirar la definició que se'n fa d'això de la fibril·lació ventricular refractària, jo diria que pràcticament tothom en algun moment hi hem estat.
-Perquè consideren fibril·lació ventricular refractària, això depèn d'on ho llegeixis, aquelles reanimacions en les quals després de tres o cinc desfibril·lacions,
-per tant estem parlant de sis, deu minuts, depèn de com ho vulguis comptar, després d'administració de l'adrenalina i l'amiodarona.
-Doncs és fibril·lació ventricular refractària a partir d'aquestes tres o cinc desfibril·lacions, depèn de qui escoltis.
-I de tres o cinc desfibril·lacions en un RCP en fem moltes, que arribem fins aquí.
-Sí? Fins aquí? Anem bé?
-Sí, sí, sí, s'entén perfectament.
-Molt bé, tenim clar el problema. Tot i que això de refractari, hi ha com dos...
-Tot és refractari, perquè tu fas la RCP, desfibril·les i immediatament comences de nou les compressions. No mires si té un ritme compatible, si ha tornat al pols.
-I al cap de dos minuts tornes a mirar i torna a estar en fibril·lació ventricular. El que passa és que la persona des que tu l'has xispat fins als dos minuts següents que ho tornes a mirar, li poden haver passat dues coses.
-Una, que tu l'has xispat i no ha sortit de la fibril·lació ventricular i la segueix mantenint.
-La segueix mantenint perquè tu perfons prou el cor com perquè aquells miòcits segueixin amb prou oxigen i prou glucosa per seguir despolaritzant-se.
-Però l'altra opció que tens és que l'hagis tret de la fibril·lació ventricular, hagi tornat a un ritme compatible, però que al cap d'uns pocs segons torni a entrar en fibril·lació ventricular.
-Per a tu és exactament el mateix, perquè tu desfibril·les, fas maniobres, al cap de dos minuts tornes a tenir-lo en fibril·lació, però fisiològicament no és exactament el mateix.
-Ens podem trobar amb el que seria el refractari pur, és que tu el vas desfibril·lant i no hi ha manera que surti de la fibril·lació ventricular,
-o en aquest altre, que sí que surt, però torna a entrar. Això n'hi podríem dir fibril·lació ventricular recurrent.
-Que moltes vegades no te n'adonaràs, perquè si continues fent compressions tu no saps el que passa entre mig d'aquests dos minuts.
-Exactament. Tal com està ara, doncs no.
-Que si durés prou d'estona aquest ritme amb pols, doncs potser veuries aquella pujada de la capno, que ens diu que potser ha tornat la situació espontània, però si dura molt poquet no ho veuràs.
-Sí, sí.
-Per mi és una mica rellevant perquè et diu cap on has d'enfocar la teva energia al principi.
-Però com que total, se'ns fa molt difícil veure-ho, hauries de tenir algú mirant el monitor a veure si just entremig de tot l'artefacte de l'RCP veu alguna cosa que sembla un QRS.
-Però és fins i tot contraproduent, perquè si has de fer parar perquè veus alguna cosa, potser no és el que hauríem de fer. Les guies no diuen pas que haguem de fer això.
-Per tant, és rellevant, però efectes pràctics no serà massa diferent el que farem una cosa amb l'altra.
-Què podem fer? Va. Hi ha com dos grans estratègies aquí.
-Una és l'estratègia de mirar com entreguem l'electricitat per fer-ho millor, mirar com desfibril·lem, a veure què podem fer per desfibril·lar diferent.
-I l'altra és què podem fer perquè l'organisme disminueixi aquesta situació arritmogènica en la que està i de la que no podem sortir.
-Com que hi ha diferents estratègies dins de cada un d'aquests dos grans grups, anirem veient mica en mica cadascuna, i ens quedem amb la idea de veure quina creieu que es pot fer, quina creieu que funciona i quina creieu que no.
-Tenim primer les estratègies d'entrega d'electricitat.
-La desfibril·lació, què fem? Fem una descàrrega externa que va d'un punt d'entrada a un punt de sortida.
-Quan és bifàsic, el punt d'entrada i el punt de sortida són tots dos. És a dir, primer cap a una banda, després cap a l'altra. És irrellevant.
-Amb quin objectiu? amb l'objectiu de despolaritzar el màxim possible de cèl·lules musculars cardíaques,
-de manera que es quedin refractàries, que no es puguin tornar a despolaritzar soles,
-i llavors els marcapassos naturals, el node sinusal, el que sigui, doncs entra i a partir d'aquí torna a manar.  I es torna a posar ordre dins la contracció cardíaca. Aquest és l'objectiu de la desfibril·lació.
-Gairebé tothom, per no dir tothom, doncs posem els pegats en la posició que se'n diu anterolateral.
-Un pegat ha d'anar sota la clavícula dreta, més o menys paraesternal, i l'altre ha d'anar més o menys a la línia mitja axil·lar, doncs allà al cinquè espai intercostal, més o menys.
-Tots teniu més o menys al cap la posició. És cert que moltes vegades amb l'adrenalínics que anem, doncs ens trobem que no sempre estan ben posats.
-Quina és la idea d'aquests pegats? La idea és que quedi el màxim d'acord possible entre els dos pegats pels quals passarà la corrent elèctrica.
-Si posem el pegat axil·lar massa avall, doncs realment el corrent elèctric passarà per molt poc tros del cor.
-Si posem el pegat de la dreta, més que a la dreta, el posem gairebé damunt de l'estèrnum, doncs ens trobarem que hi ha una part de cor per la que no passarem.
-En aquesta posició anterolateral ens queda el cor al mig, però clar, va molt per la cara anterior i poc per la cara posterior.
-Primera estratègia que tenim, doncs canviar els pegats. En comptes de posar-los anterolateral, doncs el que hem de fer és posar-los en una altra posició.
-Està escrit de molt temps, i de fet si veu escoltar el capítol en què parlàvem de la falsa captura elèctrica del marcapassos,
-que dèiem que és més eficaç posar els pegats en la posició que es diu anteroposterior que no pas en l'anterolateral.
-Això se sap que per les cardioversions de les fibril·lacions auriculars també funciona així, i per al marcapassos també.
-És passar a la posició anteroposterior. Anteroposterior què vol dir? Un pegat el posarem allà on posaríem V3 en l'electro.
-Si no sabeu on va, tenim un episodi, no recordo quin, que parlem de com fer els electros. Aneu allà a escoltar-ho.
-I el pegat posterior, doncs posar-lo més o menys sota l'escàpula esquerra que seria més o menys allà on tenim V9, entre V8 i V9.
+Extrahospitalari, perÃ² en el fons tampoc Ã©s rellevant aquÃ­ en aquest cas, no?
+La qÃ¼estiÃ³ Ã©s que tens aquest que dius, home, el veuen, comencen l'RCP, tÃ© ritme desfibrilÂ·lable, doncs de totes les aturades aquesta Ã©s la que sembla que ja tenim mÃ©s nÃºmeros de sortir, oi?
+Molt bÃ©, doncs continuem amb la RCP avanÃ§ada, fem el nostre, perÃ² Ã©s que ja portem 15-20 minuts seguim amb ritme desfibrilÂ·lable.
+Cada dos minuts l'hem anat xispant, tenim una capnografia que prou bÃ©, que puja d'aquells 10 que sÃ³n els que hem de fer servir per decidir si tirem endavant o no.
+Hem anat posant les adrenes i l'amiodarona, perÃ² Ã©s que portem 20 minuts i seguim igual que al principi, quÃ¨ fem aquÃ­?
+I aquest cas Ã©s el que dic que no Ã©s tan ocasional.
+Fem-ho una miqueta mÃ©s dramÃ tic encara? Resulta que mentre li estem fent les compressions mossega el tub, se li posa la pell de gallina, les pupilÂ·les no estan midriÃ tiques.
+AixÃ² que la persona mostri signes de vida durant la RCP potser Ã©s una miqueta mÃ©s ocasional perÃ² tampoc Ã©s una anomalia.
+Diuen les guies allÃ² de quÃ¨ serveix per la RCP? Doncs la desfibrilÂ·laciÃ³ precoÃ§ i les compressions cardÃ­aques de qualitat.
+Compressions cardÃ­aques de qualitat que vol dir... ja ho sabeu tots, no?
+Baixar els 4-5 centÃ­metres, el ritme entre 100 i 120, recuperar quan has deixat de comprimir per assegurar que s'omple, tot allÃ², tot aixÃ² ho estem fent bÃ©
+SÃ­, perÃ² escolta'm, aquests signes de vida suposo que no anaven acompanyats d'un ritme desfibrilÂ·lable.
+SÃ­ senyor,en el moment que pares les compressions... Ã‰s que ho fem tan bÃ© lo de les compressions ja sigui manual o amb la mÃ quina
+Osti, molt bÃ©
+PerquÃ¨ la mÃ quina, si la poses bÃ© fa bones compressions.
+De fet hi ha casos descrits de gent apartant-te, i dius, ja estÃ , l'hem recuperat, parar la mÃ quina o parar de fer compressions i tornar-lo a tenir en ritme desfibrilÂ·lable i deixar de fer aquests signes de vida.
+Quin Ã©s l'objectiu de l'RCP? L'objectiu de l'RCP Ã©s generar un cabal cardÃ­ac mÃ­nim per mantenir els Ã²rgans en vida.
+Si fas una miqueta mÃ©s d'un mÃ­nim, doncs potser a mÃ©s a mÃ©s dels Ã²rgans en vida, potser hi ha un cabal suficient com perquÃ¨ hi hagi activitat d'alguna altra mena que no sigui nomÃ©s la pura subsistÃ¨ncia.
+Us he posat un panorama lleig. Qui s'atreveix a parar una reanimaciÃ³ d'algÃº amb bones capnos i ritme desfibrilÂ·lable? Ã‰s fotut aixÃ², eh?
+I quÃ¨ va passar? QuÃ¨ vau fer?
+QuÃ¨ va passar? Va durar molt, el van xispar una infinitat de vegades, adrenes per un tubo i ja estÃ . No puc explicar gran cosa mÃ©s. Evidentment es va acabar malament, eh?
+PerÃ² clar, aixÃ² m'ha fet pensar que no pot ser que tinguem aixÃ² i ens quedem en aquest bucle, en aquest cicle infinit que no ens estÃ  funcionant.
+I aixÃ² no se m'ha acudit a mi. AixÃ² Ã©s una cosa que fa molts anys que se'n parla i de fet tÃ© nom.
+D'aixÃ² n'hi diuen a la fibrilÂ·laciÃ³ ventricular refractÃ ria. AixÃ² no us ha passat mai a ningÃº?
+ SÃ­, sÃ­.
+I de fet, si anem a mirar la definiciÃ³ que se'n fa d'aixÃ² de la fibrilÂ·laciÃ³ ventricular refractÃ ria, jo diria que prÃ cticament tothom en algun moment hi hem estat.
+PerquÃ¨ consideren fibrilÂ·laciÃ³ ventricular refractÃ ria, aixÃ² depÃ¨n d'on ho llegeixis, aquelles reanimacions en les quals desprÃ©s de tres o cinc desfibrilÂ·lacions,
+per tant estem parlant de sis, deu minuts, depÃ¨n de com ho vulguis comptar, desprÃ©s d'administraciÃ³ de l'adrenalina i l'amiodarona.
+Doncs Ã©s fibrilÂ·laciÃ³ ventricular refractÃ ria a partir d'aquestes tres o cinc desfibrilÂ·lacions, depÃ¨n de qui escoltis.
+I de tres o cinc desfibrilÂ·lacions en un RCP en fem moltes, que arribem fins aquÃ­.
+SÃ­? Fins aquÃ­? Anem bÃ©?
+SÃ­, sÃ­, sÃ­, s'entÃ©n perfectament.
+Molt bÃ©, tenim clar el problema. Tot i que aixÃ² de refractari, hi ha com dos...
+Tot Ã©s refractari, perquÃ¨ tu fas la RCP, desfibrilÂ·les i immediatament comences de nou les compressions. No mires si tÃ© un ritme compatible, si ha tornat al pols.
+I al cap de dos minuts tornes a mirar i torna a estar en fibrilÂ·laciÃ³ ventricular. El que passa Ã©s que la persona des que tu l'has xispat fins als dos minuts segÃ¼ents que ho tornes a mirar, li poden haver passat dues coses.
+Una, que tu l'has xispat i no ha sortit de la fibrilÂ·laciÃ³ ventricular i la segueix mantenint.
+La segueix mantenint perquÃ¨ tu perfons prou el cor com perquÃ¨ aquells miÃ²cits segueixin amb prou oxigen i prou glucosa per seguir despolaritzant-se.
+PerÃ² l'altra opciÃ³ que tens Ã©s que l'hagis tret de la fibrilÂ·laciÃ³ ventricular, hagi tornat a un ritme compatible, perÃ² que al cap d'uns pocs segons torni a entrar en fibrilÂ·laciÃ³ ventricular.
+Per a tu Ã©s exactament el mateix, perquÃ¨ tu desfibrilÂ·les, fas maniobres, al cap de dos minuts tornes a tenir-lo en fibrilÂ·laciÃ³, perÃ² fisiolÃ²gicament no Ã©s exactament el mateix.
+Ens podem trobar amb el que seria el refractari pur, Ã©s que tu el vas desfibrilÂ·lant i no hi ha manera que surti de la fibrilÂ·laciÃ³ ventricular,
+o en aquest altre, que sÃ­ que surt, perÃ² torna a entrar. AixÃ² n'hi podrÃ­em dir fibrilÂ·laciÃ³ ventricular recurrent.
+Que moltes vegades no te n'adonarÃ s, perquÃ¨ si continues fent compressions tu no saps el que passa entre mig d'aquests dos minuts.
+Exactament. Tal com estÃ  ara, doncs no.
+Que si durÃ©s prou d'estona aquest ritme amb pols, doncs potser veuries aquella pujada de la capno, que ens diu que potser ha tornat la situaciÃ³ espontÃ nia, perÃ² si dura molt poquet no ho veurÃ s.
+SÃ­, sÃ­.
+Per mi Ã©s una mica rellevant perquÃ¨ et diu cap on has d'enfocar la teva energia al principi.
+PerÃ² com que total, se'ns fa molt difÃ­cil veure-ho, hauries de tenir algÃº mirant el monitor a veure si just entremig de tot l'artefacte de l'RCP veu alguna cosa que sembla un QRS.
+PerÃ² Ã©s fins i tot contraproduent, perquÃ¨ si has de fer parar perquÃ¨ veus alguna cosa, potser no Ã©s el que haurÃ­em de fer. Les guies no diuen pas que haguem de fer aixÃ².
+Per tant, Ã©s rellevant, perÃ² efectes prÃ ctics no serÃ  massa diferent el que farem una cosa amb l'altra.
+QuÃ¨ podem fer? Va. Hi ha com dos grans estratÃ¨gies aquÃ­.
+Una Ã©s l'estratÃ¨gia de mirar com entreguem l'electricitat per fer-ho millor, mirar com desfibrilÂ·lem, a veure quÃ¨ podem fer per desfibrilÂ·lar diferent.
+I l'altra Ã©s quÃ¨ podem fer perquÃ¨ l'organisme disminueixi aquesta situaciÃ³ arritmogÃ¨nica en la que estÃ  i de la que no podem sortir.
+Com que hi ha diferents estratÃ¨gies dins de cada un d'aquests dos grans grups, anirem veient mica en mica cadascuna, i ens quedem amb la idea de veure quina creieu que es pot fer, quina creieu que funciona i quina creieu que no.
+Tenim primer les estratÃ¨gies d'entrega d'electricitat.
+La desfibrilÂ·laciÃ³, quÃ¨ fem? Fem una descÃ rrega externa que va d'un punt d'entrada a un punt de sortida.
+Quan Ã©s bifÃ sic, el punt d'entrada i el punt de sortida sÃ³n tots dos. Ã‰s a dir, primer cap a una banda, desprÃ©s cap a l'altra. Ã‰s irrellevant.
+Amb quin objectiu? amb l'objectiu de despolaritzar el mÃ xim possible de cÃ¨lÂ·lules musculars cardÃ­aques,
+de manera que es quedin refractÃ ries, que no es puguin tornar a despolaritzar soles,
+i llavors els marcapassos naturals, el node sinusal, el que sigui, doncs entra i a partir d'aquÃ­ torna a manar.  I es torna a posar ordre dins la contracciÃ³ cardÃ­aca. Aquest Ã©s l'objectiu de la desfibrilÂ·laciÃ³.
+GairebÃ© tothom, per no dir tothom, doncs posem els pegats en la posiciÃ³ que se'n diu anterolateral.
+Un pegat ha d'anar sota la clavÃ­cula dreta, mÃ©s o menys paraesternal, i l'altre ha d'anar mÃ©s o menys a la lÃ­nia mitja axilÂ·lar, doncs allÃ  al cinquÃ¨ espai intercostal, mÃ©s o menys.
+Tots teniu mÃ©s o menys al cap la posiciÃ³. Ã‰s cert que moltes vegades amb l'adrenalÃ­nics que anem, doncs ens trobem que no sempre estan ben posats.
+Quina Ã©s la idea d'aquests pegats? La idea Ã©s que quedi el mÃ xim d'acord possible entre els dos pegats pels quals passarÃ  la corrent elÃ¨ctrica.
+Si posem el pegat axilÂ·lar massa avall, doncs realment el corrent elÃ¨ctric passarÃ  per molt poc tros del cor.
+Si posem el pegat de la dreta, mÃ©s que a la dreta, el posem gairebÃ© damunt de l'estÃ¨rnum, doncs ens trobarem que hi ha una part de cor per la que no passarem.
+En aquesta posiciÃ³ anterolateral ens queda el cor al mig, perÃ² clar, va molt per la cara anterior i poc per la cara posterior.
+Primera estratÃ¨gia que tenim, doncs canviar els pegats. En comptes de posar-los anterolateral, doncs el que hem de fer Ã©s posar-los en una altra posiciÃ³.
+EstÃ  escrit de molt temps, i de fet si veu escoltar el capÃ­tol en quÃ¨ parlÃ vem de la falsa captura elÃ¨ctrica del marcapassos,
+que dÃ¨iem que Ã©s mÃ©s eficaÃ§ posar els pegats en la posiciÃ³ que es diu anteroposterior que no pas en l'anterolateral.
+AixÃ² se sap que per les cardioversions de les fibrilÂ·lacions auriculars tambÃ© funciona aixÃ­, i per al marcapassos tambÃ©.
+Ã‰s passar a la posiciÃ³ anteroposterior. Anteroposterior quÃ¨ vol dir? Un pegat el posarem allÃ  on posarÃ­em V3 en l'electro.
+Si no sabeu on va, tenim un episodi, no recordo quin, que parlem de com fer els electros. Aneu allÃ  a escoltar-ho.
+I el pegat posterior, doncs posar-lo mÃ©s o menys sota l'escÃ pula esquerra que seria mÃ©s o menys allÃ  on tenim V9, entre V8 i V9.
 O sigui que hem de moure els dos si els hem posat a anterolateral d'inici i els volem canviar, hem de moure els dos.
-Jo no els mouria, jo en posaria uns altres. I després veurem per què.
+Jo no els mouria, jo en posaria uns altres. I desprÃ©s veurem per quÃ¨.
 Ah, d'acord.
-Però clar, hem de girar el pacient per fer això.
-Sí, sí, sí.
+PerÃ² clar, hem de girar el pacient per fer aixÃ².
+SÃ­, sÃ­, sÃ­.
 I girar el pacient vol dir deixar de fer compressions.
 Dos segons, vaja.
-Sempre són més. Si no ho entrenem, sempre són més. I no ho entrenem. Ja us ho dic ara.
-No sé, si algú em diu, oh, jo ho entreno i no és d'un d'aquests friquis que, com els bombers que fan els concursos aquests de rebentar cotxes, que s'apunta als concursos d'RCP,
-ja m'estranyaria molt que cada dos guàrdies et dediquessis a fer un RCP i ara el giro i ara el tombo i ara faig no sé què.
-Si hi ha algú que ho fa, parleu amb mi, que jo vull fer-ho a casa, però no hi ha manera de tirar-ho endavant, eh? Com a molt dures un dia i del segon ja no pots.
-Primera estratègia, canvi de vector, se'n diu d'això.
-Vector, perquè és el vector per on passa l'electricitat. Passar d'anterolateral a anteroposterior. D'acord?
-Recordo fa molts anys haver vist que també es podia fer la desfibril·lació lateral-lateral. Un costat i l'altre del tòrax, doncs d'una banda a l'altra.
-No he trobat res escrit i la veritat és que veig poc sentit fisiològic a això.
+Sempre sÃ³n mÃ©s. Si no ho entrenem, sempre sÃ³n mÃ©s. I no ho entrenem. Ja us ho dic ara.
+No sÃ©, si algÃº em diu, oh, jo ho entreno i no Ã©s d'un d'aquests friquis que, com els bombers que fan els concursos aquests de rebentar cotxes, que s'apunta als concursos d'RCP,
+ja m'estranyaria molt que cada dos guÃ rdies et dediquessis a fer un RCP i ara el giro i ara el tombo i ara faig no sÃ© quÃ¨.
+Si hi ha algÃº que ho fa, parleu amb mi, que jo vull fer-ho a casa, perÃ² no hi ha manera de tirar-ho endavant, eh? Com a molt dures un dia i del segon ja no pots.
+Primera estratÃ¨gia, canvi de vector, se'n diu d'aixÃ².
+Vector, perquÃ¨ Ã©s el vector per on passa l'electricitat. Passar d'anterolateral a anteroposterior. D'acord?
+Recordo fa molts anys haver vist que tambÃ© es podia fer la desfibrilÂ·laciÃ³ lateral-lateral. Un costat i l'altre del tÃ²rax, doncs d'una banda a l'altra.
+No he trobat res escrit i la veritat Ã©s que veig poc sentit fisiolÃ²gic a aixÃ².
 Hi ha molt aire entremig.
-Exacte. L'aire, què ens fa? L'aire genera impedància, genera resistència i per tant passa menys corrent.
-En l'anteroposterior hi ha molt menys aire perquè només hi ha el trosset de darrere del pulmó i hi ha molt més miocardi entremig dels dos pegats. Per tant, hi ha despolarització de més miòcits, oi?
-Primera estratègia, canvi de vector.
-Segona estratègia, i de la qual en trec les dades per afirmar això que acabo de dir fins ara, primera estratègia, canvi de vector.
-La segona estratègia se'n diu doble desfibril·lació seqüencial i és exactament el que diu el nom. És: dos desfibril·ladors disparant primer un i després l'altre.
-I per disparar dos desfibril·ladors necessites tenir dos parells de pegats. Un el tindrem en l'anterolateral i l'altre el tindrem en l'anteroposterior. Per això jo posaria uns pegats nous.
-A part de perquè trigues menys perquè no has de treure els vells i posar els nous i després allò que enganxen i no deixen d'enganxar, doncs passaríem a tenir aquesta configuració.
-Tindríem quatre pegats damunt del tòrax, anterolateral, anteroposterior. Si us heu fixat, on dèiem que va cada un, no es molesten entre ells. Queden a propet però no es molesten entre ells, oi?
-I la doble desfibril·lació vol dir que necessites dos aparells i els dispares seqüencialment, primer un i després l'altre. Quant de diferència? el més a prop que puguis. Pim-pam, pim-pam.
-De fet, diuen que ho faci la mateixa persona que premi els botons primer un i després l'altre. Després us explico perquè seqüencial i quins maldecaps té això.
-Hi ha un estudi que es diu el DOSE-VF, que estudia això, que es va publicar el 2022, crec,
-i resulta que fent la doble desfibril·lació tenien una supervivència hospitalària del 30%, versus el 13% de només l'anterolateral.
-Si només fèiem el canvi de vector, la supervivència que tenien en aquest estudi era del 21%, més que el 13% de l'anterolateral.
-Només el canvi de vector gairebé ens dobla la supervivència i la doble desfibril·lació ens més que la dobla.
-I de fet també un 13% de supervivència ja vol dir que aquests no eren dolents.
-O sigui, si quan tu determines que allò és una desfibril·lació ventricular refractària i disposessis en aquell moment dels dos desfibril·ladors,
-ja directament passaries a fer la doble desfibril·lació seqüencial, o abans passaries per fer el canvi de vectors?
-En l'estudi aquest del DOSE-VF el que et diuen és que l'ideal és fer doble desfibril·lació seqüencial, però com que hi ha tota una sèrie de dificultats que parlarem ara, doncs fes el que puguis.
-Si no pots fer la doble desfibril·lació, fes el canvi de vector.
-Jo si tinc dos aparells, i aquest és el primer problema, has de tenir dos aparells, doncs faria els dos, però has de tenir dos aparells. I per anar bé manual.
+Exacte. L'aire, quÃ¨ ens fa? L'aire genera impedÃ ncia, genera resistÃ¨ncia i per tant passa menys corrent.
+En l'anteroposterior hi ha molt menys aire perquÃ¨ nomÃ©s hi ha el trosset de darrere del pulmÃ³ i hi ha molt mÃ©s miocardi entremig dels dos pegats. Per tant, hi ha despolaritzaciÃ³ de mÃ©s miÃ²cits, oi?
+Primera estratÃ¨gia, canvi de vector.
+Segona estratÃ¨gia, i de la qual en trec les dades per afirmar aixÃ² que acabo de dir fins ara, primera estratÃ¨gia, canvi de vector.
+La segona estratÃ¨gia se'n diu doble desfibrilÂ·laciÃ³ seqÃ¼encial i Ã©s exactament el que diu el nom. Ã‰s: dos desfibrilÂ·ladors disparant primer un i desprÃ©s l'altre.
+I per disparar dos desfibrilÂ·ladors necessites tenir dos parells de pegats. Un el tindrem en l'anterolateral i l'altre el tindrem en l'anteroposterior. Per aixÃ² jo posaria uns pegats nous.
+A part de perquÃ¨ trigues menys perquÃ¨ no has de treure els vells i posar els nous i desprÃ©s allÃ² que enganxen i no deixen d'enganxar, doncs passarÃ­em a tenir aquesta configuraciÃ³.
+TindrÃ­em quatre pegats damunt del tÃ²rax, anterolateral, anteroposterior. Si us heu fixat, on dÃ¨iem que va cada un, no es molesten entre ells. Queden a propet perÃ² no es molesten entre ells, oi?
+I la doble desfibrilÂ·laciÃ³ vol dir que necessites dos aparells i els dispares seqÃ¼encialment, primer un i desprÃ©s l'altre. Quant de diferÃ¨ncia? el mÃ©s a prop que puguis. Pim-pam, pim-pam.
+De fet, diuen que ho faci la mateixa persona que premi els botons primer un i desprÃ©s l'altre. DesprÃ©s us explico perquÃ¨ seqÃ¼encial i quins maldecaps tÃ© aixÃ².
+Hi ha un estudi que es diu el DOSE-VF, que estudia aixÃ², que es va publicar el 2022, crec,
+i resulta que fent la doble desfibrilÂ·laciÃ³ tenien una supervivÃ¨ncia hospitalÃ ria del 30%, versus el 13% de nomÃ©s l'anterolateral.
+Si nomÃ©s fÃ¨iem el canvi de vector, la supervivÃ¨ncia que tenien en aquest estudi era del 21%, mÃ©s que el 13% de l'anterolateral.
+NomÃ©s el canvi de vector gairebÃ© ens dobla la supervivÃ¨ncia i la doble desfibrilÂ·laciÃ³ ens mÃ©s que la dobla.
+I de fet tambÃ© un 13% de supervivÃ¨ncia ja vol dir que aquests no eren dolents.
+O sigui, si quan tu determines que allÃ² Ã©s una desfibrilÂ·laciÃ³ ventricular refractÃ ria i disposessis en aquell moment dels dos desfibrilÂ·ladors,
+ja directament passaries a fer la doble desfibrilÂ·laciÃ³ seqÃ¼encial, o abans passaries per fer el canvi de vectors?
+En l'estudi aquest del DOSE-VF el que et diuen Ã©s que l'ideal Ã©s fer doble desfibrilÂ·laciÃ³ seqÃ¼encial, perÃ² com que hi ha tota una sÃ¨rie de dificultats que parlarem ara, doncs fes el que puguis.
+Si no pots fer la doble desfibrilÂ·laciÃ³, fes el canvi de vector.
+Jo si tinc dos aparells, i aquest Ã©s el primer problema, has de tenir dos aparells, doncs faria els dos, perÃ² has de tenir dos aparells. I per anar bÃ© manual.
 No et serveix el DEA que porti la...
-Servir sí, et serviria, però clar, el DEA perquè pugui disparar primer l'has de deixar analitzar. I el temps d'anàlisi és temps que no està fent compressions.
-Estem en suport vital avançat. Qui decideix desfibril·lar o no desfibril·lar és el professional. Ets tu el cervell del DEA en aquest cas.
-Es pot fer, sí, clar. Tu poses el DEA i quan el DEA et diu descàrrega, indicada, retires i premi el botó,
-de fet més que un DEA hauria de ser un DESA, un semi-automàtic, ets tu qui prems el botó, que diria que són pràcticament tots ara.
+Servir sÃ­, et serviria, perÃ² clar, el DEA perquÃ¨ pugui disparar primer l'has de deixar analitzar. I el temps d'anÃ lisi Ã©s temps que no estÃ  fent compressions.
+Estem en suport vital avanÃ§at. Qui decideix desfibrilÂ·lar o no desfibrilÂ·lar Ã©s el professional. Ets tu el cervell del DEA en aquest cas.
+Es pot fer, sÃ­, clar. Tu poses el DEA i quan el DEA et diu descÃ rrega, indicada, retires i premi el botÃ³,
+de fet mÃ©s que un DEA hauria de ser un DESA, un semi-automÃ tic, ets tu qui prems el botÃ³, que diria que sÃ³n prÃ cticament tots ara.
 Llavors tu simplement prems els dos botons, del teu manual i del DEA.
-Però perds els cinc segons de l'anàlisi que fa el...
-Perds els segons de l'anàlisi, però dispares les dues vegades.
-Amb això el que es fa, doncs, és, com que tens dos vectors diferents d'electricitat, doncs despolaritzes tots els miòcits que queden dins d'aquell vector i despolaritzes tots els miòcits que queden dins l'altre.
-Per tant, tots queden despolaritzats. I llavors dones l'opció que entri el marcapassos natural.
-I el fet de fer-ho seqüencial i no simultàniament, quina raó té això?
-Mira, aquesta és bona.
-En una anàlisi secundària d'aquest estudi van veure que com més a prop es disparen les desfibril·lacions, més alta és la taxa de retorn a circulació espontània.
-Més a prop què vols dir?
-Doncs 100 mil·lisegons se'n recuperen més que en 500 mil·lisegons. Ara no recordo els números exactes, eh? Ho podeu anar a mirar a l'estudi.
-Sabent això, per què no ho fem alhora? Doncs perquè no hi ha cap fabricant de desfibril·ladors que garanteixi...
-Que no explotarà...
-Que no es farà malbé.
+PerÃ² perds els cinc segons de l'anÃ lisi que fa el...
+Perds els segons de l'anÃ lisi, perÃ² dispares les dues vegades.
+Amb aixÃ² el que es fa, doncs, Ã©s, com que tens dos vectors diferents d'electricitat, doncs despolaritzes tots els miÃ²cits que queden dins d'aquell vector i despolaritzes tots els miÃ²cits que queden dins l'altre.
+Per tant, tots queden despolaritzats. I llavors dones l'opciÃ³ que entri el marcapassos natural.
+I el fet de fer-ho seqÃ¼encial i no simultÃ niament, quina raÃ³ tÃ© aixÃ²?
+Mira, aquesta Ã©s bona.
+En una anÃ lisi secundÃ ria d'aquest estudi van veure que com mÃ©s a prop es disparen les desfibrilÂ·lacions, mÃ©s alta Ã©s la taxa de retorn a circulaciÃ³ espontÃ nia.
+MÃ©s a prop quÃ¨ vols dir?
+Doncs 100 milÂ·lisegons se'n recuperen mÃ©s que en 500 milÂ·lisegons. Ara no recordo els nÃºmeros exactes, eh? Ho podeu anar a mirar a l'estudi.
+Sabent aixÃ², per quÃ¨ no ho fem alhora? Doncs perquÃ¨ no hi ha cap fabricant de desfibrilÂ·ladors que garanteixi...
+Que no explotarÃ ...
+Que no es farÃ  malbÃ©.
 D'acord.
-I això, per mi, és el principal hàndicap per fer-ho. Ara mateix, cap fabricant de desfibril·ladors et dirà, no, no, això està cobert.
-La màquina no se t'espatllarà per això. Tots se'n renten les mans. Diuen, això nosaltres no ens hi fiquem.
-Veient aquest estudi, veient que molta gent ho està fent ja, trobo estrany ja que no hi hagi cap fabricant de desfibril·ladors
-que d'entrada ja no tingui una màquina que directament puguis fer la doble desfibril·lació simultània.
-O sigui, que hi hagi un desfibril·lador que puguis posar quatre pegats i fer-ho simultàniament o seqüencialment, com vulguis tu.
+I aixÃ², per mi, Ã©s el principal hÃ ndicap per fer-ho. Ara mateix, cap fabricant de desfibrilÂ·ladors et dirÃ , no, no, aixÃ² estÃ  cobert.
+La mÃ quina no se t'espatllarÃ  per aixÃ². Tots se'n renten les mans. Diuen, aixÃ² nosaltres no ens hi fiquem.
+Veient aquest estudi, veient que molta gent ho estÃ  fent ja, trobo estrany ja que no hi hagi cap fabricant de desfibrilÂ·ladors
+que d'entrada ja no tingui una mÃ quina que directament puguis fer la doble desfibrilÂ·laciÃ³ simultÃ nia.
+O sigui, que hi hagi un desfibrilÂ·lador que puguis posar quatre pegats i fer-ho simultÃ niament o seqÃ¼encialment, com vulguis tu.
 Exacte.
-També hi ha la dificultat que si tens un aparell que ha de fer dues descarregues doncs es menjarà la bateria el doble de ràpid.
-Segur que tecnològicament no és trivial, però se'm fa estrany que en un món capitalista competitiu no hi hagi cap empresa que s'hagi atrevit a fer això.
-Bé, suposo perquè amb les guies que normalment seguim no està recomanat encara, no?
+TambÃ© hi ha la dificultat que si tens un aparell que ha de fer dues descarregues doncs es menjarÃ  la bateria el doble de rÃ pid.
+Segur que tecnolÃ²gicament no Ã©s trivial, perÃ² se'm fa estrany que en un mÃ³n capitalista competitiu no hi hagi cap empresa que s'hagi atrevit a fer aixÃ².
+BÃ©, suposo perquÃ¨ amb les guies que normalment seguim no estÃ  recomanat encara, no?
 Encara no.
-I ja veurem si es recomanarà, perquè les guies ja sabem que sempre necessiten un nivell d'evidència molt alt i per fer l'evidència necessites estudiar-ho i tot això és un procés lent.
-Sí, sí. Els nivells d'evidència... Sí.
-Aquí podríem discutir, vas parlat molt bé a l'episodi interior dels nivells d'evidència a les guies
-i sabem que la desfibril·lació precoç i les compressions cardíaques de qualitat és nivell 1, però després gastem una burrada de temps en medicaments que és nivell 2B.
-Per nivell 2B també podríem afegir-hi això, perquè ja tenim un estudi aleatoritzat que ens diu que es pot fer. Però amb algunes coses costa més que amb d'altres, oi?
-Sí.
-Tenim la doble desfibril·lació seqüencial més que duplica la supervivència hospitalària, no el retorn de la circulació espontània.
-Ja sabem que tot això és una seqüència.
+I ja veurem si es recomanarÃ , perquÃ¨ les guies ja sabem que sempre necessiten un nivell d'evidÃ¨ncia molt alt i per fer l'evidÃ¨ncia necessites estudiar-ho i tot aixÃ² Ã©s un procÃ©s lent.
+SÃ­, sÃ­. Els nivells d'evidÃ¨ncia... SÃ­.
+AquÃ­ podrÃ­em discutir, vas parlat molt bÃ© a l'episodi interior dels nivells d'evidÃ¨ncia a les guies
+i sabem que la desfibrilÂ·laciÃ³ precoÃ§ i les compressions cardÃ­aques de qualitat Ã©s nivell 1, perÃ² desprÃ©s gastem una burrada de temps en medicaments que Ã©s nivell 2B.
+Per nivell 2B tambÃ© podrÃ­em afegir-hi aixÃ², perquÃ¨ ja tenim un estudi aleatoritzat que ens diu que es pot fer. PerÃ² amb algunes coses costa mÃ©s que amb d'altres, oi?
+SÃ­.
+Tenim la doble desfibrilÂ·laciÃ³ seqÃ¼encial mÃ©s que duplica la supervivÃ¨ncia hospitalÃ ria, no el retorn de la circulaciÃ³ espontÃ nia.
+Ja sabem que tot aixÃ² Ã©s una seqÃ¼Ã¨ncia.
 Tu en reanimes uns quants, d'aquests, uns quants arriben a l'hospital i dels que arriben a l'hospital uns quants surten vius...
- I d'aquests que surten vius uns quants surten amb bones condicions, que és el que mirem.
+ I d'aquests que surten vius uns quants surten amb bones condicions, que Ã©s el que mirem.
 D'un 13% o un 30%. Ja firmaria jo, eh?
-Sí, sí, tant.
-Però ja ho tenim, no? Doble desfibril·lació seqüencial a tot Déu i endavant, oi?
-Bé, ja hem dit això, té aquestes dificultats que no ho fan senzill.
-A mi em preocupa molt el tema de girar-los. De posar-li el pegat a darrere. Doncs això si no ho has entrenat...
-Però bé, després també fotem el cardiocompressor. L'únic que hauríem d'afegir és... Quan el gires, li fots el pegat.
-Això sí que si no ho entrenes, sortirà un xurro.
-I ho has d'entrenar amb tothom qui ho farà servir. És a dir, ho has d'entrenar amb el teu personal hospitalari, que tenen LUCAS, que el fan servir.
-Ho has d'entrenar amb tots els tècnics, tant els que fan avançada com els que fan bàsiques. Perquè no saps mai qui acabarà girant el pacient.
-Llavors hi ha feina a fer aquí. Molta feina.
-Una altra estratègia és tornar a l'antiga.
-Si estem parlant d'estratègies per millorar l'entrega d'electricitat, doncs una estratègia per millorar l'entrega d'electricitat és reduir el volum d'aire dins el tòrax perquè hi hagi menys resistència i s'entregui millor.
-És el que fèiem quan fotíem anar les pales. Si algú se'n recorda encara: tothom fora! Allà pressionaves amb les pales i li foties, no?
-Era un momentassu de poder, que ara hem fotut els pegats, que ara perd la gràcia.
-Llavors una possibilitat és tornar a repetir l'operació. Si no tens pales, doncs ho fas amb pegats.
-O bé et poses uns guants d'aquests que no t'enrampis i pressiones amb els guants contra els pegats, disminuint el volum, o agafes tovalloles i el mateix, prems mentre es dispara.
-Així recuperem la cosa, eh? el mascle alfa aquí es torna a sentir content. Podrà veure que si surt d'allà és perquè és ell que estava pressionant.
-Ho faig còmic, però és una possibilitat, eh?
-Disminueixes la resistència i per tant augmentes l'energia entregada.
-Però és un tema d'augmentar el contacte del pegat amb la pell? O és alguna cosa més?
-Això seria una cosa... Si tu has posat els pegats bé, ja no hauria de ser un problema. El que passa és que ja sabem que no sempre els posem bé.
-Tu estàs dient de treure l'aire dels pulmons?
-El que fas amb això és: en reduir el volum intratoràcic, redueixes el camí que ha de seguir l'electricitat, i l'estàs reduint a base d'eliminar aire, que és una de les coses que genera més resistència.
-No sé quin guany pots tenir fent això. Segur que és molt menor que el del canvi de vector. Però és un guany que tens.
-Aquest el que sí que és, és que és fàcil. Si tu has posat els pegats en anterolateral i segueixes fent, doncs pressionar és senzill.
-Aquest és més senzill de fer. Més immediat, si vols dir-ho així.
-Aquest ja el podem fer després de la tercera desfibril·lació, no?
+SÃ­, sÃ­, tant.
+PerÃ² ja ho tenim, no? Doble desfibrilÂ·laciÃ³ seqÃ¼encial a tot DÃ©u i endavant, oi?
+BÃ©, ja hem dit aixÃ², tÃ© aquestes dificultats que no ho fan senzill.
+A mi em preocupa molt el tema de girar-los. De posar-li el pegat a darrere. Doncs aixÃ² si no ho has entrenat...
+PerÃ² bÃ©, desprÃ©s tambÃ© fotem el cardiocompressor. L'Ãºnic que haurÃ­em d'afegir Ã©s... Quan el gires, li fots el pegat.
+AixÃ² sÃ­ que si no ho entrenes, sortirÃ  un xurro.
+I ho has d'entrenar amb tothom qui ho farÃ  servir. Ã‰s a dir, ho has d'entrenar amb el teu personal hospitalari, que tenen LUCAS, que el fan servir.
+Ho has d'entrenar amb tots els tÃ¨cnics, tant els que fan avanÃ§ada com els que fan bÃ siques. PerquÃ¨ no saps mai qui acabarÃ  girant el pacient.
+Llavors hi ha feina a fer aquÃ­. Molta feina.
+Una altra estratÃ¨gia Ã©s tornar a l'antiga.
+Si estem parlant d'estratÃ¨gies per millorar l'entrega d'electricitat, doncs una estratÃ¨gia per millorar l'entrega d'electricitat Ã©s reduir el volum d'aire dins el tÃ²rax perquÃ¨ hi hagi menys resistÃ¨ncia i s'entregui millor.
+Ã‰s el que fÃ¨iem quan fotÃ­em anar les pales. Si algÃº se'n recorda encara: tothom fora! AllÃ  pressionaves amb les pales i li foties, no?
+Era un momentassu de poder, que ara hem fotut els pegats, que ara perd la grÃ cia.
+Llavors una possibilitat Ã©s tornar a repetir l'operaciÃ³. Si no tens pales, doncs ho fas amb pegats.
+O bÃ© et poses uns guants d'aquests que no t'enrampis i pressiones amb els guants contra els pegats, disminuint el volum, o agafes tovalloles i el mateix, prems mentre es dispara.
+AixÃ­ recuperem la cosa, eh? el mascle alfa aquÃ­ es torna a sentir content. PodrÃ  veure que si surt d'allÃ  Ã©s perquÃ¨ Ã©s ell que estava pressionant.
+Ho faig cÃ²mic, perÃ² Ã©s una possibilitat, eh?
+Disminueixes la resistÃ¨ncia i per tant augmentes l'energia entregada.
+PerÃ² Ã©s un tema d'augmentar el contacte del pegat amb la pell? O Ã©s alguna cosa mÃ©s?
+AixÃ² seria una cosa... Si tu has posat els pegats bÃ©, ja no hauria de ser un problema. El que passa Ã©s que ja sabem que no sempre els posem bÃ©.
+Tu estÃ s dient de treure l'aire dels pulmons?
+El que fas amb aixÃ² Ã©s: en reduir el volum intratorÃ cic, redueixes el camÃ­ que ha de seguir l'electricitat, i l'estÃ s reduint a base d'eliminar aire, que Ã©s una de les coses que genera mÃ©s resistÃ¨ncia.
+No sÃ© quin guany pots tenir fent aixÃ². Segur que Ã©s molt menor que el del canvi de vector. PerÃ² Ã©s un guany que tens.
+Aquest el que sÃ­ que Ã©s, Ã©s que Ã©s fÃ cil. Si tu has posat els pegats en anterolateral i segueixes fent, doncs pressionar Ã©s senzill.
+Aquest Ã©s mÃ©s senzill de fer. MÃ©s immediat, si vols dir-ho aixÃ­.
+Aquest ja el podem fer desprÃ©s de la tercera desfibrilÂ·laciÃ³, no?
 O a la primera, si vols.
-Bé, sí, sí.
-A sobre et poses en risc, no? És allò de... Igual m'enrampo, que és mentida, que no te'n rampes mai, però saps?
-No infravalorem el moment goril·la. El moment goril·la no s'ha d'infravalorar mai, que a vegades serveix.
-I dins el tema aquest d'entregar millor l'electricitat, i si en fotem més d'electricitat?
-Abans fotíem 360 Joules. D'acord que era monofàsic, és a dir, només anava en una direcció. Ara en fotem 200, anar i tornar.
-I si resulta que la doble desfibril·lació funciona perquè en comptes de 200 en fotem 400, doncs no he trobat enlloc que diguin això.
-I com que físicament no ho podem fer-ho, ja ni m'ho plantejo.
-No he trobat literatura que digui que desfibril·lant a més Joules d'aquests 200 es pugui obtenir millor recuperació o circulació espontània.
-Perquè de forma normal, més de 200 Joules bifàsic, no podem posar? Amb els desfibril·ladors que tenim?
-Jo no conec cap màquina bifàsica que doni més de 200.
-Potser n'hi ha alguna, i si algú ho sap i diu la màquina tal en dona 300. Doncs digueu-m'ho, però jo fins on sé no n'hi ha cap que superi aquests 200.
-Té sentit el que dèiem abans de les guies. És a dir, els desfibril·ladors segueixen el que diuen l'AHA i l'ERC i tota aquesta colla que posen guies. I si aquests diuen que 200, per què faré una màquina que me'n doni 300?
-Per tant, l'augment d'energia, potser, però és que no està escrit enlloc i no podem fer-ho, per tant, oblidem-ho.
-Fins aquí, jo penso, les idees per millorar l'entrega d'electricitat, per fer més eficaç la nostra desfibril·lació.
-Això aplicaria sobretot en la part refractària d'aquesta fibril·lació ventricular refractària. Si no el puc treure, és que la meva desfibril·lació no és eficaç. Per tant, amb tot això aumento l'eficàcia de la desfibril·lació.
-Què més podem fer?
-Ara la part que també serveix per la part refractària, però que potser serviria més per la part recurrent.
-I aquí el que hem de fer és modificar l'entorn en el qual aquest cor funciona. És la medicació antiarrítmica, bàsicament.
-Nosaltres fem servir amiodarona com a antiarrítmic. Només es posa en ritmes desfibril·lables després de la tercera desfibril·lació després d'haver posat l'adrenalina.
-Si hem posat l'amiodarona, els 300 primer i al cap de dues desfibril·lacions, els 150 extres, i seguim sense sortir, doncs sembla que l'amiodarona no ha pas funcionat.
+BÃ©, sÃ­, sÃ­.
+A sobre et poses en risc, no? Ã‰s allÃ² de... Igual m'enrampo, que Ã©s mentida, que no te'n rampes mai, perÃ² saps?
+No infravalorem el moment gorilÂ·la. El moment gorilÂ·la no s'ha d'infravalorar mai, que a vegades serveix.
+I dins el tema aquest d'entregar millor l'electricitat, i si en fotem mÃ©s d'electricitat?
+Abans fotÃ­em 360 Joules. D'acord que era monofÃ sic, Ã©s a dir, nomÃ©s anava en una direcciÃ³. Ara en fotem 200, anar i tornar.
+I si resulta que la doble desfibrilÂ·laciÃ³ funciona perquÃ¨ en comptes de 200 en fotem 400, doncs no he trobat enlloc que diguin aixÃ².
+I com que fÃ­sicament no ho podem fer-ho, ja ni m'ho plantejo.
+No he trobat literatura que digui que desfibrilÂ·lant a mÃ©s Joules d'aquests 200 es pugui obtenir millor recuperaciÃ³ o circulaciÃ³ espontÃ nia.
+PerquÃ¨ de forma normal, mÃ©s de 200 Joules bifÃ sic, no podem posar? Amb els desfibrilÂ·ladors que tenim?
+Jo no conec cap mÃ quina bifÃ sica que doni mÃ©s de 200.
+Potser n'hi ha alguna, i si algÃº ho sap i diu la mÃ quina tal en dona 300. Doncs digueu-m'ho, perÃ² jo fins on sÃ© no n'hi ha cap que superi aquests 200.
+TÃ© sentit el que dÃ¨iem abans de les guies. Ã‰s a dir, els desfibrilÂ·ladors segueixen el que diuen l'AHA i l'ERC i tota aquesta colla que posen guies. I si aquests diuen que 200, per quÃ¨ farÃ© una mÃ quina que me'n doni 300?
+Per tant, l'augment d'energia, potser, perÃ² Ã©s que no estÃ  escrit enlloc i no podem fer-ho, per tant, oblidem-ho.
+Fins aquÃ­, jo penso, les idees per millorar l'entrega d'electricitat, per fer mÃ©s eficaÃ§ la nostra desfibrilÂ·laciÃ³.
+AixÃ² aplicaria sobretot en la part refractÃ ria d'aquesta fibrilÂ·laciÃ³ ventricular refractÃ ria. Si no el puc treure, Ã©s que la meva desfibrilÂ·laciÃ³ no Ã©s eficaÃ§. Per tant, amb tot aixÃ² aumento l'eficÃ cia de la desfibrilÂ·laciÃ³.
+QuÃ¨ mÃ©s podem fer?
+Ara la part que tambÃ© serveix per la part refractÃ ria, perÃ² que potser serviria mÃ©s per la part recurrent.
+I aquÃ­ el que hem de fer Ã©s modificar l'entorn en el qual aquest cor funciona. Ã‰s la medicaciÃ³ antiarrÃ­tmica, bÃ sicament.
+Nosaltres fem servir amiodarona com a antiarrÃ­tmic. NomÃ©s es posa en ritmes desfibrilÂ·lables desprÃ©s de la tercera desfibrilÂ·laciÃ³ desprÃ©s d'haver posat l'adrenalina.
+Si hem posat l'amiodarona, els 300 primer i al cap de dues desfibrilÂ·lacions, els 150 extres, i seguim sense sortir, doncs sembla que l'amiodarona no ha pas funcionat.
 Dono per fet que tens una via, que la via funciona... Si se n'ha anat tot fora, doncs evidentment no li has posat l'amiodarona. No ha arribat on havia d'arribar.
-Doncs, i si en comptes de fer servir l'amiodarona, fem servir lidocaïna?
-Després de l'amiodarona, vols dir? O en lloc de l'amiodarona?
-Doncs mira, ara no recordo el nom de l'estudi, suposo que a l'entrada ja hi serà.
-Hi ha un estudi fet d'amiodarona versus lidocaïna versus placebo, i tant un com l'altre, tant l'amiodarona com lidocaïna van millor que el placebo, però no hi ha diferència entre lidocaïna i l'amiodarona.
+Doncs, i si en comptes de fer servir l'amiodarona, fem servir lidocaÃ¯na?
+DesprÃ©s de l'amiodarona, vols dir? O en lloc de l'amiodarona?
+Doncs mira, ara no recordo el nom de l'estudi, suposo que a l'entrada ja hi serÃ .
+Hi ha un estudi fet d'amiodarona versus lidocaÃ¯na versus placebo, i tant un com l'altre, tant l'amiodarona com lidocaÃ¯na van millor que el placebo, perÃ² no hi ha diferÃ¨ncia entre lidocaÃ¯na i l'amiodarona.
 Per tant...
-El que tinguis més assequible o... Sí.
-El que sigui més senzill.
-El que estiguis més acostumat a fer.
-Com que l'amiodarona és el que diuen les guies que fem servir nosaltres, doncs fem servir tots l'amiodarona, dues ampolles i una ampolla.
-L'amiodarona, hi ha tota una història darrere, la que tenim al nostre país és una amiodarona que està diluïda amb no sé quina substància que tendeix a fer hipotensió,
-però hi ha amiodarones que estan diluïdes amb no sé quina altra substància que no fa hipotensió, llavors és tot un merder que no arribo a aclarir-me mai.
-No ho sabia, això que dius tu d'aquest diluent.
-Sí, hi ha presentacions d'amiodarona que no hipotensen. L'hipotensió no és de l'amiodarona, sinó que és d'aquest diluent que no recordo ara com es diu.
-La lidocaïna, si l'hem de posar, es faria un mil·ligram i mig per quilo, i en el cap de dues desfibril·lacions repetiríem la meitat, el mateix que fem amb l'amiodarona.
-Si fos la lidocaïna al 2% per 70 quilos, doncs serien 5 mil·lilitres de lidocaïna. Seria més o menys uns 100 mil·ligrams. Si ho has de repetir, faries dos i mig.
-Això ja no són ampolles senceres, eh? Això ja són mitges ampolles que ho compliquen una miqueta a l'hora de tot el merder.
-Evidentment, tot això que estic dient és fora guia. És un... bé, doncs noi, si no ho fem se'ns mor, per tant hem de fer alguna cosa.
-Una altra opció que hi ha, i amb això l'hi explotarà cap a algú quan ho senti, és fer servir esmolol.
-Diràs, a veure un moment, estic fotent adrenalina per una banda, per fer posar el to adrenèrgic, per augmentar la contractilitat, tot això,
-i m'estàs dient que li foti un beta-blocador, que fa tot el contrari, que frena? És de bojos, oi?
-Bé, doncs, aquí estem parlant que tenim un tio que està amb fibril·lació ventricular, un to adrenèrgic alt, i el que intentem amb l'esmolol és baixar aquest to adrenèrgic, especialment si és recurrent.
-Si ens està tornant a entrar vol dir que el medi on s'està movent el cor és molt arritmogènic. Per tant, baixem el to adrenèrgic.
-Això que sona contraproduent, hi ha bastants casos descrits que amb l'administració d'esmolol es treu el pacient d'aquesta situació.
+El que tinguis mÃ©s assequible o... SÃ­.
+El que sigui mÃ©s senzill.
+El que estiguis mÃ©s acostumat a fer.
+Com que l'amiodarona Ã©s el que diuen les guies que fem servir nosaltres, doncs fem servir tots l'amiodarona, dues ampolles i una ampolla.
+L'amiodarona, hi ha tota una histÃ²ria darrere, la que tenim al nostre paÃ­s Ã©s una amiodarona que estÃ  diluÃ¯da amb no sÃ© quina substÃ ncia que tendeix a fer hipotensiÃ³,
+perÃ² hi ha amiodarones que estan diluÃ¯des amb no sÃ© quina altra substÃ ncia que no fa hipotensiÃ³, llavors Ã©s tot un merder que no arribo a aclarir-me mai.
+No ho sabia, aixÃ² que dius tu d'aquest diluent.
+SÃ­, hi ha presentacions d'amiodarona que no hipotensen. L'hipotensiÃ³ no Ã©s de l'amiodarona, sinÃ³ que Ã©s d'aquest diluent que no recordo ara com es diu.
+La lidocaÃ¯na, si l'hem de posar, es faria un milÂ·ligram i mig per quilo, i en el cap de dues desfibrilÂ·lacions repetirÃ­em la meitat, el mateix que fem amb l'amiodarona.
+Si fos la lidocaÃ¯na al 2% per 70 quilos, doncs serien 5 milÂ·lilitres de lidocaÃ¯na. Seria mÃ©s o menys uns 100 milÂ·ligrams. Si ho has de repetir, faries dos i mig.
+AixÃ² ja no sÃ³n ampolles senceres, eh? AixÃ² ja sÃ³n mitges ampolles que ho compliquen una miqueta a l'hora de tot el merder.
+Evidentment, tot aixÃ² que estic dient Ã©s fora guia. Ã‰s un... bÃ©, doncs noi, si no ho fem se'ns mor, per tant hem de fer alguna cosa.
+Una altra opciÃ³ que hi ha, i amb aixÃ² l'hi explotarÃ  cap a algÃº quan ho senti, Ã©s fer servir esmolol.
+DirÃ s, a veure un moment, estic fotent adrenalina per una banda, per fer posar el to adrenÃ¨rgic, per augmentar la contractilitat, tot aixÃ²,
+i m'estÃ s dient que li foti un beta-blocador, que fa tot el contrari, que frena? Ã‰s de bojos, oi?
+BÃ©, doncs, aquÃ­ estem parlant que tenim un tio que estÃ  amb fibrilÂ·laciÃ³ ventricular, un to adrenÃ¨rgic alt, i el que intentem amb l'esmolol Ã©s baixar aquest to adrenÃ¨rgic, especialment si Ã©s recurrent.
+Si ens estÃ  tornant a entrar vol dir que el medi on s'estÃ  movent el cor Ã©s molt arritmogÃ¨nic. Per tant, baixem el to adrenÃ¨rgic.
+AixÃ² que sona contraproduent, hi ha bastants casos descrits que amb l'administraciÃ³ d'esmolol es treu el pacient d'aquesta situaciÃ³.
 Continues tu amb les adrenalines i entre mig li vas posant l'esmolol...?
-Aquí hi arribarem després amb l'adrenalina. Acabem primer aquest.
-Si hem de fer esmolol, l'esmolol ve amb ampolles de 100 mg en 10 ml, que és el Brevibloc. Començaríem amb una dosi de 500 micrograms per quilo.
-Per un tio 70 quilos serien 3,5 més o menys d'aquesta ampolla de Brevibloc. I després amb una bomba.
-Ja hem afegit una bomba durant l'RCP. Ja la cosa es complica. Una bomba de fins a 100 micrograms/kilo/minut hi podríem arribar
-Això també s'hauria de comptar quan és, perquè els números ja els has d'haver fet abans. Si els has de fer aquí durant aquest merder, et sortirà un xurro com un piano.
-Hem dit lidocaïna és una opció, esmolol és una altra. Tot això ho tinc amb un interrogant posat, perquè pot funcionar o no. No hi ha una evidència gegantina que digui que funciona. Hi ha indicis.
-Dos altres medicaments que existeixen que també ens podrien plantejar de fer.
-Un és, si en comptes de tenir una fibril·lació ventricular tenim una taquicàrdia ventricular sense pols, s'ha vist que per les taquicàrdesa ventriculars ben tolerades, la procaïnamida funciona millor que molts altres antiarrítmics.
-Es podria intentar, però no he vist res que digui que la proca serveixi per la FV. Per tant, jo me l'estalviaria.
-I un altre que també s'ha fet servir moltes vegades és el sulfat de magnesi.
-Si tens un síndrome de QT llarg, que ho veuràs, quan després d'una torçada de puntes,
-que és aquesta taquicàrdia ventricular polimòrfica que té aquesta forma d'espiral, i quan el treus veus que té un QT llarg , això és una torçada de puntes, i aquest necessita magnesi.
-O, dins dels 4H4Ts, que una de les H és la hiper-hipotasèmia, hiper-hipomagnesèmia, llevat d'això, no s'ha vist que el sulfat de magnesi serveixi per res.
-Però és un d'aquests recursos, a vegades, com quan poses bicarbonat en una aturada de llarga durada. Fisiològicament plausible, i estàs en una situació catastròfica.
-Sí, sí.
-En aquest cas, el del sulfat magnesi, el que hi ha escrit és que no sembla que millori la supervivència administrar-lo fora d'aquests punts, si tens la torçada de puntes o tens la hipomagnesèmia.
-Si no ho saps, doncs sempre pots dir que com que no ho sabies ho fas perquè podria ser que funcionés.
-Però s'ha intentat, s'ha experimentat i fora d'aquestes indicacions no funciona.
+AquÃ­ hi arribarem desprÃ©s amb l'adrenalina. Acabem primer aquest.
+Si hem de fer esmolol, l'esmolol ve amb ampolles de 100 mg en 10 ml, que Ã©s el Brevibloc. ComenÃ§arÃ­em amb una dosi de 500 micrograms per quilo.
+Per un tio 70 quilos serien 3,5 mÃ©s o menys d'aquesta ampolla de Brevibloc. I desprÃ©s amb una bomba.
+Ja hem afegit una bomba durant l'RCP. Ja la cosa es complica. Una bomba de fins a 100 micrograms/kilo/minut hi podrÃ­em arribar
+AixÃ² tambÃ© s'hauria de comptar quan Ã©s, perquÃ¨ els nÃºmeros ja els has d'haver fet abans. Si els has de fer aquÃ­ durant aquest merder, et sortirÃ  un xurro com un piano.
+Hem dit lidocaÃ¯na Ã©s una opciÃ³, esmolol Ã©s una altra. Tot aixÃ² ho tinc amb un interrogant posat, perquÃ¨ pot funcionar o no. No hi ha una evidÃ¨ncia gegantina que digui que funciona. Hi ha indicis.
+Dos altres medicaments que existeixen que tambÃ© ens podrien plantejar de fer.
+Un Ã©s, si en comptes de tenir una fibrilÂ·laciÃ³ ventricular tenim una taquicÃ rdia ventricular sense pols, s'ha vist que per les taquicÃ rdesa ventriculars ben tolerades, la procaÃ¯namida funciona millor que molts altres antiarrÃ­tmics.
+Es podria intentar, perÃ² no he vist res que digui que la proca serveixi per la FV. Per tant, jo me l'estalviaria.
+I un altre que tambÃ© s'ha fet servir moltes vegades Ã©s el sulfat de magnesi.
+Si tens un sÃ­ndrome de QT llarg, que ho veurÃ s, quan desprÃ©s d'una torÃ§ada de puntes,
+que Ã©s aquesta taquicÃ rdia ventricular polimÃ²rfica que tÃ© aquesta forma d'espiral, i quan el treus veus que tÃ© un QT llarg , aixÃ² Ã©s una torÃ§ada de puntes, i aquest necessita magnesi.
+O, dins dels 4H4Ts, que una de les H Ã©s la hiper-hipotasÃ¨mia, hiper-hipomagnesÃ¨mia, llevat d'aixÃ², no s'ha vist que el sulfat de magnesi serveixi per res.
+PerÃ² Ã©s un d'aquests recursos, a vegades, com quan poses bicarbonat en una aturada de llarga durada. FisiolÃ²gicament plausible, i estÃ s en una situaciÃ³ catastrÃ²fica.
+SÃ­, sÃ­.
+En aquest cas, el del sulfat magnesi, el que hi ha escrit Ã©s que no sembla que millori la supervivÃ¨ncia administrar-lo fora d'aquests punts, si tens la torÃ§ada de puntes o tens la hipomagnesÃ¨mia.
+Si no ho saps, doncs sempre pots dir que com que no ho sabies ho fas perquÃ¨ podria ser que funcionÃ©s.
+PerÃ² s'ha intentat, s'ha experimentat i fora d'aquestes indicacions no funciona.
 Hi ha estudis bastant antics, bastant bastant antics, ara no recordo les dates, que s'havia provat i no s'havia vist.
-Però els estudis que se'n vagin 30 o 40 anys enrere, ja saps que el nivell d'evidència científica que tenim ara probablement no el superarien, el nivell de requeriment, diguéssim, per poder-lo fer.
+PerÃ² els estudis que se'n vagin 30 o 40 anys enrere, ja saps que el nivell d'evidÃ¨ncia cientÃ­fica que tenim ara probablement no el superarien, el nivell de requeriment, diguÃ©ssim, per poder-lo fer.
 Amb moltes coses encara estem lluitant per superar alguns d'aquests dogmes de fa 40 anys.
 Un d'aquests dogmes podria ser l'adrenalina.
-Hi ha un estudi, em sembla que és el paramèdic, ara no recordo si és el paramèdic 2, que van comparar adrenalina versus placebo, un estudi que es va fer extrahospitalàriament.
-Necessitaven, no recordo si eren 10.000 persones, que havien de fer 5.000 a cada banda per demostrar, en no sé quin percentatge, la diferència.
-Havien aconseguit reclutar no sé quantes agències de serveis d'emergències extrahospitalàries i a última hora un es va despenjar perquè van dir no pot ser que a algun dels nostres pacients no li posem adrenalina.
-Llavors van fer un estudi que el número de pacients reclutats ja estaven per sota dels necessaris
-i que demostraven que amb l'adrenalina es recuperava més circulació espontània, però el mateix número de pacients a l'alta hospitalària amb bona condició neurològica.
-És a dir, amb l'adrenalina reanimaves més però els deixaves pitjor. I això, en els moments actuals, crec que èticament no és acceptable.
-És un estudi que està underpowered, que té menys gent de la que hi hauria d'haver per arribar a una conclusió i s'hauria de repetir, totes aquestes coses.
-El motiu per qual l'adrenalina segurament ens funciona bé per recuperar més gent és que fas vasoconstricció.
-Al fer vasoconstricció millores la perfusió cardíaca, però també fas vasoconstricció cerebral i després el cervell es mor, perquè no li arriba sang. El cor ni arriba però el cervell no.
-I això no és el que volem. Justament l'RCP...
-Mira, frase que he llegit abans d'ahir. La reanimació cardiopulmonar no és tractament de res.
-No és tractament de res?
-Tu tens una aturada cardíaca, amb l'RCP el mantens viu, fins que arregles el problema. Però la reanimació cardiopulmonar no és tractament de res.
-I aquesta frase m'ha agradat molt. Perquè ens treu d'aquell moment de dir, quan fem RCP, si arribem a reanimar-lo ja està, tothom content. No, collons, no. Ara comences.
-Amb la RCP no arregles res, només mantens viu, no?
-Guanyes temps per intentar després solucionar el problema
-Exacte. És una miqueta canviar el focus. La RCP me'l manté viu i jo haig de resoldre el problema.
-Perdó, eh, per aquesta digressió.
-Estàvem amb l'adrena. Massa adrenalina, massa vasoconstricció i acabes amb el cervell mort.
-Per tant, jo no descarto que en un futur es redueixi o bé la dosi d'adrenalina o s'espaiïn els intèrvals.
-De fet, nosaltres aquí no hi estem acostumats en això, perquè ara que tindrem urgentòlegs potser començarà a canviar.
-Però a Estats Units, sobretot, no és l'únic lloc, però a Estats Units, sobretot, fan la RCP guiada per objectius hemodinàmics,
-que et posen un catèter arterial, normalment femoral, i només posen les adrenalines si la pressió diastòlica està per sota de 40.
-Si està per sota de 40 necessites adrenalina perquè està massa vasodilatat. Si està per sobre no la necessites, no la poses.
-Com tot això, l'evidència és dubtosa.
-A més, estem parlant d'una cosa mundial, en què les diferències de capacitats d'un sistema sanitari d'un país comparat amb un altre, són gairebé mig segle de diferència.
-Per tant, el que comentàvem de posar esmolol, doncs fent un ús més raonable de l'adrenalina, potser no entraríem en aquesta situació de fibril·lació ventricular refractària durant tanta estona.
-SI cada quatre minuts anem posant l'adrenalina, potser al final el problema que tenim és que ja n'hi ha massa.
-Sí, sí, sí. Té molta lògica.
-És l'únic que té, lògica, perquè l'evidència no, encara. Veurem què diuen les guies en el futur. Aquest estudi va fer bastant mal.
-Però fixa't en el detall. Aquest estudi, el paramedic 2, hi va haver agències que se'n van desdir simplement per una qüestió de dogma.
-Perquè els seus paramèdics deien m'estàs dient que a algú no li posaré adrenalina, que li posaré sèrum? No pot ser.
-Aquest t'ha semblat estrany, el de la reducció de l'adrenalina?
-No, jo ho veig molt lògic. Sí, té lògica, no sé.
-Aquest és lògic, oi? Doncs a veure tu si trobes la lògica en aquest altre que també està descrit.
-Perquè jo l'he llegit i ho entenc, però és que em sona a una altra dimensió.
-És un blocatge eco-guiat, com qui faria un blocatge per fer una anestèsia. De fet, és un blocatge anestèsic.
-És una ablació. Hem de fer una ablació...
-No, no. Blocatge anestèsic, eco-guiat, perquè si no és eco-guiat no l'hauries de fer, d'una cosa que es diu el gangli estrellat esquerra, el left stellate ganglion.
-Encara estic intentant saber què collons és això. Representa que, si ho he entès bé, i aquí ajuda'm, perquè és que jo no ho entenc del tot...
-No, no, jo tampoc sé on és això.
-De la manera que ho entenc és una estructura nerviosa dins tota l'estructura del sistema nerviós simpàtic, que si el podem anestesiar, el que ens fa és reduir aquest nivell d'excitació del sistema nerviós simpàtic.
-Per tant, ens redueix aquesta cosa arritmogènica, aquest nivell alt adrenèrgic que teníem.
-Això està més o menys al coll, al costat esquerre, a l'alçada de C6, i està per sota el tiroides i sota l'arteria caròtida, i s'ha d'entrar més o menys en un angle d'uns 45 graus posterior.
-Ara imagineu-vos enmig d'un RCP, gira-li el cap a la persona una mica, amb l'eco allà, entra una xeringa per sota la caròtide...
-Això jo crec que, si hem d'arribar aquí, hi ha tantes coses abans que hauríem d'haver fet bé i que no ho estem fent bé.
-Això és una americanada.
-Hem de buscar un altre sistema per disminuir el to simpàtic aquest.
-Però està escrit. Hi ha uns quants casos que ha sortit bé.
-Si algú ho ha vist mai, o sap d'algú que ho fa, o jo què sé, digueu-nos-ho. Jo és que quan llegia això pensava que això és més americà que una ranxera.
-Però això, aquesta és una altra opció per disminuir aquest nivell que comentava.
-Tenim aquestes dues grans estratègies que us he comentat, millorar l'entrega d'electricitat i disminuir aquest llindar arritmogènic.
-I m'he deixat pel final el que faran els de la zona metropolitana, que és portar-lo on facin ECMO-RCP.
-Però el mateix, l'RCP no resol res, doncs l'ECMO-RCP tampoc, però te'l manté viu mentre resols el problema.
-Tenim el nostre episodi número 20, especial ECMO i ECMO-RCP, amb el doctor Argudo, que ens ho explica allà.
-Gent que tenen una aturada cardíaca amb unes condicions com les que deia aquest cas hipotètic que us he plantejat al principi,
-són tributàries de posar-los amb la màquina ECMO que els hi substitueix la funció cardíaca i la funció pulmonar mentre es resol el problema que tinguin. Destapar l'artèria o el que sigui que s'hagi d'arreglar.
-Amb l'ECMO-RCP, garantim un dèbit cardíac enorme de 3-5 litres per minut i els òrgans es mantenen vius mentre reparem la cosa.
-Però hi hem d'arribar. Els temps de low flow que estàvem parlant amb el doctor Argudo és al voltant de 60 minuts. Temps de low flow és temps que tu estàs fent reanimació.
-60 minuts de RCP, quan arribem a aquesta situació de fibril·lació ventricular refractària, en portarem 15 o 20.
-Ens queden 40 minuts per treure'l d'on sigui, arribar a l'hospital on fan ECMO-RCP, Vall d'Hebron en fa, Bellvitge en fa, suposo que algú més en fa.
-Això només es pot fer si estàs a una distància raonable. Distància raonable en cotxe, però distància raonable des d'allà que passa.
-Si això t'ha passat en un quart pis, treure'l d'allà és un festival de l'humor, eh? Perquè l'estàs traient d'allà, pesi el que pesi, si és de 70 quilos, són 70 quilos. Respirador, la bomba d'oxigen, el monitor...
-Sí, i el compressor toràcic.
-13 quilos de compressor toràcic, i tant, me'l descuidava. Sense compressor toràcic ja no ho faràs, perquè si per treure'l trigues 10 minuts i no estàs fent maniobres, ja pots parar, ja s'ha acabat.
-Per tant, l'ECMO és un recurs per a aquells que el tenen disponible. Per mi és EL recurs.
-Tot això que hem parlat, si tens disponibilitat d'ECMO raonable, això és un més a més, perquè aniràs allà a fer-li això.
-Ni tu ni jo tenim accés a l'ECMO.
-De fet, m'atreviria a dir que dels 8 milions i mig de catalans que diuen que som, deuen tenir accés a l'ECMO segur 2 milions i potser 2 milions més.
-Però els altres 4 ens quedem sense això. De moment, a l'espera que més endavant potser canviï.
-I ja està.
-Si alguna vegada em passa que tinc un senyor 20 minuts d'RCP i que el tio segueix viu, que no m'atreveixo a donar-lo per mort, doncs plantejaré alguna d'aquestes moltes opcions que us he donat.
-No sé si alguna funcionarà o no, i si al final fem tot això i res no va...
-Perdut per perdut, no? Perdut per perdut i fas tot això que ens expliques.
-L'única cosa bona a l'RCP és que pitjor no pots estar.
+Hi ha un estudi, em sembla que Ã©s el paramÃ¨dic, ara no recordo si Ã©s el paramÃ¨dic 2, que van comparar adrenalina versus placebo, un estudi que es va fer extrahospitalÃ riament.
+Necessitaven, no recordo si eren 10.000 persones, que havien de fer 5.000 a cada banda per demostrar, en no sÃ© quin percentatge, la diferÃ¨ncia.
+Havien aconseguit reclutar no sÃ© quantes agÃ¨ncies de serveis d'emergÃ¨ncies extrahospitalÃ ries i a Ãºltima hora un es va despenjar perquÃ¨ van dir no pot ser que a algun dels nostres pacients no li posem adrenalina.
+Llavors van fer un estudi que el nÃºmero de pacients reclutats ja estaven per sota dels necessaris
+i que demostraven que amb l'adrenalina es recuperava mÃ©s circulaciÃ³ espontÃ nia, perÃ² el mateix nÃºmero de pacients a l'alta hospitalÃ ria amb bona condiciÃ³ neurolÃ²gica.
+Ã‰s a dir, amb l'adrenalina reanimaves mÃ©s perÃ² els deixaves pitjor. I aixÃ², en els moments actuals, crec que Ã¨ticament no Ã©s acceptable.
+Ã‰s un estudi que estÃ  underpowered, que tÃ© menys gent de la que hi hauria d'haver per arribar a una conclusiÃ³ i s'hauria de repetir, totes aquestes coses.
+El motiu per qual l'adrenalina segurament ens funciona bÃ© per recuperar mÃ©s gent Ã©s que fas vasoconstricciÃ³.
+Al fer vasoconstricciÃ³ millores la perfusiÃ³ cardÃ­aca, perÃ² tambÃ© fas vasoconstricciÃ³ cerebral i desprÃ©s el cervell es mor, perquÃ¨ no li arriba sang. El cor ni arriba perÃ² el cervell no.
+I aixÃ² no Ã©s el que volem. Justament l'RCP...
+Mira, frase que he llegit abans d'ahir. La reanimaciÃ³ cardiopulmonar no Ã©s tractament de res.
+No Ã©s tractament de res?
+Tu tens una aturada cardÃ­aca, amb l'RCP el mantens viu, fins que arregles el problema. PerÃ² la reanimaciÃ³ cardiopulmonar no Ã©s tractament de res.
+I aquesta frase m'ha agradat molt. PerquÃ¨ ens treu d'aquell moment de dir, quan fem RCP, si arribem a reanimar-lo ja estÃ , tothom content. No, collons, no. Ara comences.
+Amb la RCP no arregles res, nomÃ©s mantens viu, no?
+Guanyes temps per intentar desprÃ©s solucionar el problema
+Exacte. Ã‰s una miqueta canviar el focus. La RCP me'l mantÃ© viu i jo haig de resoldre el problema.
+PerdÃ³, eh, per aquesta digressiÃ³.
+EstÃ vem amb l'adrena. Massa adrenalina, massa vasoconstricciÃ³ i acabes amb el cervell mort.
+Per tant, jo no descarto que en un futur es redueixi o bÃ© la dosi d'adrenalina o s'espaiÃ¯n els intÃ¨rvals.
+De fet, nosaltres aquÃ­ no hi estem acostumats en aixÃ², perquÃ¨ ara que tindrem urgentÃ²legs potser comenÃ§arÃ  a canviar.
+PerÃ² a Estats Units, sobretot, no Ã©s l'Ãºnic lloc, perÃ² a Estats Units, sobretot, fan la RCP guiada per objectius hemodinÃ mics,
+que et posen un catÃ¨ter arterial, normalment femoral, i nomÃ©s posen les adrenalines si la pressiÃ³ diastÃ²lica estÃ  per sota de 40.
+Si estÃ  per sota de 40 necessites adrenalina perquÃ¨ estÃ  massa vasodilatat. Si estÃ  per sobre no la necessites, no la poses.
+Com tot aixÃ², l'evidÃ¨ncia Ã©s dubtosa.
+A mÃ©s, estem parlant d'una cosa mundial, en quÃ¨ les diferÃ¨ncies de capacitats d'un sistema sanitari d'un paÃ­s comparat amb un altre, sÃ³n gairebÃ© mig segle de diferÃ¨ncia.
+Per tant, el que comentÃ vem de posar esmolol, doncs fent un Ãºs mÃ©s raonable de l'adrenalina, potser no entrarÃ­em en aquesta situaciÃ³ de fibrilÂ·laciÃ³ ventricular refractÃ ria durant tanta estona.
+SI cada quatre minuts anem posant l'adrenalina, potser al final el problema que tenim Ã©s que ja n'hi ha massa.
+SÃ­, sÃ­, sÃ­. TÃ© molta lÃ²gica.
+Ã‰s l'Ãºnic que tÃ©, lÃ²gica, perquÃ¨ l'evidÃ¨ncia no, encara. Veurem quÃ¨ diuen les guies en el futur. Aquest estudi va fer bastant mal.
+PerÃ² fixa't en el detall. Aquest estudi, el paramedic 2, hi va haver agÃ¨ncies que se'n van desdir simplement per una qÃ¼estiÃ³ de dogma.
+PerquÃ¨ els seus paramÃ¨dics deien m'estÃ s dient que a algÃº no li posarÃ© adrenalina, que li posarÃ© sÃ¨rum? No pot ser.
+Aquest t'ha semblat estrany, el de la reducciÃ³ de l'adrenalina?
+No, jo ho veig molt lÃ²gic. SÃ­, tÃ© lÃ²gica, no sÃ©.
+Aquest Ã©s lÃ²gic, oi? Doncs a veure tu si trobes la lÃ²gica en aquest altre que tambÃ© estÃ  descrit.
+PerquÃ¨ jo l'he llegit i ho entenc, perÃ² Ã©s que em sona a una altra dimensiÃ³.
+Ã‰s un blocatge eco-guiat, com qui faria un blocatge per fer una anestÃ¨sia. De fet, Ã©s un blocatge anestÃ¨sic.
+Ã‰s una ablaciÃ³. Hem de fer una ablaciÃ³...
+No, no. Blocatge anestÃ¨sic, eco-guiat, perquÃ¨ si no Ã©s eco-guiat no l'hauries de fer, d'una cosa que es diu el gangli estrellat esquerra, el left stellate ganglion.
+Encara estic intentant saber quÃ¨ collons Ã©s aixÃ². Representa que, si ho he entÃ¨s bÃ©, i aquÃ­ ajuda'm, perquÃ¨ Ã©s que jo no ho entenc del tot...
+No, no, jo tampoc sÃ© on Ã©s aixÃ².
+De la manera que ho entenc Ã©s una estructura nerviosa dins tota l'estructura del sistema nerviÃ³s simpÃ tic, que si el podem anestesiar, el que ens fa Ã©s reduir aquest nivell d'excitaciÃ³ del sistema nerviÃ³s simpÃ tic.
+Per tant, ens redueix aquesta cosa arritmogÃ¨nica, aquest nivell alt adrenÃ¨rgic que tenÃ­em.
+AixÃ² estÃ  mÃ©s o menys al coll, al costat esquerre, a l'alÃ§ada de C6, i estÃ  per sota el tiroides i sota l'arteria carÃ²tida, i s'ha d'entrar mÃ©s o menys en un angle d'uns 45 graus posterior.
+Ara imagineu-vos enmig d'un RCP, gira-li el cap a la persona una mica, amb l'eco allÃ , entra una xeringa per sota la carÃ²tide...
+AixÃ² jo crec que, si hem d'arribar aquÃ­, hi ha tantes coses abans que haurÃ­em d'haver fet bÃ© i que no ho estem fent bÃ©.
+AixÃ² Ã©s una americanada.
+Hem de buscar un altre sistema per disminuir el to simpÃ tic aquest.
+PerÃ² estÃ  escrit. Hi ha uns quants casos que ha sortit bÃ©.
+Si algÃº ho ha vist mai, o sap d'algÃº que ho fa, o jo quÃ¨ sÃ©, digueu-nos-ho. Jo Ã©s que quan llegia aixÃ² pensava que aixÃ² Ã©s mÃ©s americÃ  que una ranxera.
+PerÃ² aixÃ², aquesta Ã©s una altra opciÃ³ per disminuir aquest nivell que comentava.
+Tenim aquestes dues grans estratÃ¨gies que us he comentat, millorar l'entrega d'electricitat i disminuir aquest llindar arritmogÃ¨nic.
+I m'he deixat pel final el que faran els de la zona metropolitana, que Ã©s portar-lo on facin ECMO-RCP.
+PerÃ² el mateix, l'RCP no resol res, doncs l'ECMO-RCP tampoc, perÃ² te'l mantÃ© viu mentre resols el problema.
+Tenim el nostre episodi nÃºmero 20, especial ECMO i ECMO-RCP, amb el doctor Argudo, que ens ho explica allÃ .
+Gent que tenen una aturada cardÃ­aca amb unes condicions com les que deia aquest cas hipotÃ¨tic que us he plantejat al principi,
+sÃ³n tributÃ ries de posar-los amb la mÃ quina ECMO que els hi substitueix la funciÃ³ cardÃ­aca i la funciÃ³ pulmonar mentre es resol el problema que tinguin. Destapar l'artÃ¨ria o el que sigui que s'hagi d'arreglar.
+Amb l'ECMO-RCP, garantim un dÃ¨bit cardÃ­ac enorme de 3-5 litres per minut i els Ã²rgans es mantenen vius mentre reparem la cosa.
+PerÃ² hi hem d'arribar. Els temps de low flow que estÃ vem parlant amb el doctor Argudo Ã©s al voltant de 60 minuts. Temps de low flow Ã©s temps que tu estÃ s fent reanimaciÃ³.
+60 minuts de RCP, quan arribem a aquesta situaciÃ³ de fibrilÂ·laciÃ³ ventricular refractÃ ria, en portarem 15 o 20.
+Ens queden 40 minuts per treure'l d'on sigui, arribar a l'hospital on fan ECMO-RCP, Vall d'Hebron en fa, Bellvitge en fa, suposo que algÃº mÃ©s en fa.
+AixÃ² nomÃ©s es pot fer si estÃ s a una distÃ ncia raonable. DistÃ ncia raonable en cotxe, perÃ² distÃ ncia raonable des d'allÃ  que passa.
+Si aixÃ² t'ha passat en un quart pis, treure'l d'allÃ  Ã©s un festival de l'humor, eh? PerquÃ¨ l'estÃ s traient d'allÃ , pesi el que pesi, si Ã©s de 70 quilos, sÃ³n 70 quilos. Respirador, la bomba d'oxigen, el monitor...
+SÃ­, i el compressor torÃ cic.
+13 quilos de compressor torÃ cic, i tant, me'l descuidava. Sense compressor torÃ cic ja no ho farÃ s, perquÃ¨ si per treure'l trigues 10 minuts i no estÃ s fent maniobres, ja pots parar, ja s'ha acabat.
+Per tant, l'ECMO Ã©s un recurs per a aquells que el tenen disponible. Per mi Ã©s EL recurs.
+Tot aixÃ² que hem parlat, si tens disponibilitat d'ECMO raonable, aixÃ² Ã©s un mÃ©s a mÃ©s, perquÃ¨ anirÃ s allÃ  a fer-li aixÃ².
+Ni tu ni jo tenim accÃ©s a l'ECMO.
+De fet, m'atreviria a dir que dels 8 milions i mig de catalans que diuen que som, deuen tenir accÃ©s a l'ECMO segur 2 milions i potser 2 milions mÃ©s.
+PerÃ² els altres 4 ens quedem sense aixÃ². De moment, a l'espera que mÃ©s endavant potser canviÃ¯.
+I ja estÃ .
+Si alguna vegada em passa que tinc un senyor 20 minuts d'RCP i que el tio segueix viu, que no m'atreveixo a donar-lo per mort, doncs plantejarÃ© alguna d'aquestes moltes opcions que us he donat.
+No sÃ© si alguna funcionarÃ  o no, i si al final fem tot aixÃ² i res no va...
+Perdut per perdut, no? Perdut per perdut i fas tot aixÃ² que ens expliques.
+L'Ãºnica cosa bona a l'RCP Ã©s que pitjor no pots estar.
 I una pregunta que ara no me'n recordo.
-Les guies que tenim ara de l'ERC ens diuen alguna cosa de la fibril·lació ventricular refractària o què ens diuen? Que anem a un centre a fer, a ECMO o...
-De fet, hi ha un lloc consideri ECMO. En aquells algoritmes que tens allà dibuixats, a baix a la dreta, cada 3-5 minuts administri adrenalina, tal tal i consideri ECMO.
-Específicament no parlen de la fibril·lació ventricular refractària com a tal. Això és una conseqüència del fer bé les compressions cardíaqu.es
-Perquè això si us imagineu quan fèiem 5-1, això estem parlant de fa més de 30 anys, ja us podeu imaginar quina merda de perfusió cardíaca obteníem,
-per tant que al cap de 10 minuts d'RCP tinguessis algú encara en fibril·lació ventricular era una anècdota pràcticament, ara no.
-Hi ha casos descrits de gent apartant els reanimadors que els fan l'RCP mentre els estan fent les compressions.,fotre la mà i intentar apartar-lo, de gent obrir els ulls.
-Vol dir que ho estem fent bé, vol dir que els estem donant un cabal cardíac raonable perquè encara mantinguin una capacitat cerebral, evidentment infranormal.
-Però jo crec que aquesta fibril·lació ventricular refractària és conseqüència justament de les bones RCPs que estem fent ara
-Potser tornem a l'antic també i tornem al cop precordial abans s'havia dit el cop precordial
-sí, sí, sí
-Mira, més que tornar a l'antic, jo m'estic imaginant i crec que no estem tan lluny d'això, una situació en què posarem màquina
-perquè el cardiocompressor no ha demostrat ser millor que les bones compressions manuals i he dit bones compressions manuals
-jo m'estic imaginant posar cardiocompressor, deixar-lo intubat o una laringía, és igual.
-Amb un dispositiu que es diu ITD, en podem parlar un altre dia, el que fa és deixar sortir l'aire però no el deixar entrar, de manera que va generant una pressió intratoràcica negativa, això et recluta volum venós,
- i un sistema algorítmic del desfibril·lador que t'elimina l'artefacte de les compressions cardíaques i et llegeix el ritme per sota.
-I podem arribar a la situació en què simplement disparem la desfibril·lació just quan està comprimint el pistó del cardiocompressor sense parar les compressions en cap moment
-M'imagino una situació d'aquestes tot mecanitzat, tecnològicament molt complexa però m'agradaria veure què surt d'aquí. A veure què ens depara el futur
+Les guies que tenim ara de l'ERC ens diuen alguna cosa de la fibrilÂ·laciÃ³ ventricular refractÃ ria o quÃ¨ ens diuen? Que anem a un centre a fer, a ECMO o...
+De fet, hi ha un lloc consideri ECMO. En aquells algoritmes que tens allÃ  dibuixats, a baix a la dreta, cada 3-5 minuts administri adrenalina, tal tal i consideri ECMO.
+EspecÃ­ficament no parlen de la fibrilÂ·laciÃ³ ventricular refractÃ ria com a tal. AixÃ² Ã©s una conseqÃ¼Ã¨ncia del fer bÃ© les compressions cardÃ­aqu.es
+PerquÃ¨ aixÃ² si us imagineu quan fÃ¨iem 5-1, aixÃ² estem parlant de fa mÃ©s de 30 anys, ja us podeu imaginar quina merda de perfusiÃ³ cardÃ­aca obtenÃ­em,
+per tant que al cap de 10 minuts d'RCP tinguessis algÃº encara en fibrilÂ·laciÃ³ ventricular era una anÃ¨cdota prÃ cticament, ara no.
+Hi ha casos descrits de gent apartant els reanimadors que els fan l'RCP mentre els estan fent les compressions.,fotre la mÃ  i intentar apartar-lo, de gent obrir els ulls.
+Vol dir que ho estem fent bÃ©, vol dir que els estem donant un cabal cardÃ­ac raonable perquÃ¨ encara mantinguin una capacitat cerebral, evidentment infranormal.
+PerÃ² jo crec que aquesta fibrilÂ·laciÃ³ ventricular refractÃ ria Ã©s conseqÃ¼Ã¨ncia justament de les bones RCPs que estem fent ara
+Potser tornem a l'antic tambÃ© i tornem al cop precordial abans s'havia dit el cop precordial
+sÃ­, sÃ­, sÃ­
+Mira, mÃ©s que tornar a l'antic, jo m'estic imaginant i crec que no estem tan lluny d'aixÃ², una situaciÃ³ en quÃ¨ posarem mÃ quina
+perquÃ¨ el cardiocompressor no ha demostrat ser millor que les bones compressions manuals i he dit bones compressions manuals
+jo m'estic imaginant posar cardiocompressor, deixar-lo intubat o una laringÃ­a, Ã©s igual.
+Amb un dispositiu que es diu ITD, en podem parlar un altre dia, el que fa Ã©s deixar sortir l'aire perÃ² no el deixar entrar, de manera que va generant una pressiÃ³ intratorÃ cica negativa, aixÃ² et recluta volum venÃ³s,
+ i un sistema algorÃ­tmic del desfibrilÂ·lador que t'elimina l'artefacte de les compressions cardÃ­aques i et llegeix el ritme per sota.
+I podem arribar a la situaciÃ³ en quÃ¨ simplement disparem la desfibrilÂ·laciÃ³ just quan estÃ  comprimint el pistÃ³ del cardiocompressor sense parar les compressions en cap moment
+M'imagino una situaciÃ³ d'aquestes tot mecanitzat, tecnolÃ²gicament molt complexa perÃ² m'agradaria veure quÃ¨ surt d'aquÃ­. A veure quÃ¨ ens depara el futur
 Vejam si l'any que ve podem explicar-ho
-Hòstia, jo crec que l'any que ve no, eh? potser quan ens jubilem, potser ho podrem explicar
-Això en l'últim episodi de l'EMPodCat
-Hòstia, són molts anys, eh! de fer-lo.
-Molt bé, però escolta, jo ja he explicat tot el que venia a explicar-vos avui. Dubtes, preguntes, queixes, doncs al grup de Telegram que tenim. Doncs veniu allà a fotre'ns la canya que ja ens agrada.
-Aviam si algú ens pot explicar si pot aplicar alguna d'aquestes coses i si li ha anat bé o li ha anat malament i que ens ho expliquin.
+HÃ²stia, jo crec que l'any que ve no, eh? potser quan ens jubilem, potser ho podrem explicar
+AixÃ² en l'Ãºltim episodi de l'EMPodCat
+HÃ²stia, sÃ³n molts anys, eh! de fer-lo.
+Molt bÃ©, perÃ² escolta, jo ja he explicat tot el que venia a explicar-vos avui. Dubtes, preguntes, queixes, doncs al grup de Telegram que tenim. Doncs veniu allÃ  a fotre'ns la canya que ja ens agrada.
+Aviam si algÃº ens pot explicar si pot aplicar alguna d'aquestes coses i si li ha anat bÃ© o li ha anat malament i que ens ho expliquin.
 Doncs res, continuem amb la resta de seccions?
-Menys és més, vinga.
-Del menys és més, volia explicar un tema que va d'insomni en el pacient ingressat.
-És un article publicat com habitualment al Journal of Hospital Medicine
-al gener del 24, que forma part de la sèrie aquesta del Things We Do For No Reason
-i que parla d'això, de l'insomni agut en pacients hospitalitzats.
-Sabem que aquest insomni és un problema força freqüent.
-Un 50% dels pacients que estan hospitalitzats tenen alteracions del son durant aquest ingrés.
-Només un 50%?
-Sí, la meitat dels ingressats, sí.
-Només? Hòstia, jo és que crec que dormir a l'hospital és un acte heroic, eh?
-Sí, jo de vegades em sorprenc de la gent que és capaç de dormir allà al mig.
-I un 36% dels pacients ingressats que a casa seva, a nivell ambulatori, no tenen insomni, quan estan ingressats sí que els costa dormir.
-Aquest insomni en el pacient hospitalitzat és important perquè pot incidir en el temps de recuperar-te de la malaltia pel qual estàs ingressat,
-augmenta el risc de complicacions mèdiques i fins i tot pot augmentar la mortalitat, aquest insomni durant l'ingrés.
-I tenim una tendència a solucionar aquest tema amb fàrmacs.
-Tot i que fem servir molts fàrmacs per solucionar aquest problema agut, no hi ha cap fàrmac aprovat per la FDA, per exemple, pel tractament de l'insomni en els pacients hospitalitzats.
-I a més a més, els estudis que tenim, l'evidència científica, ens diu que tots aquests fàrmacs que podríem fer servir comporten més riscos que no pas beneficis.
-I per què fem servir aquest recurs que són els fàrmacs per tractar un insomni agut durant l'ingrés?
-Doncs perquè és una solució ràpida a un problema que normalment el tenim a les 12 de la nit que ens avisen perquè el pacient no pot dormir.
-Aleshores, una solució fàcil i ràpida és prescriure algun fàrmac d'aquests.
-Quins fàrmacs fem servir habitualment?
+Menys Ã©s mÃ©s, vinga.
+Del menys Ã©s mÃ©s, volia explicar un tema que va d'insomni en el pacient ingressat.
+Ã‰s un article publicat com habitualment al Journal of Hospital Medicine
+al gener del 24, que forma part de la sÃ¨rie aquesta del Things We Do For No Reason
+i que parla d'aixÃ², de l'insomni agut en pacients hospitalitzats.
+Sabem que aquest insomni Ã©s un problema forÃ§a freqÃ¼ent.
+Un 50% dels pacients que estan hospitalitzats tenen alteracions del son durant aquest ingrÃ©s.
+NomÃ©s un 50%?
+SÃ­, la meitat dels ingressats, sÃ­.
+NomÃ©s? HÃ²stia, jo Ã©s que crec que dormir a l'hospital Ã©s un acte heroic, eh?
+SÃ­, jo de vegades em sorprenc de la gent que Ã©s capaÃ§ de dormir allÃ  al mig.
+I un 36% dels pacients ingressats que a casa seva, a nivell ambulatori, no tenen insomni, quan estan ingressats sÃ­ que els costa dormir.
+Aquest insomni en el pacient hospitalitzat Ã©s important perquÃ¨ pot incidir en el temps de recuperar-te de la malaltia pel qual estÃ s ingressat,
+augmenta el risc de complicacions mÃ¨diques i fins i tot pot augmentar la mortalitat, aquest insomni durant l'ingrÃ©s.
+I tenim una tendÃ¨ncia a solucionar aquest tema amb fÃ rmacs.
+Tot i que fem servir molts fÃ rmacs per solucionar aquest problema agut, no hi ha cap fÃ rmac aprovat per la FDA, per exemple, pel tractament de l'insomni en els pacients hospitalitzats.
+I a mÃ©s a mÃ©s, els estudis que tenim, l'evidÃ¨ncia cientÃ­fica, ens diu que tots aquests fÃ rmacs que podrÃ­em fer servir comporten mÃ©s riscos que no pas beneficis.
+I per quÃ¨ fem servir aquest recurs que sÃ³n els fÃ rmacs per tractar un insomni agut durant l'ingrÃ©s?
+Doncs perquÃ¨ Ã©s una soluciÃ³ rÃ pida a un problema que normalment el tenim a les 12 de la nit que ens avisen perquÃ¨ el pacient no pot dormir.
+Aleshores, una soluciÃ³ fÃ cil i rÃ pida Ã©s prescriure algun fÃ rmac d'aquests.
+Quins fÃ rmacs fem servir habitualment?
 Les benzodiazepines, diazepam, lorazepam, per exemple, o agonistes dels receptors de les benzodiazepines, per exemple, la zolpidona, el zolpidem,
-també la trazodona o antipsicòtics de segona generació, com per exemple la quetiapina.
-Sí que ens diuen que alguns fàrmacs d'aquests poden reduir el temps per a l'inici del son o disminuir els despertars o millorar el temps total de dormir,
-però tot això amb una sèrie de riscos associats que són considerables.
-Tenim estudis que, tot i el seu ús extensiu, no hi ha prou evidències que justifiquin el benefici d'això.
-Hi ha una revisió sistemàtica publicada al British Medical Journal el 2016 que incloïa 15 estudis amb 861 pacients en total
-i van concloure que no hi havia proves suficients que qualsevol d'aquests fàrmacs hipnòtics millorin la qualitat del son en els pacients hospitalitzats.
-I, a més a més, destaquen els riscos associats, que, per exemple, poden ser alteració de l'estat mental, deliri o deteriorament cognitiu,
-sobretot en els pacients geriàtrics, augment del risc de caigudes i de fractures, del zolpidem, per exemple, que augmenta quatre vegades els riscs de caigudes,
-incrementa la mortalitat i les complicacions mèdiques, sobretot, insistim, en les persones grans.
-També hi ha el tema de dependència i ús crònic no justificat, perquè sí que s'ha vist que el fet de fer servir aquests fàrmacs en insomni agut en el pacient ingressat, que no el prenia prèviament,
-doncs després veiem que a l'alta hospitalària se'n va amb alguna benzo, que prèviament el pacient no el prenia i que l'ha pres durant aquella setmana que ha estat ingressat perquè no podia dormir.
-Doncs això es converteix en un ús crònic per un motiu que, potser, quan ja estigui a casa seva i sense la malaltia que ha provocat l'ingrés, doncs no necessitarà cap medicament.
-I, a més a més, els costos sanitaris. A nivell dels Estats Units s'estima que són 10.000 milions de dòlars en efectes adversos i mortalitat associada a l'ús d'aquests hipnòtics.
-Per tant, té un cost econòmic significatiu.
-Aleshores, quines mesures podríem utilitzar per millorar l'insomni agut en el pacient hospitalitzat en lloc dels fàrmacs?
-Primer de tot, no anar a la solució més ràpida, que és el fàrmac, sinó intentar veure les causes.
-Quin és el problema?
-És el soroll, per exemple, és una de les causes més habituals.
-Les interrupcions nocturnes, tant siguin per mirar les constants vitals com per administrar medicació.
+tambÃ© la trazodona o antipsicÃ²tics de segona generaciÃ³, com per exemple la quetiapina.
+SÃ­ que ens diuen que alguns fÃ rmacs d'aquests poden reduir el temps per a l'inici del son o disminuir els despertars o millorar el temps total de dormir,
+perÃ² tot aixÃ² amb una sÃ¨rie de riscos associats que sÃ³n considerables.
+Tenim estudis que, tot i el seu Ãºs extensiu, no hi ha prou evidÃ¨ncies que justifiquin el benefici d'aixÃ².
+Hi ha una revisiÃ³ sistemÃ tica publicada al British Medical Journal el 2016 que incloÃ¯a 15 estudis amb 861 pacients en total
+i van concloure que no hi havia proves suficients que qualsevol d'aquests fÃ rmacs hipnÃ²tics millorin la qualitat del son en els pacients hospitalitzats.
+I, a mÃ©s a mÃ©s, destaquen els riscos associats, que, per exemple, poden ser alteraciÃ³ de l'estat mental, deliri o deteriorament cognitiu,
+sobretot en els pacients geriÃ trics, augment del risc de caigudes i de fractures, del zolpidem, per exemple, que augmenta quatre vegades els riscs de caigudes,
+incrementa la mortalitat i les complicacions mÃ¨diques, sobretot, insistim, en les persones grans.
+TambÃ© hi ha el tema de dependÃ¨ncia i Ãºs crÃ²nic no justificat, perquÃ¨ sÃ­ que s'ha vist que el fet de fer servir aquests fÃ rmacs en insomni agut en el pacient ingressat, que no el prenia prÃ¨viament,
+doncs desprÃ©s veiem que a l'alta hospitalÃ ria se'n va amb alguna benzo, que prÃ¨viament el pacient no el prenia i que l'ha pres durant aquella setmana que ha estat ingressat perquÃ¨ no podia dormir.
+Doncs aixÃ² es converteix en un Ãºs crÃ²nic per un motiu que, potser, quan ja estigui a casa seva i sense la malaltia que ha provocat l'ingrÃ©s, doncs no necessitarÃ  cap medicament.
+I, a mÃ©s a mÃ©s, els costos sanitaris. A nivell dels Estats Units s'estima que sÃ³n 10.000 milions de dÃ²lars en efectes adversos i mortalitat associada a l'Ãºs d'aquests hipnÃ²tics.
+Per tant, tÃ© un cost econÃ²mic significatiu.
+Aleshores, quines mesures podrÃ­em utilitzar per millorar l'insomni agut en el pacient hospitalitzat en lloc dels fÃ rmacs?
+Primer de tot, no anar a la soluciÃ³ mÃ©s rÃ pida, que Ã©s el fÃ rmac, sinÃ³ intentar veure les causes.
+Quin Ã©s el problema?
+Ã‰s el soroll, per exemple, Ã©s una de les causes mÃ©s habituals.
+Les interrupcions nocturnes, tant siguin per mirar les constants vitals com per administrar medicaciÃ³.
 Alarmes que tenim el pacient monitorat i sona una alarma que potser no estava totalment justificada.
-Altres causes, per exemple, molt habitual és que tingui un dolor que no estigui ben controlat.
-Per tant, fer una mica d'anamnesi, anar a veure el pacient i anar a veure si el tema és el soroll, les interrupcions, el dolor, o també pot ser un efecte advers d'alguna medicació que li estiguem administrant al pacient.
-No sé, potser l'estem nebulitzant amb salbutamol i el posem taquicàrdic, nerviós, tal, i és un efecte advers de la medicació.
-Per tant, revisar si aquesta medicació és absolutament necessària.
-O pot ser un síndrome d'abstinència per retirada de substàncies.
+Altres causes, per exemple, molt habitual Ã©s que tingui un dolor que no estigui ben controlat.
+Per tant, fer una mica d'anamnesi, anar a veure el pacient i anar a veure si el tema Ã©s el soroll, les interrupcions, el dolor, o tambÃ© pot ser un efecte advers d'alguna medicaciÃ³ que li estiguem administrant al pacient.
+No sÃ©, potser l'estem nebulitzant amb salbutamol i el posem taquicÃ rdic, nerviÃ³s, tal, i Ã©s un efecte advers de la medicaciÃ³.
+Per tant, revisar si aquesta medicaciÃ³ Ã©s absolutament necessÃ ria.
+O pot ser un sÃ­ndrome d'abstinÃ¨ncia per retirada de substÃ ncies.
 Si el pacient el tenim ingressat i estava habituat a alcohol, a opioides, a benzodiazepines i li traiem,
-doncs potser aquesta síndrome d'abstinència que li provocarà ansietat i, no sé, un estat d'agitació, és una de les causes, no?
-I l'altra és la simple ansietat i estrès per estar hospitalitzat.
+doncs potser aquesta sÃ­ndrome d'abstinÃ¨ncia que li provocarÃ  ansietat i, no sÃ©, un estat d'agitaciÃ³, Ã©s una de les causes, no?
+I l'altra Ã©s la simple ansietat i estrÃ¨s per estar hospitalitzat.
 Aleshores, si identifiquem alguna d'aquestes causes, intentem fer alguna cosa.
-Pel soroll, taps per les orelles, ja sé que no són efectius al 100%, però una miqueta de soroll de fons pots evitar.
-Ús d'antifaços, per disminuir la llum que potser hi ha dels monitors, i de, no sé, dels passadissos.
-Tindre protocols hospitalaris d'higiene del son, és a dir, reduir les interrupcions nocturnes que no siguin absolutament necessàries.
-Control de constants, de medicació, d'alarmes. Mesures ambientals, intentar disminuir la llum, tindre una temperatura adequada, o algun soroll el pots evitar, doncs evitar-lo.
-Hi ha una revisió que incloïa 13 estudis que demostraven, no?, que si el servei o l'hospital té un protocol d'higiene de son, es reduïa fins a un 50% l'ús d'hipnòtics.
-I també, a nivell de l'UCI, es reduïa la incidència de deliri utilitzant aquests protocols.
-Aleshores, si tot i fer tot això, aquestes mesures no farmacològiques, és inevitable, doncs els agonistes dels receptors de la melatonina poden ser una alternativa més segura.
-Hi ha alguns estudis que, tot i que l'evidència és limitada, ens passa el mateix que amb tot això que ens has explicat Albert de la fibril·lació refractària,
-són estudis limitats i que suggereixen que la melatonina pot millorar el son, reduir els despertars i augmentar la durada total del son.
-I a diferència de les benzodiazepines o altres hipnòtics, sí que veiem que el risc d'efectes adversos, sobretot de caigudes i deliri, és molt menor que amb els fàrmacs habituals.
-Per tant, per concloure, el Menys és Més seria reduir la indicació rutinària i sistemàtica 
-de fàrmacs en l'insomni agut de la persona que tenim urgències pendent d'ingressar l'endemà o pendent d'observació, el que sigui.
-Evitar prescriure aquests fàrmacs de forma sistemàtica. I, en lloc d'això, investigar les causes, prioritzar estratègies no farmacològiques
-i, en cas que sigui necessari un fàrmac, considerar com a primera opció la melatonina.
-Aquest és un tema importantíssim i crec que aquí infermeria...
-Jo normalment parlo molt malament dels metges, però això que estàs parlant no parla gaire bé de nosaltres tampoc. Ara en faré uns quants enemics entre el meu propi gremi.
-No pot ser que anem demanant pastilles per dormir pels nostres pacients quan no hem resolt tot l'altre. És així de senzill.
-No pot ser que el torn de matí, quan entri, s'enfadi molt perquè a algú no se li ha pres la temperatura a les 7. Si estava dormint, doncs ja li prendrem a les 8.
+Pel soroll, taps per les orelles, ja sÃ© que no sÃ³n efectius al 100%, perÃ² una miqueta de soroll de fons pots evitar.
+Ãšs d'antifaÃ§os, per disminuir la llum que potser hi ha dels monitors, i de, no sÃ©, dels passadissos.
+Tindre protocols hospitalaris d'higiene del son, Ã©s a dir, reduir les interrupcions nocturnes que no siguin absolutament necessÃ ries.
+Control de constants, de medicaciÃ³, d'alarmes. Mesures ambientals, intentar disminuir la llum, tindre una temperatura adequada, o algun soroll el pots evitar, doncs evitar-lo.
+Hi ha una revisiÃ³ que incloÃ¯a 13 estudis que demostraven, no?, que si el servei o l'hospital tÃ© un protocol d'higiene de son, es reduÃ¯a fins a un 50% l'Ãºs d'hipnÃ²tics.
+I tambÃ©, a nivell de l'UCI, es reduÃ¯a la incidÃ¨ncia de deliri utilitzant aquests protocols.
+Aleshores, si tot i fer tot aixÃ², aquestes mesures no farmacolÃ²giques, Ã©s inevitable, doncs els agonistes dels receptors de la melatonina poden ser una alternativa mÃ©s segura.
+Hi ha alguns estudis que, tot i que l'evidÃ¨ncia Ã©s limitada, ens passa el mateix que amb tot aixÃ² que ens has explicat Albert de la fibrilÂ·laciÃ³ refractÃ ria,
+sÃ³n estudis limitats i que suggereixen que la melatonina pot millorar el son, reduir els despertars i augmentar la durada total del son.
+I a diferÃ¨ncia de les benzodiazepines o altres hipnÃ²tics, sÃ­ que veiem que el risc d'efectes adversos, sobretot de caigudes i deliri, Ã©s molt menor que amb els fÃ rmacs habituals.
+Per tant, per concloure, el Menys Ã©s MÃ©s seria reduir la indicaciÃ³ rutinÃ ria i sistemÃ tica 
+de fÃ rmacs en l'insomni agut de la persona que tenim urgÃ¨ncies pendent d'ingressar l'endemÃ  o pendent d'observaciÃ³, el que sigui.
+Evitar prescriure aquests fÃ rmacs de forma sistemÃ tica. I, en lloc d'aixÃ², investigar les causes, prioritzar estratÃ¨gies no farmacolÃ²giques
+i, en cas que sigui necessari un fÃ rmac, considerar com a primera opciÃ³ la melatonina.
+Aquest Ã©s un tema importantÃ­ssim i crec que aquÃ­ infermeria...
+Jo normalment parlo molt malament dels metges, perÃ² aixÃ² que estÃ s parlant no parla gaire bÃ© de nosaltres tampoc. Ara en farÃ© uns quants enemics entre el meu propi gremi.
+No pot ser que anem demanant pastilles per dormir pels nostres pacients quan no hem resolt tot l'altre. Ã‰s aixÃ­ de senzill.
+No pot ser que el torn de matÃ­, quan entri, s'enfadi molt perquÃ¨ a algÃº no se li ha pres la temperatura a les 7. Si estava dormint, doncs ja li prendrem a les 8.
 I tota una altra pila de coses que, a nivell institucional, s'haurien de fer i no es fan.
-Fins i tot parlar nosaltres, que al nostre país, els canvis de torn del meu servei, allò és un galliner terrorífic. Sort que no canviem a les 7 del dematí.
-Jo crec que no li donem la importància que té a dormir bé. I mira que fem torns de nit la majoria de nosaltres.
-Sí, sí. I sabem que no dormir bé, sobretot si estàs amb una malaltia aguda i hospitalitzat,
-augmenta la recuperació de la malaltia en concret, augmenten els efectes adversos de deliri, de caigudes i de mortalitat, fins i tot.
-I això no ho veiem. El que m'emprenya més és la mala hòstia que tinc jo quan em llevo després d'haver treballat de nit, que no m'aguanto ni a mi mateix.
-Això els passa cada dia als nostres clients, tu. Al matí estan fets un nyap, com jo quan he treballat de nit.
-I teniu alguna eina, alguna cosa, per ajudar a que dormin sense fàrmacs o no? D'antifaços o taps a les orelles o...
-No, tenim taps. Antifaços no, tenim taps que podem robar els de la ressonància magnètica, però no els fem servir ni se'ns acudiria a passar... Bé, si som un galliner.
-Estaria interessant, sempre ho tinc al cap, de fer alguna cosa de recerca, de veure els nivells de soroll que tenim a dins d'urgències. 
-Tant pel descans dels pacients com per la capacitat de concentració i de mantenir l'estat de concentració i no despistar-nos dels professionals sanitaris.
- Hi ha uns aparells que és un plafó lluminós amb una orella dibuixada, i l'orella surt en verd quan és menys de no sé quants decibels i es posa vermella quan puges de no sé quants decibels.
-Ah, sí? Ah.
- Si ho tinguéssim posat estaria sempre vermell a casa meva. 
-La gent es pensaria que és el color normal de...
-Sí, sí, sí. Quan estigués verd algú diria hòstia, s'ha posat... 
+Fins i tot parlar nosaltres, que al nostre paÃ­s, els canvis de torn del meu servei, allÃ² Ã©s un galliner terrorÃ­fic. Sort que no canviem a les 7 del dematÃ­.
+Jo crec que no li donem la importÃ ncia que tÃ© a dormir bÃ©. I mira que fem torns de nit la majoria de nosaltres.
+SÃ­, sÃ­. I sabem que no dormir bÃ©, sobretot si estÃ s amb una malaltia aguda i hospitalitzat,
+augmenta la recuperaciÃ³ de la malaltia en concret, augmenten els efectes adversos de deliri, de caigudes i de mortalitat, fins i tot.
+I aixÃ² no ho veiem. El que m'emprenya mÃ©s Ã©s la mala hÃ²stia que tinc jo quan em llevo desprÃ©s d'haver treballat de nit, que no m'aguanto ni a mi mateix.
+AixÃ² els passa cada dia als nostres clients, tu. Al matÃ­ estan fets un nyap, com jo quan he treballat de nit.
+I teniu alguna eina, alguna cosa, per ajudar a que dormin sense fÃ rmacs o no? D'antifaÃ§os o taps a les orelles o...
+No, tenim taps. AntifaÃ§os no, tenim taps que podem robar els de la ressonÃ ncia magnÃ¨tica, perÃ² no els fem servir ni se'ns acudiria a passar... BÃ©, si som un galliner.
+Estaria interessant, sempre ho tinc al cap, de fer alguna cosa de recerca, de veure els nivells de soroll que tenim a dins d'urgÃ¨ncies. 
+Tant pel descans dels pacients com per la capacitat de concentraciÃ³ i de mantenir l'estat de concentraciÃ³ i no despistar-nos dels professionals sanitaris.
+ Hi ha uns aparells que Ã©s un plafÃ³ lluminÃ³s amb una orella dibuixada, i l'orella surt en verd quan Ã©s menys de no sÃ© quants decibels i es posa vermella quan puges de no sÃ© quants decibels.
+Ah, sÃ­? Ah.
+ Si ho tinguÃ©ssim posat estaria sempre vermell a casa meva. 
+La gent es pensaria que Ã©s el color normal de...
+SÃ­, sÃ­, sÃ­. Quan estiguÃ©s verd algÃº diria hÃ²stia, s'ha posat... 
 Alguna cosa passa!
-Està bé, bé, està bé, està bé.
-Doncs això és el menys és més, no sé...
-Vinga, anem al següent.
+EstÃ  bÃ©, bÃ©, estÃ  bÃ©, estÃ  bÃ©.
+Doncs aixÃ² Ã©s el menys Ã©s mÃ©s, no sÃ©...
+Vinga, anem al segÃ¼ent.
 Fem l'UrgemMot, tu tens alguna cosa?
-Mira, sí, sí.  Jo només en tinc una. 
-De tot el que hem anat gravant fins ara, em faig transcripcions que després les pujo perquè estiguin transcrits els vídeos de YouTube i les tenim com a transcripció.
- La intenció va més enllà, és a dir, el fet que estigui transcrit permet que les intel·ligències artificials en facin ús, 
-i no és que m'agradi massa que algú es dediqui a merdejar, però com que per merdejar merdejaran igualment almenys que siguin català. 
-I vaig fent la transcripció i clar, tot sovint em trobo, doncs, les barbaritats que diem, que déu-n'hi-do, li fotem cada cop de peu el diccionari que en fi...
- Sí, tant, sí, sí.
-I aquí, d'un que estic transcrivint ara, el del TEP, tu dius el tenecteplasa. I vaig dir com?
-I és en femení. tenecteplasa i l'alteplasa és femení. 
-L'Alteplasa, que és l'antic, ens confon perquè és l'apostrofada, però no perquè sigui masculí, sinó perquè és femení. És la tenecteplasa.
-Però segurament en fem moltes de pitjors, eh?
+Mira, sÃ­, sÃ­.  Jo nomÃ©s en tinc una. 
+De tot el que hem anat gravant fins ara, em faig transcripcions que desprÃ©s les pujo perquÃ¨ estiguin transcrits els vÃ­deos de YouTube i les tenim com a transcripciÃ³.
+ La intenciÃ³ va mÃ©s enllÃ , Ã©s a dir, el fet que estigui transcrit permet que les intelÂ·ligÃ¨ncies artificials en facin Ãºs, 
+i no Ã©s que m'agradi massa que algÃº es dediqui a merdejar, perÃ² com que per merdejar merdejaran igualment almenys que siguin catalÃ . 
+I vaig fent la transcripciÃ³ i clar, tot sovint em trobo, doncs, les barbaritats que diem, que dÃ©u-n'hi-do, li fotem cada cop de peu el diccionari que en fi...
+ SÃ­, tant, sÃ­, sÃ­.
+I aquÃ­, d'un que estic transcrivint ara, el del TEP, tu dius el tenecteplasa. I vaig dir com?
+I Ã©s en femenÃ­. tenecteplasa i l'alteplasa Ã©s femenÃ­. 
+L'Alteplasa, que Ã©s l'antic, ens confon perquÃ¨ Ã©s l'apostrofada, perÃ² no perquÃ¨ sigui masculÃ­, sinÃ³ perquÃ¨ Ã©s femenÃ­. Ã‰s la tenecteplasa.
+PerÃ² segurament en fem moltes de pitjors, eh?
 Molt pitjors.
 N'has dit una molt...
-N'he dit una molt... sí, molt naïf. La Tenecteplasa. Ja està.
+N'he dit una molt... sÃ­, molt naÃ¯f. La Tenecteplasa. Ja estÃ .
 N'hem dit de la mida d'un campanar.
-Sí, i tant.
-Aquesta mira, que ho sapiguem, és la tenecteplasa. Metalise pels amics, que al final és el que acabarem dient tots.
-Fantàstic, molt bé.
+SÃ­, i tant.
+Aquesta mira, que ho sapiguem, Ã©s la tenecteplasa. Metalise pels amics, que al final Ã©s el que acabarem dient tots.
+FantÃ stic, molt bÃ©.
 De l'episodi anterior no el tens...
-Sí, sí, està transcrit. Si normalment ara els transcric, per exemple aquest que gravem avui, doncs es publicarà l'episodi i al cap de dos o tres dies ja el tindré transcrit.
-No, t'ho dic perquè a l'episodi passat, no recordo de què estava parlant, però vaig parlar de l'axil·la.
-I no recordo per què parlava de l'axil·la, però va ser dir la paraula axil·la i vaig pensar, hòstia, això m'ha sonat molt estrany.
-I ho he mirat i el terme recomanat pel TermCat és l'aixella.
-Molt més català que axil·la.
-Sí. L'axil·la el donen com a correcte, és un sinònim complementari.
-Per tant, és una alternativa, que és correcta, és normatiu, està acceptat. L'axil·la, amb ela geminada.
-És l'alternativa formal, no?
-Sí. El terme més propi català seria l'aixella. I a mi, no sé per què, em va sortir l'axil·la.
-I després em vaig quedar amb el dubte de dir, hòstia, no sé si això és un castellanisme total o no.
-Perquè clar, en castellà és l'axil·la.
-Doncs en català també és correcte axil·la, amb L·L, però el terme més correcte seria l'aixella.
-Que de forma totalment informal també podríem dir aleró.
-Però a nivell d'un informe mèdic o així ens quedaria malament dir-li que, no sé, que li has fet un punt de sutura o no sé per què parlava d'això.
-Podria ser com que parlàvem dels simpaticomimètics i no sé què, hi havia hipertèrmia i potser en algun moment vaig parlar de posar fred a les zones vasculars
-i no sé què, podria haver-hi això, ara que em surt, potser era això.
-Sí, és veritat, sí, sí, sí.
-Doncs això, l'aixella.
-Després teníem, tu quan fas una punció, això és una pregunta que et faig, quan fas una punció d'una vena, com en diries d'això?
+SÃ­, sÃ­, estÃ  transcrit. Si normalment ara els transcric, per exemple aquest que gravem avui, doncs es publicarÃ  l'episodi i al cap de dos o tres dies ja el tindrÃ© transcrit.
+No, t'ho dic perquÃ¨ a l'episodi passat, no recordo de quÃ¨ estava parlant, perÃ² vaig parlar de l'axilÂ·la.
+I no recordo per quÃ¨ parlava de l'axilÂ·la, perÃ² va ser dir la paraula axilÂ·la i vaig pensar, hÃ²stia, aixÃ² m'ha sonat molt estrany.
+I ho he mirat i el terme recomanat pel TermCat Ã©s l'aixella.
+Molt mÃ©s catalÃ  que axilÂ·la.
+SÃ­. L'axilÂ·la el donen com a correcte, Ã©s un sinÃ²nim complementari.
+Per tant, Ã©s una alternativa, que Ã©s correcta, Ã©s normatiu, estÃ  acceptat. L'axilÂ·la, amb ela geminada.
+Ã‰s l'alternativa formal, no?
+SÃ­. El terme mÃ©s propi catalÃ  seria l'aixella. I a mi, no sÃ© per quÃ¨, em va sortir l'axilÂ·la.
+I desprÃ©s em vaig quedar amb el dubte de dir, hÃ²stia, no sÃ© si aixÃ² Ã©s un castellanisme total o no.
+PerquÃ¨ clar, en castellÃ  Ã©s l'axilÂ·la.
+Doncs en catalÃ  tambÃ© Ã©s correcte axilÂ·la, amb LÂ·L, perÃ² el terme mÃ©s correcte seria l'aixella.
+Que de forma totalment informal tambÃ© podrÃ­em dir alerÃ³.
+PerÃ² a nivell d'un informe mÃ¨dic o aixÃ­ ens quedaria malament dir-li que, no sÃ©, que li has fet un punt de sutura o no sÃ© per quÃ¨ parlava d'aixÃ².
+Podria ser com que parlÃ vem dels simpaticomimÃ¨tics i no sÃ© quÃ¨, hi havia hipertÃ¨rmia i potser en algun moment vaig parlar de posar fred a les zones vasculars
+i no sÃ© quÃ¨, podria haver-hi aixÃ², ara que em surt, potser era aixÃ².
+SÃ­, Ã©s veritat, sÃ­, sÃ­, sÃ­.
+Doncs aixÃ², l'aixella.
+DesprÃ©s tenÃ­em, tu quan fas una punciÃ³, aixÃ² Ã©s una pregunta que et faig, quan fas una punciÃ³ d'una vena, com en diries d'aixÃ²?
 Ah, amigo.
 Ah.
-És per deixar posat el catèter o només per treure la sang?
-Punció transcutània d'una vena.
-Seria una venopunció, no?
-M'ho estàs dient en castellà, venopunció. 
+Ã‰s per deixar posat el catÃ¨ter o nomÃ©s per treure la sang?
+PunciÃ³ transcutÃ nia d'una vena.
+Seria una venopunciÃ³, no?
+M'ho estÃ s dient en castellÃ , venopunciÃ³. 
 Vaja.
-Venopunción. En català és una veni, venipunció.
-Venipunció. Molt bé.
-Canviem una lletra i ja està, ja ho tenim en català. Una venipunció.
-I flebotomia no se'n diu d'això, no? 
-No ho he mirat. No sé si és correcte o no. 
-Perquè els americans que tenen tècnics per tot, els que treuen les analítiques, són els flebotomists, els que fan flebotomies.
- La traducció del venipunció del TermCat és venipuncture. No és la flebotomia aquesta que dius tu.
-I me'n quedava una, la venipunció, l'aixella... Ah, sí.
-El tema d'anar registrant de forma sistemàtica i estructurada alguna tasca una miqueta complicada.
-Per exemple, no sé, preparant el material per fer una intubació, ventilació mecànica, tal, hauríem d'utilitzar una llista per veure que quan ja estiguem en el merder,
-doncs, haguem fet una comprovació prèvia que ho tenim tot preparat.
-Doncs, el terme que hauríem d'utilitzar, i això ha canviat ara, és una llista de control. 
+VenopunciÃ³n. En catalÃ  Ã©s una veni, venipunciÃ³.
+VenipunciÃ³. Molt bÃ©.
+Canviem una lletra i ja estÃ , ja ho tenim en catalÃ . Una venipunciÃ³.
+I flebotomia no se'n diu d'aixÃ², no? 
+No ho he mirat. No sÃ© si Ã©s correcte o no. 
+PerquÃ¨ els americans que tenen tÃ¨cnics per tot, els que treuen les analÃ­tiques, sÃ³n els flebotomists, els que fan flebotomies.
+ La traducciÃ³ del venipunciÃ³ del TermCat Ã©s venipuncture. No Ã©s la flebotomia aquesta que dius tu.
+I me'n quedava una, la venipunciÃ³, l'aixella... Ah, sÃ­.
+El tema d'anar registrant de forma sistemÃ tica i estructurada alguna tasca una miqueta complicada.
+Per exemple, no sÃ©, preparant el material per fer una intubaciÃ³, ventilaciÃ³ mecÃ nica, tal, haurÃ­em d'utilitzar una llista per veure que quan ja estiguem en el merder,
+doncs, haguem fet una comprovaciÃ³ prÃ¨via que ho tenim tot preparat.
+Doncs, el terme que haurÃ­em d'utilitzar, i aixÃ² ha canviat ara, Ã©s una llista de control. 
 Llista de control.
-Normalment ho veus molt escrit checklist, així ens ha escrit en semianglès, però no, no hauríem de dir una llista de control. I ja està.
-Aquests són tres termes que volia, de l'UrgemMot, repassar o fer-ne una nota.
-Molt bé, molt bé. Haurem de tenir una llista de control quan fem el pòdcast per assegurar que ho tenim tot funcionant.
-Que no ens deixem res, que no ens deixem cap secció.
+Normalment ho veus molt escrit checklist, aixÃ­ ens ha escrit en semianglÃ¨s, perÃ² no, no haurÃ­em de dir una llista de control. I ja estÃ .
+Aquests sÃ³n tres termes que volia, de l'UrgemMot, repassar o fer-ne una nota.
+Molt bÃ©, molt bÃ©. Haurem de tenir una llista de control quan fem el pÃ²dcast per assegurar que ho tenim tot funcionant.
+Que no ens deixem res, que no ens deixem cap secciÃ³.
 Exacte. 
-Perquè la següent secció seria alguna recomanació?
-M'hauria agradat recomanar-vos una cosa, que és el llibre d'electrocardiografia del doctor Brugada,
-però encara no m'ha arribat a casa, per tant no us el puc recomanar encara. Quan m'arribi, doncs ja us l'explicaré. És un llibre d'electrocardiografia en català.
-I el tens demanat ja o el tens... Com t'ha d'arribar això? 
-N'he demanat dos, un per mi i un per regalar, a quí se'l mereixi.
-Molt bé.
-Però no m'ha arribat cap dels dos, o sigui que no puc recomanar-lo encara, quan arribi ja el recomanaré. 
-Però és un llibre de consulta o és un manual ràpid?
-És un manual, però ja l'explicaré quan el tingui, ja l'explicaré quan el tingui, escolta'm.
-És que ara m'has posat a... 
+PerquÃ¨ la segÃ¼ent secciÃ³ seria alguna recomanaciÃ³?
+M'hauria agradat recomanar-vos una cosa, que Ã©s el llibre d'electrocardiografia del doctor Brugada,
+perÃ² encara no m'ha arribat a casa, per tant no us el puc recomanar encara. Quan m'arribi, doncs ja us l'explicarÃ©. Ã‰s un llibre d'electrocardiografia en catalÃ .
+I el tens demanat ja o el tens... Com t'ha d'arribar aixÃ²? 
+N'he demanat dos, un per mi i un per regalar, a quÃ­ se'l mereixi.
+Molt bÃ©.
+PerÃ² no m'ha arribat cap dels dos, o sigui que no puc recomanar-lo encara, quan arribi ja el recomanarÃ©. 
+PerÃ² Ã©s un llibre de consulta o Ã©s un manual rÃ pid?
+Ã‰s un manual, perÃ² ja l'explicarÃ© quan el tingui, ja l'explicarÃ© quan el tingui, escolta'm.
+Ã‰s que ara m'has posat a... 
 Ah, ah, doncs goita.
-És que de fet em van contestar des de l'editorial que en Brugada, en Ramon Brugada havia dit que havia de tornar a la impremta el llibre, que s'havia de canviar no sé què.
-I ja arribarà. Quan arribi el recomanaré. Ara no el puc recomanar perquè no l'he tocat.
-D'acord, doncs ja està, ja ens ho explicaràs.
-Però sí que us recomanaré un altre recurs d'electrocardiografia, perquè és que no he parlat d'electrocardiogrames en cap moment d'aquest episodi i no pot ser, ja em coneixeu, no pot ser.
-I us recomanaré un lloc web en francès que es diu e-cardiogram, 
-que és el lloc web del professor Pierre Taboulet, que és un guru de l'electrocardiografia francès, i té un...  electrocardiograma d'A a Z. 
-Tens tot el que vulguis saber d'electrocardiografia ordenat alfabèticament, doncs ho tens aquí. Per estudiar és una eina bestial.
-És un lloc web, el va fer el 2011, dos milions de visites l'any, el senyor aquest fa formacions, 
-vull aconseguir que la meva empresa el llogui per fer una formació, però val calés i per tant, si val calés, costarà.
-I té uns quants vídeos també gravats al seu canal de YouTube, també té un manual d'electrocardiografia i tot això, però vaja.
+Ã‰s que de fet em van contestar des de l'editorial que en Brugada, en Ramon Brugada havia dit que havia de tornar a la impremta el llibre, que s'havia de canviar no sÃ© quÃ¨.
+I ja arribarÃ . Quan arribi el recomanarÃ©. Ara no el puc recomanar perquÃ¨ no l'he tocat.
+D'acord, doncs ja estÃ , ja ens ho explicarÃ s.
+PerÃ² sÃ­ que us recomanarÃ© un altre recurs d'electrocardiografia, perquÃ¨ Ã©s que no he parlat d'electrocardiogrames en cap moment d'aquest episodi i no pot ser, ja em coneixeu, no pot ser.
+I us recomanarÃ© un lloc web en francÃ¨s que es diu e-cardiogram, 
+que Ã©s el lloc web del professor Pierre Taboulet, que Ã©s un guru de l'electrocardiografia francÃ¨s, i tÃ© un...  electrocardiograma d'A a Z. 
+Tens tot el que vulguis saber d'electrocardiografia ordenat alfabÃ¨ticament, doncs ho tens aquÃ­. Per estudiar Ã©s una eina bestial.
+Ã‰s un lloc web, el va fer el 2011, dos milions de visites l'any, el senyor aquest fa formacions, 
+vull aconseguir que la meva empresa el llogui per fer una formaciÃ³, perÃ² val calÃ©s i per tant, si val calÃ©s, costarÃ .
+I tÃ© uns quants vÃ­deos tambÃ© gravats al seu canal de YouTube, tambÃ© tÃ© un manual d'electrocardiografia i tot aixÃ², perÃ² vaja.
 Jo el trobo una eina molt, molt interessant. e-cardiogram.com
-Un guió normal o guió baix? 
-Guió normal. e-cardiogram.com
-És en francès, però ei, li fots aquí al botó de dalt Google traduir i avall, ja ho tens amb el que vulguis. 
-Aquest deu ser col·lega de... Com has dit que es deia aquest?
+Un guiÃ³ normal o guiÃ³ baix? 
+GuiÃ³ normal. e-cardiogram.com
+Ã‰s en francÃ¨s, perÃ² ei, li fots aquÃ­ al botÃ³ de dalt Google traduir i avall, ja ho tens amb el que vulguis. 
+Aquest deu ser colÂ·lega de... Com has dit que es deia aquest?
 Taboulet?
-En Taboulet, Taboulet. Deu ser col·lega del Smith, Ammal Mattu i tots aquests o què?
-Doncs no sé fins a quin punt, eh? Suposo que tots es coneixen entre ells, oi? Però no em sona que tinguin una relació especial, tampoc.
-Doncs molt bé, va, ho investigarem. 
-Va, què tens tu per recomanar? 
-Mira, seguint amb el tema de la venipunció, jo estic suscrit en el butlletí... No sé exactament com se diu, eh?
-És un butlletí del Departament de Salut que parla de seguretat del pacient. I en el número 70 d'aquest butlletí, del març d'aquest any, del 25,
-com a tema d'actualitat, hi havia un article que es titula els incidents en l'extracció venosa de sang que poden afectar la seguretat dels pacients.
-Parlaven d'això, de les venipuncions per fer extraccions de sang. 
-És un estudi que fan els del Consorci Sanitari de Terrassa, el Departament de Qualitat i Seguretat del Pacient del Consorci Sanitari de Terrassa, 
-i és un estudi per veure a la pràctica assistencial normal, tenint una llista de control que defineixen com ha de ser el procediment aquest de forma correcta, reglada i tal,
-i feien un estudi per veure quin tant per cent de cada un d'aquests ítems de qualitat es fa bé o no es fa bé o com es fa. 
-Però, independentment que es fes més o menys bé, a mi em va interessar perquè donaven dues ajudes per a guiar-nos a qualsevol de nosaltres.
-Una infografia, que ja la penjarem en el blog, i un vídeo que fan una simulació que entra un pacient, que és una de les infermeres de l'estudi,
- i una altra li fa una venipunció i simulen com hauria de ser una extracció de sang correctament.
-Jo no és la meva matèria habitualment de fer urgències, però ho he consultat amb infermeres d'urgències i m'han dit, sí, sí, Xavi, això ho pots explicar-ho a l'EMPodCat
-perquè realment s'ha de fer així i moltes vegades no ho fem així.
-Dic quatre pinzellades llegint la infografia just abans de l'extracció, durant l'extracció i després de l'extracció.
-Abans de l'extracció, fer una identificació activa del pacient,  amb cognoms i alguna altra informació, per exemple, data de naixement.
-Aquesta informació l'hem de tindre sempre. Preguntar-li al pacient com es diu vostè, tal, tal, i quan va néixer, i tot això, comprovar-ho amb alguna cosa, amb un DNI, una targeta sanitària, la història clínica,
-el braçalet d'identificació del pacient o així. Però necessitem dues dades del malalt, el nom i cognom i, per exemple, la data de naixement. I això comprovar-ho amb algun suport físic.
-Després etiquetar les mostres en vertical, i etiquetar-les just davant del pacient.
-No t'emportis els tubs, les etiquetes, i quan arribis al mostrador de no sé què, allà poses les etiquetes.
-La recomanació és que, davant del pacient, agafis l'etiqueta, comprovis que és el pacient, comprovis que les etiquetes són correcte,s del pacient i les etiquetis de forma vertical en el tub.
-Què més? Rentat de mans, ni que sigui amb alguna solució hidroalcohòlica, uns guants nets, preparar-ho tot abans.
+En Taboulet, Taboulet. Deu ser colÂ·lega del Smith, Ammal Mattu i tots aquests o quÃ¨?
+Doncs no sÃ© fins a quin punt, eh? Suposo que tots es coneixen entre ells, oi? PerÃ² no em sona que tinguin una relaciÃ³ especial, tampoc.
+Doncs molt bÃ©, va, ho investigarem. 
+Va, quÃ¨ tens tu per recomanar? 
+Mira, seguint amb el tema de la venipunciÃ³, jo estic suscrit en el butlletÃ­... No sÃ© exactament com se diu, eh?
+Ã‰s un butlletÃ­ del Departament de Salut que parla de seguretat del pacient. I en el nÃºmero 70 d'aquest butlletÃ­, del marÃ§ d'aquest any, del 25,
+com a tema d'actualitat, hi havia un article que es titula els incidents en l'extracciÃ³ venosa de sang que poden afectar la seguretat dels pacients.
+Parlaven d'aixÃ², de les venipuncions per fer extraccions de sang. 
+Ã‰s un estudi que fan els del Consorci Sanitari de Terrassa, el Departament de Qualitat i Seguretat del Pacient del Consorci Sanitari de Terrassa, 
+i Ã©s un estudi per veure a la prÃ ctica assistencial normal, tenint una llista de control que defineixen com ha de ser el procediment aquest de forma correcta, reglada i tal,
+i feien un estudi per veure quin tant per cent de cada un d'aquests Ã­tems de qualitat es fa bÃ© o no es fa bÃ© o com es fa. 
+PerÃ², independentment que es fes mÃ©s o menys bÃ©, a mi em va interessar perquÃ¨ donaven dues ajudes per a guiar-nos a qualsevol de nosaltres.
+Una infografia, que ja la penjarem en el blog, i un vÃ­deo que fan una simulaciÃ³ que entra un pacient, que Ã©s una de les infermeres de l'estudi,
+ i una altra li fa una venipunciÃ³ i simulen com hauria de ser una extracciÃ³ de sang correctament.
+Jo no Ã©s la meva matÃ¨ria habitualment de fer urgÃ¨ncies, perÃ² ho he consultat amb infermeres d'urgÃ¨ncies i m'han dit, sÃ­, sÃ­, Xavi, aixÃ² ho pots explicar-ho a l'EMPodCat
+perquÃ¨ realment s'ha de fer aixÃ­ i moltes vegades no ho fem aixÃ­.
+Dic quatre pinzellades llegint la infografia just abans de l'extracciÃ³, durant l'extracciÃ³ i desprÃ©s de l'extracciÃ³.
+Abans de l'extracciÃ³, fer una identificaciÃ³ activa del pacient,  amb cognoms i alguna altra informaciÃ³, per exemple, data de naixement.
+Aquesta informaciÃ³ l'hem de tindre sempre. Preguntar-li al pacient com es diu vostÃ¨, tal, tal, i quan va nÃ©ixer, i tot aixÃ², comprovar-ho amb alguna cosa, amb un DNI, una targeta sanitÃ ria, la histÃ²ria clÃ­nica,
+el braÃ§alet d'identificaciÃ³ del pacient o aixÃ­. PerÃ² necessitem dues dades del malalt, el nom i cognom i, per exemple, la data de naixement. I aixÃ² comprovar-ho amb algun suport fÃ­sic.
+DesprÃ©s etiquetar les mostres en vertical, i etiquetar-les just davant del pacient.
+No t'emportis els tubs, les etiquetes, i quan arribis al mostrador de no sÃ© quÃ¨, allÃ  poses les etiquetes.
+La recomanaciÃ³ Ã©s que, davant del pacient, agafis l'etiqueta, comprovis que Ã©s el pacient, comprovis que les etiquetes sÃ³n correcte,s del pacient i les etiquetis de forma vertical en el tub.
+QuÃ¨ mÃ©s? Rentat de mans, ni que sigui amb alguna soluciÃ³ hidroalcohÃ²lica, uns guants nets, preparar-ho tot abans.
  El tema del torniquet, intentar, si pots no posar torniquet, doncs no posar-lo. I si el necessites, just quan comenci a entrar la sang al tub, treure el torniquet.
 No deixar-lo. I si el poguessis evitar, millor.
-I la zona que es recomanen és la sofraja del braç, que aquí en diuen la fossa cubital, i si no, l'alternativa seria el dors de la mà. Això abans de fer l'extracció.
-Durant l'extracció, això em diràs tu, Albert, si ho feu així o no ho feu així, utilitzar un sistema de buit amb un adaptador, 
+I la zona que es recomanen Ã©s la sofraja del braÃ§, que aquÃ­ en diuen la fossa cubital, i si no, l'alternativa seria el dors de la mÃ . AixÃ² abans de fer l'extracciÃ³.
+Durant l'extracciÃ³, aixÃ² em dirÃ s tu, Albert, si ho feu aixÃ­ o no ho feu aixÃ­, utilitzar un sistema de buit amb un adaptador, 
 treure la sang directament amb una agulla i una xeringa no hauria de ser la forma habitual, si en casos excepcionals, doncs ho fas com puguis,
-però sempre intentar fer servir un adaptador i un sistema de buit.
-Sí, sí, un vacutainer. 
+perÃ² sempre intentar fer servir un adaptador i un sistema de buit.
+SÃ­, sÃ­, un vacutainer. 
 Exacte, si tenim un vacutainer, doncs el vacutainer.
-I després, tots els tubs que necessitis, no els podem omplir a la babalà, sinó que té un ordre.
-Primer hauríem de fer els tubs d'hemocultiu, després el tub de citrat, després el tub sense anticoagulant, després el tub que porta heparina,
-després el tub d'EDTA, després el que porta un inhibidor de la glucòlisi, i després, si necessites fer una gasometria venosa, doncs després la gasometria venosa.
-Això és un merder, no he arribat a aclarir-me mai qui en va primer.
-Doncs en aquesta infografia veuràs això i ho veuràs molt clar.
-Després de l'extracció, hem de fer servir la regla del 1 més 4, és a dir, quan omples un tub de sang, has de fer una inversió dels tubs mínima, és a dir, amb suavitat, girar-la cap a un costat i cap a l'altre.
-I quan ja tinguis tots els tubs, s'han de girar quatre vegades, és a dir, no s'han de sacsejar, sinó que quan et surt la sang de la vena, 
-fas una inclinació suau cap un costat i l'altre, i després quan ja els tinguis tots, els inclines quatre vegades.
-I després, el que sí que feu habitualment és el tema de rebutjar l'agulla en els contenidors, això evidentment penso que tothom ho fa bé.
-I després recomanar-li al pacient que es pressioni durant cinc minuts, però sense doblegar el braç. 
+I desprÃ©s, tots els tubs que necessitis, no els podem omplir a la babalÃ , sinÃ³ que tÃ© un ordre.
+Primer haurÃ­em de fer els tubs d'hemocultiu, desprÃ©s el tub de citrat, desprÃ©s el tub sense anticoagulant, desprÃ©s el tub que porta heparina,
+desprÃ©s el tub d'EDTA, desprÃ©s el que porta un inhibidor de la glucÃ²lisi, i desprÃ©s, si necessites fer una gasometria venosa, doncs desprÃ©s la gasometria venosa.
+AixÃ² Ã©s un merder, no he arribat a aclarir-me mai qui en va primer.
+Doncs en aquesta infografia veurÃ s aixÃ² i ho veurÃ s molt clar.
+DesprÃ©s de l'extracciÃ³, hem de fer servir la regla del 1 mÃ©s 4, Ã©s a dir, quan omples un tub de sang, has de fer una inversiÃ³ dels tubs mÃ­nima, Ã©s a dir, amb suavitat, girar-la cap a un costat i cap a l'altre.
+I quan ja tinguis tots els tubs, s'han de girar quatre vegades, Ã©s a dir, no s'han de sacsejar, sinÃ³ que quan et surt la sang de la vena, 
+fas una inclinaciÃ³ suau cap un costat i l'altre, i desprÃ©s quan ja els tinguis tots, els inclines quatre vegades.
+I desprÃ©s, el que sÃ­ que feu habitualment Ã©s el tema de rebutjar l'agulla en els contenidors, aixÃ² evidentment penso que tothom ho fa bÃ©.
+I desprÃ©s recomanar-li al pacient que es pressioni durant cinc minuts, perÃ² sense doblegar el braÃ§. 
 I que apretin.
-Que apretin cinc minuts sense doblegar el braç.
-I, no sé, deixarem l'enllaç de l'article, per si voleu llegir l'article, que hi ha la taula aquesta de control amb tots els ítems, i després hi ha la infografia, que està molt xula.
-Jo la penjaria a urgències perquè tothom ho faci de forma correcta i tothom de la mateixa manera, perquè ens estalviaríem coses d'aquestes, eh, d'hemòlisis de la sang,
-i que després el potassi et surt de la mostra hemolitzada, que als tubs es barreja l'anticoagulant d'un tub amb l'EDTA de l'altre i no sé què,
-i després passen coses: que no serveixen, contaminacions, identificacions erronis dels pacients, etiquetatges erronis...
-I teniu la infografia i el vídeo, que va amb un codi QR, que és un vídeo que dura dos o tres minuts i que em sembla bastant il·lustratiu.
-I ja està, això és el que vaig treure del butlletí aquest de seguretat del pacient.
+Que apretin cinc minuts sense doblegar el braÃ§.
+I, no sÃ©, deixarem l'enllaÃ§ de l'article, per si voleu llegir l'article, que hi ha la taula aquesta de control amb tots els Ã­tems, i desprÃ©s hi ha la infografia, que estÃ  molt xula.
+Jo la penjaria a urgÃ¨ncies perquÃ¨ tothom ho faci de forma correcta i tothom de la mateixa manera, perquÃ¨ ens estalviarÃ­em coses d'aquestes, eh, d'hemÃ²lisis de la sang,
+i que desprÃ©s el potassi et surt de la mostra hemolitzada, que als tubs es barreja l'anticoagulant d'un tub amb l'EDTA de l'altre i no sÃ© quÃ¨,
+i desprÃ©s passen coses: que no serveixen, contaminacions, identificacions erronis dels pacients, etiquetatges erronis...
+I teniu la infografia i el vÃ­deo, que va amb un codi QR, que Ã©s un vÃ­deo que dura dos o tres minuts i que em sembla bastant ilÂ·lustratiu.
+I ja estÃ , aixÃ² Ã©s el que vaig treure del butlletÃ­ aquest de seguretat del pacient.
 Us podeu subscriure i el rebreu de tant en tant i sempre hi ha alguna cosa interessant.
-Molt bé, perfecte, moltes gràcies, Xavi.
-Això és tot, no sé si ens queda la llista de control, no la tinc a la mà, però crec que no ens queda cap secció més, Albert.
-No, acomiadar-nos i emplaçar els nostres oients que ens diguin el que vulguin al grup de Telegram i, escolta'm, el mes que ve o següent, tindrem un altre episodi ben xulo.
-Molt bé, Albert, ens veiem al pròxim episodi amb tothom.
-Vinga, que vagi molt bé, adeu, bon dia.
-Adéu-siau.
-Per veure que quan ja estiguem en el fregat, doncs... Això del fregat també deu ser un castellanisme.
+Molt bÃ©, perfecte, moltes grÃ cies, Xavi.
+AixÃ² Ã©s tot, no sÃ© si ens queda la llista de control, no la tinc a la mÃ , perÃ² crec que no ens queda cap secciÃ³ mÃ©s, Albert.
+No, acomiadar-nos i emplaÃ§ar els nostres oients que ens diguin el que vulguin al grup de Telegram i, escolta'm, el mes que ve o segÃ¼ent, tindrem un altre episodi ben xulo.
+Molt bÃ©, Albert, ens veiem al prÃ²xim episodi amb tothom.
+Vinga, que vagi molt bÃ©, adeu, bon dia.
+AdÃ©u-siau.
+Per veure que quan ja estiguem en el fregat, doncs... AixÃ² del fregat tambÃ© deu ser un castellanisme.
 Fa tota la pinta.
