@@ -1,270 +1,270 @@
-EMPodCat, el pòdcast d'urgències i emergències mèdiques en català
-Benvingudes a un nou episodi de l'EMPodCat. Si no em descompto, és el sisè.
-Els còmplices habituals som jo mateix, l'Albert Homs, infermer d'urgències i emergències a l'Hospital de Cerdanya i a la USVA del territori.
-I a l'Empordà, en Xavi Basurto, metge d'urgències també i a la USVA del territori. Bon dia, Xavi.
-Hola, bon dia. Doncs sí, tornem a ser aquí amb un nou episodi. I bé, si voleu presento ja el tema o fa falta alguna cosa més, Albert?
-Penso que podem presentar el tema i avui tenim sorpresa, perquè els que ens feu servir per solucionar el vostre insomni potser avui no us acabarà d'anar bé.
-Va, Xavi, explica què tenim per avui.
-Com a tema principal del pòdcast havíem pensat de parlar sobre un tema que veiem cada dia a urgències, que és el tema de la dificultat de tindre accessos venosos en els pacients.
-I, per tant, parlarem d'una solució que és la tècnica de la catèterització venosa perifèrica ecoguiada.
-Com sabem, doncs molts, la majoria de malalts que venen a urgències amb una certa gravetat necessiten vies venoses i de vegades aquestes vies venoses, aquests accessos venosos, són difícils.
-I això retarda el diagnòstic, pot retardar l'inici del tractament, fa que necessitin moltes punxades, això fa que tinguin més dolor, menys satisfacció i per això es devia inventar la utilització de l'ecografia per aconseguir un accés venós.
-I com a novetat de l'EMPodCat, d'aquest episodi, doncs tenim una companya nostra que és experta en aquest tema de les catèteritzacions de vies venoses perifèriques i que avui ens acompanyarà i ens explicarà aquest tema.
-És la Laia Salleres, que és infermera a urgències de l'Hospital de Figueres i a la USVA 606,
-i que és doctora per la Universitat de Girona des del 2018 i concretament, el seu treball de la tesi doctoral anava sobre aquest tema de les catèteritzacions ecoguiades.
-I per això la tenim aquí, doncs perquè ens il·lumini una miqueta i ens ajudi a incentivar aquesta tècnica que podem fer servir a la majoria d'urgències hospitalàries.
-Laia, com estàs?
-Hola, bon dia. Molt bé, gràcies.
-Doncs no sé, Laia, explica'ns una miqueta d'on neix això de l'origen, l'interès, o per què ara tenim aquesta tècnica que sembla que ara ja l'estem començant a fer servir bastant?
-D'on te ve l'origen o l'interès per aquesta tècnica per fer accessos venosos?
-Bé, l'origen surt potser d'una necessitat, no?
-Ens trobem que, com ja molt bé has explicat, hi ha persones que realment arriben a urgències i no se'ls hi troba cap accés venós.
-Llavors sí que tenim altres tècniques com una punció intraòssia o una central, però sí que és veritat que a vegades no trobem aquestes vies pel fet de que aquestes persones, circumstancialment, tenen un problema, com una hipotensió o una hipotèrmia.
-Però a vegades és perquè la pròpia persona ja té unes característiques de base o per coses que li han passat, un tractament repetitiu, o perquè té una extremitat amb unes fístules arteriovencoses,
-doncs una sèrie de problemes que ens fan que hi hagi una dificultat que no se solucionarà amb unes hores quan hàgim solucionat l'estat crític de la persona.
-Aleshores, és molt trist quan no es troba un accés venós d'una persona.
-És molt trist perquè no se li pot diagnosticar, no se li pot posar el tractament o al final s'acaba treballant amb uns accessos que no són els més òptims i el tractament queda condicionat.
-No podem passar la quantitat de líquids que voldríem o no podem posar depèn quines medicacions perquè les vies no toleren aquesta agressivitat de tractament.
-No sé, l'evidència diu que es mou una mica entre el 10% i el 40% de persones que no es troba un accés venós o que hi ha dificultat.
-És molt variable, encara que sigui menys quantitat, perquè la pràctica ens sembla que és potser un valor inferior i tot, d'un 10%, però bé, és prou persones com per plantejar-se què fem amb aquestes persones.
-Aleshores va ser així com vam dir: doncs començarem a provar com els hi busquem un accés. I l'ecografia ens va semblar una bona solució.
-Vam començar perquè va ser un boom de que l'ecografia s'utilitzava en vies d'accés venós central.
-No és que a nosaltres se'ns ocorregués això, sinó que es començava a utilitzar en molts països i s'estava estenent la utilització de l'ecografia per posar vies centrals.
-Aleshores, gràcies a això, nosaltres vam estendre-ho a les vies perifèriques, que també va començar a utilitzar-se en diferents hospitals.
-Però a l'Hospital de Figueres vam començar, era el 2012, perquè tres metges en concret van començar a formar infermeria en aquesta tècnica i aleshores doncs bé, vam anar formant més professionals.
-I doncs aleshores no s'utilitzava gaire. Pràcticament, si anaves buscant per hospitals, no hi havia cap hospital a Catalunya que estés utilitzant aquesta tècnica. Ens vam formar una mica tots alhora.
-Ara que sento això del 2012... jo intento recordar quan va ser la primera vegada que vaig fer servir l'ecògraf, i quan he sentit 2012 he dit: "home, sí, sí, sí". Cony, doncs no.
-Jo crec que la primera vegada que vaig fer servir això, igual estem parlant del 2015 o 2016 tranquil·lament en el meu cas, eh? El temps passa, eh? No ho sembla, però passa.
-Sí, crec que vam ser força pioners, la veritat, a l'Hospital de Figueres. Mira.
-Escolta, Laia, jo tinc una pregunta. Quan parlem d'aquest 10-40% de via difícil, què vol dir això de via difícil? Que el punxes una vegada i no te'n surts?
-Perquè si és el cas, jo estic més a la banda del 40 que del 10. O com es mesura això?
-Es considera, el que ens diuen les guies d'actuació, que és un accés venós difícil quan una persona experta no pot introduir un catèter amb més de dues opcions.
-És a dir, amb dues opcions no ha pogut posar aquest catèter. Però ha de ser una persona una mica experta, eh? No s'hi val... Ha de ser infermeria que estigui avesada a posar vies.
-D'acord, o sigui, dos. A la segona... si has de fer una tercera, via difícil.
+EMPodCat, el pÃ²dcast d'urgÃ¨ncies i emergÃ¨ncies mÃ¨diques en catalÃ 
+Benvingudes a un nou episodi de l'EMPodCat. Si no em descompto, Ã©s el sisÃ¨.
+Els cÃ²mplices habituals som jo mateix, l'Albert Homs, infermer d'urgÃ¨ncies i emergÃ¨ncies a l'Hospital de Cerdanya i a la USVA del territori.
+I a l'EmpordÃ , en Xavi Basurto, metge d'urgÃ¨ncies tambÃ© i a la USVA del territori. Bon dia, Xavi.
+Hola, bon dia. Doncs sÃ­, tornem a ser aquÃ­ amb un nou episodi. I bÃ©, si voleu presento ja el tema o fa falta alguna cosa mÃ©s, Albert?
+Penso que podem presentar el tema i avui tenim sorpresa, perquÃ¨ els que ens feu servir per solucionar el vostre insomni potser avui no us acabarÃ  d'anar bÃ©.
+Va, Xavi, explica quÃ¨ tenim per avui.
+Com a tema principal del pÃ²dcast havÃ­em pensat de parlar sobre un tema que veiem cada dia a urgÃ¨ncies, que Ã©s el tema de la dificultat de tindre accessos venosos en els pacients.
+I, per tant, parlarem d'una soluciÃ³ que Ã©s la tÃ¨cnica de la catÃ¨teritzaciÃ³ venosa perifÃ¨rica ecoguiada.
+Com sabem, doncs molts, la majoria de malalts que venen a urgÃ¨ncies amb una certa gravetat necessiten vies venoses i de vegades aquestes vies venoses, aquests accessos venosos, sÃ³n difÃ­cils.
+I aixÃ² retarda el diagnÃ²stic, pot retardar l'inici del tractament, fa que necessitin moltes punxades, aixÃ² fa que tinguin mÃ©s dolor, menys satisfacciÃ³ i per aixÃ² es devia inventar la utilitzaciÃ³ de l'ecografia per aconseguir un accÃ©s venÃ³s.
+I com a novetat de l'EMPodCat, d'aquest episodi, doncs tenim una companya nostra que Ã©s experta en aquest tema de les catÃ¨teritzacions de vies venoses perifÃ¨riques i que avui ens acompanyarÃ  i ens explicarÃ  aquest tema.
+Ã‰s la Laia Salleres, que Ã©s infermera a urgÃ¨ncies de l'Hospital de Figueres i a la USVA 606,
+i que Ã©s doctora per la Universitat de Girona des del 2018 i concretament, el seu treball de la tesi doctoral anava sobre aquest tema de les catÃ¨teritzacions ecoguiades.
+I per aixÃ² la tenim aquÃ­, doncs perquÃ¨ ens ilÂ·lumini una miqueta i ens ajudi a incentivar aquesta tÃ¨cnica que podem fer servir a la majoria d'urgÃ¨ncies hospitalÃ ries.
+Laia, com estÃ s?
+Hola, bon dia. Molt bÃ©, grÃ cies.
+Doncs no sÃ©, Laia, explica'ns una miqueta d'on neix aixÃ² de l'origen, l'interÃ¨s, o per quÃ¨ ara tenim aquesta tÃ¨cnica que sembla que ara ja l'estem comenÃ§ant a fer servir bastant?
+D'on te ve l'origen o l'interÃ¨s per aquesta tÃ¨cnica per fer accessos venosos?
+BÃ©, l'origen surt potser d'una necessitat, no?
+Ens trobem que, com ja molt bÃ© has explicat, hi ha persones que realment arriben a urgÃ¨ncies i no se'ls hi troba cap accÃ©s venÃ³s.
+Llavors sÃ­ que tenim altres tÃ¨cniques com una punciÃ³ intraÃ²ssia o una central, perÃ² sÃ­ que Ã©s veritat que a vegades no trobem aquestes vies pel fet de que aquestes persones, circumstancialment, tenen un problema, com una hipotensiÃ³ o una hipotÃ¨rmia.
+PerÃ² a vegades Ã©s perquÃ¨ la prÃ²pia persona ja tÃ© unes caracterÃ­stiques de base o per coses que li han passat, un tractament repetitiu, o perquÃ¨ tÃ© una extremitat amb unes fÃ­stules arteriovencoses,
+doncs una sÃ¨rie de problemes que ens fan que hi hagi una dificultat que no se solucionarÃ  amb unes hores quan hÃ gim solucionat l'estat crÃ­tic de la persona.
+Aleshores, Ã©s molt trist quan no es troba un accÃ©s venÃ³s d'una persona.
+Ã‰s molt trist perquÃ¨ no se li pot diagnosticar, no se li pot posar el tractament o al final s'acaba treballant amb uns accessos que no sÃ³n els mÃ©s Ã²ptims i el tractament queda condicionat.
+No podem passar la quantitat de lÃ­quids que voldrÃ­em o no podem posar depÃ¨n quines medicacions perquÃ¨ les vies no toleren aquesta agressivitat de tractament.
+No sÃ©, l'evidÃ¨ncia diu que es mou una mica entre el 10% i el 40% de persones que no es troba un accÃ©s venÃ³s o que hi ha dificultat.
+Ã‰s molt variable, encara que sigui menys quantitat, perquÃ¨ la prÃ ctica ens sembla que Ã©s potser un valor inferior i tot, d'un 10%, perÃ² bÃ©, Ã©s prou persones com per plantejar-se quÃ¨ fem amb aquestes persones.
+Aleshores va ser aixÃ­ com vam dir: doncs comenÃ§arem a provar com els hi busquem un accÃ©s. I l'ecografia ens va semblar una bona soluciÃ³.
+Vam comenÃ§ar perquÃ¨ va ser un boom de que l'ecografia s'utilitzava en vies d'accÃ©s venÃ³s central.
+No Ã©s que a nosaltres se'ns ocorreguÃ©s aixÃ², sinÃ³ que es comenÃ§ava a utilitzar en molts paÃ¯sos i s'estava estenent la utilitzaciÃ³ de l'ecografia per posar vies centrals.
+Aleshores, grÃ cies a aixÃ², nosaltres vam estendre-ho a les vies perifÃ¨riques, que tambÃ© va comenÃ§ar a utilitzar-se en diferents hospitals.
+PerÃ² a l'Hospital de Figueres vam comenÃ§ar, era el 2012, perquÃ¨ tres metges en concret van comenÃ§ar a formar infermeria en aquesta tÃ¨cnica i aleshores doncs bÃ©, vam anar formant mÃ©s professionals.
+I doncs aleshores no s'utilitzava gaire. PrÃ cticament, si anaves buscant per hospitals, no hi havia cap hospital a Catalunya que estÃ©s utilitzant aquesta tÃ¨cnica. Ens vam formar una mica tots alhora.
+Ara que sento aixÃ² del 2012... jo intento recordar quan va ser la primera vegada que vaig fer servir l'ecÃ²graf, i quan he sentit 2012 he dit: "home, sÃ­, sÃ­, sÃ­". Cony, doncs no.
+Jo crec que la primera vegada que vaig fer servir aixÃ², igual estem parlant del 2015 o 2016 tranquilÂ·lament en el meu cas, eh? El temps passa, eh? No ho sembla, perÃ² passa.
+SÃ­, crec que vam ser forÃ§a pioners, la veritat, a l'Hospital de Figueres. Mira.
+Escolta, Laia, jo tinc una pregunta. Quan parlem d'aquest 10-40% de via difÃ­cil, quÃ¨ vol dir aixÃ² de via difÃ­cil? Que el punxes una vegada i no te'n surts?
+PerquÃ¨ si Ã©s el cas, jo estic mÃ©s a la banda del 40 que del 10. O com es mesura aixÃ²?
+Es considera, el que ens diuen les guies d'actuaciÃ³, que Ã©s un accÃ©s venÃ³s difÃ­cil quan una persona experta no pot introduir un catÃ¨ter amb mÃ©s de dues opcions.
+Ã‰s a dir, amb dues opcions no ha pogut posar aquest catÃ¨ter. PerÃ² ha de ser una persona una mica experta, eh? No s'hi val... Ha de ser infermeria que estigui avesada a posar vies.
+D'acord, o sigui, dos. A la segona... si has de fer una tercera, via difÃ­cil.
 Exacte.
-Laia, per aquells que no coneguin aquesta tècnica, ens podries explicar una miqueta en què consisteix això de la punció guiada per ecografia?
-Bé, doncs és una tècnica molt senzilla, la seva tècnica... el que passa és que per realitzar-la sí fa falta molta pràctica.
-Però és amb l'ecògraf cercar una vena. Venes que són segurament més profundes.
-Es busquen a la part del braç. Ja no es treballa a l'avantbraç ni flexura normalment, sinó que es busquen al braç perquè hi ha venes més profundes.
-Aleshores amb l'ecògraf es poden localitzar i per tant són venes també d'un calibre més gros.
-Aleshores en un cas de que hi hagi una hipovolèmia, accedim a aquestes venes i ens permet posar catèters més gruixuts.
-Catèters més llargs i més gruixuts. Que això també contribueix a la qualitat que estem donant d'assistència i de tractament.
-Suposo que per l'ecògraf es fa servir la sonda lineal, aquella que és plana, que ens dona fins a 3-4 centímetres de profunditat.
-I jo faig servir, sobretot quan ho faig servir, intento guiar-me amb l'ecografia, és a dir, faig servir la visualització a temps real.
-Però també havíem provat alguna vegada... això no sé, tu tens bastant més mà que jo, a veure què creus que va millor, no?
-En comptes de fer-ho guiat a temps real, és localitzar, marcar d'alguna manera... Havíem fet servir retoladors que després quan hi tires l'alcohol s'esborra,
-o marcar-ho allò amb un clip, pressionar ben bé quina és la línia que segueix la vena, i llavors jugar amb aquesta referència anatòmica i moure't avall.
-Jo intento fer servir el guiat, amb un èxit, bé, relatiu. Què et sembla que és més adequat? Si és que està mesurat, si és millor fer eco-guiat o eco-referenciat només?
-Jo personalment crec que és molt millor la guia en temps real, no? Eco-guiat.
-Perquè no hi ha possibilitat d'error o d'envair altres estructures veïnes, com poden ser una artèria o un nervi, que serien complicacions que podem fer amb aquesta tècnica.
-El fet que sigui en temps real, en qualsevol moment saps on tens l'agulla i penso que és molt més correcte.
-Sí que el marcatge, a vegades, doncs s'ha utilitzat potser més amb braços molt petits, amb nens, amb circumstàncies d'una persona que no pot col·laborar tant, i que hi ha un component més de moviment o d'agressivitat.
-Potser en aquests casos ens ha servit. Però si no, jo aconsellaria en temps real guiar amb l'ecògraf. I sí que utilitzo a vegades el marcatge per l'anestèsia.
-Jo sóc molt defensora de posar aquestes vies amb anestèsia, perquè són vies gruixudes i potser ocasionen una mica de dolor.
-Doncs aleshores, per saber just el punt on has posat l'anestèsia, perquè si no, per molt que la tinguis localitzada amb l'ecògraf potser que moguis un mil·límetre i ja no t'ha servit de res la infiltració d'anestèsia.
-Laia, una pregunta. Jo vaig més al principi.
-Per mi, que no estic acostumat gens ni mica a posar vies venoses, a mi em semblaria que qualsevol pacient, abans de tocar-lo, ja és una via difícil, un accés difícil.
-Vosaltres què feu? Primer proveu a tots els malalts de provar una vegada, dues vegades i a la tercera ja passeu a l'ecografia?
-O depèn de com vegis el braç del pacient o les característiques, ja te'n vas directament abans de començar la primera a cegues, ja te'n vas directament a l'ecografia?
-O teniu algun sistema per determinar-ho a priori o és sobre la pràctica real en aquell moment?
-Bé, doncs és molt bona pregunta, perquè això és el que estem treballant i és un dels objectius que crec que hauríem d'aconseguir complir algun dia.
-L'evidència i tot el que hi ha ja realitzat defensa molt que la dificultat l'hauríem d'establir en el moment que arriba una persona a urgències. Ja decidir si té dificultat o no d'accés.
-Aleshores li podríem actuar en conseqüència. I actuar en conseqüència vol dir des de utilitzar les tècniques que poguessin ser com l'ecografia,
-com anar a buscar personal prou expert, perquè potser aquell dia qui està a boxes allà posant les vies és una persona que acaba d'arribar a la professió i aleshores pot anar a buscar una persona més experta.
-També es pot donar unes expectatives reals a aquella persona, no? Si aquella persona té una dificultat, doncs que no es pensi que el punxarem una vegada i ja estarà.
-Potser a aquella persona caldrà fer la tècnica diferent: anar a buscar un ecògraf, fer una intervenció diferent, anar a buscar un professional expert o potser requerirà dues punxades.
-Tot això es defensa molt. Sobretot s'ha estudiat molt tota aquesta evidència en pacient pediàtric. I els equips de pediatres defensen molt això: des del primer moment detectar aquesta dificultat.
-A la realitat què es fa? Doncs bé, la persona arriba i dependrà de la persona que l'atengui, l'infermer que hi hagi en aquell moment.
-Doncs si té més habilitat o menys, més bon dia o menys, posarem la via o no a la primera.
-I si no es pot, doncs realment és quan aleshores, a vegades aquella persona diu: "jo ja ho he provat dues vegades",
-les recomanacions també recomanen que si es prova més de dues vegades, doncs es passi a un altre professional, es demani ajuda.
-I aleshores un altre professional, potser si aquell està format en ecografia, potser serà el que anirà a buscar l'ecografia, no?
-Però no hi ha ben bé un protocol establert.
-I un dels problemes que et trobes és que tampoc hi ha gaires instruments per mesurar aquesta dificultat. Com la mesurem? És molt complicat, no?
-Què diem? Les persones que tenen obesitat seran més difícils de punxar? A vegades sí, però a vegades no.
-És molt complicat d'establir les característiques que faran que tingui una dificultat de punció.
-Això vam estar fent una revisió bastant extensa i realment no vam trobar evidència de poder dir: "les persones que venen hipotenses segur que tenen males venes".
-Doncs no. Potser la majoria sí, però potser no. És complicat.
-I aleshores, si m'ho permeteu, nosaltres sí que vam intentar és crear un instrument de mesura.
-Molt simple, perquè no hi havia prou evidència per incloure-hi res més. I aleshores l'únic que mesuràvem era la capacitat de palpació d'aquella vena,
-la capacitat de visualització i si aquella persona havia tingut dificultat en altres episodis. Així de clar.
-Li dèiem: "Vostè normalment costa de punxar-lo?". Si deia que sí, doncs era un punt. Si deia que no, no era cap punt.
-I els altres ítems. I amb això doncs es creava una puntuació que anava del 0 al 5.
-I aquesta escala, bé, doncs la vam publicar l'any passat. Per tant, ara està validada i bé, la idea és que es comenci a utilitzar i a veure si a partir d'això podem crear algun protocol o alguna...
-I amb el que vau fer de recerca, les dades us indicaven que sí que realment us identificaven aquells pacients que tindrien dificultat en  l'accés venós,
+Laia, per aquells que no coneguin aquesta tÃ¨cnica, ens podries explicar una miqueta en quÃ¨ consisteix aixÃ² de la punciÃ³ guiada per ecografia?
+BÃ©, doncs Ã©s una tÃ¨cnica molt senzilla, la seva tÃ¨cnica... el que passa Ã©s que per realitzar-la sÃ­ fa falta molta prÃ ctica.
+PerÃ² Ã©s amb l'ecÃ²graf cercar una vena. Venes que sÃ³n segurament mÃ©s profundes.
+Es busquen a la part del braÃ§. Ja no es treballa a l'avantbraÃ§ ni flexura normalment, sinÃ³ que es busquen al braÃ§ perquÃ¨ hi ha venes mÃ©s profundes.
+Aleshores amb l'ecÃ²graf es poden localitzar i per tant sÃ³n venes tambÃ© d'un calibre mÃ©s gros.
+Aleshores en un cas de que hi hagi una hipovolÃ¨mia, accedim a aquestes venes i ens permet posar catÃ¨ters mÃ©s gruixuts.
+CatÃ¨ters mÃ©s llargs i mÃ©s gruixuts. Que aixÃ² tambÃ© contribueix a la qualitat que estem donant d'assistÃ¨ncia i de tractament.
+Suposo que per l'ecÃ²graf es fa servir la sonda lineal, aquella que Ã©s plana, que ens dona fins a 3-4 centÃ­metres de profunditat.
+I jo faig servir, sobretot quan ho faig servir, intento guiar-me amb l'ecografia, Ã©s a dir, faig servir la visualitzaciÃ³ a temps real.
+PerÃ² tambÃ© havÃ­em provat alguna vegada... aixÃ² no sÃ©, tu tens bastant mÃ©s mÃ  que jo, a veure quÃ¨ creus que va millor, no?
+En comptes de fer-ho guiat a temps real, Ã©s localitzar, marcar d'alguna manera... HavÃ­em fet servir retoladors que desprÃ©s quan hi tires l'alcohol s'esborra,
+o marcar-ho allÃ² amb un clip, pressionar ben bÃ© quina Ã©s la lÃ­nia que segueix la vena, i llavors jugar amb aquesta referÃ¨ncia anatÃ²mica i moure't avall.
+Jo intento fer servir el guiat, amb un Ã¨xit, bÃ©, relatiu. QuÃ¨ et sembla que Ã©s mÃ©s adequat? Si Ã©s que estÃ  mesurat, si Ã©s millor fer eco-guiat o eco-referenciat nomÃ©s?
+Jo personalment crec que Ã©s molt millor la guia en temps real, no? Eco-guiat.
+PerquÃ¨ no hi ha possibilitat d'error o d'envair altres estructures veÃ¯nes, com poden ser una artÃ¨ria o un nervi, que serien complicacions que podem fer amb aquesta tÃ¨cnica.
+El fet que sigui en temps real, en qualsevol moment saps on tens l'agulla i penso que Ã©s molt mÃ©s correcte.
+SÃ­ que el marcatge, a vegades, doncs s'ha utilitzat potser mÃ©s amb braÃ§os molt petits, amb nens, amb circumstÃ ncies d'una persona que no pot colÂ·laborar tant, i que hi ha un component mÃ©s de moviment o d'agressivitat.
+Potser en aquests casos ens ha servit. PerÃ² si no, jo aconsellaria en temps real guiar amb l'ecÃ²graf. I sÃ­ que utilitzo a vegades el marcatge per l'anestÃ¨sia.
+Jo sÃ³c molt defensora de posar aquestes vies amb anestÃ¨sia, perquÃ¨ sÃ³n vies gruixudes i potser ocasionen una mica de dolor.
+Doncs aleshores, per saber just el punt on has posat l'anestÃ¨sia, perquÃ¨ si no, per molt que la tinguis localitzada amb l'ecÃ²graf potser que moguis un milÂ·lÃ­metre i ja no t'ha servit de res la infiltraciÃ³ d'anestÃ¨sia.
+Laia, una pregunta. Jo vaig mÃ©s al principi.
+Per mi, que no estic acostumat gens ni mica a posar vies venoses, a mi em semblaria que qualsevol pacient, abans de tocar-lo, ja Ã©s una via difÃ­cil, un accÃ©s difÃ­cil.
+Vosaltres quÃ¨ feu? Primer proveu a tots els malalts de provar una vegada, dues vegades i a la tercera ja passeu a l'ecografia?
+O depÃ¨n de com vegis el braÃ§ del pacient o les caracterÃ­stiques, ja te'n vas directament abans de comenÃ§ar la primera a cegues, ja te'n vas directament a l'ecografia?
+O teniu algun sistema per determinar-ho a priori o Ã©s sobre la prÃ ctica real en aquell moment?
+BÃ©, doncs Ã©s molt bona pregunta, perquÃ¨ aixÃ² Ã©s el que estem treballant i Ã©s un dels objectius que crec que haurÃ­em d'aconseguir complir algun dia.
+L'evidÃ¨ncia i tot el que hi ha ja realitzat defensa molt que la dificultat l'haurÃ­em d'establir en el moment que arriba una persona a urgÃ¨ncies. Ja decidir si tÃ© dificultat o no d'accÃ©s.
+Aleshores li podrÃ­em actuar en conseqÃ¼Ã¨ncia. I actuar en conseqÃ¼Ã¨ncia vol dir des de utilitzar les tÃ¨cniques que poguessin ser com l'ecografia,
+com anar a buscar personal prou expert, perquÃ¨ potser aquell dia qui estÃ  a boxes allÃ  posant les vies Ã©s una persona que acaba d'arribar a la professiÃ³ i aleshores pot anar a buscar una persona mÃ©s experta.
+TambÃ© es pot donar unes expectatives reals a aquella persona, no? Si aquella persona tÃ© una dificultat, doncs que no es pensi que el punxarem una vegada i ja estarÃ .
+Potser a aquella persona caldrÃ  fer la tÃ¨cnica diferent: anar a buscar un ecÃ²graf, fer una intervenciÃ³ diferent, anar a buscar un professional expert o potser requerirÃ  dues punxades.
+Tot aixÃ² es defensa molt. Sobretot s'ha estudiat molt tota aquesta evidÃ¨ncia en pacient pediÃ tric. I els equips de pediatres defensen molt aixÃ²: des del primer moment detectar aquesta dificultat.
+A la realitat quÃ¨ es fa? Doncs bÃ©, la persona arriba i dependrÃ  de la persona que l'atengui, l'infermer que hi hagi en aquell moment.
+Doncs si tÃ© mÃ©s habilitat o menys, mÃ©s bon dia o menys, posarem la via o no a la primera.
+I si no es pot, doncs realment Ã©s quan aleshores, a vegades aquella persona diu: "jo ja ho he provat dues vegades",
+les recomanacions tambÃ© recomanen que si es prova mÃ©s de dues vegades, doncs es passi a un altre professional, es demani ajuda.
+I aleshores un altre professional, potser si aquell estÃ  format en ecografia, potser serÃ  el que anirÃ  a buscar l'ecografia, no?
+PerÃ² no hi ha ben bÃ© un protocol establert.
+I un dels problemes que et trobes Ã©s que tampoc hi ha gaires instruments per mesurar aquesta dificultat. Com la mesurem? Ã‰s molt complicat, no?
+QuÃ¨ diem? Les persones que tenen obesitat seran mÃ©s difÃ­cils de punxar? A vegades sÃ­, perÃ² a vegades no.
+Ã‰s molt complicat d'establir les caracterÃ­stiques que faran que tingui una dificultat de punciÃ³.
+AixÃ² vam estar fent una revisiÃ³ bastant extensa i realment no vam trobar evidÃ¨ncia de poder dir: "les persones que venen hipotenses segur que tenen males venes".
+Doncs no. Potser la majoria sÃ­, perÃ² potser no. Ã‰s complicat.
+I aleshores, si m'ho permeteu, nosaltres sÃ­ que vam intentar Ã©s crear un instrument de mesura.
+Molt simple, perquÃ¨ no hi havia prou evidÃ¨ncia per incloure-hi res mÃ©s. I aleshores l'Ãºnic que mesurÃ vem era la capacitat de palpaciÃ³ d'aquella vena,
+la capacitat de visualitzaciÃ³ i si aquella persona havia tingut dificultat en altres episodis. AixÃ­ de clar.
+Li dÃ¨iem: "VostÃ¨ normalment costa de punxar-lo?". Si deia que sÃ­, doncs era un punt. Si deia que no, no era cap punt.
+I els altres Ã­tems. I amb aixÃ² doncs es creava una puntuaciÃ³ que anava del 0 al 5.
+I aquesta escala, bÃ©, doncs la vam publicar l'any passat. Per tant, ara estÃ  validada i bÃ©, la idea Ã©s que es comenci a utilitzar i a veure si a partir d'aixÃ² podem crear algun protocol o alguna...
+I amb el que vau fer de recerca, les dades us indicaven que sÃ­ que realment us identificaven aquells pacients que tindrien dificultat en  l'accÃ©s venÃ³s,
 O que us deien els resultats que vau fer?
-Sí, va sortir que era un instrument prou fiabl,e sí que tenia més fiabilitat en quant a detectar els que no presentaven dificultat que no els que presentaven dificultat,
-però sí que ens va sortir unes bones fiabilitats i una bona validesa, per tant, es va considerar que era un instrument vàlid i per això es va poder fer l'estudi per validar-lo i la posterior publicació
-Per tant, qui estigui interessat pot trobar-ho suposo, en algun article o així  pot trobar l'escala aquesta o no sé com l'hi heu dit, si l'hi heu dit d'alguna manera especial...
-Si, és un nom una mica... Ès l'escala A-DICAVE, l'escala A-DICAVE, perquè totes les de dificultat tenen aquesta nomenclatura i no vam voler sortiria posar-li un altre nom.
-Sí que hi havia alguna escala ja validada, per exemple hi ha un autor, Lon,que havia validat una de molt semblant a aquesta en pacient quirúrgic,
-però no la podíem adaptar a urgències nosaltres, perquè validar, no?  hi havia ítems sobre l'operació quirúrgica si era d'urgència si no, no ens servia aleshores per això en vam utilitzar una altra
-Aprofito que estem en el pòdcast si ens dones permís podem penjar l'escala aquesta o l'eina aquesta en el pòdcast i en la pàgina web així la gent tindrà més fàcil l'accés et sembla bé?
+SÃ­, va sortir que era un instrument prou fiabl,e sÃ­ que tenia mÃ©s fiabilitat en quant a detectar els que no presentaven dificultat que no els que presentaven dificultat,
+perÃ² sÃ­ que ens va sortir unes bones fiabilitats i una bona validesa, per tant, es va considerar que era un instrument vÃ lid i per aixÃ² es va poder fer l'estudi per validar-lo i la posterior publicaciÃ³
+Per tant, qui estigui interessat pot trobar-ho suposo, en algun article o aixÃ­  pot trobar l'escala aquesta o no sÃ© com l'hi heu dit, si l'hi heu dit d'alguna manera especial...
+Si, Ã©s un nom una mica... Ãˆs l'escala A-DICAVE, l'escala A-DICAVE, perquÃ¨ totes les de dificultat tenen aquesta nomenclatura i no vam voler sortiria posar-li un altre nom.
+SÃ­ que hi havia alguna escala ja validada, per exemple hi ha un autor, Lon,que havia validat una de molt semblant a aquesta en pacient quirÃºrgic,
+perÃ² no la podÃ­em adaptar a urgÃ¨ncies nosaltres, perquÃ¨ validar, no?  hi havia Ã­tems sobre l'operaciÃ³ quirÃºrgica si era d'urgÃ¨ncia si no, no ens servia aleshores per aixÃ² en vam utilitzar una altra
+Aprofito que estem en el pÃ²dcast si ens dones permÃ­s podem penjar l'escala aquesta o l'eina aquesta en el pÃ²dcast i en la pÃ gina web aixÃ­ la gent tindrÃ  mÃ©s fÃ cil l'accÃ©s et sembla bÃ©?
 I tant!
-A mi se m'acut preguntar-te també o se m'acut que determinar la dificultat en aquells pacients que pots pensar que tenen accés difícil,
-això l'ideal seria que a triatge ja es pogués fer, que veus que que serà més de posar-li una intramuscular o que necessitarà una analítica,
-com si fos una constant més, perquè potser ja pots començar-te a preparar per buscar l'ecògraf o si hi ha un equip especialitzat a l'hospital o urgències per posar vies venoses.
-posar-te en contacte o el que sigui o no seria interessant des de triatge això ja fer-ho?
-Doncs sí, realment la idea i les recomanacions van encaminades cap aquí, que en el primer moment ja es detecti, des de triatge no sé si ha de ser,
-no sé si l'infermera de triatge hi estarà d'acord perquè ja té prou feina amb els conflictes que tens des de triatge però realment sí,
-des de la primera instància s'hauria de valorar abans de començar a punxar i abans de començar a atendre com una constant més, exacte.
-I així ho vam fer. És a dir, quan vam fer un estudi posterior per utilitzar aquesta... El que volíem fer era un assaig clínic per comparar la tècnica acoguiada amb la tècnica tradicional,
-aleshores per saber els pacients que tenien dificultat i que havien d'entrar, el que fèiem era això quan entraven a l'hospital els mesuràvem la dificultat amb aquesta escala.
-I això podria servir també per...? A mi també un tema que m'agrada molt és el tema del dolor i l'analgèsia.
-Penso que potser també seria... No sé com feu l'analgèsia perquè no tingui dolor quan feu la punció així, en el braç que poseu? EMLA o poseu o és una anestèsia així...?
-Com ho feu això? Perquè depèn que es faci també es podria fer des de triatge. No ho sé, m'ho invento ara mateix.
-Si fos l'EMLA, que tarda molt en actuar, es podria posar des de triatge, és una bona idea, Xavi.
-El cert és que això de l'analgèsia i l'anestèsia és molt personal, de cada professional.
-És curiós que no hi ha cap protocol establert, que crec que s'hauria de treballar això, i tothom fa una mica el que bonament pot o sap.
-Aleshores, jo crec que ara s'està posant bastant anestèsia subcutània per posar aquestes vies.
-I realment és una mica cap on va la tècnica, perquè s'utilitza si s'introdueix un PICC o un midline, són catèters que hi ha un dilatador que realment està ocasionant una mica de dolor.
-Però sí que és un tema poc protocol·litzat encara. Quan preguntes als infermers i això jo m'hi vaig dedicar perquè vaig fer una mica un estudi qualitatiu, tothom està molt preocupat pel dolor,
-però realment pocs professionals tenen temps o o prou formació per fer-ho,
-i de tots els casos que vam estudiar en l'assaig clínic només en dos es havia posat algun tipus d'anestèsic que demostra que no es fa gaire.
-i quan preguntes als pacients, realment, doncs sí es queixen molt diuen que els fa mal, no és una punxada i prou que realment fa dolor i recorden com una mala experiència les puncions
-I quin factor creus que és el que fa que no posem suficient anestèsia, perquè no tenim temps o perquè per la dificultat o per por que hi hagi alguna reacció adversa o per què passa això?
- Jo crec que és una suma una mica de tot, no?  Com que és una... necessites un medicament si és subcutani, a vegades poder amb el metge que estàs no hi ha la suficient confiança com per dir-ho o no ho sé.
-Per altra banda, la falta de temps segur que et limita perquè una de les opcions, que és la EMLA, que aquesta podríem posar-la sense cap problema de pauta mèdica, doncs tarda molt a actuar i no tens prou temps per esperar, no ho sé
-Perquè amb la EMLA si deixes el temps suficient és una anestèsia suficient o no?  O et quedes curt sempre amb l'EMLA?
- Bé, això... Ara donaré la meva opinió, no tinc dades científiques, però jo em sembla la meva percepció és que quan poses EMLA,
-si és un catèter que accedeixes a una vena que realment està sota la pell, que per tant accedeixes amb palpació i visualització, doncs molt bé.
-Sí que el dolor disminueix però amb venes profundes que arribes, com en una basílica a nivell de braç, que has de punxar un centímetre o dos per arribar a aquella vena jo crec que no, es queixen de dolor igual ja dic eh, ho dic des de la...
-Això de l'anestèsia... Ara semblaré el Mengele o ...
-Jo em trobo amb coses... Amb les gasometries arterials gairebé sempre poso anestèsia. Auan palpo i és allò tan evident i el meu ego em diu, va això punxadeta i ja està, a vegades no, que és quan la cago. 
-Quan no ho veig clar, anestèsia, però per les venes ecoguiades, això ho hem vist mesurant amb l'ecògraf, és a dir, quan poses l'anestèsia subcutània el diàmetre d'aquella vena quan la vas a punxar després ja no és el mateix.
-Igual que quan els punxes... Jo he vist gairebé a temps real com la vena es vasoconstreny només pel dolor que li estàs provocant al tio, i és sorprenent eh! És d'aquestes coses que quan les veus impressiona.
-El que si que estem fent amb els altres companys que també fem això al meu hospital, quan anem a posar vies mitges i aquestes coses, en el moment en què has canalitzat la vena amb el catèter, 
-abans de fer tota la dilatació i demés, és llavors que posem l'anestèsia. Llavors com que ja tens passat el pèl, doncs ja no pateixes per canalitzar. La meva N també és molt baixa, vull dir que tampoc em feu massa cas aquí.
-És una bona opció eh, Ja dic, cada infermer és una mica...
-I realment jo vaig dir, doncs a l'assaig clínic mirarem qui fa més mal si de la punció ecoguiada o l'altra i jo pensava l'ecoguiada sortirà que fa més mal perquè és molt més profunda.
-Doncs no, va sortir similar. Vull dir que són percepcions a vegades, vull dir que val la pena recollir dades i mirar-ho. I potser perquè, és clar, amb l'ecoguiada potser fa més mal però només punxes una vegada, 
-que amb l'altra a vegades ho has d'intentar més. És complicat, hem d'anar fent més investigació per saber-ho del cert
-Perquè Laia, amb el que heu fet de recerca vosaltres, quins avantatges, a part d'aconseguir lògicament l'accés venós que a cegues s'ha intentat dues vegades i no s'ha pogut, a part d'aconseguir l'accés venós té algun altre avantatge el fet de fer-ho ecoguiat?
- Sobretot les dades que a nosaltres ens vam resultar, és clar, va ser només en un centre, no podem extrapolar tot arreu, però va ser que sí que quan hi ha molta dificultat, doncs encertem més amb l'ecografia,
-i sí que podem introduir catèters de millors condicions, és a dir, més gruixuts i més llargs perquè a vegades, és el que dèiem una mica al principi, en aquestes persones que costen tant de punxar sí que els podem posar un pediàtric en una mà,
-però és clar, si els hem de perfondre molta quantitat de líquids i començar a posar drogues vasoactives, doncs no ens serveix aquesta via a vegades.
-I per exemple temes d'extravasacions o oclusions o infeccions o duració de la via, tot això...
-És el mateix o... ho dic des del meu desconeixement com a metge, vosaltres en sabeu més, millorava això el fet de fer-ho amb aquesta tècnica o no?
- Bé, sí, va lligat una mica amb això que dèiem i catèters més llargs, els catèters més llargs què vol dir?  Midlines...
-Sobretot això vol dir que en aquella persona, ja sé que nosaltres mirem la part d'urgència només, però després té un tractament aquesta persona i pot ser que ingressi un pacient dues setmanes amb antibiòtic endovenós,
-aleshores si puja a planta i passa amb aquell catèter pediàtric, l'endemà aquest catèter s'haurà de canviar, segur. S'haurà perdut, s'haurà... 
-En canvi, si s'ha posat un midline amb les condicions que toca, com es fa correctament, doncs aquest midline pot durar moltes setmanes. Aleshores assegures tot l'ingrés, això és el que aconsegueixes posant catèters més llargs.
-I en quant a complicacions... Bé, en un principi, els primers estudis sobre punció ecoguiada, semblava que els catèters posats amb ecoguiada es perdien més que els posats amb tècnica normal diguéssim, amb tècnica habitual.
-I bé, d'altres estudis ja s'ha vist que no, que era el principi, segurament per la pròpia tècnica, és la meva idea, és perquè quan tu poses el catèter ecoguiat a vegades estem pressionant una mica,
-aconsegueixes introduir el catèter i després, al retirar el pes de l'ecògraf, aquell catèter tira enrere i està molt més proper a l'extravasació aleshores es veia que a la primera hora es perdien molts de catèters posats amb tècnica ecoguiada, però ara actualment no i en l'estudi que nosaltres hem anat realitzant no ho hem trobat.
-Sí que les complicacions, jo penso personalment, que poden ser diferents. Les complicacions d'un catèter normal posat amb tècnica habitual les coneixem tots els professionals, no cal dir-les, però posats amb ecoguiada aquestes complicacions les podem trobar a un altre nivell, a dos centímetres.
-Aleshores, clar una punció arterial a aquest nivell no és el mateix, podem provocar un compartimental, podem provocar un sagnat que no es pugui pressionar, s'ha de tenir en compte els factors de coagulació.
-En aquest nivell una extravasació, doncs potser que no es detecti o que quan es detecti sigui molt tard. Una flebitis igual, no es detecta ja pel fet de que la via es vegi una mica vermella o una mica de dolor cutani, no, no. Clar, tenim aquest catèter introduït a un altre pla, no?  
-Bé, jo crec que les persones que remenen aquests catèters encara que no els els hagis posat tu, si ets infermer, doncs tenir en compte això. Això crec que és important
-Val, i deies que, si no ho he entès malament, que el tema del dolor era similar, us va resultar similar més o menys per via habitual i per via ecoguiada, 
-i se m'acut pensar, el temps que la infermera hi dedica en aquest pacient interpreto que deu ser més llarg si és per via ecoguiada que no pas per l'habitual no?  o no?
-Jo personalment penso que sí que és llarg, no?  que el dia que has de posar una via ecoguiada, doncs tardes molt més que no pas un catèter normal que en fas molta via.
-A més a més, a això es suma que no tots els professionals saben punxar fer servir aquesta tècnica, aleshores et passa que quan tens urgències ben ple de personal, que ja sabem els que treballem urgències a vegades com està,
-t'avisen: que pots anar a punxar a aquell senyor, que ningú el pot punxar, amb l'ecografia? bé doncs és un un extra de feina, 
-però quan vam intentar mesurar el temps, això ho fèiem, però és clar és molt complicat de mesurar, nosaltres mesuràvem a partir del moment que començaves la punció no?  
-Clar, no mesuràvem el temps d'anar a buscar l'ecògraf i sortia molt similar el temps perquè, és clar, una vegada ja tens l'ecògraf, si tens una mica de destresa, doncs els temps mesurats per les infermeres d'allà a urgències sortien similars.
-Jo personalment crec que és superior el temps, per això ens aniria molt bé tenir personal, no sé, un equip de punció difícil, per exemple, t'agradaria tenir això a l'hospital.
-És qüestió de demanar-ho
-Escolta'm, i relacionat amb això últim que dius, per exemple, nosaltres a nivell mèdic, quan ara fa temps que estem introduint l'ecografia per fer diagnòstics de coses més urgents, clar, sempre hi ha un un grup de professionals que són una miqueta més reticents no?  
-a noves tècniques, sobretot tècniques que necessiten, jo que sé, tecnològiques i aquestes coses els costa una miqueta o són una mica més reticents. A vosaltres us passa el mateix, que hi ha o al contrari, no?  
-que us és molt fàcil engrescar la gent que adquireixin aquesta habilitat o creus que al revés, no?  que us és difícil i que només dos o tres esteu interessats amb el tema 
-i que necessiteu incentivar-ho molt i fer-ne molt de màrqueting perquè això s'estableixi o com ho veus tu això?  en un futur, en pocs mesos o poc temps serà una cosa habitual amb tota la infermeria que ho sàpiga fer?
-Jo crec que en tota la infermeria no, perquè per una banda això que dèiem hi ha professionals que no els hi aporta res, que no creuen necessari.
-Realment és molt difícil que a una persona no se li aconsegueixi un accés de cap manera, un accés vull dir a nivell d'urgència, sigui intraòssia o sigui un catèter, el que dèiem, pediàtric posat en algun lloc.
-Realment quan treballem al carrer, jo per exemple al carrer, no hi veig cap utilitat l'ecografia per vies endovenoses perquè requereix un temps que en el carrer no el tenim no?  
-Aleshores molt professional d'urgència, molts no però uns quants pensen això, que no és necessari. 
-Nosaltres, els que creiem que si és perquè ja mires una mica més enllà, de solucionar aquell ingrés, de solucionar tot un tractament en una persona, no haver-lo de punxar tantes vegades. Mires més matisos no el sol fet de trobar la via i prou
-I series més partidària que aquesta habilitat la tingui de forma extensiva la majoria de la gent o de fer com dieu no?  Algun equip especialitzat en això, el que passa és a nivell de tot l'hospital o a nivell d'urgències seria això? 
-És complicat això, per una banda està bé que tothom tingui accés a poder-se formar en això, però és que realment és una tècnica que requereix bastanta pràctica.
-Jo penso que no n'hi ha prou en voler-ho, en fer-la i prou de tant en tant. Aleshores, si tothom l'utilitza, l'utilitzes de tant en tant perquè, és clar, tampoc hi ha tant de personal que necessiti aquesta tècnica i poder no acabes mai d'agafar prou expertesa.
-Sembla que les recomanacions i les guies de pràctica clínica s'encaren més a demanar un equip de via difícil, 
-aleshores això tindria la seva explicació, perquè hi ha un grup de persones formades i jo penso que ha de ser a nivell de tot l'hospital no cal d'urgències no?  
-Jo, un dels hospitals propers que té equip de via difícil, el Trueta de Girona, clar, un hospital d'un altre nivell, té un equip de via difícil.
-I aquest equip arriba al matí i passa per totes les plantes que es necessiti, que hi hagi persones amb dificultat de punció i va solucionant aquests casos.
-No és tant a nivell de la urgència aquella, el que dèiem, arriba algú que no se li troba cap via, doncs agafem l'ecògraf, 
-sinó a aquella persona que ha d'ingressar, necessita un tractament i estem tirant amb aquells 24 de mala qualitat que cada torn s'ha de canviar la via, que no té venes, ells arriben, posen el PICC corresponent o midline, solucionen aquell ingrés, està més enfocat cap aquí. 
-Bé, no ho sé, tot té coses no?  punts a favor i punts en contra suposo.
-Perquè, és clar, també està bé que tothom es pugui formar en aquesta tècnica, no?  si no sembla que els exclou una mica i després les persones en els hospitals que hi ha equips de via difícil se senten exclosos. Tampoc és això, no ho sé.
-Sí, el problema, jo penso que passa el mateix que ens passa amb moltes altres tècniques i moltes altres coses, urgències que s'estan obert les 24 hores del dia 365 dies l'any.
-I trobo difícil que puguis tindre un equip expert en aquesta tècnica tots els dies a les 3 de la matinada, clar, és com és difícil, no?  
-I més, amb el canvi, amb el turnover que tenim de professionals i tot això és com... A nivell hospitalari si és un hospital d'un nivell que no sigui un comarcal, potser és més fàcil que en horari laboral hi hagi un equip d'aquests, 
-però clar, les 24 hores del dia sembla com una cosa del segle XXII, com a mínim. No ho sé, i teniu del vostre projecte de recerca, teniu pensat alguna nova alguna recerca en ment en projecte?
-Sí, sempre tinc recerca en ment, el problema és poder-ho fer.
-Jo el que m'agradaria molt és continuar aquest treball a les escales de dificultat i m'agradaria agafar un grup de professionals a nivell de diferents hospitals, si pogués ser,
-i veure realment tothom que té dificultat, quines característiques té i els que no en tenen quines característiques tenen per poder comparar si realment hi ha més obesitat en un grup o...
-Jo penso que alguna cosa hi ha, realment, moltes vegades, quan veus una persona, arribem amb l'ambulància i tu ja el mires de lluny i penses aquest serà difícil de punxar, serà difícil d'intubar.
-A vegades t'equivoques, però moltes no. Llavors penso que això ho hem de poder quantificar d'alguna manera, científicament, no pot ser només amb aquesta impressió.
-Va, doncs potser penso que podríem aprofitar aquest pòdcast i la difusió que podem fer perquè potser si hi ha altres equips d'infermeria que estan intentant fer el mateix en altres centres hospitalaris, 
-doncs potser us podeu contactar o el que sigui i podeu fer un estudi més... Diversos serveis i en diferents tipus de població una miqueta més diversa i poder també la recerca que en pugueu fer pot ser més generalitzable.
-Home, això seria fantàstic i la incògnita del dolor això també, perquè aquesta incògnita no en traurem mai l'aigua clara.
+A mi se m'acut preguntar-te tambÃ© o se m'acut que determinar la dificultat en aquells pacients que pots pensar que tenen accÃ©s difÃ­cil,
+aixÃ² l'ideal seria que a triatge ja es poguÃ©s fer, que veus que que serÃ  mÃ©s de posar-li una intramuscular o que necessitarÃ  una analÃ­tica,
+com si fos una constant mÃ©s, perquÃ¨ potser ja pots comenÃ§ar-te a preparar per buscar l'ecÃ²graf o si hi ha un equip especialitzat a l'hospital o urgÃ¨ncies per posar vies venoses.
+posar-te en contacte o el que sigui o no seria interessant des de triatge aixÃ² ja fer-ho?
+Doncs sÃ­, realment la idea i les recomanacions van encaminades cap aquÃ­, que en el primer moment ja es detecti, des de triatge no sÃ© si ha de ser,
+no sÃ© si l'infermera de triatge hi estarÃ  d'acord perquÃ¨ ja tÃ© prou feina amb els conflictes que tens des de triatge perÃ² realment sÃ­,
+des de la primera instÃ ncia s'hauria de valorar abans de comenÃ§ar a punxar i abans de comenÃ§ar a atendre com una constant mÃ©s, exacte.
+I aixÃ­ ho vam fer. Ã‰s a dir, quan vam fer un estudi posterior per utilitzar aquesta... El que volÃ­em fer era un assaig clÃ­nic per comparar la tÃ¨cnica acoguiada amb la tÃ¨cnica tradicional,
+aleshores per saber els pacients que tenien dificultat i que havien d'entrar, el que fÃ¨iem era aixÃ² quan entraven a l'hospital els mesurÃ vem la dificultat amb aquesta escala.
+I aixÃ² podria servir tambÃ© per...? A mi tambÃ© un tema que m'agrada molt Ã©s el tema del dolor i l'analgÃ¨sia.
+Penso que potser tambÃ© seria... No sÃ© com feu l'analgÃ¨sia perquÃ¨ no tingui dolor quan feu la punciÃ³ aixÃ­, en el braÃ§ que poseu? EMLA o poseu o Ã©s una anestÃ¨sia aixÃ­...?
+Com ho feu aixÃ²? PerquÃ¨ depÃ¨n que es faci tambÃ© es podria fer des de triatge. No ho sÃ©, m'ho invento ara mateix.
+Si fos l'EMLA, que tarda molt en actuar, es podria posar des de triatge, Ã©s una bona idea, Xavi.
+El cert Ã©s que aixÃ² de l'analgÃ¨sia i l'anestÃ¨sia Ã©s molt personal, de cada professional.
+Ã‰s curiÃ³s que no hi ha cap protocol establert, que crec que s'hauria de treballar aixÃ², i tothom fa una mica el que bonament pot o sap.
+Aleshores, jo crec que ara s'estÃ  posant bastant anestÃ¨sia subcutÃ nia per posar aquestes vies.
+I realment Ã©s una mica cap on va la tÃ¨cnica, perquÃ¨ s'utilitza si s'introdueix un PICC o un midline, sÃ³n catÃ¨ters que hi ha un dilatador que realment estÃ  ocasionant una mica de dolor.
+PerÃ² sÃ­ que Ã©s un tema poc protocolÂ·litzat encara. Quan preguntes als infermers i aixÃ² jo m'hi vaig dedicar perquÃ¨ vaig fer una mica un estudi qualitatiu, tothom estÃ  molt preocupat pel dolor,
+perÃ² realment pocs professionals tenen temps o o prou formaciÃ³ per fer-ho,
+i de tots els casos que vam estudiar en l'assaig clÃ­nic nomÃ©s en dos es havia posat algun tipus d'anestÃ¨sic que demostra que no es fa gaire.
+i quan preguntes als pacients, realment, doncs sÃ­ es queixen molt diuen que els fa mal, no Ã©s una punxada i prou que realment fa dolor i recorden com una mala experiÃ¨ncia les puncions
+I quin factor creus que Ã©s el que fa que no posem suficient anestÃ¨sia, perquÃ¨ no tenim temps o perquÃ¨ per la dificultat o per por que hi hagi alguna reacciÃ³ adversa o per quÃ¨ passa aixÃ²?
+ Jo crec que Ã©s una suma una mica de tot, no?  Com que Ã©s una... necessites un medicament si Ã©s subcutani, a vegades poder amb el metge que estÃ s no hi ha la suficient confianÃ§a com per dir-ho o no ho sÃ©.
+Per altra banda, la falta de temps segur que et limita perquÃ¨ una de les opcions, que Ã©s la EMLA, que aquesta podrÃ­em posar-la sense cap problema de pauta mÃ¨dica, doncs tarda molt a actuar i no tens prou temps per esperar, no ho sÃ©
+PerquÃ¨ amb la EMLA si deixes el temps suficient Ã©s una anestÃ¨sia suficient o no?  O et quedes curt sempre amb l'EMLA?
+ BÃ©, aixÃ²... Ara donarÃ© la meva opiniÃ³, no tinc dades cientÃ­fiques, perÃ² jo em sembla la meva percepciÃ³ Ã©s que quan poses EMLA,
+si Ã©s un catÃ¨ter que accedeixes a una vena que realment estÃ  sota la pell, que per tant accedeixes amb palpaciÃ³ i visualitzaciÃ³, doncs molt bÃ©.
+SÃ­ que el dolor disminueix perÃ² amb venes profundes que arribes, com en una basÃ­lica a nivell de braÃ§, que has de punxar un centÃ­metre o dos per arribar a aquella vena jo crec que no, es queixen de dolor igual ja dic eh, ho dic des de la...
+AixÃ² de l'anestÃ¨sia... Ara semblarÃ© el Mengele o ...
+Jo em trobo amb coses... Amb les gasometries arterials gairebÃ© sempre poso anestÃ¨sia. Auan palpo i Ã©s allÃ² tan evident i el meu ego em diu, va aixÃ² punxadeta i ja estÃ , a vegades no, que Ã©s quan la cago. 
+Quan no ho veig clar, anestÃ¨sia, perÃ² per les venes ecoguiades, aixÃ² ho hem vist mesurant amb l'ecÃ²graf, Ã©s a dir, quan poses l'anestÃ¨sia subcutÃ nia el diÃ metre d'aquella vena quan la vas a punxar desprÃ©s ja no Ã©s el mateix.
+Igual que quan els punxes... Jo he vist gairebÃ© a temps real com la vena es vasoconstreny nomÃ©s pel dolor que li estÃ s provocant al tio, i Ã©s sorprenent eh! Ã‰s d'aquestes coses que quan les veus impressiona.
+El que si que estem fent amb els altres companys que tambÃ© fem aixÃ² al meu hospital, quan anem a posar vies mitges i aquestes coses, en el moment en quÃ¨ has canalitzat la vena amb el catÃ¨ter, 
+abans de fer tota la dilataciÃ³ i demÃ©s, Ã©s llavors que posem l'anestÃ¨sia. Llavors com que ja tens passat el pÃ¨l, doncs ja no pateixes per canalitzar. La meva N tambÃ© Ã©s molt baixa, vull dir que tampoc em feu massa cas aquÃ­.
+Ã‰s una bona opciÃ³ eh, Ja dic, cada infermer Ã©s una mica...
+I realment jo vaig dir, doncs a l'assaig clÃ­nic mirarem qui fa mÃ©s mal si de la punciÃ³ ecoguiada o l'altra i jo pensava l'ecoguiada sortirÃ  que fa mÃ©s mal perquÃ¨ Ã©s molt mÃ©s profunda.
+Doncs no, va sortir similar. Vull dir que sÃ³n percepcions a vegades, vull dir que val la pena recollir dades i mirar-ho. I potser perquÃ¨, Ã©s clar, amb l'ecoguiada potser fa mÃ©s mal perÃ² nomÃ©s punxes una vegada, 
+que amb l'altra a vegades ho has d'intentar mÃ©s. Ã‰s complicat, hem d'anar fent mÃ©s investigaciÃ³ per saber-ho del cert
+PerquÃ¨ Laia, amb el que heu fet de recerca vosaltres, quins avantatges, a part d'aconseguir lÃ²gicament l'accÃ©s venÃ³s que a cegues s'ha intentat dues vegades i no s'ha pogut, a part d'aconseguir l'accÃ©s venÃ³s tÃ© algun altre avantatge el fet de fer-ho ecoguiat?
+ Sobretot les dades que a nosaltres ens vam resultar, Ã©s clar, va ser nomÃ©s en un centre, no podem extrapolar tot arreu, perÃ² va ser que sÃ­ que quan hi ha molta dificultat, doncs encertem mÃ©s amb l'ecografia,
+i sÃ­ que podem introduir catÃ¨ters de millors condicions, Ã©s a dir, mÃ©s gruixuts i mÃ©s llargs perquÃ¨ a vegades, Ã©s el que dÃ¨iem una mica al principi, en aquestes persones que costen tant de punxar sÃ­ que els podem posar un pediÃ tric en una mÃ ,
+perÃ² Ã©s clar, si els hem de perfondre molta quantitat de lÃ­quids i comenÃ§ar a posar drogues vasoactives, doncs no ens serveix aquesta via a vegades.
+I per exemple temes d'extravasacions o oclusions o infeccions o duraciÃ³ de la via, tot aixÃ²...
+Ã‰s el mateix o... ho dic des del meu desconeixement com a metge, vosaltres en sabeu mÃ©s, millorava aixÃ² el fet de fer-ho amb aquesta tÃ¨cnica o no?
+ BÃ©, sÃ­, va lligat una mica amb aixÃ² que dÃ¨iem i catÃ¨ters mÃ©s llargs, els catÃ¨ters mÃ©s llargs quÃ¨ vol dir?  Midlines...
+Sobretot aixÃ² vol dir que en aquella persona, ja sÃ© que nosaltres mirem la part d'urgÃ¨ncia nomÃ©s, perÃ² desprÃ©s tÃ© un tractament aquesta persona i pot ser que ingressi un pacient dues setmanes amb antibiÃ²tic endovenÃ³s,
+aleshores si puja a planta i passa amb aquell catÃ¨ter pediÃ tric, l'endemÃ  aquest catÃ¨ter s'haurÃ  de canviar, segur. S'haurÃ  perdut, s'haurÃ ... 
+En canvi, si s'ha posat un midline amb les condicions que toca, com es fa correctament, doncs aquest midline pot durar moltes setmanes. Aleshores assegures tot l'ingrÃ©s, aixÃ² Ã©s el que aconsegueixes posant catÃ¨ters mÃ©s llargs.
+I en quant a complicacions... BÃ©, en un principi, els primers estudis sobre punciÃ³ ecoguiada, semblava que els catÃ¨ters posats amb ecoguiada es perdien mÃ©s que els posats amb tÃ¨cnica normal diguÃ©ssim, amb tÃ¨cnica habitual.
+I bÃ©, d'altres estudis ja s'ha vist que no, que era el principi, segurament per la prÃ²pia tÃ¨cnica, Ã©s la meva idea, Ã©s perquÃ¨ quan tu poses el catÃ¨ter ecoguiat a vegades estem pressionant una mica,
+aconsegueixes introduir el catÃ¨ter i desprÃ©s, al retirar el pes de l'ecÃ²graf, aquell catÃ¨ter tira enrere i estÃ  molt mÃ©s proper a l'extravasaciÃ³ aleshores es veia que a la primera hora es perdien molts de catÃ¨ters posats amb tÃ¨cnica ecoguiada, perÃ² ara actualment no i en l'estudi que nosaltres hem anat realitzant no ho hem trobat.
+SÃ­ que les complicacions, jo penso personalment, que poden ser diferents. Les complicacions d'un catÃ¨ter normal posat amb tÃ¨cnica habitual les coneixem tots els professionals, no cal dir-les, perÃ² posats amb ecoguiada aquestes complicacions les podem trobar a un altre nivell, a dos centÃ­metres.
+Aleshores, clar una punciÃ³ arterial a aquest nivell no Ã©s el mateix, podem provocar un compartimental, podem provocar un sagnat que no es pugui pressionar, s'ha de tenir en compte els factors de coagulaciÃ³.
+En aquest nivell una extravasaciÃ³, doncs potser que no es detecti o que quan es detecti sigui molt tard. Una flebitis igual, no es detecta ja pel fet de que la via es vegi una mica vermella o una mica de dolor cutani, no, no. Clar, tenim aquest catÃ¨ter introduÃ¯t a un altre pla, no?  
+BÃ©, jo crec que les persones que remenen aquests catÃ¨ters encara que no els els hagis posat tu, si ets infermer, doncs tenir en compte aixÃ². AixÃ² crec que Ã©s important
+Val, i deies que, si no ho he entÃ¨s malament, que el tema del dolor era similar, us va resultar similar mÃ©s o menys per via habitual i per via ecoguiada, 
+i se m'acut pensar, el temps que la infermera hi dedica en aquest pacient interpreto que deu ser mÃ©s llarg si Ã©s per via ecoguiada que no pas per l'habitual no?  o no?
+Jo personalment penso que sÃ­ que Ã©s llarg, no?  que el dia que has de posar una via ecoguiada, doncs tardes molt mÃ©s que no pas un catÃ¨ter normal que en fas molta via.
+A mÃ©s a mÃ©s, a aixÃ² es suma que no tots els professionals saben punxar fer servir aquesta tÃ¨cnica, aleshores et passa que quan tens urgÃ¨ncies ben ple de personal, que ja sabem els que treballem urgÃ¨ncies a vegades com estÃ ,
+t'avisen: que pots anar a punxar a aquell senyor, que ningÃº el pot punxar, amb l'ecografia? bÃ© doncs Ã©s un un extra de feina, 
+perÃ² quan vam intentar mesurar el temps, aixÃ² ho fÃ¨iem, perÃ² Ã©s clar Ã©s molt complicat de mesurar, nosaltres mesurÃ vem a partir del moment que comenÃ§aves la punciÃ³ no?  
+Clar, no mesurÃ vem el temps d'anar a buscar l'ecÃ²graf i sortia molt similar el temps perquÃ¨, Ã©s clar, una vegada ja tens l'ecÃ²graf, si tens una mica de destresa, doncs els temps mesurats per les infermeres d'allÃ  a urgÃ¨ncies sortien similars.
+Jo personalment crec que Ã©s superior el temps, per aixÃ² ens aniria molt bÃ© tenir personal, no sÃ©, un equip de punciÃ³ difÃ­cil, per exemple, t'agradaria tenir aixÃ² a l'hospital.
+Ã‰s qÃ¼estiÃ³ de demanar-ho
+Escolta'm, i relacionat amb aixÃ² Ãºltim que dius, per exemple, nosaltres a nivell mÃ¨dic, quan ara fa temps que estem introduint l'ecografia per fer diagnÃ²stics de coses mÃ©s urgents, clar, sempre hi ha un un grup de professionals que sÃ³n una miqueta mÃ©s reticents no?  
+a noves tÃ¨cniques, sobretot tÃ¨cniques que necessiten, jo que sÃ©, tecnolÃ²giques i aquestes coses els costa una miqueta o sÃ³n una mica mÃ©s reticents. A vosaltres us passa el mateix, que hi ha o al contrari, no?  
+que us Ã©s molt fÃ cil engrescar la gent que adquireixin aquesta habilitat o creus que al revÃ©s, no?  que us Ã©s difÃ­cil i que nomÃ©s dos o tres esteu interessats amb el tema 
+i que necessiteu incentivar-ho molt i fer-ne molt de mÃ rqueting perquÃ¨ aixÃ² s'estableixi o com ho veus tu aixÃ²?  en un futur, en pocs mesos o poc temps serÃ  una cosa habitual amb tota la infermeria que ho sÃ piga fer?
+Jo crec que en tota la infermeria no, perquÃ¨ per una banda aixÃ² que dÃ¨iem hi ha professionals que no els hi aporta res, que no creuen necessari.
+Realment Ã©s molt difÃ­cil que a una persona no se li aconsegueixi un accÃ©s de cap manera, un accÃ©s vull dir a nivell d'urgÃ¨ncia, sigui intraÃ²ssia o sigui un catÃ¨ter, el que dÃ¨iem, pediÃ tric posat en algun lloc.
+Realment quan treballem al carrer, jo per exemple al carrer, no hi veig cap utilitat l'ecografia per vies endovenoses perquÃ¨ requereix un temps que en el carrer no el tenim no?  
+Aleshores molt professional d'urgÃ¨ncia, molts no perÃ² uns quants pensen aixÃ², que no Ã©s necessari. 
+Nosaltres, els que creiem que si Ã©s perquÃ¨ ja mires una mica mÃ©s enllÃ , de solucionar aquell ingrÃ©s, de solucionar tot un tractament en una persona, no haver-lo de punxar tantes vegades. Mires mÃ©s matisos no el sol fet de trobar la via i prou
+I series mÃ©s partidÃ ria que aquesta habilitat la tingui de forma extensiva la majoria de la gent o de fer com dieu no?  Algun equip especialitzat en aixÃ², el que passa Ã©s a nivell de tot l'hospital o a nivell d'urgÃ¨ncies seria aixÃ²? 
+Ã‰s complicat aixÃ², per una banda estÃ  bÃ© que tothom tingui accÃ©s a poder-se formar en aixÃ², perÃ² Ã©s que realment Ã©s una tÃ¨cnica que requereix bastanta prÃ ctica.
+Jo penso que no n'hi ha prou en voler-ho, en fer-la i prou de tant en tant. Aleshores, si tothom l'utilitza, l'utilitzes de tant en tant perquÃ¨, Ã©s clar, tampoc hi ha tant de personal que necessiti aquesta tÃ¨cnica i poder no acabes mai d'agafar prou expertesa.
+Sembla que les recomanacions i les guies de prÃ ctica clÃ­nica s'encaren mÃ©s a demanar un equip de via difÃ­cil, 
+aleshores aixÃ² tindria la seva explicaciÃ³, perquÃ¨ hi ha un grup de persones formades i jo penso que ha de ser a nivell de tot l'hospital no cal d'urgÃ¨ncies no?  
+Jo, un dels hospitals propers que tÃ© equip de via difÃ­cil, el Trueta de Girona, clar, un hospital d'un altre nivell, tÃ© un equip de via difÃ­cil.
+I aquest equip arriba al matÃ­ i passa per totes les plantes que es necessiti, que hi hagi persones amb dificultat de punciÃ³ i va solucionant aquests casos.
+No Ã©s tant a nivell de la urgÃ¨ncia aquella, el que dÃ¨iem, arriba algÃº que no se li troba cap via, doncs agafem l'ecÃ²graf, 
+sinÃ³ a aquella persona que ha d'ingressar, necessita un tractament i estem tirant amb aquells 24 de mala qualitat que cada torn s'ha de canviar la via, que no tÃ© venes, ells arriben, posen el PICC corresponent o midline, solucionen aquell ingrÃ©s, estÃ  mÃ©s enfocat cap aquÃ­. 
+BÃ©, no ho sÃ©, tot tÃ© coses no?  punts a favor i punts en contra suposo.
+PerquÃ¨, Ã©s clar, tambÃ© estÃ  bÃ© que tothom es pugui formar en aquesta tÃ¨cnica, no?  si no sembla que els exclou una mica i desprÃ©s les persones en els hospitals que hi ha equips de via difÃ­cil se senten exclosos. Tampoc Ã©s aixÃ², no ho sÃ©.
+SÃ­, el problema, jo penso que passa el mateix que ens passa amb moltes altres tÃ¨cniques i moltes altres coses, urgÃ¨ncies que s'estan obert les 24 hores del dia 365 dies l'any.
+I trobo difÃ­cil que puguis tindre un equip expert en aquesta tÃ¨cnica tots els dies a les 3 de la matinada, clar, Ã©s com Ã©s difÃ­cil, no?  
+I mÃ©s, amb el canvi, amb el turnover que tenim de professionals i tot aixÃ² Ã©s com... A nivell hospitalari si Ã©s un hospital d'un nivell que no sigui un comarcal, potser Ã©s mÃ©s fÃ cil que en horari laboral hi hagi un equip d'aquests, 
+perÃ² clar, les 24 hores del dia sembla com una cosa del segle XXII, com a mÃ­nim. No ho sÃ©, i teniu del vostre projecte de recerca, teniu pensat alguna nova alguna recerca en ment en projecte?
+SÃ­, sempre tinc recerca en ment, el problema Ã©s poder-ho fer.
+Jo el que m'agradaria molt Ã©s continuar aquest treball a les escales de dificultat i m'agradaria agafar un grup de professionals a nivell de diferents hospitals, si poguÃ©s ser,
+i veure realment tothom que tÃ© dificultat, quines caracterÃ­stiques tÃ© i els que no en tenen quines caracterÃ­stiques tenen per poder comparar si realment hi ha mÃ©s obesitat en un grup o...
+Jo penso que alguna cosa hi ha, realment, moltes vegades, quan veus una persona, arribem amb l'ambulÃ ncia i tu ja el mires de lluny i penses aquest serÃ  difÃ­cil de punxar, serÃ  difÃ­cil d'intubar.
+A vegades t'equivoques, perÃ² moltes no. Llavors penso que aixÃ² ho hem de poder quantificar d'alguna manera, cientÃ­ficament, no pot ser nomÃ©s amb aquesta impressiÃ³.
+Va, doncs potser penso que podrÃ­em aprofitar aquest pÃ²dcast i la difusiÃ³ que podem fer perquÃ¨ potser si hi ha altres equips d'infermeria que estan intentant fer el mateix en altres centres hospitalaris, 
+doncs potser us podeu contactar o el que sigui i podeu fer un estudi mÃ©s... Diversos serveis i en diferents tipus de poblaciÃ³ una miqueta mÃ©s diversa i poder tambÃ© la recerca que en pugueu fer pot ser mÃ©s generalitzable.
+Home, aixÃ² seria fantÃ stic i la incÃ²gnita del dolor aixÃ² tambÃ©, perquÃ¨ aquesta incÃ²gnita no en traurem mai l'aigua clara.
 Exacte
-Va, deixeu-me fer un comentari ximple, perquè jo de coses no en sé gaire, però de bestieses en dic moltes sempre.
-Sobre això de la punció ecoguiada, pels que tinguem fills en una edat quea les matemàtiques no els agraden i de més, i això de què em servirà quan sigui gran, doncs mira aquí la trigonometria serveix.
-Allò del quadrat de la hipotenusa és igual la suma dels catets al quadrat i demès, que això pregunten: "això serveix de res". Doncs sí, serveix, i de molt.
-Potser el que podríem fer és posar algun vídeo... En la entrada del pòdcast podem posar algun vídeo de com és realment una punció, com es veu una punció ecoguiada ,com ho veus a la pantalla de l'ecògraf, 
+Va, deixeu-me fer un comentari ximple, perquÃ¨ jo de coses no en sÃ© gaire, perÃ² de bestieses en dic moltes sempre.
+Sobre aixÃ² de la punciÃ³ ecoguiada, pels que tinguem fills en una edat quea les matemÃ tiques no els agraden i de mÃ©s, i aixÃ² de quÃ¨ em servirÃ  quan sigui gran, doncs mira aquÃ­ la trigonometria serveix.
+AllÃ² del quadrat de la hipotenusa Ã©s igual la suma dels catets al quadrat i demÃ¨s, que aixÃ² pregunten: "aixÃ² serveix de res". Doncs sÃ­, serveix, i de molt.
+Potser el que podrÃ­em fer Ã©s posar algun vÃ­deo... En la entrada del pÃ²dcast podem posar algun vÃ­deo de com Ã©s realment una punciÃ³, com es veu una punciÃ³ ecoguiada ,com ho veus a la pantalla de l'ecÃ²graf, 
 i potser entendreu el concepte aquest dels catets al quadrat i de la hipotenusa.
-I ja, sense dir bestieses, quan parlaves d'això de l'extravasació del catèter,  jo en el meu cas, al meu hospital, per punxar aquestes venes profundes ja fem servir uns catèters de 5 centímetres de llarg ara mateix, 
-d'uns anys abans... Recordo fa molts anys que tots eren molt llargs, i d'un temps cap aquí s'han fet molt curts, i ara la majoria de catèters no passen dels 3 centímetres i mig o així i ja en tenim uns, uns 18 de 5 centímetres de llarg,
-justament per això, perquè com que vas molt cap avall, tot el tros que vas cap avall el perds de distància, que després et quedarà el catèter a dins, eh! Hipotenusa al quadrat, igual suma els catèters al quadrat, angle recte. En fi, penseu-hi, penseu-hi.
-Ara em faràs repassar els llibres de matemàtiques d'EGB o què?
-EGB? Això és EGB, trigonometria?
-No ho sé, no, no, devia ser més avançat.
-És que EGB era segon d'ESO, s'acabava a segon d'ESO, això... No ho sé. 
-A lo millor alguns dels que ens escolten no saben el que és l'EGB o no?
-Dona-ho per fet, dona-ho per fet això. 
-Molt bé.
+I ja, sense dir bestieses, quan parlaves d'aixÃ² de l'extravasaciÃ³ del catÃ¨ter,  jo en el meu cas, al meu hospital, per punxar aquestes venes profundes ja fem servir uns catÃ¨ters de 5 centÃ­metres de llarg ara mateix, 
+d'uns anys abans... Recordo fa molts anys que tots eren molt llargs, i d'un temps cap aquÃ­ s'han fet molt curts, i ara la majoria de catÃ¨ters no passen dels 3 centÃ­metres i mig o aixÃ­ i ja en tenim uns, uns 18 de 5 centÃ­metres de llarg,
+justament per aixÃ², perquÃ¨ com que vas molt cap avall, tot el tros que vas cap avall el perds de distÃ ncia, que desprÃ©s et quedarÃ  el catÃ¨ter a dins, eh! Hipotenusa al quadrat, igual suma els catÃ¨ters al quadrat, angle recte. En fi, penseu-hi, penseu-hi.
+Ara em farÃ s repassar els llibres de matemÃ tiques d'EGB o quÃ¨?
+EGB? AixÃ² Ã©s EGB, trigonometria?
+No ho sÃ©, no, no, devia ser mÃ©s avanÃ§at.
+Ã‰s que EGB era segon d'ESO, s'acabava a segon d'ESO, aixÃ²... No ho sÃ©. 
+A lo millor alguns dels que ens escolten no saben el que Ã©s l'EGB o no?
+Dona-ho per fet, dona-ho per fet aixÃ². 
+Molt bÃ©.
 Hi ha alguna cosa que ens haguem deixat, Laia?
-Em sembla que no, ho hem repassat força tot, eh!
-Doncs moltes gràcies, Laia.
+Em sembla que no, ho hem repassat forÃ§a tot, eh!
+Doncs moltes grÃ cies, Laia.
 A vosaltres, vinga
 Adeu
-Molt bé, i ara passarem als UrgemMots.
-I jo per l'UrgemMot d'aquest episodi, en tinc un que està molt de moda últimament és el forat del nas, com que últimament només fotem que passar-hi bastonets, doncs jo passava bastonets pel forat del nas que n'hi deia la nariu.
-Doncs no, no és la nariu, és el nariu, en masculí. Una altra cosa que hem après a base de mirar l'UrgemMot.
-Exacte, no és el primer cas de termes que utilitzem així amb el gènere canviat i el nariu és un dels que fem així una miqueta de forma errònia habitualment.
-I recordem que també dintre dels narius hi podem trobar les vibrisses. 
-Una vibrissa és els pèls del nas, que en diem així, el pèl del nas, però si ho fas una miqueta més acadèmic i una miqueta més... Amb un llenguatge una miqueta més mèdic,
-Doncs n'hauríem de dir la vibrissa, que és cada un dels pèls que l'ésser humà té dintre dels narius. Ja tenim un terme més, els narius i la vibrissa.
-A mi això de vibrissa em fa pensar en un animal de correfoc, en una bèstia popular d'aquestes de la cultura catalana.
-Que teniu per aquí al nord de Catalunya o està tot arreu això?
-No, jo diria que és més aviat cap al sud, no?  la víbria és un drac d'aquests típics de correfoc, 
-d'això d'imatgeria popular i sé que a Manresa n'hi ha i diria que a alguns altres llocs de més cap al sud, a tot arreu o agraden els petards i deu haver-hi bestiari popular. I això de la víbria em sona, víbria, vibrissa.
+Molt bÃ©, i ara passarem als UrgemMots.
+I jo per l'UrgemMot d'aquest episodi, en tinc un que estÃ  molt de moda Ãºltimament Ã©s el forat del nas, com que Ãºltimament nomÃ©s fotem que passar-hi bastonets, doncs jo passava bastonets pel forat del nas que n'hi deia la nariu.
+Doncs no, no Ã©s la nariu, Ã©s el nariu, en masculÃ­. Una altra cosa que hem aprÃ¨s a base de mirar l'UrgemMot.
+Exacte, no Ã©s el primer cas de termes que utilitzem aixÃ­ amb el gÃ¨nere canviat i el nariu Ã©s un dels que fem aixÃ­ una miqueta de forma errÃ²nia habitualment.
+I recordem que tambÃ© dintre dels narius hi podem trobar les vibrisses. 
+Una vibrissa Ã©s els pÃ¨ls del nas, que en diem aixÃ­, el pÃ¨l del nas, perÃ² si ho fas una miqueta mÃ©s acadÃ¨mic i una miqueta mÃ©s... Amb un llenguatge una miqueta mÃ©s mÃ¨dic,
+Doncs n'haurÃ­em de dir la vibrissa, que Ã©s cada un dels pÃ¨ls que l'Ã©sser humÃ  tÃ© dintre dels narius. Ja tenim un terme mÃ©s, els narius i la vibrissa.
+A mi aixÃ² de vibrissa em fa pensar en un animal de correfoc, en una bÃ¨stia popular d'aquestes de la cultura catalana.
+Que teniu per aquÃ­ al nord de Catalunya o estÃ  tot arreu aixÃ²?
+No, jo diria que Ã©s mÃ©s aviat cap al sud, no?  la vÃ­bria Ã©s un drac d'aquests tÃ­pics de correfoc, 
+d'aixÃ² d'imatgeria popular i sÃ© que a Manresa n'hi ha i diria que a alguns altres llocs de mÃ©s cap al sud, a tot arreu o agraden els petards i deu haver-hi bestiari popular. I aixÃ² de la vÃ­bria em sona, vÃ­bria, vibrissa.
 Ah, doncs mira, no ho sabia
-És que aquí dalt, amb la tramuntana ja esteu prou torrats, no necessiteu tirar petards com a altres llocs.
+Ã‰s que aquÃ­ dalt, amb la tramuntana ja esteu prou torrats, no necessiteu tirar petards com a altres llocs.
 Exacte.
-Molt bé, doncs va, vinga, anem a les recomanacions que avui això de l'UrgemMot ha estat molt curt.
+Molt bÃ©, doncs va, vinga, anem a les recomanacions que avui aixÃ² de l'UrgemMot ha estat molt curt.
 Doncs volia recomanar-vos una app, que faig servir habitualment, que es diu ProApp
-Ja fa temps, ja fa molts anys, que l'Organització Mundial de la Salut ens alerta del tema de les resistències dels antibiòtics, que és un problema actual important
-i està previst, si res no canvia de forma dràstica, que serà un problema de salut molt important a nivell mundial.
-Cada vegada els  bacteris que provoquen infeccions importants per la persona són més resistents als antibiòtics i això té conseqüències.
-Doncs que més mortalitat o haver d'utilitzar antibiòtics més nous i menys aprovats o amb més efectes secundaris o allarga les estades hospitalàries o ingressos a UCI, etc.  
-La mortalitat que ocasionaran les resistències bacterianes està calculada i són xifres importants. 
-Aleshores, l'OMS recomana que tots els centres sanitaris, sobretot els hospitalaris que és on podem tractar infeccions més importants, 
-fem algunes, utilitzem algunes eines o ens esforcem a utilitzar els antibiòtics més adequats en cada ocasió, d'acord? 
-Aleshores, a partir d'aquí es van crear el que són els equips PROA. Són equips d'optimització de l'ús d'antibiòtics i es recomana que tots els hospitals en tinguin.
-Format per diferents professionals, com a mínim hi ha d'haver un clínic expert en infeccions i un farmacèutic hospitalari, però, a més a més, també un microbiòleg, un preventivista, etc.  
-Que sigui un equip multidisciplinari, que dissenyin en funció de les resistències que hi hagi a cada centre o a cada zona, dissenyin quin és l'antibiòtic d'elecció, quins són els antibiòtics de segona línia en cada una de les infeccions.
-L'ideal seria que cada hospital tingués el seu equip PROA, però això requereix gent dedicada, temps i finalment són diners i professionals que costa de trobar i no tots els hospitals i sobretot els comarcals, disposem d'aquests equips PROA.
-Jo faig servir un app que es diu PROApp, que us la podeu descarregar de forma gratuïta, i que és relativament propera, depèn on estigueu vosaltres. 
-És un app que fan a l'Hospital de Lleida, a l'Arnau de Vilanova , juntament amb l'ICS i realment és un app molt senzilla, molt pràctica, 
-en la qual hi ha dos possibles entrades, una és els protocols i l'altre són les calculadores. Les calculadores són les que ja coneixem nosaltres, les que ens ajuden a saber la gravetat d'una sèpsia, 
-la gravetat d'una pneumònia, t'ajuda a calcular dosis de fàrmacs, d'antibiòtics en pacients amb insuficiència rena,l t'ajuda a calcular el pes ideal del pacient etc.  Totes les calculadores que pots necessitar a l'hora de pautar un antibiòtic.
-I després hi ha la secció de protocols, que estan organitzats, senzillament, busques la patologia, si és una infecció de vies urinàries, d'otorrino, d'abdominal, del que sigui,
-i allà tenen tots els protocols que ells han aprovat, amb quines eines necessites o quins són els criteris diagnòstics i quin és l'antibiòtic o la pauta antibiòtica amb les dosis, les vies d'administració de cada una de les infeccions.
-I realment és molt extens, hi tens qualsevol tipus d'infeccions i, a més a més , està, penso jo, bastant actualitzat, molts dels protocols són actualitzats del 2000, d'aquest any, del 21 o del 20 o del 19, vull dir, que estan actualitzats,
-i tenim l'avantatge que són d'aquí, són del nostre entorn, vull dir que no fem servir protocols que puguin estar fent servir a l'altra punta de la península o d'Estats Units o de no sé on.
-Per tant, les resistències dels bacteris als antibiòtics són més locals, l'ideal seria que fossin del nostre centre, però en cas que no en tinguem almenys podem fer servir els de Lleida, que estan molt bé, i és una app que es diu PROApp.
-Si podeu us la baixeu i li feu un cop d'ull, que és molt fàcil d'utilitzar, i penso que ens pot servir de molt. Tu, no sé si, Albert, si tenies alguna altra recomanació?
-Jo en tinc una... Per cert, ara quan et sentia parlar d'això de les resistències dels antibiòtics, tenim un problema, tindrem un problema, realment. Hem viscut una època, ja no només amb els antibiòtics... Ara m'estic posant massa filosòfic.
-Res, res, anem a la meva recomanació. Jo seguint amb el tema d'avui, que anava d'ecografi,a us vull recomanar un lloc web, que, de fet, és la suma de dos llocs web anteriors, que també tenen pòdcast.
-Primer eren d'àudio, després també són vídeo, es deuen dir vòdcast, o com que es digui això ,vídeos curts, que es diu coreultrasound.com. 
-És la barreja del ultrasoundpodcast que hi havia abans i una pàgina web que es deia 5minutessono, que eren vídeos curs de cinc minutets de coses d'ecografia.
-Ja tenen bastants anys, ara també tenen cursos online i és una font de coneixement molt, molt, molt interessant.
-Realment, si vols aprendre a fer coses amb ecografia aquesta és una web de referència. Mira, potser el vídeo aquest que dèiem de la trigonometria de l'eco potser el trauré d'aquí, ja ho veurem.
-Bé, bé, molt bé. Suposo que en la pàgina web del pòdcast ja tindrem l'accés l'enllaç a aquestes app i aquestes recomanacions, suposo que si aneu allà,
-doncs ràpidament clicareu allà i aneu directament a l'enllaç de l'app i d'aquesta pàgina que ens ha recomanat l'Albert, no?
-Sí, de fet a cada episodi posem les recomanacions i em sembla que del mes passat, crec, o fa dos mesos ja vaig obrir un apartat al lloc web de l'EMPodCat on anem posant els recursos que hem anat descrivint a cada un dels episodis.
-I fins aquí l'EMPodCat d'avui. Donar les gràcies de nou a la Laia que ha vingut a explicar-nos aquest tema de la punció ecoguiada.
-Recordar-vos a tots que si teniu alguna cosa que creieu interessant a compartir amb els demès, poseu-vos en contacte amb nosaltres i podem plantejar-nos fer una gravació un pòdcast plegats.
-Res més, que vagi molt bé i fins a la propera.
-Molt bé, exacte. Fins a la propera i encantats de tenir-vos aquí per parlar del que a vosaltres us sembla interessant, fins a la propera.
+Ja fa temps, ja fa molts anys, que l'OrganitzaciÃ³ Mundial de la Salut ens alerta del tema de les resistÃ¨ncies dels antibiÃ²tics, que Ã©s un problema actual important
+i estÃ  previst, si res no canvia de forma drÃ stica, que serÃ  un problema de salut molt important a nivell mundial.
+Cada vegada els  bacteris que provoquen infeccions importants per la persona sÃ³n mÃ©s resistents als antibiÃ²tics i aixÃ² tÃ© conseqÃ¼Ã¨ncies.
+Doncs que mÃ©s mortalitat o haver d'utilitzar antibiÃ²tics mÃ©s nous i menys aprovats o amb mÃ©s efectes secundaris o allarga les estades hospitalÃ ries o ingressos a UCI, etc.  
+La mortalitat que ocasionaran les resistÃ¨ncies bacterianes estÃ  calculada i sÃ³n xifres importants. 
+Aleshores, l'OMS recomana que tots els centres sanitaris, sobretot els hospitalaris que Ã©s on podem tractar infeccions mÃ©s importants, 
+fem algunes, utilitzem algunes eines o ens esforcem a utilitzar els antibiÃ²tics mÃ©s adequats en cada ocasiÃ³, d'acord? 
+Aleshores, a partir d'aquÃ­ es van crear el que sÃ³n els equips PROA. SÃ³n equips d'optimitzaciÃ³ de l'Ãºs d'antibiÃ²tics i es recomana que tots els hospitals en tinguin.
+Format per diferents professionals, com a mÃ­nim hi ha d'haver un clÃ­nic expert en infeccions i un farmacÃ¨utic hospitalari, perÃ², a mÃ©s a mÃ©s, tambÃ© un microbiÃ²leg, un preventivista, etc.  
+Que sigui un equip multidisciplinari, que dissenyin en funciÃ³ de les resistÃ¨ncies que hi hagi a cada centre o a cada zona, dissenyin quin Ã©s l'antibiÃ²tic d'elecciÃ³, quins sÃ³n els antibiÃ²tics de segona lÃ­nia en cada una de les infeccions.
+L'ideal seria que cada hospital tinguÃ©s el seu equip PROA, perÃ² aixÃ² requereix gent dedicada, temps i finalment sÃ³n diners i professionals que costa de trobar i no tots els hospitals i sobretot els comarcals, disposem d'aquests equips PROA.
+Jo faig servir un app que es diu PROApp, que us la podeu descarregar de forma gratuÃ¯ta, i que Ã©s relativament propera, depÃ¨n on estigueu vosaltres. 
+Ã‰s un app que fan a l'Hospital de Lleida, a l'Arnau de Vilanova , juntament amb l'ICS i realment Ã©s un app molt senzilla, molt prÃ ctica, 
+en la qual hi ha dos possibles entrades, una Ã©s els protocols i l'altre sÃ³n les calculadores. Les calculadores sÃ³n les que ja coneixem nosaltres, les que ens ajuden a saber la gravetat d'una sÃ¨psia, 
+la gravetat d'una pneumÃ²nia, t'ajuda a calcular dosis de fÃ rmacs, d'antibiÃ²tics en pacients amb insuficiÃ¨ncia rena,l t'ajuda a calcular el pes ideal del pacient etc.  Totes les calculadores que pots necessitar a l'hora de pautar un antibiÃ²tic.
+I desprÃ©s hi ha la secciÃ³ de protocols, que estan organitzats, senzillament, busques la patologia, si Ã©s una infecciÃ³ de vies urinÃ ries, d'otorrino, d'abdominal, del que sigui,
+i allÃ  tenen tots els protocols que ells han aprovat, amb quines eines necessites o quins sÃ³n els criteris diagnÃ²stics i quin Ã©s l'antibiÃ²tic o la pauta antibiÃ²tica amb les dosis, les vies d'administraciÃ³ de cada una de les infeccions.
+I realment Ã©s molt extens, hi tens qualsevol tipus d'infeccions i, a mÃ©s a mÃ©s , estÃ , penso jo, bastant actualitzat, molts dels protocols sÃ³n actualitzats del 2000, d'aquest any, del 21 o del 20 o del 19, vull dir, que estan actualitzats,
+i tenim l'avantatge que sÃ³n d'aquÃ­, sÃ³n del nostre entorn, vull dir que no fem servir protocols que puguin estar fent servir a l'altra punta de la penÃ­nsula o d'Estats Units o de no sÃ© on.
+Per tant, les resistÃ¨ncies dels bacteris als antibiÃ²tics sÃ³n mÃ©s locals, l'ideal seria que fossin del nostre centre, perÃ² en cas que no en tinguem almenys podem fer servir els de Lleida, que estan molt bÃ©, i Ã©s una app que es diu PROApp.
+Si podeu us la baixeu i li feu un cop d'ull, que Ã©s molt fÃ cil d'utilitzar, i penso que ens pot servir de molt. Tu, no sÃ© si, Albert, si tenies alguna altra recomanaciÃ³?
+Jo en tinc una... Per cert, ara quan et sentia parlar d'aixÃ² de les resistÃ¨ncies dels antibiÃ²tics, tenim un problema, tindrem un problema, realment. Hem viscut una Ã¨poca, ja no nomÃ©s amb els antibiÃ²tics... Ara m'estic posant massa filosÃ²fic.
+Res, res, anem a la meva recomanaciÃ³. Jo seguint amb el tema d'avui, que anava d'ecografi,a us vull recomanar un lloc web, que, de fet, Ã©s la suma de dos llocs web anteriors, que tambÃ© tenen pÃ²dcast.
+Primer eren d'Ã udio, desprÃ©s tambÃ© sÃ³n vÃ­deo, es deuen dir vÃ²dcast, o com que es digui aixÃ² ,vÃ­deos curts, que es diu coreultrasound.com. 
+Ã‰s la barreja del ultrasoundpodcast que hi havia abans i una pÃ gina web que es deia 5minutessono, que eren vÃ­deos curs de cinc minutets de coses d'ecografia.
+Ja tenen bastants anys, ara tambÃ© tenen cursos online i Ã©s una font de coneixement molt, molt, molt interessant.
+Realment, si vols aprendre a fer coses amb ecografia aquesta Ã©s una web de referÃ¨ncia. Mira, potser el vÃ­deo aquest que dÃ¨iem de la trigonometria de l'eco potser el traurÃ© d'aquÃ­, ja ho veurem.
+BÃ©, bÃ©, molt bÃ©. Suposo que en la pÃ gina web del pÃ²dcast ja tindrem l'accÃ©s l'enllaÃ§ a aquestes app i aquestes recomanacions, suposo que si aneu allÃ ,
+doncs rÃ pidament clicareu allÃ  i aneu directament a l'enllaÃ§ de l'app i d'aquesta pÃ gina que ens ha recomanat l'Albert, no?
+SÃ­, de fet a cada episodi posem les recomanacions i em sembla que del mes passat, crec, o fa dos mesos ja vaig obrir un apartat al lloc web de l'EMPodCat on anem posant els recursos que hem anat descrivint a cada un dels episodis.
+I fins aquÃ­ l'EMPodCat d'avui. Donar les grÃ cies de nou a la Laia que ha vingut a explicar-nos aquest tema de la punciÃ³ ecoguiada.
+Recordar-vos a tots que si teniu alguna cosa que creieu interessant a compartir amb els demÃ¨s, poseu-vos en contacte amb nosaltres i podem plantejar-nos fer una gravaciÃ³ un pÃ²dcast plegats.
+Res mÃ©s, que vagi molt bÃ© i fins a la propera.
+Molt bÃ©, exacte. Fins a la propera i encantats de tenir-vos aquÃ­ per parlar del que a vosaltres us sembla interessant, fins a la propera.

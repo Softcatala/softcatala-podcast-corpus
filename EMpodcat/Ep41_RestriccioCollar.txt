@@ -1,817 +1,817 @@
-EMpodcat, el pòdcast d'urgències i emergències mèdiques en Valencià.
-Benvinguts a l'EMpodcat, que com sabeu és un espai per conversar sobre urgències i emergències sanitàries
-i, com sempre, és un espai conduït per a un equip multidisciplinari i multicèntric.
-Aquest episodi que estem presentant avui és l'episodi 41. Per un costat tindrem l'Albert Homs, àlies emermedpirineus.
-Albert, digue'ns alguna cosa teva per si hi ha algú que encara no ens ha sentit mai i que et coneguin.
-M'agrada anar a buscar bolets, no sé si ho he dit, això. I aquest any ha estat molt bo.
-Molt bé.
-Jo sóc l'Albert Homs, sóc infermer de l'Hospital de Cerdanya, l'Hospital Transfronterer.
+EMpodcat, el pÃ²dcast d'urgÃ¨ncies i emergÃ¨ncies mÃ¨diques en ValenciÃ .
+Benvinguts a l'EMpodcat, que com sabeu Ã©s un espai per conversar sobre urgÃ¨ncies i emergÃ¨ncies sanitÃ ries
+i, com sempre, Ã©s un espai conduÃ¯t per a un equip multidisciplinari i multicÃ¨ntric.
+Aquest episodi que estem presentant avui Ã©s l'episodi 41. Per un costat tindrem l'Albert Homs, Ã lies emermedpirineus.
+Albert, digue'ns alguna cosa teva per si hi ha algÃº que encara no ens ha sentit mai i que et coneguin.
+M'agrada anar a buscar bolets, no sÃ© si ho he dit, aixÃ². I aquest any ha estat molt bo.
+Molt bÃ©.
+Jo sÃ³c l'Albert Homs, sÃ³c infermer de l'Hospital de Cerdanya, l'Hospital Transfronterer.
 Tinc un lloc web que es diu emermedpirineus.cat i a les xarxes socials estic a Twitter per aquest nom
-i a mastodont.cat també per el mateix nom.
-Molt bé, Albert.
-I jo mateix sóc en Xavi Basurto, que sóc metge d'urgències a l'Hospital de Figueres
-i també a la unitat del SEM avançada que tenim a Figueres, la 606.
-I ens podeu trobar publicacions que anem fent així quan tenim temps a urgem.cat
-i a Twitter també, a la xarxa X, urgem.cat.
+i a mastodont.cat tambÃ© per el mateix nom.
+Molt bÃ©, Albert.
+I jo mateix sÃ³c en Xavi Basurto, que sÃ³c metge d'urgÃ¨ncies a l'Hospital de Figueres
+i tambÃ© a la unitat del SEM avanÃ§ada que tenim a Figueres, la 606.
+I ens podeu trobar publicacions que anem fent aixÃ­ quan tenim temps a urgem.cat
+i a Twitter tambÃ©, a la xarxa X, urgem.cat.
 I Albert, avui aquest episodi 41, si no m'equivoco, de la tercera o quarta temporada?
 Quarta, quarta.
-Quarta temporada? Fantàstic.
-En aquest episodi tenim un tema interessant que ens explicaràs tu,
-molt relacionat sobretot amb pacients traumàtics,
-molta relació amb l'extrahospitalària, però també podem aplicar a qualsevol lloc on atenem un pacient traumàtic
-i fa referència als collars cervicals.
-Al pacient traumàtic que sospites alguna cosa a nivell de la columna cervical,
+Quarta temporada? FantÃ stic.
+En aquest episodi tenim un tema interessant que ens explicarÃ s tu,
+molt relacionat sobretot amb pacients traumÃ tics,
+molta relaciÃ³ amb l'extrahospitalÃ ria, perÃ² tambÃ© podem aplicar a qualsevol lloc on atenem un pacient traumÃ tic
+i fa referÃ¨ncia als collars cervicals.
+Al pacient traumÃ tic que sospites alguna cosa a nivell de la columna cervical,
 quan els hi posem el collar cervical, quan els hi traiem, si cal posar-lo sempre, si no...
-És d'això, Albert, el que vols parlar avui?
-Sí, sí. Mira, de fet, deies que al teu blog hi poses coses quan tens temps.
-Sí.
-Doncs jo ja he acabat tots els temes que tinc publicats al blog, ja els hem explicat aquí a l'Empodcat.
-Però bé, tinc fetes coses que no he publicat, per vergonya,
-unes de les quals són les traduccions de la recomanació que faré avui,
-un lloc web i pòdcast que es diu Skeptics Guide to Emergency Medicine.
+Ã‰s d'aixÃ², Albert, el que vols parlar avui?
+SÃ­, sÃ­. Mira, de fet, deies que al teu blog hi poses coses quan tens temps.
+SÃ­.
+Doncs jo ja he acabat tots els temes que tinc publicats al blog, ja els hem explicat aquÃ­ a l'Empodcat.
+PerÃ² bÃ©, tinc fetes coses que no he publicat, per vergonya,
+unes de les quals sÃ³n les traduccions de la recomanaciÃ³ que farÃ© avui,
+un lloc web i pÃ²dcast que es diu Skeptics Guide to Emergency Medicine.
 I en tinc una que justament parla d'un estudi,
-en què les infermeres de triatge retiraven el collar cervical d'aquells pacients que arribaven a urgències,
-ja sigui per ambulància o per mitjans propis,
-retiraven o posaven en funció d'uns criteris, que és el que us vull explicar avui.
-El tema que jo li poso en això és la restricció de l'ús del collar ortopèdic en el pacient traumàtic.
-Surt la paraula restricció, o sigui que això és un tema, però gairebé podria ser un Menys és Més amb esteroides.
-Justament, també us recomanaré el lloc d'on ho he tret,
-i a sobre sentireu que només paro que repetir collar i en cap moment diré collarí,
-amb la qual cosa també anem a l'UrgemMot.
-Ni collarí ni collaret?
-Ni collarí ni collaret.
-Això ho saps tu perquè ho has escrit al teu diccionari de l'UrgemMot
-i jo simplement me'n faig ressò i intento aplicar-ho tant com puc.
-Sona una miqueta estranys, però collar ortopèdic o collar cervical.
-Perquè tu creus que en posem masses d'aquests collars cervicals?
-Perquè sempre ens havien dit que qualsevol pacient traumàtic, no?
-Si ha caigut, qui te diu que no té una lesió cervical?
-Creus que en posem masses o massa pocs? O quin és el problema?
-Crec que aquest serà l'episodi més polèmic de tots els que ho hem gravat.
-Sí, crec que se'n posen masses.
-No vull polemitzar massa, però és un paradigma d'aquests dels primers auxilis
-que fa una burrada d'anys que hi és i que no es pot moure de cap manera.
-De fet, la cosa és que tenim molts pacients traumàtics
+en quÃ¨ les infermeres de triatge retiraven el collar cervical d'aquells pacients que arribaven a urgÃ¨ncies,
+ja sigui per ambulÃ ncia o per mitjans propis,
+retiraven o posaven en funciÃ³ d'uns criteris, que Ã©s el que us vull explicar avui.
+El tema que jo li poso en aixÃ² Ã©s la restricciÃ³ de l'Ãºs del collar ortopÃ¨dic en el pacient traumÃ tic.
+Surt la paraula restricciÃ³, o sigui que aixÃ² Ã©s un tema, perÃ² gairebÃ© podria ser un Menys Ã©s MÃ©s amb esteroides.
+Justament, tambÃ© us recomanarÃ© el lloc d'on ho he tret,
+i a sobre sentireu que nomÃ©s paro que repetir collar i en cap moment dirÃ© collarÃ­,
+amb la qual cosa tambÃ© anem a l'UrgemMot.
+Ni collarÃ­ ni collaret?
+Ni collarÃ­ ni collaret.
+AixÃ² ho saps tu perquÃ¨ ho has escrit al teu diccionari de l'UrgemMot
+i jo simplement me'n faig ressÃ² i intento aplicar-ho tant com puc.
+Sona una miqueta estranys, perÃ² collar ortopÃ¨dic o collar cervical.
+PerquÃ¨ tu creus que en posem masses d'aquests collars cervicals?
+PerquÃ¨ sempre ens havien dit que qualsevol pacient traumÃ tic, no?
+Si ha caigut, qui te diu que no tÃ© una lesiÃ³ cervical?
+Creus que en posem masses o massa pocs? O quin Ã©s el problema?
+Crec que aquest serÃ  l'episodi mÃ©s polÃ¨mic de tots els que ho hem gravat.
+SÃ­, crec que se'n posen masses.
+No vull polemitzar massa, perÃ² Ã©s un paradigma d'aquests dels primers auxilis
+que fa una burrada d'anys que hi Ã©s i que no es pot moure de cap manera.
+De fet, la cosa Ã©s que tenim molts pacients traumÃ tics
 i, evidentment, molts es poden haver fet mal a les cervicals.
-Però hem de tenir present que posar un collarí no és innocu.
-El primer motiu pel qual no és innocu és perquè no sempre els posem bé.
-I aquí podria estendre'm i fer un passatge dels horrors
+PerÃ² hem de tenir present que posar un collarÃ­ no Ã©s innocu.
+El primer motiu pel qual no Ã©s innocu Ã©s perquÃ¨ no sempre els posem bÃ©.
+I aquÃ­ podria estendre'm i fer un passatge dels horrors
 de tots aquests collars cervicals mal posats que tots hem vist.
 Tenim exemples, els que vulgueu.
-Suposo que heu vist ambulàncies on els collars cervicals els posen tancats en ells mateixos,
+Suposo que heu vist ambulÃ ncies on els collars cervicals els posen tancats en ells mateixos,
 penjats de la barra d'aquella per agafar-se el sostre, per exemple.
-Sí.
-Malament. Això deforma el collar i, llavors, quan el vols posar, el collar està deformat i, per tant, no fa la feina que ha de fer.
-No s'adapta al pacient, sinó que força el pacient en una posició que no toca.
-Si ho veieu, això, malament.
-Després tenim collars de dues peces.
-Sí, correcte, sí, sí.
+SÃ­.
+Malament. AixÃ² deforma el collar i, llavors, quan el vols posar, el collar estÃ  deformat i, per tant, no fa la feina que ha de fer.
+No s'adapta al pacient, sinÃ³ que forÃ§a el pacient en una posiciÃ³ que no toca.
+Si ho veieu, aixÃ², malament.
+DesprÃ©s tenim collars de dues peces.
+SÃ­, correcte, sÃ­, sÃ­.
 Tenim collars de diferents talles, que llavors tu has de decidir la talla
-i no és senzill, a vegades, decidir la talla perquè tens gent amb el coll curt, que tots som com som.
-Després tenim els ajustables, que has de mesurar i ajustar i que quedin fixos, perquè si no prems els botons per ajustar-lo no queden fixos.
-Després hi ha els que la barbeta, amb la peça que tenen el mentó ve plegada i, per tant, l'has de desplegar
-i no serà ni el primer ni l'últim que hem vist que l'hi posen i no es desplega la peça.
-Ja et dic, és un passatge dels horrors de collars d'aquests mal posats.
-I si no el poses bé, doncs no fa la feina.
-Per tant, fer una cosa que no és innòcua i no fa la feina és perdre-hi.
-Potser aquí estaríem parlant una miqueta en relació a un menys és més.
+i no Ã©s senzill, a vegades, decidir la talla perquÃ¨ tens gent amb el coll curt, que tots som com som.
+DesprÃ©s tenim els ajustables, que has de mesurar i ajustar i que quedin fixos, perquÃ¨ si no prems els botons per ajustar-lo no queden fixos.
+DesprÃ©s hi ha els que la barbeta, amb la peÃ§a que tenen el mentÃ³ ve plegada i, per tant, l'has de desplegar
+i no serÃ  ni el primer ni l'Ãºltim que hem vist que l'hi posen i no es desplega la peÃ§a.
+Ja et dic, Ã©s un passatge dels horrors de collars d'aquests mal posats.
+I si no el poses bÃ©, doncs no fa la feina.
+Per tant, fer una cosa que no Ã©s innÃ²cua i no fa la feina Ã©s perdre-hi.
+Potser aquÃ­ estarÃ­em parlant una miqueta en relaciÃ³ a un menys Ã©s mÃ©s.
 I tant.
-Coses que sempre hem fet i que sempre fem i que potser no té per què portar un benefici pels pacients.
-I no només si ho posem malament, si ho posem bé, també poden passar coses.
-Hi ha estudis fets d'això i aquest a mi em fa una certa angúnia.
-És amb els que tenen TCE amb lesions cerebrals, el fet de portar un collarí ben posat els augmenta la pressió intracranial.
-De fet, una de les mesures que hi ha per disminuir la pressió intracranial és afluixar els collars cervicals.
-També dificulta la gestió de la via aèria
-i si a aquesta persona li has de manipular la via aèria per algun motiu, ens referim sobretot a intubar, però no només.
-Tens això que et limita el moviment, per tant, et dificultala  laringoscòpia si l'has d'intubar, per exemple.
-És molt exagerat, però també passa. Les úlceres per decúbit, si tens algú que se li està clavant allò allà durant hores, doncs allò farà mal.
-És difícil que ho veiem nosaltres a urgències. Això serà un marrón que es trobaran després, però comencem nosaltres amb això.
-També veig la falsa seguretat que posant-li un collar cervical la columna està immobilitzada.
-De fet, el collar cervical immobilitza la flexo-extensió, però la rotació no gaire.
-Una altra cosa, aquest és l'exemple paradigmàtic de per què a vegades diem això del Menys és Més.
-Una persona que no té dolor cervical, tu li poses el collar i me'l deixes 3 hores amb aquest collar cervical posat, li farà mal al coll després.
-I s'emportarà imatge i li hauràs de posar analgèsics que potser no hagués necessitat si no li haguessis posat el collar.
-O sigui, no és innocu, aquest collar.
-I els beneficis que té, del que he llegit preparant-me per avui, els beneficis que té no estan tan demostrats.
-No està clar que el collar sigui millor que altres eines per limitar el moviment de columna.
+Coses que sempre hem fet i que sempre fem i que potser no tÃ© per quÃ¨ portar un benefici pels pacients.
+I no nomÃ©s si ho posem malament, si ho posem bÃ©, tambÃ© poden passar coses.
+Hi ha estudis fets d'aixÃ² i aquest a mi em fa una certa angÃºnia.
+Ã‰s amb els que tenen TCE amb lesions cerebrals, el fet de portar un collarÃ­ ben posat els augmenta la pressiÃ³ intracranial.
+De fet, una de les mesures que hi ha per disminuir la pressiÃ³ intracranial Ã©s afluixar els collars cervicals.
+TambÃ© dificulta la gestiÃ³ de la via aÃ¨ria
+i si a aquesta persona li has de manipular la via aÃ¨ria per algun motiu, ens referim sobretot a intubar, perÃ² no nomÃ©s.
+Tens aixÃ² que et limita el moviment, per tant, et dificultala  laringoscÃ²pia si l'has d'intubar, per exemple.
+Ã‰s molt exagerat, perÃ² tambÃ© passa. Les Ãºlceres per decÃºbit, si tens algÃº que se li estÃ  clavant allÃ² allÃ  durant hores, doncs allÃ² farÃ  mal.
+Ã‰s difÃ­cil que ho veiem nosaltres a urgÃ¨ncies. AixÃ² serÃ  un marrÃ³n que es trobaran desprÃ©s, perÃ² comencem nosaltres amb aixÃ².
+TambÃ© veig la falsa seguretat que posant-li un collar cervical la columna estÃ  immobilitzada.
+De fet, el collar cervical immobilitza la flexo-extensiÃ³, perÃ² la rotaciÃ³ no gaire.
+Una altra cosa, aquest Ã©s l'exemple paradigmÃ tic de per quÃ¨ a vegades diem aixÃ² del Menys Ã©s MÃ©s.
+Una persona que no tÃ© dolor cervical, tu li poses el collar i me'l deixes 3 hores amb aquest collar cervical posat, li farÃ  mal al coll desprÃ©s.
+I s'emportarÃ  imatge i li haurÃ s de posar analgÃ¨sics que potser no haguÃ©s necessitat si no li haguessis posat el collar.
+O sigui, no Ã©s innocu, aquest collar.
+I els beneficis que tÃ©, del que he llegit preparant-me per avui, els beneficis que tÃ© no estan tan demostrats.
+No estÃ  clar que el collar sigui millor que altres eines per limitar el moviment de columna.
 En tenim algunes altres eines per... limitar el moviment de la columna cervical?
-Mira, d'entrada, una que és molt interessant, quan s'ha de fer una extricació d'un cotxe,
-doncs el millor és que pugui sortir ell pels seus propis mitjans.
-S'ha vist que això és la manera en la qual ell belluga menys el coll. Es belluga tota la resta, però el coll no.
-Evidentment, l'eina principal és no ser uns bàrbars, bellugar-lo amb compte.
-Ara que la gent no es pensi que això que he dit, que s'ha de restringir l'ús de colar cervical,
-la gent pot agafar i començar a fer-los-hi fer tombarelles als pacients. No és això.
+Mira, d'entrada, una que Ã©s molt interessant, quan s'ha de fer una extricaciÃ³ d'un cotxe,
+doncs el millor Ã©s que pugui sortir ell pels seus propis mitjans.
+S'ha vist que aixÃ² Ã©s la manera en la qual ell belluga menys el coll. Es belluga tota la resta, perÃ² el coll no.
+Evidentment, l'eina principal Ã©s no ser uns bÃ rbars, bellugar-lo amb compte.
+Ara que la gent no es pensi que aixÃ² que he dit, que s'ha de restringir l'Ãºs de colar cervical,
+la gent pot agafar i comenÃ§ar a fer-los-hi fer tombarelles als pacients. No Ã©s aixÃ².
 Si
-El sac de buit és una eina que a mi em sembla meravellosa, ben posadet,
-el poses a dins i llavors el sac de buit l'adaptes al pacient en la posició que estigui més confortable
-generes el buit i queda empaquetat allà i no s'hauria de bellugar.
-I l'altre que tenim és l'immobilitzador de blocs, que tothom coneix per la dama d'Elx,
-que aquest és justament el que, si volguéssim fer una immobilització amb collar cervical ben feta,
-si ho féssim segons l'estàndard del socorrisme, doncs seria collar cervical i blocs laterals.
-Amb el sac de buit també pots limitar aquesta rotació.
-Fixa't que no he parlat de la taula espinal que ha estat durant molts anys, especialment en els països anglosaxons, ha estat com una mena de paradigma que han d'anar sempre amb un tauló espinal.
-Jo soc anti-tauló espinal, el tauló espinal per mi és una eina d'extricació, serveix per treure la gent d'allà on estigui, però no és una eina de transport.
+El sac de buit Ã©s una eina que a mi em sembla meravellosa, ben posadet,
+el poses a dins i llavors el sac de buit l'adaptes al pacient en la posiciÃ³ que estigui mÃ©s confortable
+generes el buit i queda empaquetat allÃ  i no s'hauria de bellugar.
+I l'altre que tenim Ã©s l'immobilitzador de blocs, que tothom coneix per la dama d'Elx,
+que aquest Ã©s justament el que, si volguÃ©ssim fer una immobilitzaciÃ³ amb collar cervical ben feta,
+si ho fÃ©ssim segons l'estÃ ndard del socorrisme, doncs seria collar cervical i blocs laterals.
+Amb el sac de buit tambÃ© pots limitar aquesta rotaciÃ³.
+Fixa't que no he parlat de la taula espinal que ha estat durant molts anys, especialment en els paÃ¯sos anglosaxons, ha estat com una mena de paradigma que han d'anar sempre amb un taulÃ³ espinal.
+Jo soc anti-taulÃ³ espinal, el taulÃ³ espinal per mi Ã©s una eina d'extricaciÃ³, serveix per treure la gent d'allÃ  on estigui, perÃ² no Ã©s una eina de transport.
 Posa-me'l en un sac de buit, si us plau.
-Sempre quan parlo amb gent de la zona metropolitana ens discutim perquè diuen home, però és que si és curt,
-jo com que els meus no són mai curts, sempre trigo molt,
-entre que els carreguem i els hi acabem traient el tauló espinal a algun lloc de l'hospital passa molta estona.
-Si algú és un màquina i col·loquen el pacient amb un tauló espinal i als 15 minuts ja l'ha tret del tauló espinal,
-allà a l'hospital, doncs bé, endavant.
-Però això és mentida, almenys a casa meva sempre és mentida.
+Sempre quan parlo amb gent de la zona metropolitana ens discutim perquÃ¨ diuen home, perÃ² Ã©s que si Ã©s curt,
+jo com que els meus no sÃ³n mai curts, sempre trigo molt,
+entre que els carreguem i els hi acabem traient el taulÃ³ espinal a algun lloc de l'hospital passa molta estona.
+Si algÃº Ã©s un mÃ quina i colÂ·loquen el pacient amb un taulÃ³ espinal i als 15 minuts ja l'ha tret del taulÃ³ espinal,
+allÃ  a l'hospital, doncs bÃ©, endavant.
+PerÃ² aixÃ² Ã©s mentida, almenys a casa meva sempre Ã©s mentida.
 I....
 Digues, digues, perdona.
-Anava a dir, pel que dius que no tothom es beneficia de fer una immobilització amb un collar cervical,
-tenim alguna forma de saber quins pacients podríem saber del cert que sí que se'n beneficien?
-S'han fet coses i de fet és la meva opinió, evidentment, aquí som responsables de la nostra opinió, bé, a vegades, no sempre,
-però no és un invent. Hi ha un Joint Statement és a dir una...
-statement seria més aviat un posicionament, un posicionament conjunt d'una sèrie d'entitats americanes,
-l'Associació Americana de Metges de Sistemes d'Emergències Hospitalàries, el Col·legi Americà de Cirurgians i tal,
-parlen sempre de restricció de moviment cervical, no de collar específicament.
- Ja es cuiden prou en salut, no només és el collar cervical i compte que no sempre és necessari el collar cervical.
-Tampoc està clar que una bona immobilització eviti les complicacions d'una potencial lesió cervical.
-M'explico. Nosaltres sempre hem cregut que si tu et fas mal a les cervicals, i després et belluguen, es pot augmentar aquest dany.
-Això no està demostrat estrictament.
-És molt plausible, i, evidentment, val la pena dir-ho, perquè si no apareixerà algun salvatge que els agafarà del cap i els arrossegarà,
-però no s'ha pogut demostrar que hi hagi aquesta relació, almenys en els pocs estudis que he llegit ara.
-Doncs, clar, tenim que són lesions que passen relativament poc.
-A pesar d'haver-hi molts malalts traumàtics, no hi ha moltes lesions cervicals,
-i, clar, si en tens pocs, a més a més que cadascú ha gestionat d'una manera o d'una altra, ens fa molt difícil fer un estudi que pugui demostrar això.
-Llavors, això ens fa plantejar això que deies de quan parlem dels menys i els més.
-Si tenim una intervenció que pot beneficiar els pocs pacients que tenen una lesió cervical, dels molts als que els hi posem,
+Anava a dir, pel que dius que no tothom es beneficia de fer una immobilitzaciÃ³ amb un collar cervical,
+tenim alguna forma de saber quins pacients podrÃ­em saber del cert que sÃ­ que se'n beneficien?
+S'han fet coses i de fet Ã©s la meva opiniÃ³, evidentment, aquÃ­ som responsables de la nostra opiniÃ³, bÃ©, a vegades, no sempre,
+perÃ² no Ã©s un invent. Hi ha un Joint Statement Ã©s a dir una...
+statement seria mÃ©s aviat un posicionament, un posicionament conjunt d'una sÃ¨rie d'entitats americanes,
+l'AssociaciÃ³ Americana de Metges de Sistemes d'EmergÃ¨ncies HospitalÃ ries, el ColÂ·legi AmericÃ  de Cirurgians i tal,
+parlen sempre de restricciÃ³ de moviment cervical, no de collar especÃ­ficament.
+ Ja es cuiden prou en salut, no nomÃ©s Ã©s el collar cervical i compte que no sempre Ã©s necessari el collar cervical.
+Tampoc estÃ  clar que una bona immobilitzaciÃ³ eviti les complicacions d'una potencial lesiÃ³ cervical.
+M'explico. Nosaltres sempre hem cregut que si tu et fas mal a les cervicals, i desprÃ©s et belluguen, es pot augmentar aquest dany.
+AixÃ² no estÃ  demostrat estrictament.
+Ã‰s molt plausible, i, evidentment, val la pena dir-ho, perquÃ¨ si no apareixerÃ  algun salvatge que els agafarÃ  del cap i els arrossegarÃ ,
+perÃ² no s'ha pogut demostrar que hi hagi aquesta relaciÃ³, almenys en els pocs estudis que he llegit ara.
+Doncs, clar, tenim que sÃ³n lesions que passen relativament poc.
+A pesar d'haver-hi molts malalts traumÃ tics, no hi ha moltes lesions cervicals,
+i, clar, si en tens pocs, a mÃ©s a mÃ©s que cadascÃº ha gestionat d'una manera o d'una altra, ens fa molt difÃ­cil fer un estudi que pugui demostrar aixÃ².
+Llavors, aixÃ² ens fa plantejar aixÃ² que deies de quan parlem dels menys i els mÃ©s.
+Si tenim una intervenciÃ³ que pot beneficiar els pocs pacients que tenen una lesiÃ³ cervical, dels molts als que els hi posem,
 i que a sobre, a tots els pacients als que els hi posem, es poden generar uns efectes secundaris,
-aquests que hem comentat abans, les complicacions, clar, allò és pitjor remei que la malaltia? tu ho has de plantejar aquí, no?
-Comentaves si hi ha alguna manera de saber a quins no els servirà de res,
- i, per tant, ja no val la pena fer-ho, i a quins, doncs, no sabem si els serà útil.
-O sigui, hi ha un grup que segur que no els serà útil, que no el necessitaran.
-Per tant, aquests ja no val la pena fer-ho. Els altres, doncs, davant d'aquesta plausibilitat que els podem fer iatrogènia amb la nostra manipulació,
-doncs, aquests té sentit seguir-los immobilitzant, però si ja tenim clar que hi ha un grup que no cal, doncs, aquests els estalviem.
-Sí, a mi me'n recorda això, un altre tema que vas explicar tu, que és lo de les regles d'Ottawa
-i tot això, no?, que hi ha un grup de pacients que no cal que els demanis una radiografia del turmell o del genoll
-per si pot tindre lesió, òssia o no. Hi ha un petit grup de pacients, o no tan petit, que ja saps que no li calen, per tant, no els hi facis.
-Això seria més o menys el mateix, no?, intentar localitzar quines característiques de pacient no els cal la immobilització.
-Els altres, com que no ho sabem si funciona o no funciona, no sé què, però clar, les conseqüències serien dolentes.
-Hòstia, és que si té una C3 comminuta, hòstia, no sé si funciona o no funciona el collar cervical, però...
+aquests que hem comentat abans, les complicacions, clar, allÃ² Ã©s pitjor remei que la malaltia? tu ho has de plantejar aquÃ­, no?
+Comentaves si hi ha alguna manera de saber a quins no els servirÃ  de res,
+ i, per tant, ja no val la pena fer-ho, i a quins, doncs, no sabem si els serÃ  Ãºtil.
+O sigui, hi ha un grup que segur que no els serÃ  Ãºtil, que no el necessitaran.
+Per tant, aquests ja no val la pena fer-ho. Els altres, doncs, davant d'aquesta plausibilitat que els podem fer iatrogÃ¨nia amb la nostra manipulaciÃ³,
+doncs, aquests tÃ© sentit seguir-los immobilitzant, perÃ² si ja tenim clar que hi ha un grup que no cal, doncs, aquests els estalviem.
+SÃ­, a mi me'n recorda aixÃ², un altre tema que vas explicar tu, que Ã©s lo de les regles d'Ottawa
+i tot aixÃ², no?, que hi ha un grup de pacients que no cal que els demanis una radiografia del turmell o del genoll
+per si pot tindre lesiÃ³, Ã²ssia o no. Hi ha un petit grup de pacients, o no tan petit, que ja saps que no li calen, per tant, no els hi facis.
+AixÃ² seria mÃ©s o menys el mateix, no?, intentar localitzar quines caracterÃ­stiques de pacient no els cal la immobilitzaciÃ³.
+Els altres, com que no ho sabem si funciona o no funciona, no sÃ© quÃ¨, perÃ² clar, les conseqÃ¼Ã¨ncies serien dolentes.
+HÃ²stia, Ã©s que si tÃ© una C3 comminuta, hÃ²stia, no sÃ© si funciona o no funciona el collar cervical, perÃ²...
 Li posarem, i tant que li posarem.
-Perquè les conseqüències, no és que diguis, és que li farà mal dos dies més, és que les conseqüències són muerte.
-Aquest és evident que el necessita.
-Però segurament hi ha un grup de pacients que podem dir, aquest segur que no ho necessita, per tant, no l'hi posis sistemàticament.
-I suposo que és el que pretenen aquestes coses que ens vols explicar, no?
-Sí, jo us vull parlar de dues eines de decisió, una justament l'han fet els mateixos de les regles d'Ottawa,
-que han trobat aquesta metodologia de crear aquestes eines de decisió, i n'han tret moltíssimes regles.
-La seva és la Canadian C-Spine Rule, no?, la regla canadienca de columna, i una altra que són els criteris NEXUS.
-Comencem, si de cas, pel aquest, el NEXUS. Aquest és una regla negativa, és a dir, ells assumeixen que tots els pacients necessitaran imatge,
-i aquí poso radiografia, però aquest meló no el vull obrir.
-Si algú té coneixement d'això, que ens ho vingui a explicar, perquè aquest sí que no el penso obrir.
-Ja n'he obert un avui, que ja Déu-n'hi-do, no val la pena obrir-ne més, no?
-Llavors, la regla NEXUS diu que tothom necessita imatge excepte si es compleixen tots els cinc criteris que diré ara.
+PerquÃ¨ les conseqÃ¼Ã¨ncies, no Ã©s que diguis, Ã©s que li farÃ  mal dos dies mÃ©s, Ã©s que les conseqÃ¼Ã¨ncies sÃ³n muerte.
+Aquest Ã©s evident que el necessita.
+PerÃ² segurament hi ha un grup de pacients que podem dir, aquest segur que no ho necessita, per tant, no l'hi posis sistemÃ ticament.
+I suposo que Ã©s el que pretenen aquestes coses que ens vols explicar, no?
+SÃ­, jo us vull parlar de dues eines de decisiÃ³, una justament l'han fet els mateixos de les regles d'Ottawa,
+que han trobat aquesta metodologia de crear aquestes eines de decisiÃ³, i n'han tret moltÃ­ssimes regles.
+La seva Ã©s la Canadian C-Spine Rule, no?, la regla canadienca de columna, i una altra que sÃ³n els criteris NEXUS.
+Comencem, si de cas, pel aquest, el NEXUS. Aquest Ã©s una regla negativa, Ã©s a dir, ells assumeixen que tots els pacients necessitaran imatge,
+i aquÃ­ poso radiografia, perÃ² aquest melÃ³ no el vull obrir.
+Si algÃº tÃ© coneixement d'aixÃ², que ens ho vingui a explicar, perquÃ¨ aquest sÃ­ que no el penso obrir.
+Ja n'he obert un avui, que ja DÃ©u-n'hi-do, no val la pena obrir-ne mÃ©s, no?
+Llavors, la regla NEXUS diu que tothom necessita imatge excepte si es compleixen tots els cinc criteris que dirÃ© ara.
 S'han de complir tots cinc, si no, s'ha de fer imatge.
 Estem parlant de necessitat de fer imatge, eh?
-Exacte. I diràs, home, però si estàvem parlant de collar, ara per què em véns tu a dir això de la imatge?
-Exacte, t'anava a dir això, sí.
-Clar, tu ara imagina't que és un pacient que ni li farem radiografies. Té sentit que l'immobilitzem?
+Exacte. I dirÃ s, home, perÃ² si estÃ vem parlant de collar, ara per quÃ¨ em vÃ©ns tu a dir aixÃ² de la imatge?
+Exacte, t'anava a dir aixÃ², sÃ­.
+Clar, tu ara imagina't que Ã©s un pacient que ni li farem radiografies. TÃ© sentit que l'immobilitzem?
 Un pacient que a l'hospital no li farem imatge i l'enviarem a casa.
-Home, doncs em sembla de calaix que algú... que no se li farà ni tan sols imatge, no necessita immobilització.
-No sé, si creieu que m'equivoco m'ho dieu, però és un sil·logisme que, hòstia, no veig sentit, no?
-Sí, sí, sembla coherent.
-I de fet, hi ha uns quants estudis que això que dic jo ara així, mig en broma, doncs ho expliquen millor.
-Si a un pacient no li demanaràs imatge i li donaràs l'alta, doncs no té sentit.
+Home, doncs em sembla de calaix que algÃº... que no se li farÃ  ni tan sols imatge, no necessita immobilitzaciÃ³.
+No sÃ©, si creieu que m'equivoco m'ho dieu, perÃ² Ã©s un silÂ·logisme que, hÃ²stia, no veig sentit, no?
+SÃ­, sÃ­, sembla coherent.
+I de fet, hi ha uns quants estudis que aixÃ² que dic jo ara aixÃ­, mig en broma, doncs ho expliquen millor.
+Si a un pacient no li demanarÃ s imatge i li donarÃ s l'alta, doncs no tÃ© sentit.
 I el compliment d'aquestes dues regles, doncs et garanteix que no tindran lesions.
-I les poques lesions que entren en aquell 0, no sé quants per cent, tampoc han generat un problema, després.
-Per tant, són regles que et donen una garantia que no tenen lesió les pots aplicar també aquí.
+I les poques lesions que entren en aquell 0, no sÃ© quants per cent, tampoc han generat un problema, desprÃ©s.
+Per tant, sÃ³n regles que et donen una garantia que no tenen lesiÃ³ les pots aplicar tambÃ© aquÃ­.
 Vinga, els cinc criteris aquests del NEXUS, recordeu, s'han de complir tots cinc per no necessitar radiografia.
-El primer és que no presenta dèficit neurològic. Aquest és evident, no? Si té un dèficit neurològic, compte.
-El següent és que no té dolor a la palpació de les apòfisis espinoses, eh?
-La línia central, quan ens toquem aquí la columna, els bonys que notem quan ens toquem darrere les cervicals.
-Que no té l'estat de consciència alterat, ells ho especifiquen amb que el Glasgow no sigui menys de 15 o que no estigui desorientat.
-I tots els nostres pacients amb demències, doncs evidentment, se'ls haurà de radiografiar, no ens el podrem refiar.
-També que no estigui intoxicat, bé, una miqueta lligam l'anterior, oi?
-Intoxicat de què? Doncs del que sigui. És a dir, que no hi sigui tot i que no tingui una lesió distractora.
-I això de lesió distractora va sortint, sovint en moltes coses, no?
-I, hòstia, a vegades costa de determinar què vol dir lesió distractora.
-Algú ho intenta concretar més, però ens hauríem de quedar amb una lesió que per la seva entitat
-genera un dolor superior a les altres o una atenció superior a les altres.
-Si t'amputes un braç, evidentment tens una lesió distractora més que de sobres com per que no te'n puguis refiar de la resta.
-Si t'has torçat un ungla, doncs no sé fins a quin punt és una lesió distractora aquesta, oi?
+El primer Ã©s que no presenta dÃ¨ficit neurolÃ²gic. Aquest Ã©s evident, no? Si tÃ© un dÃ¨ficit neurolÃ²gic, compte.
+El segÃ¼ent Ã©s que no tÃ© dolor a la palpaciÃ³ de les apÃ²fisis espinoses, eh?
+La lÃ­nia central, quan ens toquem aquÃ­ la columna, els bonys que notem quan ens toquem darrere les cervicals.
+Que no tÃ© l'estat de consciÃ¨ncia alterat, ells ho especifiquen amb que el Glasgow no sigui menys de 15 o que no estigui desorientat.
+I tots els nostres pacients amb demÃ¨ncies, doncs evidentment, se'ls haurÃ  de radiografiar, no ens el podrem refiar.
+TambÃ© que no estigui intoxicat, bÃ©, una miqueta lligam l'anterior, oi?
+Intoxicat de quÃ¨? Doncs del que sigui. Ã‰s a dir, que no hi sigui tot i que no tingui una lesiÃ³ distractora.
+I aixÃ² de lesiÃ³ distractora va sortint, sovint en moltes coses, no?
+I, hÃ²stia, a vegades costa de determinar quÃ¨ vol dir lesiÃ³ distractora.
+AlgÃº ho intenta concretar mÃ©s, perÃ² ens haurÃ­em de quedar amb una lesiÃ³ que per la seva entitat
+genera un dolor superior a les altres o una atenciÃ³ superior a les altres.
+Si t'amputes un braÃ§, evidentment tens una lesiÃ³ distractora mÃ©s que de sobres com per que no te'n puguis refiar de la resta.
+Si t'has torÃ§at un ungla, doncs no sÃ© fins a quin punt Ã©s una lesiÃ³ distractora aquesta, oi?
 Si compleix aquests cinc criteris, no necessita imatge.
-I fan aquesta afirmació perquè diuen que el valor predictiu negatiu és del 99,8%
+I fan aquesta afirmaciÃ³ perquÃ¨ diuen que el valor predictiu negatiu Ã©s del 99,8%
 i la sensibilitat del 99%.
-I ara aquí és on jo et demano... Això m'ho pots explicar que jo ho entengui?
+I ara aquÃ­ Ã©s on jo et demano... AixÃ² m'ho pots explicar que jo ho entengui?
 Aviam, es pot explicar alguna cosa. D'entrada, et diria que...
-Bé, són números d'una magnitud rellevant. El 99% del que sigui, ja sembla tranquil·litzador.
-Aleshores, sensibilitat és senzillament la proporció de que pacients tinguin una prova positiva dintre de tots els malalts.
-Això ens ajuda molt poc.
-Una prova molt sensible, com és aquesta que és del 99%, m'ajuda quan la prova em surt negativa.
-Perquè si amb una prova molt sensible el test em surt negatiu, m'ajuda molt a descartar la malaltia.
-Per tant, si me dius que aquesta regla de predicció el pacient no té cap d'aquests criteris, per tant és una prova negativa,
-com que és una prova amb molta alta sensibilitat, la prova em surt negativa,
-jo el puc canviar cap a casa amb tota la tranquil·litat que no tindrà una lesió clínicament significativa a nivell cervical.
-Això és el que m'està dient la sensibilitat del 99%.
-L'altre és els valors predictius negatius i positius.
-També és 99,8. M'està dient que sempre que faci aquesta prova i em surti negativa,
+BÃ©, sÃ³n nÃºmeros d'una magnitud rellevant. El 99% del que sigui, ja sembla tranquilÂ·litzador.
+Aleshores, sensibilitat Ã©s senzillament la proporciÃ³ de que pacients tinguin una prova positiva dintre de tots els malalts.
+AixÃ² ens ajuda molt poc.
+Una prova molt sensible, com Ã©s aquesta que Ã©s del 99%, m'ajuda quan la prova em surt negativa.
+PerquÃ¨ si amb una prova molt sensible el test em surt negatiu, m'ajuda molt a descartar la malaltia.
+Per tant, si me dius que aquesta regla de predicciÃ³ el pacient no tÃ© cap d'aquests criteris, per tant Ã©s una prova negativa,
+com que Ã©s una prova amb molta alta sensibilitat, la prova em surt negativa,
+jo el puc canviar cap a casa amb tota la tranquilÂ·litat que no tindrÃ  una lesiÃ³ clÃ­nicament significativa a nivell cervical.
+AixÃ² Ã©s el que m'estÃ  dient la sensibilitat del 99%.
+L'altre Ã©s els valors predictius negatius i positius.
+TambÃ© Ã©s 99,8. M'estÃ  dient que sempre que faci aquesta prova i em surti negativa,
 el 99,8% seran pacients que no tenen la malaltia.
-L'únic que en aquest paràmetre de valors predictius negatius i positius,
-estàs molt influenciat per la prevalença de la malaltia en aquella població on jo ho estaré aplicant.
-Per tant, els números seran diferents. El 99,8% te'l pots creure en la població,
-a la mostra que ells han fet l'estudi, però no en una altra.
-És a dir, si això m'ho estàs dient a una mostra de pacients reclutada extrahospitalària,
-doncs potser no és el mateix que a nivell ambulatori, que a nivell d'un servei d'urgències d'un comarcal,
-que a un servei d'urgències d'un hospital terciari o d'un centre especialitzat en trauma.
-La prevalença de lesió cervical en aquests diferents grups de pacients, la prevalença no és la mateixa.
-Per tant, no serà la mateixa que en aquest estudi.
-Per tant, el 99,8% és veritat en el seu estudi, però no és veritat a nivell de la UCI, per exemple.
-Per tant, fora d'aquest estudi, aquest 99,8% és difícil d'interpretar, o no és aplicable.
-Més enllà dels valors predictius negatius, hi ha una determinació, un paràmetre, que se'n diuen que són les raons de versemblança.
-Em sona perquè n'hem parlat.
-Crec que sí.
-Si calcules aquest paràmetre, que és una simple divisió entre la sensibilitat i l'especificitat,
-aquest sí que no està influenciat per la prevalença de la malaltia.
-I si l'estudi està ben fet, t'haurien de donar la sensibilitat i l'especificitat, i tu, amb una simple divisió,
-calcularies el likelihood ratio positiu i la raó de versemblança negativa.
-En aquest cas, si calcules la negativa, segurament et donarà 0,0 no sé què,
-que per tant serà molt baixa, i aquest paràmetre sí que el pots utilitzar sigui quina sigui la prevalença de la malaltia,
-si estàs a primària, extrahospitalària, o en un comarcal o en un centre de lesionats medul·lars, jo què sé.
-Per tant, aquí, amb aquesta informació que m'has donat tu, em faltarien dues coses.
-Coneixer la raó de versemblança negativa,
-tenint un valor predictiu negatiu del 99,8%, segurament em sortirà una raó de versemblança negativa també molt bona,
-i l'altra que necessitaria, això que m'has dit, és que em faltarien els intervals de confiança,
-perquè això pot tindre un interval de confiança molt estret, va la sensibilitat del 97 fins a 100,
-però podria ser que haguessin tingut una mostra de pacients molt petita, o que pacients amb lesió n'hi hagi molt pocs,
-per tant, la precisió del resultat seria molt àmplia, la precisió és molt inexacta.
-Aleshores, la sensibilitat, tu em dius que és del 99, però a la realitat podria anar entre el 80% i el 100%.
-Clar, si em dius que podria ser el 80%, m'estàs dient, hòstia,
-hi ha un 20% de pacients amb una lesió que aquesta prova els hi sortiria negativa, seria un fals negatiu.
-Hòstia, ja no estem parlant del 99%.
-Per tant, sempre que em diguis això, m'has de donar els intervals de confiança.
+L'Ãºnic que en aquest parÃ metre de valors predictius negatius i positius,
+estÃ s molt influenciat per la prevalenÃ§a de la malaltia en aquella poblaciÃ³ on jo ho estarÃ© aplicant.
+Per tant, els nÃºmeros seran diferents. El 99,8% te'l pots creure en la poblaciÃ³,
+a la mostra que ells han fet l'estudi, perÃ² no en una altra.
+Ã‰s a dir, si aixÃ² m'ho estÃ s dient a una mostra de pacients reclutada extrahospitalÃ ria,
+doncs potser no Ã©s el mateix que a nivell ambulatori, que a nivell d'un servei d'urgÃ¨ncies d'un comarcal,
+que a un servei d'urgÃ¨ncies d'un hospital terciari o d'un centre especialitzat en trauma.
+La prevalenÃ§a de lesiÃ³ cervical en aquests diferents grups de pacients, la prevalenÃ§a no Ã©s la mateixa.
+Per tant, no serÃ  la mateixa que en aquest estudi.
+Per tant, el 99,8% Ã©s veritat en el seu estudi, perÃ² no Ã©s veritat a nivell de la UCI, per exemple.
+Per tant, fora d'aquest estudi, aquest 99,8% Ã©s difÃ­cil d'interpretar, o no Ã©s aplicable.
+MÃ©s enllÃ  dels valors predictius negatius, hi ha una determinaciÃ³, un parÃ metre, que se'n diuen que sÃ³n les raons de versemblanÃ§a.
+Em sona perquÃ¨ n'hem parlat.
+Crec que sÃ­.
+Si calcules aquest parÃ metre, que Ã©s una simple divisiÃ³ entre la sensibilitat i l'especificitat,
+aquest sÃ­ que no estÃ  influenciat per la prevalenÃ§a de la malaltia.
+I si l'estudi estÃ  ben fet, t'haurien de donar la sensibilitat i l'especificitat, i tu, amb una simple divisiÃ³,
+calcularies el likelihood ratio positiu i la raÃ³ de versemblanÃ§a negativa.
+En aquest cas, si calcules la negativa, segurament et donarÃ  0,0 no sÃ© quÃ¨,
+que per tant serÃ  molt baixa, i aquest parÃ metre sÃ­ que el pots utilitzar sigui quina sigui la prevalenÃ§a de la malaltia,
+si estÃ s a primÃ ria, extrahospitalÃ ria, o en un comarcal o en un centre de lesionats medulÂ·lars, jo quÃ¨ sÃ©.
+Per tant, aquÃ­, amb aquesta informaciÃ³ que m'has donat tu, em faltarien dues coses.
+Coneixer la raÃ³ de versemblanÃ§a negativa,
+tenint un valor predictiu negatiu del 99,8%, segurament em sortirÃ  una raÃ³ de versemblanÃ§a negativa tambÃ© molt bona,
+i l'altra que necessitaria, aixÃ² que m'has dit, Ã©s que em faltarien els intervals de confianÃ§a,
+perquÃ¨ aixÃ² pot tindre un interval de confianÃ§a molt estret, va la sensibilitat del 97 fins a 100,
+perÃ² podria ser que haguessin tingut una mostra de pacients molt petita, o que pacients amb lesiÃ³ n'hi hagi molt pocs,
+per tant, la precisiÃ³ del resultat seria molt Ã mplia, la precisiÃ³ Ã©s molt inexacta.
+Aleshores, la sensibilitat, tu em dius que Ã©s del 99, perÃ² a la realitat podria anar entre el 80% i el 100%.
+Clar, si em dius que podria ser el 80%, m'estÃ s dient, hÃ²stia,
+hi ha un 20% de pacients amb una lesiÃ³ que aquesta prova els hi sortiria negativa, seria un fals negatiu.
+HÃ²stia, ja no estem parlant del 99%.
+Per tant, sempre que em diguis aixÃ², m'has de donar els intervals de confianÃ§a.
 Doncs sap greu, ara estava mirant a veure si els paperots que tinc els trobo,
-els hauria de buscar i em sembla que... Bé, ho deixarem com a deures.
-Queda clar que hem de fer lectura crítica de coses, eh?
-Perquè ja has vist que jo soc un entusiasta, i després potser resulta que no ho hem de ser tant.
-Moltes vegades això dels valors predictius tothom els fa servir, però no tothom té clar que serveix només per aquell estudi
-i que has de saber la prevalença que tens tu en el teu àmbit on treballes.
-I que, per tant, necessites un paràmetre més, que són les raons de versemblança.
-I sempre conèixer els intervals de confiança, perquè si no, no saps si el que m'estàs dient, si és molt precís o poc precís.
-I ja està. Són dues dades que l'estudi sí o sí te l'han de donar.
-Doncs m'hi fixaré per la propera en això que dius.
-Però bé, tenim clar que aquests números són molt bons.
-És a dir, si la persona compleix aquests cinc criteris per no necessitar imatge,
-i per tant no té cap sentit posar-li un collar cervical per immobilitzar-lo,
-doncs tenim aquests números que ens ajuden a creure que aquesta persona no tindrà lesió.
-El que passa és que que compleixin aquests cinc criteris només ens estalviaríem al voltant d'un 12% de les proves d'imatge.
-Al 88% restant els hauríem d'immobilitzar igualment.
-Són unes regles senzilles, crec que es poden aplicar de forma... no cal ser molt espavilat per aplicar-les,
-i un 10% de la gent ja no necessitaria que l'immobilitzéssim ni que els fessin radiografies, i per tant s'estalviaria la iatrogènia associada amb això.
-Anem a l'altra eina que us comentava. És la regla canadenca de la columna.
-Aquesta regla canadenca ja té d'entrada uns criteris d'exclusió.
-És a dir, ja no es pot aplicar si el pacient no està alerta, despert o fiable,
-si està hemodinàmicament inestable, si és menor de 16 anys,
-si té una paràlisi aguda, és a dir, si hi ha un dèficit neurològic nou, diguéssim,
-o si té una malaltia vertebral coneguda o una cirurgia de columna cervical prèvia.
-Hi ha uns criteris d'exclusió. Fixeu-vos que a la regla NEXUS no n'hi havia cap.
-Aquesta escala és una escala esgraonada i es basa en la presència de factors de risc,
-tant alts com baixos, i després en si pot moure o no.
+els hauria de buscar i em sembla que... BÃ©, ho deixarem com a deures.
+Queda clar que hem de fer lectura crÃ­tica de coses, eh?
+PerquÃ¨ ja has vist que jo soc un entusiasta, i desprÃ©s potser resulta que no ho hem de ser tant.
+Moltes vegades aixÃ² dels valors predictius tothom els fa servir, perÃ² no tothom tÃ© clar que serveix nomÃ©s per aquell estudi
+i que has de saber la prevalenÃ§a que tens tu en el teu Ã mbit on treballes.
+I que, per tant, necessites un parÃ metre mÃ©s, que sÃ³n les raons de versemblanÃ§a.
+I sempre conÃ¨ixer els intervals de confianÃ§a, perquÃ¨ si no, no saps si el que m'estÃ s dient, si Ã©s molt precÃ­s o poc precÃ­s.
+I ja estÃ . SÃ³n dues dades que l'estudi sÃ­ o sÃ­ te l'han de donar.
+Doncs m'hi fixarÃ© per la propera en aixÃ² que dius.
+PerÃ² bÃ©, tenim clar que aquests nÃºmeros sÃ³n molt bons.
+Ã‰s a dir, si la persona compleix aquests cinc criteris per no necessitar imatge,
+i per tant no tÃ© cap sentit posar-li un collar cervical per immobilitzar-lo,
+doncs tenim aquests nÃºmeros que ens ajuden a creure que aquesta persona no tindrÃ  lesiÃ³.
+El que passa Ã©s que que compleixin aquests cinc criteris nomÃ©s ens estalviarÃ­em al voltant d'un 12% de les proves d'imatge.
+Al 88% restant els haurÃ­em d'immobilitzar igualment.
+SÃ³n unes regles senzilles, crec que es poden aplicar de forma... no cal ser molt espavilat per aplicar-les,
+i un 10% de la gent ja no necessitaria que l'immobilitzÃ©ssim ni que els fessin radiografies, i per tant s'estalviaria la iatrogÃ¨nia associada amb aixÃ².
+Anem a l'altra eina que us comentava. Ã‰s la regla canadenca de la columna.
+Aquesta regla canadenca ja tÃ© d'entrada uns criteris d'exclusiÃ³.
+Ã‰s a dir, ja no es pot aplicar si el pacient no estÃ  alerta, despert o fiable,
+si estÃ  hemodinÃ micament inestable, si Ã©s menor de 16 anys,
+si tÃ© una parÃ lisi aguda, Ã©s a dir, si hi ha un dÃ¨ficit neurolÃ²gic nou, diguÃ©ssim,
+o si tÃ© una malaltia vertebral coneguda o una cirurgia de columna cervical prÃ¨via.
+Hi ha uns criteris d'exclusiÃ³. Fixeu-vos que a la regla NEXUS no n'hi havia cap.
+Aquesta escala Ã©s una escala esgraonada i es basa en la presÃ¨ncia de factors de risc,
+tant alts com baixos, i desprÃ©s en si pot moure o no.
 Per tant, anem a veure aquests criteris.
-El primer graó és si presenta algun criteri de alt risc.
-Si en presenta qualsevol dels tres que diré ara, no es pot descartar la lesió de columna i per tant s'ha d'immobilitzar. S'ha de fer la imatge que toqui.
-Els criteris d'alt risc són majors de 65 anys, que hagin tingut un mecanisme lesional perillós, que ara us explicaré,
+El primer graÃ³ Ã©s si presenta algun criteri de alt risc.
+Si en presenta qualsevol dels tres que dirÃ© ara, no es pot descartar la lesiÃ³ de columna i per tant s'ha d'immobilitzar. S'ha de fer la imatge que toqui.
+Els criteris d'alt risc sÃ³n majors de 65 anys, que hagin tingut un mecanisme lesional perillÃ³s, que ara us explicarÃ©,
 o que tinguin parestesies a les extremitats.
-Els mecanismes aquests lesionals perillosos ells els defineixen com una caiguda d'una alçada de més d'un metre, o 5 graons,
-una càrrega axial sobre el cap, doncs que et caigui alguna cosa sobre la closca o que tu et tiris de cap a algun lloc, per exemple,
-Sí, una piscina.
-Carreguis directament l'energia contra el cap. El cas de la piscina és l'exemple paradigmàtic, no?
-Sí.
-Que sigui un accident en un vehicle a alta velocitat, i aquí especifiquen més de 100 km per hora, o bé que el vehicle hagi bolcat o hi hagi hagut una ejecció.
-Hòstia, 100.
-Que suposo que aquests 100, si en comptes d'haver fet aquest estudi a pacients de Canadà, fa relativament pocs anys,
-l'haguessin fet abans dels cinturons de seguretat, per exemple, no crec que fossin aquests mateixos números.
-També un altre mecanisme perillós és l'ús de vehicles recreatius.
-Quads, motos de neu, aquests que foten el bròquil amb tota aquesta mena de bitxos, doncs aquest està considerat que és un mecanisme perillós.
-Sí. Puc fer una falca aquí?
+Els mecanismes aquests lesionals perillosos ells els defineixen com una caiguda d'una alÃ§ada de mÃ©s d'un metre, o 5 graons,
+una cÃ rrega axial sobre el cap, doncs que et caigui alguna cosa sobre la closca o que tu et tiris de cap a algun lloc, per exemple,
+SÃ­, una piscina.
+Carreguis directament l'energia contra el cap. El cas de la piscina Ã©s l'exemple paradigmÃ tic, no?
+SÃ­.
+Que sigui un accident en un vehicle a alta velocitat, i aquÃ­ especifiquen mÃ©s de 100 km per hora, o bÃ© que el vehicle hagi bolcat o hi hagi hagut una ejecciÃ³.
+HÃ²stia, 100.
+Que suposo que aquests 100, si en comptes d'haver fet aquest estudi a pacients de CanadÃ , fa relativament pocs anys,
+l'haguessin fet abans dels cinturons de seguretat, per exemple, no crec que fossin aquests mateixos nÃºmeros.
+TambÃ© un altre mecanisme perillÃ³s Ã©s l'Ãºs de vehicles recreatius.
+Quads, motos de neu, aquests que foten el brÃ²quil amb tota aquesta mena de bitxos, doncs aquest estÃ  considerat que Ã©s un mecanisme perillÃ³s.
+SÃ­. Puc fer una falca aquÃ­?
 I tant.
-És que fa poc llegia, o vaig sentir per la ràdio, que a l'Institut Gutmann
-feien una miqueta d'alerta que estan veient moltes més lesions medul·lars a resultes de lesions en patinet.
+Ã‰s que fa poc llegia, o vaig sentir per la rÃ dio, que a l'Institut Gutmann
+feien una miqueta d'alerta que estan veient moltes mÃ©s lesions medulÂ·lars a resultes de lesions en patinet.
 Ui, ui, el patinet, per favor.
-Que abans no passaven, lògicament, fa cinc anys no n'hi havien, i que sembla una bajanada que en patinet sí que pots caure i trencar-te un canell,
-però és que les hòsties en patinet també poden ser més importants,
-i cada vegada a la Gutmann arriben més pacients amb lesions medul·lars per accidents en patinet.
-Vull dir que potser aquí la regla canadenca no ho contemplava, que anar 25 km per hora en patinet també pot ser un factor del risc, no ho sé, ja està.
-Sí, sí, i per les lesions medul·lars i pel traumatisme cranioencefàlic.
-Sí, sí, sí.
-Això, i el següent mecanisme lesional perillós que ens expliquen és la col·lisió en bicicleta,
- és a dir, tu vas amb bicicleta i col·lideixes contra un altre objecte d'una certa entitat,
-és a dir, no és que rellisca la bicicleta i caus a terra, és a dir, topes contra un...
+Que abans no passaven, lÃ²gicament, fa cinc anys no n'hi havien, i que sembla una bajanada que en patinet sÃ­ que pots caure i trencar-te un canell,
+perÃ² Ã©s que les hÃ²sties en patinet tambÃ© poden ser mÃ©s importants,
+i cada vegada a la Gutmann arriben mÃ©s pacients amb lesions medulÂ·lars per accidents en patinet.
+Vull dir que potser aquÃ­ la regla canadenca no ho contemplava, que anar 25 km per hora en patinet tambÃ© pot ser un factor del risc, no ho sÃ©, ja estÃ .
+SÃ­, sÃ­, i per les lesions medulÂ·lars i pel traumatisme cranioencefÃ lic.
+SÃ­, sÃ­, sÃ­.
+AixÃ², i el segÃ¼ent mecanisme lesional perillÃ³s que ens expliquen Ã©s la colÂ·lisiÃ³ en bicicleta,
+ Ã©s a dir, tu vas amb bicicleta i colÂ·lideixes contra un altre objecte d'una certa entitat,
+Ã©s a dir, no Ã©s que rellisca la bicicleta i caus a terra, Ã©s a dir, topes contra un...
 Un fanal, un vehicle o...
 Exacte, o et topen a tu.
-Aquests són els mecanismes lesionals perillosos.
-Per tant, si complim algun d'aquests mecanismes lesionals, tenim parestèsies i extremitats o més de 65 anys,
-no es pot descartar la lesió cervical, immobilitzar en el cas que estem parlant ara o imatge la que toqui.
-Si no hi ha aquests factors del risc, llavors ens anem al següent graó. El següent graó avalua si hi ha factors de baix risc.
-Un factor de baix risc és si ha caminat en algun moment des de l'accident.
-O bé, si el dolor cervical ha aparegut de forma diferida. Primer no en tenia i després en té.
-Hi ha absència de dolor a la línia mitja de la columna cervical, allò que explicava el criteri NEXUS, no?
-Si toques les apòfisis espinoses d eels cervicals, doncs si quan prems aquí no et fa mal, doncs això és un factor de baix risc.
-I l'últim és el que aniria a una col·lisió per encalç simple.
-És a dir, que... En un vehicle et colpegin per darrere, contra el teu, no?
-Aquí hi ha unes exclusions, és a dir, si et piquen per darrere però et projecten contra el trànsit que ve de cara, doncs llavors tens dues lesions.
-La que et foten l'hòstia per darrere més la que et fots tu l'hòstia per davant. Aquest, evidentment, no entra dins encalç simple.
-O bé, si el que et pica per darrere és un vehicle molt gros o que va molt de pressa o acabes bolcant.
-Aquí és la típica que tu vas amb el cotxe, frenes i ve un altre per darrere i et fot un ceballot.
-Això seria un factor de baix risc.
-Si no hi ha cap d'aquests factors de baix risc, no es pot descartar que hi hagi lesió de columna. Per tant, s'ha de fer la immobilització i la imatge.
-Hem passat al primer graó, que és que si hi ha factors d'alt risc, no es pot descartar, per tant,  immobilització i imatge.
-Si no hi ha cap factor de baix risc, doncs el mateix, immobilització i imatge.
-I l'últim graó és si és capaç de girar el coll de forma activa, és a dir, l'ha de bellugar ell, 45 graus a dreta i a esquerra.
-Fixeu-vos el que estic dient ja, eh? És a dir, és algú que ja li hem fet tot això i ara bellugui el coll.
-Els dogmàtics de la immobilització, doncs ara mateix ja els hi heu d'estar explotant el cap, oi?
+Aquests sÃ³n els mecanismes lesionals perillosos.
+Per tant, si complim algun d'aquests mecanismes lesionals, tenim parestÃ¨sies i extremitats o mÃ©s de 65 anys,
+no es pot descartar la lesiÃ³ cervical, immobilitzar en el cas que estem parlant ara o imatge la que toqui.
+Si no hi ha aquests factors del risc, llavors ens anem al segÃ¼ent graÃ³. El segÃ¼ent graÃ³ avalua si hi ha factors de baix risc.
+Un factor de baix risc Ã©s si ha caminat en algun moment des de l'accident.
+O bÃ©, si el dolor cervical ha aparegut de forma diferida. Primer no en tenia i desprÃ©s en tÃ©.
+Hi ha absÃ¨ncia de dolor a la lÃ­nia mitja de la columna cervical, allÃ² que explicava el criteri NEXUS, no?
+Si toques les apÃ²fisis espinoses d eels cervicals, doncs si quan prems aquÃ­ no et fa mal, doncs aixÃ² Ã©s un factor de baix risc.
+I l'Ãºltim Ã©s el que aniria a una colÂ·lisiÃ³ per encalÃ§ simple.
+Ã‰s a dir, que... En un vehicle et colpegin per darrere, contra el teu, no?
+AquÃ­ hi ha unes exclusions, Ã©s a dir, si et piquen per darrere perÃ² et projecten contra el trÃ nsit que ve de cara, doncs llavors tens dues lesions.
+La que et foten l'hÃ²stia per darrere mÃ©s la que et fots tu l'hÃ²stia per davant. Aquest, evidentment, no entra dins encalÃ§ simple.
+O bÃ©, si el que et pica per darrere Ã©s un vehicle molt gros o que va molt de pressa o acabes bolcant.
+AquÃ­ Ã©s la tÃ­pica que tu vas amb el cotxe, frenes i ve un altre per darrere i et fot un ceballot.
+AixÃ² seria un factor de baix risc.
+Si no hi ha cap d'aquests factors de baix risc, no es pot descartar que hi hagi lesiÃ³ de columna. Per tant, s'ha de fer la immobilitzaciÃ³ i la imatge.
+Hem passat al primer graÃ³, que Ã©s que si hi ha factors d'alt risc, no es pot descartar, per tant,  immobilitzaciÃ³ i imatge.
+Si no hi ha cap factor de baix risc, doncs el mateix, immobilitzaciÃ³ i imatge.
+I l'Ãºltim graÃ³ Ã©s si Ã©s capaÃ§ de girar el coll de forma activa, Ã©s a dir, l'ha de bellugar ell, 45 graus a dreta i a esquerra.
+Fixeu-vos el que estic dient ja, eh? Ã‰s a dir, Ã©s algÃº que ja li hem fet tot aixÃ² i ara bellugui el coll.
+Els dogmÃ tics de la immobilitzaciÃ³, doncs ara mateix ja els hi heu d'estar explotant el cap, oi?
 Hem fet els tres graons. No hi ha cap factor d'alt risc, hi ha algun dels factors de baix risc,
-i a sobre és capaç de girar el coll de forma activa, 45 graus a dreta i a esquerra, podem descartar la lesió de columna.
+i a sobre Ã©s capaÃ§ de girar el coll de forma activa, 45 graus a dreta i a esquerra, podem descartar la lesiÃ³ de columna.
 I per tant, doncs no necessita imatge ni collar.
-Si no pot, doncs evidentment no es pot descartar i per tant s'ha de fer la imatge i la immobilització corresponent.
-Això és la regla canadenca de columna.
+Si no pot, doncs evidentment no es pot descartar i per tant s'ha de fer la imatge i la immobilitzaciÃ³ corresponent.
+AixÃ² Ã©s la regla canadenca de columna.
 Hem parlat de la NEXUS i hem parlat de la regla canadenca de columna. He dit primer la NEXUS i ara la columna.
-És millor la regla canadenca de columna que la NEXUS?
-Doncs llegint, té uns números similars, la canadenca de columna de la NEXUS,
-però amb aquest criteri esgraonat ens permetria reduir el número de radiografies, per tant d'immobilització, en un 40% dels pacients.
-I això ja no és el 10% d'abans.
-En aquest sí que tens números més precisos o no?
-Números n'hi ha, però és que falta que els tingui a mà, això és un altre. A veure, va, anem a mirar.
-Mira, de l'estudi de validació de la regla de columna feta per paramèdics, de l'any 2009, la sensibilitat era d'un 100%,
-en un interval de confiança del 95% anava del 74 al 100%.
-No sé aquests números què et diuen?
-Això vol dir que fora d'aquesta mostra de pacients que van fer servir ells per l'estudi, a la població real, el que passa realment a la població,
-el valor real pot ser qualsevol número dintre d'aquest interval que m'has donat.
+Ã‰s millor la regla canadenca de columna que la NEXUS?
+Doncs llegint, tÃ© uns nÃºmeros similars, la canadenca de columna de la NEXUS,
+perÃ² amb aquest criteri esgraonat ens permetria reduir el nÃºmero de radiografies, per tant d'immobilitzaciÃ³, en un 40% dels pacients.
+I aixÃ² ja no Ã©s el 10% d'abans.
+En aquest sÃ­ que tens nÃºmeros mÃ©s precisos o no?
+NÃºmeros n'hi ha, perÃ² Ã©s que falta que els tingui a mÃ , aixÃ² Ã©s un altre. A veure, va, anem a mirar.
+Mira, de l'estudi de validaciÃ³ de la regla de columna feta per paramÃ¨dics, de l'any 2009, la sensibilitat era d'un 100%,
+en un interval de confianÃ§a del 95% anava del 74 al 100%.
+No sÃ© aquests nÃºmeros quÃ¨ et diuen?
+AixÃ² vol dir que fora d'aquesta mostra de pacients que van fer servir ells per l'estudi, a la poblaciÃ³ real, el que passa realment a la poblaciÃ³,
+el valor real pot ser qualsevol nÃºmero dintre d'aquest interval que m'has donat.
 Per tant, en el pitjor dels casos, podria ser el 74%.
-Aleshores, vol dir que de tots els pacients que realment després es demostrarà que tenen una lesió,
-hi haurà un 26% de pacients que tu els donaràs com a bons, com a alta, sense immobilització,
-m'agradaria que aquest interval de confiança fos més ajustat al voltant del 99%.
-Tinc més números.
-Tinc una especificitat entre el 40 i el 45%. Ara podríem fer una raó de versemblança, no, amb això?
-Sí, correcte.
-Però si tens una prova que et diuen que és molt sensible, que és del 99% amb un interval de confiança que ja me l'has dit,
-per nassos l'especificitat serà més baixa.
-Per tant, és una prova que no serveix per diagnosticar una cosa, serveix per descartar-la, perquè té una sensibilitat alta.
-Però ja hem vist que a l'hora de la veritat no és tan alta.
-L'especificitat és per quan et surt positiva aquesta prova, jo confirmo la malaltia.
-Però en aquest cas ja m'estàs dient que és del 40 i pico per cent, o del 50 o del 60, és igual, és molt baixa l'especificitat.
+Aleshores, vol dir que de tots els pacients que realment desprÃ©s es demostrarÃ  que tenen una lesiÃ³,
+hi haurÃ  un 26% de pacients que tu els donarÃ s com a bons, com a alta, sense immobilitzaciÃ³,
+m'agradaria que aquest interval de confianÃ§a fos mÃ©s ajustat al voltant del 99%.
+Tinc mÃ©s nÃºmeros.
+Tinc una especificitat entre el 40 i el 45%. Ara podrÃ­em fer una raÃ³ de versemblanÃ§a, no, amb aixÃ²?
+SÃ­, correcte.
+PerÃ² si tens una prova que et diuen que Ã©s molt sensible, que Ã©s del 99% amb un interval de confianÃ§a que ja me l'has dit,
+per nassos l'especificitat serÃ  mÃ©s baixa.
+Per tant, Ã©s una prova que no serveix per diagnosticar una cosa, serveix per descartar-la, perquÃ¨ tÃ© una sensibilitat alta.
+PerÃ² ja hem vist que a l'hora de la veritat no Ã©s tan alta.
+L'especificitat Ã©s per quan et surt positiva aquesta prova, jo confirmo la malaltia.
+PerÃ² en aquest cas ja m'estÃ s dient que Ã©s del 40 i pico per cent, o del 50 o del 60, Ã©s igual, Ã©s molt baixa l'especificitat.
 No me serveix de res.
 No, no, no.
-Aquí segurament si faig la raó de versemblança positiva em sortirà de dos. És molt poc.
-El que sí que tenen és un valor predictiu negatiu del 100% en un interval de confiança del 99 al 100,
-amb els seus càlculs, tant per metges com per paramèdics.
-Bé, em sobta que tinguin una sensibilitat que va del 74 al 100% i després... s'hauria de mirar.
-Alguns d'aquests estudis els tinc, llavors els compartirem al canal de Telegram per qui tingui interès.
+AquÃ­ segurament si faig la raÃ³ de versemblanÃ§a positiva em sortirÃ  de dos. Ã‰s molt poc.
+El que sÃ­ que tenen Ã©s un valor predictiu negatiu del 100% en un interval de confianÃ§a del 99 al 100,
+amb els seus cÃ lculs, tant per metges com per paramÃ¨dics.
+BÃ©, em sobta que tinguin una sensibilitat que va del 74 al 100% i desprÃ©s... s'hauria de mirar.
+Alguns d'aquests estudis els tinc, llavors els compartirem al canal de Telegram per qui tingui interÃ¨s.
 D'acord.
-Això, l'any següent, el 2010, es va fer una metaanàlisi,
-perquè també hi ha altra cosa que ens podríem plantejar si combinem les dues, no?
-Si agafem la NEXUS i la regla canadenca de columna, però bé, si heu vist, pels criteris d'exclusió, realment, si no estan juntes, pràcticament ho estan.
-En aquesta metaanàlisi van comparar 14 estudis, un era amb la regla canadenca de columna, que era de l'any anterior, evidentment,
-tres eren amb NEXUS i els altres, 10, eren estudis fets cadascun a casa seva, però que complien més o menys uns criteris semblants, no?
-Que eren aquests que tinguessin la mobilitat cervical conservada, hi hagués dèficit neurològic,
-que no estiguessin en un nivell de consciència alterant ni tinguessin lesió distractora,
-i en aquesta metaanàlisi, de tots aquests estudis, teníem uns valors predictius negatius,
-doncs d'això, un 99,8%, i una sensibilitat del 98, amb el que llegeixo aquí.
-Recordo d'haver vist a les taules d'aquesta metaanàlisi que el número de pacients era bastant alt,
-de l'ordre de 30 no sé quants mil, i els números de lesió cervical, que diríem són els falsos negatius,
+AixÃ², l'any segÃ¼ent, el 2010, es va fer una metaanÃ lisi,
+perquÃ¨ tambÃ© hi ha altra cosa que ens podrÃ­em plantejar si combinem les dues, no?
+Si agafem la NEXUS i la regla canadenca de columna, perÃ² bÃ©, si heu vist, pels criteris d'exclusiÃ³, realment, si no estan juntes, prÃ cticament ho estan.
+En aquesta metaanÃ lisi van comparar 14 estudis, un era amb la regla canadenca de columna, que era de l'any anterior, evidentment,
+tres eren amb NEXUS i els altres, 10, eren estudis fets cadascun a casa seva, perÃ² que complien mÃ©s o menys uns criteris semblants, no?
+Que eren aquests que tinguessin la mobilitat cervical conservada, hi haguÃ©s dÃ¨ficit neurolÃ²gic,
+que no estiguessin en un nivell de consciÃ¨ncia alterant ni tinguessin lesiÃ³ distractora,
+i en aquesta metaanÃ lisi, de tots aquests estudis, tenÃ­em uns valors predictius negatius,
+doncs d'aixÃ², un 99,8%, i una sensibilitat del 98, amb el que llegeixo aquÃ­.
+Recordo d'haver vist a les taules d'aquesta metaanÃ lisi que el nÃºmero de pacients era bastant alt,
+de l'ordre de 30 no sÃ© quants mil, i els nÃºmeros de lesiÃ³ cervical, que dirÃ­em sÃ³n els falsos negatius,
 eren de l'ordre de molt poques desenes, en el total.
-És a dir, de 30 i escaig mil, quedaven molt poques desenes.
-I especificava per allà, clar, hauria de recordar exactament quin és cada estudi,
-que la magnitud de la lesió tampoc era necessari tractar-ho.
-És una de les coses que a mi, quan vaig llegir això, perquè ja heu vist que jo soc un entusiasta,
-però també estic amb tu, que compte, que aquí la podem cagar molt.
-Però resulta que quan ens trobem aplicant aquestes regles als falsos negatius que s'escapen d'aquí, doncs la seva gravetat és relativa.
-És a dir, si, tindran una lesió, però aquesta lesió no ha requerit d'intervenció, doncs per tant, aquí pots tranquil·litzar-te una miqueta més.
-Doncs això, això és el que volia explicar-vos, és això, és a dir, que tenim algunes eines...
+Ã‰s a dir, de 30 i escaig mil, quedaven molt poques desenes.
+I especificava per allÃ , clar, hauria de recordar exactament quin Ã©s cada estudi,
+que la magnitud de la lesiÃ³ tampoc era necessari tractar-ho.
+Ã‰s una de les coses que a mi, quan vaig llegir aixÃ², perquÃ¨ ja heu vist que jo soc un entusiasta,
+perÃ² tambÃ© estic amb tu, que compte, que aquÃ­ la podem cagar molt.
+PerÃ² resulta que quan ens trobem aplicant aquestes regles als falsos negatius que s'escapen d'aquÃ­, doncs la seva gravetat Ã©s relativa.
+Ã‰s a dir, si, tindran una lesiÃ³, perÃ² aquesta lesiÃ³ no ha requerit d'intervenciÃ³, doncs per tant, aquÃ­ pots tranquilÂ·litzar-te una miqueta mÃ©s.
+Doncs aixÃ², aixÃ² Ã©s el que volia explicar-vos, Ã©s aixÃ², Ã©s a dir, que tenim algunes eines...
 Una pregunta, una pregunta, Albert.
 Digues, digues, perdona.
-El fet de combinar aquestes dues eines ens estalviàvem...
+El fet de combinar aquestes dues eines ens estalviÃ vem...
 Ens ho has dit? Quants t'estalvies d'immobilitzar?
 La regla canadenca, un 40%.
 Amb la canadenca, un 40%.
-Sí, que de fet, clar, el que deies tu de la població és evident, que depèn d'on visquis serà diferent.
-Si estem en un lloc que hi ha molts accidents de bicicleta o d'esquí,
-probablement el malalt traumàtic no és igual que el malalt traumàtic
-d'un territori on hi ha molta gent gran i la majoria de malalts traumàtics són caigudes de pròpia alçada.
-Evidentment, aquest número de quanta gent que li podràs no fer la radiografia i, per tant, no immobilitzar és menor.
-I aquesta recomanació, això de quan és? el NEXUS i la regla canadenca aquesta, això ja està fa uns quants anys, no?
-El NEXUS és de finals del 90 i la regla canadenca de columna em sembla que és 2008-2009.
+SÃ­, que de fet, clar, el que deies tu de la poblaciÃ³ Ã©s evident, que depÃ¨n d'on visquis serÃ  diferent.
+Si estem en un lloc que hi ha molts accidents de bicicleta o d'esquÃ­,
+probablement el malalt traumÃ tic no Ã©s igual que el malalt traumÃ tic
+d'un territori on hi ha molta gent gran i la majoria de malalts traumÃ tics sÃ³n caigudes de prÃ²pia alÃ§ada.
+Evidentment, aquest nÃºmero de quanta gent que li podrÃ s no fer la radiografia i, per tant, no immobilitzar Ã©s menor.
+I aquesta recomanaciÃ³, aixÃ² de quan Ã©s? el NEXUS i la regla canadenca aquesta, aixÃ² ja estÃ  fa uns quants anys, no?
+El NEXUS Ã©s de finals del 90 i la regla canadenca de columna em sembla que Ã©s 2008-2009.
 Ja han passat bastants anys.
-I en aquests anys, o sigui, això que vam proposar aquesta gent fa 15 anys, encara es manté.
+I en aquests anys, o sigui, aixÃ² que vam proposar aquesta gent fa 15 anys, encara es mantÃ©.
 No s'ha descartat.
-Si amb 15 anys d'aplicar això i molta gent ho està fent, no hi ha hagut conseqüències,
-especialment tenint en compte que això trenca un dogma, doncs em fa estar relativament tranquil que això és relativament segur.
-He estat buscant a veure si hi ha alguna metaanàlisi molt recent i no n'he trobat cap.
-Si algú la troba o la té o això que me la passi...
-A veure, tampoc he dedicat molts anys de la meva vida a això, és a dir, no soc expert.
-Però, de fet, són recomanacions que no sé si les estem aplicant de forma sistemàtica a tots els malalts traumàtics,
-tot i que fa 15 anys que sabem que aquestes recomanacions són vàlides,
-no les estem aplicant de forma sistemàtica.
-No. I aquí és on... O sigui, hi ha coses que són dogmes que són molt difícils de trencar.
-I aquí estem parlant de justament una cosa que s'ha fet durant decenis
+Si amb 15 anys d'aplicar aixÃ² i molta gent ho estÃ  fent, no hi ha hagut conseqÃ¼Ã¨ncies,
+especialment tenint en compte que aixÃ² trenca un dogma, doncs em fa estar relativament tranquil que aixÃ² Ã©s relativament segur.
+He estat buscant a veure si hi ha alguna metaanÃ lisi molt recent i no n'he trobat cap.
+Si algÃº la troba o la tÃ© o aixÃ² que me la passi...
+A veure, tampoc he dedicat molts anys de la meva vida a aixÃ², Ã©s a dir, no soc expert.
+PerÃ², de fet, sÃ³n recomanacions que no sÃ© si les estem aplicant de forma sistemÃ tica a tots els malalts traumÃ tics,
+tot i que fa 15 anys que sabem que aquestes recomanacions sÃ³n vÃ lides,
+no les estem aplicant de forma sistemÃ tica.
+No. I aquÃ­ Ã©s on... O sigui, hi ha coses que sÃ³n dogmes que sÃ³n molt difÃ­cils de trencar.
+I aquÃ­ estem parlant de justament una cosa que s'ha fet durant decenis
 i que ha estat una regla gravada a foc que aplica tota mena de gent,
-des de gent amb un gran bagatge científic a gent que no en té cap de bagatge científic, i s'ha aplicat de forma dogmàtica, no?
-Em recorda, en certa manera, l'ús de l'adrenalina en l'aturada cardiorespiratòria.
-Que això ja en parlarem. L'adrenalina porta posant-se l'aturada cardiorespiratòria què, 50 anys?
-I comença a haver-hi una quantitat d'evidència raonable per pensar que l'ús de l'adrenalina en el ritme desfibril·lable,
-doncs potser no és tan bona com sembla.
-I cada vegada que s'ha intentat fer, recordo el cas, em sembla que era el Paramèdic 1, un estudi bastant ben fet d'això de l'ús de l'adrenalina,
-que van reclutar quatre agències d'extrahospitalària per fer l'estudi, i quan va ser el moment d'executar-lo, dues es van despenjar.
-Perquè no podia ser que a algú que amb aturada cardiorespiratòria amb ritme desfibril·lable no li posessin adrenalina.
-Perquè si fas un estudi clínic aleatoritzat, a la meitat els hi posaràs i a l'altra meitat no.
-Llavors, la institució aquesta que inicialment havia acceptat formar part de l'estudi va rebre prou pressions internes o externes o com fos com per no poder-ho fer.
-Doncs aquí estem en el mateix.
-Serà molt difícil generar evidència, a més a més tenir en compte, sobretot, la poca incidència de la lesió cervical dins el global del malalt traumàtic.
-Al principi ja he dit que això seria segurament l'episodi més polèmic que haurem fet fins ara.
-Sí.
-Mira, on sí que no hi ha polèmica amb això de la immobilització de la columna cervical, de fet de la columna, és en el trauma penetrant.
-Això sí que ja totes les recomanacions diuen que si tens trauma penetrant, especialment del coll, però bé, tens trauma penetrant en la columna, no s'ha d'immobilitzar.
-Necessitem altres coses, però immobilitzar no és necessari, és contraproduent.
-En totes les altres, i el trauma, que és la majoria, el trauma no penetrant,
-que immobilitzem sistemàticament a tothom, doncs jo penso, amb el que he llegit i amb aquests números que hem estat parlant,
+des de gent amb un gran bagatge cientÃ­fic a gent que no en tÃ© cap de bagatge cientÃ­fic, i s'ha aplicat de forma dogmÃ tica, no?
+Em recorda, en certa manera, l'Ãºs de l'adrenalina en l'aturada cardiorespiratÃ²ria.
+Que aixÃ² ja en parlarem. L'adrenalina porta posant-se l'aturada cardiorespiratÃ²ria quÃ¨, 50 anys?
+I comenÃ§a a haver-hi una quantitat d'evidÃ¨ncia raonable per pensar que l'Ãºs de l'adrenalina en el ritme desfibrilÂ·lable,
+doncs potser no Ã©s tan bona com sembla.
+I cada vegada que s'ha intentat fer, recordo el cas, em sembla que era el ParamÃ¨dic 1, un estudi bastant ben fet d'aixÃ² de l'Ãºs de l'adrenalina,
+que van reclutar quatre agÃ¨ncies d'extrahospitalÃ ria per fer l'estudi, i quan va ser el moment d'executar-lo, dues es van despenjar.
+PerquÃ¨ no podia ser que a algÃº que amb aturada cardiorespiratÃ²ria amb ritme desfibrilÂ·lable no li posessin adrenalina.
+PerquÃ¨ si fas un estudi clÃ­nic aleatoritzat, a la meitat els hi posarÃ s i a l'altra meitat no.
+Llavors, la instituciÃ³ aquesta que inicialment havia acceptat formar part de l'estudi va rebre prou pressions internes o externes o com fos com per no poder-ho fer.
+Doncs aquÃ­ estem en el mateix.
+SerÃ  molt difÃ­cil generar evidÃ¨ncia, a mÃ©s a mÃ©s tenir en compte, sobretot, la poca incidÃ¨ncia de la lesiÃ³ cervical dins el global del malalt traumÃ tic.
+Al principi ja he dit que aixÃ² seria segurament l'episodi mÃ©s polÃ¨mic que haurem fet fins ara.
+SÃ­.
+Mira, on sÃ­ que no hi ha polÃ¨mica amb aixÃ² de la immobilitzaciÃ³ de la columna cervical, de fet de la columna, Ã©s en el trauma penetrant.
+AixÃ² sÃ­ que ja totes les recomanacions diuen que si tens trauma penetrant, especialment del coll, perÃ² bÃ©, tens trauma penetrant en la columna, no s'ha d'immobilitzar.
+Necessitem altres coses, perÃ² immobilitzar no Ã©s necessari, Ã©s contraproduent.
+En totes les altres, i el trauma, que Ã©s la majoria, el trauma no penetrant,
+que immobilitzem sistemÃ ticament a tothom, doncs jo penso, amb el que he llegit i amb aquests nÃºmeros que hem estat parlant,
 que si compleix alguna d'aquestes normes, el NEXUS o la regla canadenca de columna,
-jo estaria tranquil de no immobilitzar-los o de retirar la immobilització, com especificava l'estudi del qual vaig fer la traducció d'aquesta lectura crítica.
-Jo crec que és raonable no fer-ho servir.
-I ens estalviaríem, iatrogènia, temps i recursos en l'atenció a uns malalts que no necessitarien el que se'ls hi fa.
-Jo penso, Albert, que en general als sanitaris, no sé les altres professions, però als sanitaris ens costa molt canviar les coses que fem,
-tot i tenir evidències científiques molt clares, i de fet es calcula que més o menys tardem 10 anys
-des del moment en què es publiquen evidències suficients com per canviar o instaurar un nou tractament o un nou maneig dels pacients.
-Es tarda com uns 10 anys en què això es porti a la pràctica.
+jo estaria tranquil de no immobilitzar-los o de retirar la immobilitzaciÃ³, com especificava l'estudi del qual vaig fer la traducciÃ³ d'aquesta lectura crÃ­tica.
+Jo crec que Ã©s raonable no fer-ho servir.
+I ens estalviarÃ­em, iatrogÃ¨nia, temps i recursos en l'atenciÃ³ a uns malalts que no necessitarien el que se'ls hi fa.
+Jo penso, Albert, que en general als sanitaris, no sÃ© les altres professions, perÃ² als sanitaris ens costa molt canviar les coses que fem,
+tot i tenir evidÃ¨ncies cientÃ­fiques molt clares, i de fet es calcula que mÃ©s o menys tardem 10 anys
+des del moment en quÃ¨ es publiquen evidÃ¨ncies suficients com per canviar o instaurar un nou tractament o un nou maneig dels pacients.
+Es tarda com uns 10 anys en quÃ¨ aixÃ² es porti a la prÃ ctica.
 Sigui una cosa nova o canviar una cosa que estem fent de fa anys i fer-la diferent.
-Per tant, aquí sí, portem 15 anys del NEXUS i de la regla canadenca, penso que encara estem dintre la normalitat.
-I potser el que faltaria és que, a part de tenir evidències científiques,
-que les institucions per les quals treballen realment facin protocols interns que ho defineixin de forma claríssima.
-El teu hospital on treballes, el teu servei d'emergències extrahospitalaris o per qui sigui,
+Per tant, aquÃ­ sÃ­, portem 15 anys del NEXUS i de la regla canadenca, penso que encara estem dintre la normalitat.
+I potser el que faltaria Ã©s que, a part de tenir evidÃ¨ncies cientÃ­fiques,
+que les institucions per les quals treballen realment facin protocols interns que ho defineixin de forma clarÃ­ssima.
+El teu hospital on treballes, el teu servei d'emergÃ¨ncies extrahospitalaris o per qui sigui,
 realment tingui uns protocols que diguin que si no compleix aquests criteris no cal que li posin un collar cervical
-i que el tècnic el pugui portar tranquil·lament a un servei d'urgències i que no li diguin res, perquè està claríssim que no el necessitava.
-Penso que deu faltar això, que les institucions es comprometin a tenir uns protocols adaptats a l'evidència científica,
-perquè si no és difícil que el professional de forma individual decideixi... que ja està bé, però clar, sempre té la por de dir hòstia,
-és que m'emportaré una bronca perquè no he posat un collar cervical quan aquí encara es posen, jo què sé.
-Justament això que acabes de dir ara és l'estudi aquest de la...
-De fet el vaig titular, espera a veure que ho trobi, perdoneu eh, això queda molt poc radiofònic, anar agafant i bellugant papers i això.
-Mira, el títol era "i el collarí", aquí encara no havia passat per l'UrgemMot, ho sento, i el collar se'n va anar gràcies a la infermera de triatge.
-I l'estudi justament és una institució en que comencen les seves infermeres a aplicar aquest protocol, se les forma,
+i que el tÃ¨cnic el pugui portar tranquilÂ·lament a un servei d'urgÃ¨ncies i que no li diguin res, perquÃ¨ estÃ  clarÃ­ssim que no el necessitava.
+Penso que deu faltar aixÃ², que les institucions es comprometin a tenir uns protocols adaptats a l'evidÃ¨ncia cientÃ­fica,
+perquÃ¨ si no Ã©s difÃ­cil que el professional de forma individual decideixi... que ja estÃ  bÃ©, perÃ² clar, sempre tÃ© la por de dir hÃ²stia,
+Ã©s que m'emportarÃ© una bronca perquÃ¨ no he posat un collar cervical quan aquÃ­ encara es posen, jo quÃ¨ sÃ©.
+Justament aixÃ² que acabes de dir ara Ã©s l'estudi aquest de la...
+De fet el vaig titular, espera a veure que ho trobi, perdoneu eh, aixÃ² queda molt poc radiofÃ²nic, anar agafant i bellugant papers i aixÃ².
+Mira, el tÃ­tol era "i el collarÃ­", aquÃ­ encara no havia passat per l'UrgemMot, ho sento, i el collar se'n va anar grÃ cies a la infermera de triatge.
+I l'estudi justament Ã©s una instituciÃ³ en que comencen les seves infermeres a aplicar aquest protocol, se les forma,
 i les infermeres de triatge, doncs als seus pacients, el que toqui...
-Aquesta institució va decidir, evidentment va ser la institució, no feu res que la vostra empresa no us deixi, no fotem, apreteu la vostra empresa perquè alguna cosa canviï.
-Va, doncs això, no?
-A mi el que em raca bastant d'això és que el pes de la tradició és molt difícil de vèncer, molt, molt difícil de vèncer,
-i tinc la sensació que cada vegada ens costa més.
-Veient el retrocés, ja parlo globalment, eh?, però veient el retrocés que hi ha en moltes coses de societat, aquí també ens passa.
-Sí, sí, sí.
-Sóc perfectament conscient que si algú aplica aquestes normes, doncs, escolta'm, molt bé, molt bé, perquè justament ara encara segurament és més difícil que abans.
-Si algú dels nostres oients, al seu servei, apliquen, per exemple, la regla canadenca de la columna,
-o alguna cosa d'aquestes, i ens vol explicar com els hi va, i com ho han aconseguit, doncs, escolta'm, serem tot oïdes.
-Molt bé, Albert. Aviam si ens posem una mica les piles en aquest tema.
-Continuem, Albert, estàs tu, del tema del collar cervical, sí?
-Jo ja ho tinc tot dit. Ara ja em poso paraigües per quan m'arribin les hòsties.
+Aquesta instituciÃ³ va decidir, evidentment va ser la instituciÃ³, no feu res que la vostra empresa no us deixi, no fotem, apreteu la vostra empresa perquÃ¨ alguna cosa canviÃ¯.
+Va, doncs aixÃ², no?
+A mi el que em raca bastant d'aixÃ² Ã©s que el pes de la tradiciÃ³ Ã©s molt difÃ­cil de vÃ¨ncer, molt, molt difÃ­cil de vÃ¨ncer,
+i tinc la sensaciÃ³ que cada vegada ens costa mÃ©s.
+Veient el retrocÃ©s, ja parlo globalment, eh?, perÃ² veient el retrocÃ©s que hi ha en moltes coses de societat, aquÃ­ tambÃ© ens passa.
+SÃ­, sÃ­, sÃ­.
+SÃ³c perfectament conscient que si algÃº aplica aquestes normes, doncs, escolta'm, molt bÃ©, molt bÃ©, perquÃ¨ justament ara encara segurament Ã©s mÃ©s difÃ­cil que abans.
+Si algÃº dels nostres oients, al seu servei, apliquen, per exemple, la regla canadenca de la columna,
+o alguna cosa d'aquestes, i ens vol explicar com els hi va, i com ho han aconseguit, doncs, escolta'm, serem tot oÃ¯des.
+Molt bÃ©, Albert. Aviam si ens posem una mica les piles en aquest tema.
+Continuem, Albert, estÃ s tu, del tema del collar cervical, sÃ­?
+Jo ja ho tinc tot dit. Ara ja em poso paraigÃ¼es per quan m'arribin les hÃ²sties.
 No, home, no, tio.
-Doncs, si et sembla, continuem pel Menys és Més.
+Doncs, si et sembla, continuem pel Menys Ã©s MÃ©s.
 Endavant.
-Doncs mira, del Menys és Més, jo m'havia preparat un tema, una recomanació directament de l'essèncial,
-que ja sabeu que és una iniciativa que es publica a través del canal Salut de Gencat,
-i que fa, entre altres institucions, l'AQUAS, l'Agència d'Avaluació de Tecnologies Sanitàries de Catalunya,
-i, en aquest cas, ens parlen de la prescripció d'antiinflamatoris, d'AINEs,
-en pacients que tenen malaltia cardiovascular o persones amb patologia renal crònica o patologia hepàtica.
-Això és una recomanació de l'essèncial que ja existia el juny del 2015
+Doncs mira, del Menys Ã©s MÃ©s, jo m'havia preparat un tema, una recomanaciÃ³ directament de l'essÃ¨ncial,
+que ja sabeu que Ã©s una iniciativa que es publica a travÃ©s del canal Salut de Gencat,
+i que fa, entre altres institucions, l'AQUAS, l'AgÃ¨ncia d'AvaluaciÃ³ de Tecnologies SanitÃ ries de Catalunya,
+i, en aquest cas, ens parlen de la prescripciÃ³ d'antiinflamatoris, d'AINEs,
+en pacients que tenen malaltia cardiovascular o persones amb patologia renal crÃ²nica o patologia hepÃ tica.
+AixÃ² Ã©s una recomanaciÃ³ de l'essÃ¨ncial que ja existia el juny del 2015
 i que ara fa escassos dies, a l'octubre del 2024....
 Acaba de sortir.
 Es va actualitzar, i ens parlen que, clar, sabem que els AINEs tenen molts efectes secundaris,
-alguns són importants i que poden augmentar molt la comorbiditat i la mortalitat, sobretot en pacients d'edat avançada i polimedicats.
+alguns sÃ³n importants i que poden augmentar molt la comorbiditat i la mortalitat, sobretot en pacients d'edat avanÃ§ada i polimedicats.
 I ens parlen que, per exemple, en els pacients que ja tenen risc cardiovascular o que tenen ja una malaltia cardiovascular establerta,
 pacients que en el seu moment van tindre un infart, per exemple, o van tindre un ictus,
-el fet de prescriure un AINE poden afavorir l'aparició o una descompensació de la insuficiència cardíaca,
-pel tema que els AINEs inhibeixen la síntesi de prostaglandines,
-i aquestes prostaglandines regulen una miqueta la perfusió renal, el filtrat renal,
-i tot això pot fer una retenció hidrosalina i ser un desencadenant d'una insuficiència cardíaca.
-A més a més, els AINEs incrementen el risc aterotrombòtic,
-és a dir, que per si mateixos ja poden augmentar el risc d'esdeveniments isquèmics en un pacient.
-I, a més a més, sabem que els AINEs augmenten la pressió arterial.
+el fet de prescriure un AINE poden afavorir l'apariciÃ³ o una descompensaciÃ³ de la insuficiÃ¨ncia cardÃ­aca,
+pel tema que els AINEs inhibeixen la sÃ­ntesi de prostaglandines,
+i aquestes prostaglandines regulen una miqueta la perfusiÃ³ renal, el filtrat renal,
+i tot aixÃ² pot fer una retenciÃ³ hidrosalina i ser un desencadenant d'una insuficiÃ¨ncia cardÃ­aca.
+A mÃ©s a mÃ©s, els AINEs incrementen el risc aterotrombÃ²tic,
+Ã©s a dir, que per si mateixos ja poden augmentar el risc d'esdeveniments isquÃ¨mics en un pacient.
+I, a mÃ©s a mÃ©s, sabem que els AINEs augmenten la pressiÃ³ arterial.
 Per tant, en malalts amb risc cardiovascular, que ja tenen una malaltia cardiovascular establerta, el fet d'afegir-hi un AINE
-ens pot facilitar la insuficiència cardíaca, ens pot facilitar que tinguin més esdeveniments isquèmics i un pitjor control de la tensió arterial.
-Per tant, en aquests pacients, alerta. I, sobretot, encara més, si són pacients d'edat avançada o polimedicats.
-Després, pels pacients que tenen malaltia renal crònica.
-Si els hi afegim un AINE, augmenta molt el risc que facin un fracàs renal agut. També pel tema de la inhibició de la síntesi de prostaglandines.
-Hi ha un grup de pacients que encara tenen més risc, que són aquells pacients que prenen algun antipertensiu, com és un ARA2 o un IECA,
-i que, a més a més, prenen un diürètic, i que tu, a urgències, li prescrius un AINE.
-L'associació d'aquest AINE amb un diurètic i amb un IECA o un ARA2, això té un nom.
-En anglès és el triple WAMI, això serà un nou UrgemMot. En català, correcte, seria l'efecte de triple impacte negatiu.
+ens pot facilitar la insuficiÃ¨ncia cardÃ­aca, ens pot facilitar que tinguin mÃ©s esdeveniments isquÃ¨mics i un pitjor control de la tensiÃ³ arterial.
+Per tant, en aquests pacients, alerta. I, sobretot, encara mÃ©s, si sÃ³n pacients d'edat avanÃ§ada o polimedicats.
+DesprÃ©s, pels pacients que tenen malaltia renal crÃ²nica.
+Si els hi afegim un AINE, augmenta molt el risc que facin un fracÃ s renal agut. TambÃ© pel tema de la inhibiciÃ³ de la sÃ­ntesi de prostaglandines.
+Hi ha un grup de pacients que encara tenen mÃ©s risc, que sÃ³n aquells pacients que prenen algun antipertensiu, com Ã©s un ARA2 o un IECA,
+i que, a mÃ©s a mÃ©s, prenen un diÃ¼rÃ¨tic, i que tu, a urgÃ¨ncies, li prescrius un AINE.
+L'associaciÃ³ d'aquest AINE amb un diurÃ¨tic i amb un IECA o un ARA2, aixÃ² tÃ© un nom.
+En anglÃ¨s Ã©s el triple WAMI, aixÃ² serÃ  un nou UrgemMot. En catalÃ , correcte, seria l'efecte de triple impacte negatiu.
 Sona malament, eh?
-És condemna de fracàs renal agut molt probable.
-En aquests malalts que tenen insuficiència renal crònica, a part d'aquesta associació de tres fàrmacs,
-si estan hipovolèmics, o són pacients fràgils, o són pacients d'edat avançada, o pacients polimedicats, molt pitjor.
+Ã‰s condemna de fracÃ s renal agut molt probable.
+En aquests malalts que tenen insuficiÃ¨ncia renal crÃ²nica, a part d'aquesta associaciÃ³ de tres fÃ rmacs,
+si estan hipovolÃ¨mics, o sÃ³n pacients frÃ gils, o sÃ³n pacients d'edat avanÃ§ada, o pacients polimedicats, molt pitjor.
 I sapiguem que contraindicat els AINEs en pacients que tenen un filtre glomerular de menys de 30 ml per minut.
-I l'altre grup de malalts que aquest essèncial ens diu molt de compte amb els AINEs, són els pacients que tenen insuficiència hepàtica greu.
-Per exemple, els cirròtics són pacients que tenen una hipoalbuminèmia, i sabem que els AINEs van units a proteïnes.
-Aleshores, els cirròtics, que tenen poques proteïnes, augmentarà el nivell plasmàtic dels AINEs en sang. I per tant, és més fàcil que facin efectes secundaris.
-A més a més, sabem que els AINEs es metabolitzen al fetge a través del citocrom P450.
-Aleshores, aquests pacients que tenen insuficiència hepàtica, doncs el metabolisme dels AINEs no serà el mateix, i augmentarà també la seva concentració.
-I a més a més, els AINEs poden ser hepatotòxics directament.
-A més a més, molts d'aquests pacients amb cirrosi poden tenir hipertensió portal, un síndrome hepatorenal,
-i els AINEs, com hem dit abans, inhibeixen la síntesi de prostaglandines, i per tant, empitjorarà el filtratge glomerular.
-I per tant, el seu síndrome hepatorenal empitjorarà i això incrementa, per exemple, el risc de sagnat.
-Per tant, en pacients amb una malaltia hepàtica greu, els AINEs estan contraindicats.
-Si no tenen una hepatopatia greu i és lleu, el que s'hauria de fer és, si pots, no donar-los-hi. És la millor situació.
-Però, si no, disminuir la seva dosi a la mínima que sigui efectiva, o augmentar l'interval d'administració dels AINEs.
-I això, per què surt ara un essèncial?
-Doncs perquè veiem que des del 2020 al 2022 hi ha hagut un augment progressiu d'aquestes prescripcions d'AINEs.
-Augment del 25%. I, per tant, segurament hi haurà molts pacients amb risc cardiovascular,
-amb patologia renal crònica, hepatopatia crònica, que estan prenent AINEs.
-De fet, a Catalunya es calcula que són gairebé un 5% d'aquests pacients que no haurien de prendre AINEs i els estan prenent, un 5%.
-Això vol dir bastants milers de pacients que no els estem fent cap favor.
-I, per tant, la recomanació final d'aquest essèncial és que en pacients amb malaltia cardiovascular,
-amb malaltia renal crònica o hepatopatia greu, no es recomana la prescripció d'antiinflamatoris no esteroidals, els AINEs,
-perquè suposa un risc que no es compensa pel benefici que els hi pot aportar.
-I perquè en moltes ocasions tenim alternatives.
-I si no les tenim, el que us deia de disminuir la dosi al màxim o augmentar l'interval, amb el qual fem la prescripció.
-Escolta, dubte que em queda. Quan parlem de prescripció estem parlant de dosis úniques o estem parlant d'una prescripció d'una certa durada?
-Pel que he llegit jo no ho especificen. Jo tinc el concepte... depèn.
-Per exemple, en el malalt amb hepatopatia greu que et vingui a urgències i que sigui un cirròtic, zero d'AINEs,
-perquè sí que te'l pots trobar que una sola dosi inhibeixi la síntesi de prostaglandines i empitjores tot, la seva funció renal, sagnarà... Tindràs problemes.
-Els altres, una prescripció puntual en el malalt cardíac, doncs mal control de la tensió,
-però de desencadenar directament un infart, ho trobo més...
-Però no puntualitzen si és una dosi puntual. Jo penso que és més important, quan donem d'alta a un pacient amb aquestes característiques,
+I l'altre grup de malalts que aquest essÃ¨ncial ens diu molt de compte amb els AINEs, sÃ³n els pacients que tenen insuficiÃ¨ncia hepÃ tica greu.
+Per exemple, els cirrÃ²tics sÃ³n pacients que tenen una hipoalbuminÃ¨mia, i sabem que els AINEs van units a proteÃ¯nes.
+Aleshores, els cirrÃ²tics, que tenen poques proteÃ¯nes, augmentarÃ  el nivell plasmÃ tic dels AINEs en sang. I per tant, Ã©s mÃ©s fÃ cil que facin efectes secundaris.
+A mÃ©s a mÃ©s, sabem que els AINEs es metabolitzen al fetge a travÃ©s del citocrom P450.
+Aleshores, aquests pacients que tenen insuficiÃ¨ncia hepÃ tica, doncs el metabolisme dels AINEs no serÃ  el mateix, i augmentarÃ  tambÃ© la seva concentraciÃ³.
+I a mÃ©s a mÃ©s, els AINEs poden ser hepatotÃ²xics directament.
+A mÃ©s a mÃ©s, molts d'aquests pacients amb cirrosi poden tenir hipertensiÃ³ portal, un sÃ­ndrome hepatorenal,
+i els AINEs, com hem dit abans, inhibeixen la sÃ­ntesi de prostaglandines, i per tant, empitjorarÃ  el filtratge glomerular.
+I per tant, el seu sÃ­ndrome hepatorenal empitjorarÃ  i aixÃ² incrementa, per exemple, el risc de sagnat.
+Per tant, en pacients amb una malaltia hepÃ tica greu, els AINEs estan contraindicats.
+Si no tenen una hepatopatia greu i Ã©s lleu, el que s'hauria de fer Ã©s, si pots, no donar-los-hi. Ã‰s la millor situaciÃ³.
+PerÃ², si no, disminuir la seva dosi a la mÃ­nima que sigui efectiva, o augmentar l'interval d'administraciÃ³ dels AINEs.
+I aixÃ², per quÃ¨ surt ara un essÃ¨ncial?
+Doncs perquÃ¨ veiem que des del 2020 al 2022 hi ha hagut un augment progressiu d'aquestes prescripcions d'AINEs.
+Augment del 25%. I, per tant, segurament hi haurÃ  molts pacients amb risc cardiovascular,
+amb patologia renal crÃ²nica, hepatopatia crÃ²nica, que estan prenent AINEs.
+De fet, a Catalunya es calcula que sÃ³n gairebÃ© un 5% d'aquests pacients que no haurien de prendre AINEs i els estan prenent, un 5%.
+AixÃ² vol dir bastants milers de pacients que no els estem fent cap favor.
+I, per tant, la recomanaciÃ³ final d'aquest essÃ¨ncial Ã©s que en pacients amb malaltia cardiovascular,
+amb malaltia renal crÃ²nica o hepatopatia greu, no es recomana la prescripciÃ³ d'antiinflamatoris no esteroidals, els AINEs,
+perquÃ¨ suposa un risc que no es compensa pel benefici que els hi pot aportar.
+I perquÃ¨ en moltes ocasions tenim alternatives.
+I si no les tenim, el que us deia de disminuir la dosi al mÃ xim o augmentar l'interval, amb el qual fem la prescripciÃ³.
+Escolta, dubte que em queda. Quan parlem de prescripciÃ³ estem parlant de dosis Ãºniques o estem parlant d'una prescripciÃ³ d'una certa durada?
+Pel que he llegit jo no ho especificen. Jo tinc el concepte... depÃ¨n.
+Per exemple, en el malalt amb hepatopatia greu que et vingui a urgÃ¨ncies i que sigui un cirrÃ²tic, zero d'AINEs,
+perquÃ¨ sÃ­ que te'l pots trobar que una sola dosi inhibeixi la sÃ­ntesi de prostaglandines i empitjores tot, la seva funciÃ³ renal, sagnarÃ ... TindrÃ s problemes.
+Els altres, una prescripciÃ³ puntual en el malalt cardÃ­ac, doncs mal control de la tensiÃ³,
+perÃ² de desencadenar directament un infart, ho trobo mÃ©s...
+PerÃ² no puntualitzen si Ã©s una dosi puntual. Jo penso que Ã©s mÃ©s important, quan donem d'alta a un pacient amb aquestes caracterÃ­stiques,
 no li prescriguis durant una setmana, deu dies, un antiinflamatori.
-Déu-n'hi-do. Aquesta em fa pensar que ara que no tenim metges de capçalera enlloc, aquesta és una de les feines que tenen.
-Poder conciliar tot això. Buf!
-Clar, clar. L'ideal seria que els pacients, per exemple, que nosaltres veiem urgències i això, doncs...
-Vagi a veure el metge de capçalera la setmana que ve, però potser el metge de capçalera no li donen visita de fins aquí 15 dies.
-Doncs clar, estaré amb un pacient amb una hepatopatia crònica o un pacient amb una insuficiència renal 15 dies prenent un AINE, saps?
-Això sí que és preocupant.
-Em sembla que aquest l'imprimiré i el deixaré allà, al teclat de l'ordinador dels metges.
-Bé, és qüestió de recordar-ho.
+DÃ©u-n'hi-do. Aquesta em fa pensar que ara que no tenim metges de capÃ§alera enlloc, aquesta Ã©s una de les feines que tenen.
+Poder conciliar tot aixÃ². Buf!
+Clar, clar. L'ideal seria que els pacients, per exemple, que nosaltres veiem urgÃ¨ncies i aixÃ², doncs...
+Vagi a veure el metge de capÃ§alera la setmana que ve, perÃ² potser el metge de capÃ§alera no li donen visita de fins aquÃ­ 15 dies.
+Doncs clar, estarÃ© amb un pacient amb una hepatopatia crÃ²nica o un pacient amb una insuficiÃ¨ncia renal 15 dies prenent un AINE, saps?
+AixÃ² sÃ­ que Ã©s preocupant.
+Em sembla que aquest l'imprimirÃ© i el deixarÃ© allÃ , al teclat de l'ordinador dels metges.
+BÃ©, Ã©s qÃ¼estiÃ³ de recordar-ho.
 Missatge subliminal.
-Sí, sí. Tampoc tenim unes alternatives molt...
-És el que anava a demanar. I si no podem fer AINEs, què podem fer servir?
-Aquí a l'essèncial també m'ha cridat l'atenció perquè, com a alternatives, em parlen de metamizole.
+SÃ­, sÃ­. Tampoc tenim unes alternatives molt...
+Ã‰s el que anava a demanar. I si no podem fer AINEs, quÃ¨ podem fer servir?
+AquÃ­ a l'essÃ¨ncial tambÃ© m'ha cridat l'atenciÃ³ perquÃ¨, com a alternatives, em parlen de metamizole.
 Que vam dir justament que no.
-Clar, també inhibeix la síntesi de prostaglandines i això, no ho sé.
-I també em parla dels opioides dèbils, el famós tramadol, per exemple.
+Clar, tambÃ© inhibeix la sÃ­ntesi de prostaglandines i aixÃ², no ho sÃ©.
+I tambÃ© em parla dels opioides dÃ¨bils, el famÃ³s tramadol, per exemple.
 Que tampoc hem de fer. El tramadon't.
-Clar, això en un pacient d'edat avançada, polimedicat i no sé què, vigila el que li dones perquè els opioides dèbils també fan molts efectes adversos.
-No és una alternativa molt simpàtica.
-Com a molt, prescriu el que realment ho necessita a les mínimes dosis. Ja sabem que, per exemple, de l'ibuprofèn són 400 mil·lígrams.
-En aquest pacient d'edat avançada, polimedicat o amb alguna de les tres patologies, cardíacs, renals o hepàtics, mai més de 400 mil·lígrams d'ibuprofèn.
+Clar, aixÃ² en un pacient d'edat avanÃ§ada, polimedicat i no sÃ© quÃ¨, vigila el que li dones perquÃ¨ els opioides dÃ¨bils tambÃ© fan molts efectes adversos.
+No Ã©s una alternativa molt simpÃ tica.
+Com a molt, prescriu el que realment ho necessita a les mÃ­nimes dosis. Ja sabem que, per exemple, de l'ibuprofÃ¨n sÃ³n 400 milÂ·lÃ­grams.
+En aquest pacient d'edat avanÃ§ada, polimedicat o amb alguna de les tres patologies, cardÃ­acs, renals o hepÃ tics, mai mÃ©s de 400 milÂ·lÃ­grams d'ibuprofÃ¨n.
 I si pots dir-li que s'ho prengui cada 12 hores, millor que cada 6 hores o cada 8.
-Molt bé. AINEs, amb compte en gent que té antecedents cardiovasculars, renals o hepàtics. Amb compte o no fer-los servir.
-Correcte. I si els fa servir, a les mínimes dosis possibles, als mínims dies possibles i allargar l'interval d'administració al màxim possible.
-I si no, paracetamol, que també és un bon analgèsic.
-Jo trobo que sí. Jo trobo que sí, que no se li dona la importància que té.
-I moltes vegades, per exemple, amb dolor lumbar mecànic, no està demostrat quin medicament és millor que un altre.
-Doncs, si és una persona amb aquestes característiques, li expliques que no li anirà millor un ibuprofèn que un paracetamol, però, per efectes secundaris, és millor un paracetamol que un ibuprofèn.
-Bé, Albert.
+Molt bÃ©. AINEs, amb compte en gent que tÃ© antecedents cardiovasculars, renals o hepÃ tics. Amb compte o no fer-los servir.
+Correcte. I si els fa servir, a les mÃ­nimes dosis possibles, als mÃ­nims dies possibles i allargar l'interval d'administraciÃ³ al mÃ xim possible.
+I si no, paracetamol, que tambÃ© Ã©s un bon analgÃ¨sic.
+Jo trobo que sÃ­. Jo trobo que sÃ­, que no se li dona la importÃ ncia que tÃ©.
+I moltes vegades, per exemple, amb dolor lumbar mecÃ nic, no estÃ  demostrat quin medicament Ã©s millor que un altre.
+Doncs, si Ã©s una persona amb aquestes caracterÃ­stiques, li expliques que no li anirÃ  millor un ibuprofÃ¨n que un paracetamol, perÃ², per efectes secundaris, Ã©s millor un paracetamol que un ibuprofÃ¨n.
+BÃ©, Albert.
 Vinga.
-Què fem?
+QuÃ¨ fem?
 Anem a l'UrgemMot, no?
 Tu tens alguna cosa? Jo en tinc uns quants, eh?
-Tinc... He fet un esforç per no dir collarí ni collaret, tot i que algun se m'ha escapat.
-Bé, bueno.
-Jo el que volia comentar... Mira, em vam convidar... La societat científica del DEMCAT,
-del Diccionari Enciclopèdic de Medicina, que em sembla que ja hem parlat alguna vegada, és on treus tu els UrgemMots habitualment, oi?
-Correcte, sí.
-Van fer una jornada de treball a l'Acadèmia de Ciències Mèdiques i em van convidar a explicar l'experiència lingüística del meu hospital,
-que, pels que ja m'heu anat sentint aquests 40 episodis anteriors, ja sabeu que és pintoresc, oi?
-És una jornada de treball... Estava pensada a veure què podia fer l'Acadèmia, específicament, per millorar l'ús de la llengua catalana.
-El que sí que puc dir és que surto d'aquesta reunió, d'haver parlat amb altra gent, perquè realment la situació del català a la sanitat és...
-No sé com expressar-ho. Gent, és molt preocupant.
+Tinc... He fet un esforÃ§ per no dir collarÃ­ ni collaret, tot i que algun se m'ha escapat.
+BÃ©, bueno.
+Jo el que volia comentar... Mira, em vam convidar... La societat cientÃ­fica del DEMCAT,
+del Diccionari EnciclopÃ¨dic de Medicina, que em sembla que ja hem parlat alguna vegada, Ã©s on treus tu els UrgemMots habitualment, oi?
+Correcte, sÃ­.
+Van fer una jornada de treball a l'AcadÃ¨mia de CiÃ¨ncies MÃ¨diques i em van convidar a explicar l'experiÃ¨ncia lingÃ¼Ã­stica del meu hospital,
+que, pels que ja m'heu anat sentint aquests 40 episodis anteriors, ja sabeu que Ã©s pintoresc, oi?
+Ã‰s una jornada de treball... Estava pensada a veure quÃ¨ podia fer l'AcadÃ¨mia, especÃ­ficament, per millorar l'Ãºs de la llengua catalana.
+El que sÃ­ que puc dir Ã©s que surto d'aquesta reuniÃ³, d'haver parlat amb altra gent, perquÃ¨ realment la situaciÃ³ del catalÃ  a la sanitat Ã©s...
+No sÃ© com expressar-ho. Gent, Ã©s molt preocupant.
 Molt preocupant.
-I, evidentment, si no ens hi posem, els que el parlem, no es resoldrà.
-Sapigueu que hi ha hagut això al DEMCAT, us recomanaria als que tingueu un interès...
-Per la llengua, els que l'estimeu i els que tingueu ganes que es segueixi parlant les dues o tres generacions següents,
-doncs us recomanaria que us vinculéssiu a alguna de les moltes iniciatives que hi ha per la seva defensa.
-Des de fer-vos socis d'aquesta... Si ja sou socis de l'Acadèmia de Ciències Mèdiques, per alguna altra societat científica,
-fer-vos socis de la societat del DEMCAT, que, per cert, ara canviarà el nom, ja no recordo quin nom van dir que es posarien,
-perquè ja només van al diccionari, si no aniran a la promoció de la llengua catalana.
-Ah, sí?
-Doncs és gratuït fer-se soci quan ja ets soci de l'Acadèmia.
-O, si no, hi ha un grup de Telegram que es diu Salut pel Català,
-on justament hi som força centenars de persones preocupades per l'ús de la llengua en sanitat i es plantegen diferents alternatives.
-Res, ja està, només això, eh? El català és cosa de tots. Teva, també.
-Molt bé Albert. Home, nosaltres posem el nostre granet de sorra.
-Home, la sofraja ha passat del no res a existir. Nosaltres ja fem, però hem de fer més.
-Sí, sí, sí, la sofraja ha passat a RAC1, als programes més escoltats del RAC1. Més que l'EMPodCat.
-Bastant més, segur.
-Què més? Mira, els del TermCat van publicant diferents coses cada dos per tres, diferents reculls,
+I, evidentment, si no ens hi posem, els que el parlem, no es resoldrÃ .
+Sapigueu que hi ha hagut aixÃ² al DEMCAT, us recomanaria als que tingueu un interÃ¨s...
+Per la llengua, els que l'estimeu i els que tingueu ganes que es segueixi parlant les dues o tres generacions segÃ¼ents,
+doncs us recomanaria que us vinculÃ©ssiu a alguna de les moltes iniciatives que hi ha per la seva defensa.
+Des de fer-vos socis d'aquesta... Si ja sou socis de l'AcadÃ¨mia de CiÃ¨ncies MÃ¨diques, per alguna altra societat cientÃ­fica,
+fer-vos socis de la societat del DEMCAT, que, per cert, ara canviarÃ  el nom, ja no recordo quin nom van dir que es posarien,
+perquÃ¨ ja nomÃ©s van al diccionari, si no aniran a la promociÃ³ de la llengua catalana.
+Ah, sÃ­?
+Doncs Ã©s gratuÃ¯t fer-se soci quan ja ets soci de l'AcadÃ¨mia.
+O, si no, hi ha un grup de Telegram que es diu Salut pel CatalÃ ,
+on justament hi som forÃ§a centenars de persones preocupades per l'Ãºs de la llengua en sanitat i es plantegen diferents alternatives.
+Res, ja estÃ , nomÃ©s aixÃ², eh? El catalÃ  Ã©s cosa de tots. Teva, tambÃ©.
+Molt bÃ© Albert. Home, nosaltres posem el nostre granet de sorra.
+Home, la sofraja ha passat del no res a existir. Nosaltres ja fem, perÃ² hem de fer mÃ©s.
+SÃ­, sÃ­, sÃ­, la sofraja ha passat a RAC1, als programes mÃ©s escoltats del RAC1. MÃ©s que l'EMPodCat.
+Bastant mÃ©s, segur.
+QuÃ¨ mÃ©s? Mira, els del TermCat van publicant diferents coses cada dos per tres, diferents reculls,
 i ara, al mes de setembre, van publicar un diccionari de terminologia dels aparells sanitaris.
-És publicat conjuntament pel TermCat, el Departament de Salut, i en col·laboració, també, amb la Societat Catalana del Diccionari Enciclopèdic de Medicina.
-I n'he fet un resum, bé, un resum....
-N'he seleccionat els que fan referència a aparells, estris que fem servir a urgències.
-Els he reunit, i us els comento així per sobre.
+Ã‰s publicat conjuntament pel TermCat, el Departament de Salut, i en colÂ·laboraciÃ³, tambÃ©, amb la Societat Catalana del Diccionari EnciclopÃ¨dic de Medicina.
+I n'he fet un resum, bÃ©, un resum....
+N'he seleccionat els que fan referÃ¨ncia a aparells, estris que fem servir a urgÃ¨ncies.
+Els he reunit, i us els comento aixÃ­ per sobre.
 Alguns ja els hem comentat en algun dels altres 40 episodis.
-D'entrada, podríem parlar del monitor, el corpuls que portem molts a les ambulàncies.
-Correctament, és un monitor. Sí? Correcte Un monitor clínic. Es diu monitor clínic.
-Això és la forma més correcta, eh?
-També podem parlar de monitor cardiorespiratori o un monitor de constants vitals. O un monitor multiparamètric.
-Totes són sinònims correctes.
-El que el TermCat, el Departament de Salut i tots aquests diuen que és el preferit, la forma més correcta és monitor clínic.
-Després, l'aparell que posem en el dit dels pacients per veure la saturació de l'oxihemoglobina i tot això,
-podem dir de forma incorrecta saturador, saturòmetre i mil coses diferents, però el terme correcte és el pulsioxímetre.
-Pulsioxímetre.
-Bé, quan al pacient li costa respirar una mica, posem oxigenoteràpia.
-Una de les opcions és les ulleres nasals o cànules nasals. Els dos termes són correctes.
-El terme preferit pel TermCat són les ulleres nasals. 
-Si el pacient necessita alguna cosa més que les ulleres nasals, necessitarà una màscara d'oxigenoteràpia, que la que fem servir més habitualment es diu màscara Venturi.
-No mascareta, eh? Màscara.
-Màscara Venturi, sí.
-I si el pacient ja s'ofega una miqueta més, farem servir una màscara amb reservori.
-No en diuen màscara d'alta concentració, ni una monaghan, ni altres terminologies.
-Saps de què estic parlant, no?
-La típica màscara amb un reservori, que diem que la concentració que respira el pacient gairebé es podria acostar al 100%,  doncs això és màscara amb reservori. 
-Mira, aquest està molt ben trobat, perquè és molt descriptiu. Així com ens queixem que sovint tenim nomenclatura complexa.
-Bé, fins i tot el monitor clínic, per exemple, doncs el monitor clínic no m'agrada tant com aquesta, una màscara amb reservori.
-És molt explícita. 
-És molt descriptiva del que estàs veient, exacte.
-I l'altre que també és molt descriptiva i que fem malament és el respirador manual.
-És que més descriptiu que això no hi és, no?
+D'entrada, podrÃ­em parlar del monitor, el corpuls que portem molts a les ambulÃ ncies.
+Correctament, Ã©s un monitor. SÃ­? Correcte Un monitor clÃ­nic. Es diu monitor clÃ­nic.
+AixÃ² Ã©s la forma mÃ©s correcta, eh?
+TambÃ© podem parlar de monitor cardiorespiratori o un monitor de constants vitals. O un monitor multiparamÃ¨tric.
+Totes sÃ³n sinÃ²nims correctes.
+El que el TermCat, el Departament de Salut i tots aquests diuen que Ã©s el preferit, la forma mÃ©s correcta Ã©s monitor clÃ­nic.
+DesprÃ©s, l'aparell que posem en el dit dels pacients per veure la saturaciÃ³ de l'oxihemoglobina i tot aixÃ²,
+podem dir de forma incorrecta saturador, saturÃ²metre i mil coses diferents, perÃ² el terme correcte Ã©s el pulsioxÃ­metre.
+PulsioxÃ­metre.
+BÃ©, quan al pacient li costa respirar una mica, posem oxigenoterÃ pia.
+Una de les opcions Ã©s les ulleres nasals o cÃ nules nasals. Els dos termes sÃ³n correctes.
+El terme preferit pel TermCat sÃ³n les ulleres nasals. 
+Si el pacient necessita alguna cosa mÃ©s que les ulleres nasals, necessitarÃ  una mÃ scara d'oxigenoterÃ pia, que la que fem servir mÃ©s habitualment es diu mÃ scara Venturi.
+No mascareta, eh? MÃ scara.
+MÃ scara Venturi, sÃ­.
+I si el pacient ja s'ofega una miqueta mÃ©s, farem servir una mÃ scara amb reservori.
+No en diuen mÃ scara d'alta concentraciÃ³, ni una monaghan, ni altres terminologies.
+Saps de quÃ¨ estic parlant, no?
+La tÃ­pica mÃ scara amb un reservori, que diem que la concentraciÃ³ que respira el pacient gairebÃ© es podria acostar al 100%,  doncs aixÃ² Ã©s mÃ scara amb reservori. 
+Mira, aquest estÃ  molt ben trobat, perquÃ¨ Ã©s molt descriptiu. AixÃ­ com ens queixem que sovint tenim nomenclatura complexa.
+BÃ©, fins i tot el monitor clÃ­nic, per exemple, doncs el monitor clÃ­nic no m'agrada tant com aquesta, una mÃ scara amb reservori.
+Ã‰s molt explÃ­cita. 
+Ã‰s molt descriptiva del que estÃ s veient, exacte.
+I l'altre que tambÃ© Ã©s molt descriptiva i que fem malament Ã©s el respirador manual.
+Ã‰s que mÃ©s descriptiu que aixÃ² no hi Ã©s, no?
 Doncs no surt enlloc correctament escrit, ho diuen de moltes formes diferents,
-que si bossa auto-inflable amb una màscara o ambú, és un respirador manual. 
-Un sinònim sí que seria ambu, sense accent a la U, perquè és una marca comercial. 
-És com si diguessis bambes, doncs és una marca comercial.
-I si ja no és manual, és un respirador. 
-No és un ventilador, és un altre terme que sortia en aquest diccionari, no és un ventilador,    
-perquè em sembla que en francès o en anglès és ventilator o ventilateur, però en català el terme correcte és un respirador.
-Ui, aquí tindré conflicte amb algun company que insisteix a dir-n'hi ventilador, ara ja ni puc dir respirador, d'acord? Hi haurà polèmica.
-Sí, sí, respirador, respirador.
-Què més? Altres estris o aparells que fem servir a urgències, per exemple, per fer una sutura necessites agafar l'agulla amb un porta,
-però la porta és per entrar i sortir d'un lloc.
-El terme correcte és porta-agulles, tot junt. Porta-agulles. Amb dues As juntes, porta-agulles.
-També crec que sempre en deia un otoscop per mirar el conducte auditiu extern i el timpà i tot això.
-És un otoscopi. em faltava la I aquesta final. Otoscopi, no otoscop.
-Què més? Coses que veiem ara, ho veiem a urgències i a tot arreu,
-les persones que tenen diabetis porten moltes vegades ara un aparell aquí, normalment en el braç,
-a sobre la pell enganxat, un disc. Això, saps com se'n diu, Albert? 
-Sembla que n'hi diuen Freestyle, que és la marca, però...
-Freestyle, ah, sí? 
-Em sembla que sí, que és la marca, no ho sé.
-Això me sona als que fan windsurf que fan skate i no sé què, no?
-Sí, sí, sí. Els que fan així amb la mà, eh? Que mouen els dits i tal. Sí, d'aquests en tinc a casa, sí.
-Doncs això, si és un pacient i porta aquest disc aquí en el braç, és un mesurador continu de glucosa. Més descriptiu impossible, eh? 
-Exacte, sí, sí, sí.
-I si vols, té una sigla que és el MCG. Mesurador continu de glucosa. MCG.
-Justament d'això, no tant del mesurador sinó del que ve, el mesurador que es connecta amb bombes d'insulina, aquesta de vida ultracurta,
-Això, si trobem algú que ens ho pugui explicar, perquè això ve, i no trigarem gaires anys, ja que la majoria de diabètics tipus 1 jovenets,
-Sí, sí.
-Bé, no deixa de ser un pàncreas artificial. I aquí tindrem, nosaltres, tindrem clients que ens vindran amb això.
-Sí, en saben molt per això, ells, d'això.
-Sí, sí, sí, sí.
-El mateix pacient et diu, no, tranquil, que ja la paro, no sé què, que això és una fallada de bateria, això és un fallada de no sé què.
-Sí, sí.
-Gràcies per explicar-m'ho perquè no en tinc ni idea.
-Això és al què em refereixo. Ens hem de refiar el que diuen els pacients, però saber una miqueta de què parlem també acostuma a ser útil.
-I estaria bé saber-ho perquè si el pacient te'l trobes mig estabornit no t'ho podràs explicar, clar.
-Si algun dels oients en sap d'això o sap d'algú que en sàpiga que ens ho digui, a veure si podrem parlar d'aquest...
-anava a dir d'aquest aparell, no, d'aquests aparells, perquè el mesurador continu de glucosa,has de prémer botons, és l'altre, el que és més complicat.
-Algun més, Albert. Pacients que necessiten una broncodilatació, si no fas nebulitzat necessites fer unes inhalacions,
-i saps que moltes vegades fem servir aquelles ampolles de plàstic perquè els pacients ho facin bé?
-Doncs això és una cambra, és una cambra d'inhalació, no és una càmera...
+que si bossa auto-inflable amb una mÃ scara o ambÃº, Ã©s un respirador manual. 
+Un sinÃ²nim sÃ­ que seria ambu, sense accent a la U, perquÃ¨ Ã©s una marca comercial. 
+Ã‰s com si diguessis bambes, doncs Ã©s una marca comercial.
+I si ja no Ã©s manual, Ã©s un respirador. 
+No Ã©s un ventilador, Ã©s un altre terme que sortia en aquest diccionari, no Ã©s un ventilador,    
+perquÃ¨ em sembla que en francÃ¨s o en anglÃ¨s Ã©s ventilator o ventilateur, perÃ² en catalÃ  el terme correcte Ã©s un respirador.
+Ui, aquÃ­ tindrÃ© conflicte amb algun company que insisteix a dir-n'hi ventilador, ara ja ni puc dir respirador, d'acord? Hi haurÃ  polÃ¨mica.
+SÃ­, sÃ­, respirador, respirador.
+QuÃ¨ mÃ©s? Altres estris o aparells que fem servir a urgÃ¨ncies, per exemple, per fer una sutura necessites agafar l'agulla amb un porta,
+perÃ² la porta Ã©s per entrar i sortir d'un lloc.
+El terme correcte Ã©s porta-agulles, tot junt. Porta-agulles. Amb dues As juntes, porta-agulles.
+TambÃ© crec que sempre en deia un otoscop per mirar el conducte auditiu extern i el timpÃ  i tot aixÃ².
+Ã‰s un otoscopi. em faltava la I aquesta final. Otoscopi, no otoscop.
+QuÃ¨ mÃ©s? Coses que veiem ara, ho veiem a urgÃ¨ncies i a tot arreu,
+les persones que tenen diabetis porten moltes vegades ara un aparell aquÃ­, normalment en el braÃ§,
+a sobre la pell enganxat, un disc. AixÃ², saps com se'n diu, Albert? 
+Sembla que n'hi diuen Freestyle, que Ã©s la marca, perÃ²...
+Freestyle, ah, sÃ­? 
+Em sembla que sÃ­, que Ã©s la marca, no ho sÃ©.
+AixÃ² me sona als que fan windsurf que fan skate i no sÃ© quÃ¨, no?
+SÃ­, sÃ­, sÃ­. Els que fan aixÃ­ amb la mÃ , eh? Que mouen els dits i tal. SÃ­, d'aquests en tinc a casa, sÃ­.
+Doncs aixÃ², si Ã©s un pacient i porta aquest disc aquÃ­ en el braÃ§, Ã©s un mesurador continu de glucosa. MÃ©s descriptiu impossible, eh? 
+Exacte, sÃ­, sÃ­, sÃ­.
+I si vols, tÃ© una sigla que Ã©s el MCG. Mesurador continu de glucosa. MCG.
+Justament d'aixÃ², no tant del mesurador sinÃ³ del que ve, el mesurador que es connecta amb bombes d'insulina, aquesta de vida ultracurta,
+AixÃ², si trobem algÃº que ens ho pugui explicar, perquÃ¨ aixÃ² ve, i no trigarem gaires anys, ja que la majoria de diabÃ¨tics tipus 1 jovenets,
+SÃ­, sÃ­.
+BÃ©, no deixa de ser un pÃ ncreas artificial. I aquÃ­ tindrem, nosaltres, tindrem clients que ens vindran amb aixÃ².
+SÃ­, en saben molt per aixÃ², ells, d'aixÃ².
+SÃ­, sÃ­, sÃ­, sÃ­.
+El mateix pacient et diu, no, tranquil, que ja la paro, no sÃ© quÃ¨, que aixÃ² Ã©s una fallada de bateria, aixÃ² Ã©s un fallada de no sÃ© quÃ¨.
+SÃ­, sÃ­.
+GrÃ cies per explicar-m'ho perquÃ¨ no en tinc ni idea.
+AixÃ² Ã©s al quÃ¨ em refereixo. Ens hem de refiar el que diuen els pacients, perÃ² saber una miqueta de quÃ¨ parlem tambÃ© acostuma a ser Ãºtil.
+I estaria bÃ© saber-ho perquÃ¨ si el pacient te'l trobes mig estabornit no t'ho podrÃ s explicar, clar.
+Si algun dels oients en sap d'aixÃ² o sap d'algÃº que en sÃ piga que ens ho digui, a veure si podrem parlar d'aquest...
+anava a dir d'aquest aparell, no, d'aquests aparells, perquÃ¨ el mesurador continu de glucosa,has de prÃ©mer botons, Ã©s l'altre, el que Ã©s mÃ©s complicat.
+Algun mÃ©s, Albert. Pacients que necessiten una broncodilataciÃ³, si no fas nebulitzat necessites fer unes inhalacions,
+i saps que moltes vegades fem servir aquelles ampolles de plÃ stic perquÃ¨ els pacients ho facin bÃ©?
+Doncs aixÃ² Ã©s una cambra, Ã©s una cambra d'inhalaciÃ³, no Ã©s una cÃ mera...
 Aquest ja ha sortit i me'n recordo.
-Sí, és una cambra d'inhalació, perquè jo també m'hi he dit alguna vegada, una càmera espaiadora o espaciadora o el que sigui,
-però no, és una cambra d'inhalació, i normalment ho fas servir, o sigui, tu tens la cambra d'inhalació i al sistema hi poses, per exemple, un salbutamol,
-que vagi amb un: terme: inhalador de cartutx pressuritzat, també és molt descriptiu, no? Un inhalador de cartutx pressuritzat.
-Això també és un altre món, eh?
-Sí, sí, també hi ha molts tipus diferents ja, que no saps quin...
-Algun més, va, per mirar la tensió, aquest també ja l'havíem dit alguna vegada, 
-l'aparell que fem servir per mirar la tensió, tu vas fer un episodi només de mirar la tensió.
-Sí.
-És l'esfígmo-manòmetre. Jo sempre dic esfíngo, però és esfígmo, esfígmo-manòmetre.
-Esfígmo... Osti tu.
-Aquest és el terme més recomanat, el TermCat ens dona com a sinònim complementari un tensiòmetre.
+SÃ­, Ã©s una cambra d'inhalaciÃ³, perquÃ¨ jo tambÃ© m'hi he dit alguna vegada, una cÃ mera espaiadora o espaciadora o el que sigui,
+perÃ² no, Ã©s una cambra d'inhalaciÃ³, i normalment ho fas servir, o sigui, tu tens la cambra d'inhalaciÃ³ i al sistema hi poses, per exemple, un salbutamol,
+que vagi amb un: terme: inhalador de cartutx pressuritzat, tambÃ© Ã©s molt descriptiu, no? Un inhalador de cartutx pressuritzat.
+AixÃ² tambÃ© Ã©s un altre mÃ³n, eh?
+SÃ­, sÃ­, tambÃ© hi ha molts tipus diferents ja, que no saps quin...
+Algun mÃ©s, va, per mirar la tensiÃ³, aquest tambÃ© ja l'havÃ­em dit alguna vegada, 
+l'aparell que fem servir per mirar la tensiÃ³, tu vas fer un episodi nomÃ©s de mirar la tensiÃ³.
+SÃ­.
+Ã‰s l'esfÃ­gmo-manÃ²metre. Jo sempre dic esfÃ­ngo, perÃ² Ã©s esfÃ­gmo, esfÃ­gmo-manÃ²metre.
+EsfÃ­gmo... Osti tu.
+Aquest Ã©s el terme mÃ©s recomanat, el TermCat ens dona com a sinÃ²nim complementari un tensiÃ²metre.
 No m'agrada tant, eh?
 No t'agrada tant.
-Bé, a nivell col·loquial, entre nosaltres, en podem dir tranquil·lament tensiòmetre,
-però si has de fer un document una mica més formal, pots posar esfígmo-manòmetre.
+BÃ©, a nivell colÂ·loquial, entre nosaltres, en podem dir tranquilÂ·lament tensiÃ²metre,
+perÃ² si has de fer un document una mica mÃ©s formal, pots posar esfÃ­gmo-manÃ²metre.
 I al pacient, moltes vegades que li posem una via, li haurem de posar un medicament,
-moltes vegades farem servir un degotador, que és aquest tub que en un extrem superior hi ha el flascó amb el medicament que hem d'administrar,
-després hi ha un espai que veus tu que baixa gota a gota la velocitat que a tu et sembli, tens una vàlvula manual per regular aquest gota a gota...
-Tot això se'n diu degotador.
-També en podríem dir sistema d'infusió contínua, però més correcte és un degotador.
+moltes vegades farem servir un degotador, que Ã©s aquest tub que en un extrem superior hi ha el flascÃ³ amb el medicament que hem d'administrar,
+desprÃ©s hi ha un espai que veus tu que baixa gota a gota la velocitat que a tu et sembli, tens una vÃ lvula manual per regular aquest gota a gota...
+Tot aixÃ² se'n diu degotador.
+TambÃ© en podrÃ­em dir sistema d'infusiÃ³ contÃ­nua, perÃ² mÃ©s correcte Ã©s un degotador.
 I descriptiu.
-Sí, exacte, molt bé.
-I això ho pengem al pal de degotador.
-Pal de degotador es deia? no me'n recordo, sé que es deia...
-Sí, sí, sí, jo me'n recordo, me'n recordo, sí, sí, sí.
-Ah, i entre bomba d'infusió i bomba de perfusió. El TermCat ens recomana que fem servir més, d'infusió, bomba d'infusió.
-De perfusió també és correcte, però el recomanat és d'infusió.
-Molt bé.
-I tu fas servir aquella goma de silicona elàstica per posar vies, Albert?
-Cada dia que treballo. Per què altra cosa no sé, però vies me'n foto un fart, tu.
-I què li dius al pacient? Si no la tens, li dius al teu company, passa'm un... què?
+SÃ­, exacte, molt bÃ©.
+I aixÃ² ho pengem al pal de degotador.
+Pal de degotador es deia? no me'n recordo, sÃ© que es deia...
+SÃ­, sÃ­, sÃ­, jo me'n recordo, me'n recordo, sÃ­, sÃ­, sÃ­.
+Ah, i entre bomba d'infusiÃ³ i bomba de perfusiÃ³. El TermCat ens recomana que fem servir mÃ©s, d'infusiÃ³, bomba d'infusiÃ³.
+De perfusiÃ³ tambÃ© Ã©s correcte, perÃ² el recomanat Ã©s d'infusiÃ³.
+Molt bÃ©.
+I tu fas servir aquella goma de silicona elÃ stica per posar vies, Albert?
+Cada dia que treballo. Per quÃ¨ altra cosa no sÃ©, perÃ² vies me'n foto un fart, tu.
+I quÃ¨ li dius al pacient? Si no la tens, li dius al teu company, passa'm un... quÃ¨?
 Smarck.
-D'on t'ho has tret això que es diu smarck?
-Tota la vida s'ha fet així.
+D'on t'ho has tret aixÃ² que es diu smarck?
+Tota la vida s'ha fet aixÃ­.
 D'on t'ho has tret, Albert?
-D'acord, si mires el TermCat et dirà, home, el que estàs demanant és un compressor, o un compressor venós, o un torniquet.
-Són els tres termes que el TermCat ens diu per aquesta goma elàstica per fer una compressió normalment al braç,
-per facilitar posar una via de forma més ràpida i més eficient i més no sé què. El terme més recomanat és compressor.
-L'ésser maligne que habita en mi ja preveu rialles, amb aquesta paraula.
-Home, l'altre, perquè l'hem sentit tota la vida, però tampoc és una paraula molt normal.
+D'acord, si mires el TermCat et dirÃ , home, el que estÃ s demanant Ã©s un compressor, o un compressor venÃ³s, o un torniquet.
+SÃ³n els tres termes que el TermCat ens diu per aquesta goma elÃ stica per fer una compressiÃ³ normalment al braÃ§,
+per facilitar posar una via de forma mÃ©s rÃ pida i mÃ©s eficient i mÃ©s no sÃ© quÃ¨. El terme mÃ©s recomanat Ã©s compressor.
+L'Ã©sser maligne que habita en mi ja preveu rialles, amb aquesta paraula.
+Home, l'altre, perquÃ¨ l'hem sentit tota la vida, perÃ² tampoc Ã©s una paraula molt normal.
 Gens.
-Un smarck. Què m'està dient aquest?
-També és descriptiu aquest, eh?
-Sí, sí, un compressor.
-Mira, i justament una de les coses que al final no he acabat de comprar, perquè no em ve de gust comprar coses que són de la feina,
-n'hi havia un que, en comptes de ser la goma plana, era com una mena de goma cilíndrica,
-com les gomes de lligar les lones dels camions, però protegida amb un plàstic que quedava més maco i tal,
-que tu ho lligaves a la part d'alta del braç i llavors el rodaves cap aval, de manera que munyies el braç i tal.
-I alguns deien que anava molt bé, no ho he arribat a servir mai, no puc opinar.
-No és una boa, això?
-La boa era un altre invent que era com una mena de xurro de piscina més elàstic, el lligaves al voltant i immobilitzaves el cap de la gent per fer maniobres d'extricació de vehicles.
-Ah, sí, sí, sí.
-I ja no se n'ha parlat mai més, d'això.
-Em sonava que d'aquest estri així ens deien, d'aquest compressor...
-Potser també n'hi havien dit boa, d'això, no ho sé, no ho sé.
-Va, segur que tenim algun oient que ha fet servir alguna cosa d'aquestes, perquè d'oients apassionats de coses estranyes segur que en tenim. Si algú ho ha fet servir, que ens ho expliqui, va.
-Això tenim la Jordina, que un dia ens va explicar el tema de les hemorràgies, del torniquet...
-Ella en sap molt, d'això, i a les xarxes socials ens ho dirà, com es diu aquest aparell que estàvem parlant ara.
-Molt bé.
-I l'últim, eh, ja, no m'enrotllo més.
-Els aparells que cada vegada tenim més són els aparells electrònics que et poden fer una analítica bàsica al costat del pacient.
-Això són analitzadors a prop del pacient. Analitzador prop del pacient.
-D'aquests en portarem a les ambulàncies, eh? Al proper concurs ni hi van, sí, sí. Ambulàncies avançades del SEM.
-Sí, sí, per això ho deia.
+Un smarck. QuÃ¨ m'estÃ  dient aquest?
+TambÃ© Ã©s descriptiu aquest, eh?
+SÃ­, sÃ­, un compressor.
+Mira, i justament una de les coses que al final no he acabat de comprar, perquÃ¨ no em ve de gust comprar coses que sÃ³n de la feina,
+n'hi havia un que, en comptes de ser la goma plana, era com una mena de goma cilÃ­ndrica,
+com les gomes de lligar les lones dels camions, perÃ² protegida amb un plÃ stic que quedava mÃ©s maco i tal,
+que tu ho lligaves a la part d'alta del braÃ§ i llavors el rodaves cap aval, de manera que munyies el braÃ§ i tal.
+I alguns deien que anava molt bÃ©, no ho he arribat a servir mai, no puc opinar.
+No Ã©s una boa, aixÃ²?
+La boa era un altre invent que era com una mena de xurro de piscina mÃ©s elÃ stic, el lligaves al voltant i immobilitzaves el cap de la gent per fer maniobres d'extricaciÃ³ de vehicles.
+Ah, sÃ­, sÃ­, sÃ­.
+I ja no se n'ha parlat mai mÃ©s, d'aixÃ².
+Em sonava que d'aquest estri aixÃ­ ens deien, d'aquest compressor...
+Potser tambÃ© n'hi havien dit boa, d'aixÃ², no ho sÃ©, no ho sÃ©.
+Va, segur que tenim algun oient que ha fet servir alguna cosa d'aquestes, perquÃ¨ d'oients apassionats de coses estranyes segur que en tenim. Si algÃº ho ha fet servir, que ens ho expliqui, va.
+AixÃ² tenim la Jordina, que un dia ens va explicar el tema de les hemorrÃ gies, del torniquet...
+Ella en sap molt, d'aixÃ², i a les xarxes socials ens ho dirÃ , com es diu aquest aparell que estÃ vem parlant ara.
+Molt bÃ©.
+I l'Ãºltim, eh, ja, no m'enrotllo mÃ©s.
+Els aparells que cada vegada tenim mÃ©s sÃ³n els aparells electrÃ²nics que et poden fer una analÃ­tica bÃ sica al costat del pacient.
+AixÃ² sÃ³n analitzadors a prop del pacient. Analitzador prop del pacient.
+D'aquests en portarem a les ambulÃ ncies, eh? Al proper concurs ni hi van, sÃ­, sÃ­. AmbulÃ ncies avanÃ§ades del SEM.
+SÃ­, sÃ­, per aixÃ² ho deia.
 Saps quin trobo a faltar, jo?
 Quin?
-Passarem de la tecnologia aeroespacial dels analitzadors prop del pacient, a un estri que es fa servir als camps de futbol de quarta regional, que són els baiards.
-Sí.
+Passarem de la tecnologia aeroespacial dels analitzadors prop del pacient, a un estri que es fa servir als camps de futbol de quarta regional, que sÃ³n els baiards.
+SÃ­.
 Les lliteres aquestes plegables, o no, que van amb bastons i una lona, eh? Baiard.
-D'aquest també n'havíem parlat en algun episodi, sí, sí.
-Sí, sí. Això és d'una altra època, eh?
-Molt bé, molt bé, molt bé. Escolta, m'agrada molt, a mi aquesta secció sempre ric molt, eh? Sempre surten coses...
-Fan gràcia. Sí, sí, sí.
-Sí, sí. Va, anem a les recomanacions?
+D'aquest tambÃ© n'havÃ­em parlat en algun episodi, sÃ­, sÃ­.
+SÃ­, sÃ­. AixÃ² Ã©s d'una altra Ã¨poca, eh?
+Molt bÃ©, molt bÃ©, molt bÃ©. Escolta, m'agrada molt, a mi aquesta secciÃ³ sempre ric molt, eh? Sempre surten coses...
+Fan grÃ cia. SÃ­, sÃ­, sÃ­.
+SÃ­, sÃ­. Va, anem a les recomanacions?
 Anem a les recomanacions.
 Tu tenies alguna cosa, Albert?
-Sí, això que he traduït, que ha estat l'excusa per parlar del tema dels collars cervicals, 
-això és un dels molts episodis de pòdcast que han gravat a aquest lloc web, 
-que es diu The Skeptic's Guide to Emergency Medicine Guia escèptica per la medicina d'urgències. 
-És un recurs veterà,aporten 400 no sé quants episodis. 
-És un pòdcast però té lloc web on hi ha moltes notes, realment. El seu creador, que és el canadenc, el doctor Ken Milne, 
-ho treballa molt perquè publica l'àudio del pòdcast, que acostumen a ser gravacions que fa amb un altre persona que és el que presenta l'estudi. 
-Parlen una miqueta del contingut de l'estudi i després fan una lectura crítica d'aquestes dures, de passar un llistat de comprovació a veure si l'estudi és bo o no és bo i això. 
-I de fet el seu lema, aquest t'agradarà, el seu objectiu és reduir el temps que passa des que genera l'evidència fins que s'aplica a la pràctica clínica
- de 10 anys a només un fent servir el poder de les xarxes socials. 
-Ah, bé, sí, sí. 
-Jo el segueixo molt, de fet feia unes juguesques i tal que qui l'encertava donava premi, tinc un premi seu que em va enviar des del Canadà, imagina't. 
-Sí, molt guai. 
+SÃ­, aixÃ² que he traduÃ¯t, que ha estat l'excusa per parlar del tema dels collars cervicals, 
+aixÃ² Ã©s un dels molts episodis de pÃ²dcast que han gravat a aquest lloc web, 
+que es diu The Skeptic's Guide to Emergency Medicine Guia escÃ¨ptica per la medicina d'urgÃ¨ncies. 
+Ã‰s un recurs veterÃ ,aporten 400 no sÃ© quants episodis. 
+Ã‰s un pÃ²dcast perÃ² tÃ© lloc web on hi ha moltes notes, realment. El seu creador, que Ã©s el canadenc, el doctor Ken Milne, 
+ho treballa molt perquÃ¨ publica l'Ã udio del pÃ²dcast, que acostumen a ser gravacions que fa amb un altre persona que Ã©s el que presenta l'estudi. 
+Parlen una miqueta del contingut de l'estudi i desprÃ©s fan una lectura crÃ­tica d'aquestes dures, de passar un llistat de comprovaciÃ³ a veure si l'estudi Ã©s bo o no Ã©s bo i aixÃ². 
+I de fet el seu lema, aquest t'agradarÃ , el seu objectiu Ã©s reduir el temps que passa des que genera l'evidÃ¨ncia fins que s'aplica a la prÃ ctica clÃ­nica
+ de 10 anys a nomÃ©s un fent servir el poder de les xarxes socials. 
+Ah, bÃ©, sÃ­, sÃ­. 
+Jo el segueixo molt, de fet feia unes juguesques i tal que qui l'encertava donava premi, tinc un premi seu que em va enviar des del CanadÃ , imagina't. 
+SÃ­, molt guai. 
 Ara ja no ho fa, Igual se n'ha acabat els quartos. 
-La veritat és que és un recurs molt interessant, no només pels que els interessa l'evidència científica i una miqueta els temes acadèmics,
-sinó també fins i tot per seguir l'evolució de la pràctica clínica. 
-Ells t'expliquen estudis molt rellevants per a la pràctica clínica d'urgències. 
-Jo us el recomano, The Skeptic's Guide to Emergency Medicine. El lloc web és thesgem.com 
-Fantàstic, Albert, molt bé. 
-Jo tenia, Albert, una recomanació que és un sistema de formació mèdica continuada per tindre reconeixements amb crèdits de formació.
-I és a través de portals de formació online, per exemple, UpToDate
-o, per exemple, un altre, que no sé si n'hem parlat alguna vegada, que és Dynamed. 
-Els dos són molt similars i tothom que treballa en centres públics té accés a UpToDate. 
-Per tant, moltes de les persones que ens poden escoltar tenen accés a UpToDate. 
-Doncs tots aquests sistemes et poden reconèixer crèdits de formació.
-Crèdits de formació que després tu pots presentar per temes de currículum, carrera professional, etc.
-El sistema funciona que cada vegada que visites aquestes eines, si entres a través del teu nom d'usuari i contrasenya,
-reconeix que ets tu i tu fas una cerca, busques no sé què, llegeixes un capítol, llegeixes un altre...
-Aleshores, tu quan acabes aquesta sessió o cada X temps, li pots dir, baixa'm un certificat de formació.
+La veritat Ã©s que Ã©s un recurs molt interessant, no nomÃ©s pels que els interessa l'evidÃ¨ncia cientÃ­fica i una miqueta els temes acadÃ¨mics,
+sinÃ³ tambÃ© fins i tot per seguir l'evoluciÃ³ de la prÃ ctica clÃ­nica. 
+Ells t'expliquen estudis molt rellevants per a la prÃ ctica clÃ­nica d'urgÃ¨ncies. 
+Jo us el recomano, The Skeptic's Guide to Emergency Medicine. El lloc web Ã©s thesgem.com 
+FantÃ stic, Albert, molt bÃ©. 
+Jo tenia, Albert, una recomanaciÃ³ que Ã©s un sistema de formaciÃ³ mÃ¨dica continuada per tindre reconeixements amb crÃ¨dits de formaciÃ³.
+I Ã©s a travÃ©s de portals de formaciÃ³ online, per exemple, UpToDate
+o, per exemple, un altre, que no sÃ© si n'hem parlat alguna vegada, que Ã©s Dynamed. 
+Els dos sÃ³n molt similars i tothom que treballa en centres pÃºblics tÃ© accÃ©s a UpToDate. 
+Per tant, moltes de les persones que ens poden escoltar tenen accÃ©s a UpToDate. 
+Doncs tots aquests sistemes et poden reconÃ¨ixer crÃ¨dits de formaciÃ³.
+CrÃ¨dits de formaciÃ³ que desprÃ©s tu pots presentar per temes de currÃ­culum, carrera professional, etc.
+El sistema funciona que cada vegada que visites aquestes eines, si entres a travÃ©s del teu nom d'usuari i contrasenya,
+reconeix que ets tu i tu fas una cerca, busques no sÃ© quÃ¨, llegeixes un capÃ­tol, llegeixes un altre...
+Aleshores, tu quan acabes aquesta sessiÃ³ o cada X temps, li pots dir, baixa'm un certificat de formaciÃ³.
 Aleshores, ell ha reconegut els llocs que has visitat d'aquest portal, et fa un parell de preguntes,
-de dir si t'ha servit el que has vist i si ho podràs aplicar a la pràctica clínica, em sembla que només te demana això,
-i després et baixa un certificat amb el que has estat fent.
-Tu aquest certificat, que te l'has de baixar amb uns crèdits que es diuen AMA-PRA, Category 1,
-hi ha diferents sistemes, però tu has d'escollir aquest, l'AMA-PRA, Category 1,
-aleshores et baixarà un certificat i això et diria que només serveix per metges,
-perquè hi ha un conveni del Consejo Professional... Médico Español de la Organización Médica Colegial, crec que es diu així,
-pel qual reconeixen aquests crèdits internacionals.
-Aleshores, el certificat que t'ha baixat el UpToDate o Dynamed, els hi envies a la pàgina web del Consejo Profesional Médico Español d'Acreditació de Formació Mèdica Continuada,
-i al cap d'una setmana, deu dies, t'envien un certificat amb els crèdits de formació convalidats al sistema espanyol,
-i tu això ho pots fer servir per posar-ho al teu currículum com per carrera professional, i a qualsevol lloc que et demanin, si tens crèdits de formació,
-pel que sigui, doncs aquests són igual de vàlids, igual que t'anessis a fer un curs a Barcelona, o online, o lo que sigui.
-I que potser és una eina que molta gent no coneix i no fa servir, i que si realment tens la disponibilitat aquestes eines i les fas servir,
-no costa res, cada període de temps, baixar-te els certificats i pujar-los al Consejo Profesional,
-i a poc a poc aniràs fent crèdits de formació continuada que pots utilitzar.
-I ja està Albert. Això era la meva recomanació d'aquest episodi.
-Tots aquests enllaços els posarem a les notes de l'episodi, perquè si ho has de buscar et pots tornar una miqueta mico, eh?
-És interessant, perquè això és gratis, tu.
-Sí, i això és una feina que fas, l'únic que has de fer és baixar-te el PDF i penjar-lo en un altre lloc, i ja està, és una feina que ja has fet.
-És un reconeixement de mèrits, no? És a dir, si et dediques temps a formar-te, encara que sigui de forma informal, 
-encara haurem de preguntar com hem de fer nosaltres perquè donin crèdits per escoltar-nos.
-Ostres, ara que estaves dient això se m'ha acorregut el mateix, he pensat, hauríem de nosaltres també donar, no?,
-a la gent que ens escolta i està una hora allà escoltant les nostres barbaritats.
-Una hora, o més, eh, Xavi?
-Perquè no et vull dir l'estona que portem gravant, i nosaltres intentem mantenir-nos en una hora,
-però després tinc una feinada a passar la tisora quan edito, que Déu-n'hi-do, eh?
+de dir si t'ha servit el que has vist i si ho podrÃ s aplicar a la prÃ ctica clÃ­nica, em sembla que nomÃ©s te demana aixÃ²,
+i desprÃ©s et baixa un certificat amb el que has estat fent.
+Tu aquest certificat, que te l'has de baixar amb uns crÃ¨dits que es diuen AMA-PRA, Category 1,
+hi ha diferents sistemes, perÃ² tu has d'escollir aquest, l'AMA-PRA, Category 1,
+aleshores et baixarÃ  un certificat i aixÃ² et diria que nomÃ©s serveix per metges,
+perquÃ¨ hi ha un conveni del Consejo Professional... MÃ©dico EspaÃ±ol de la OrganizaciÃ³n MÃ©dica Colegial, crec que es diu aixÃ­,
+pel qual reconeixen aquests crÃ¨dits internacionals.
+Aleshores, el certificat que t'ha baixat el UpToDate o Dynamed, els hi envies a la pÃ gina web del Consejo Profesional MÃ©dico EspaÃ±ol d'AcreditaciÃ³ de FormaciÃ³ MÃ¨dica Continuada,
+i al cap d'una setmana, deu dies, t'envien un certificat amb els crÃ¨dits de formaciÃ³ convalidats al sistema espanyol,
+i tu aixÃ² ho pots fer servir per posar-ho al teu currÃ­culum com per carrera professional, i a qualsevol lloc que et demanin, si tens crÃ¨dits de formaciÃ³,
+pel que sigui, doncs aquests sÃ³n igual de vÃ lids, igual que t'anessis a fer un curs a Barcelona, o online, o lo que sigui.
+I que potser Ã©s una eina que molta gent no coneix i no fa servir, i que si realment tens la disponibilitat aquestes eines i les fas servir,
+no costa res, cada perÃ­ode de temps, baixar-te els certificats i pujar-los al Consejo Profesional,
+i a poc a poc anirÃ s fent crÃ¨dits de formaciÃ³ continuada que pots utilitzar.
+I ja estÃ  Albert. AixÃ² era la meva recomanaciÃ³ d'aquest episodi.
+Tots aquests enllaÃ§os els posarem a les notes de l'episodi, perquÃ¨ si ho has de buscar et pots tornar una miqueta mico, eh?
+Ã‰s interessant, perquÃ¨ aixÃ² Ã©s gratis, tu.
+SÃ­, i aixÃ² Ã©s una feina que fas, l'Ãºnic que has de fer Ã©s baixar-te el PDF i penjar-lo en un altre lloc, i ja estÃ , Ã©s una feina que ja has fet.
+Ã‰s un reconeixement de mÃ¨rits, no? Ã‰s a dir, si et dediques temps a formar-te, encara que sigui de forma informal, 
+encara haurem de preguntar com hem de fer nosaltres perquÃ¨ donin crÃ¨dits per escoltar-nos.
+Ostres, ara que estaves dient aixÃ² se m'ha acorregut el mateix, he pensat, haurÃ­em de nosaltres tambÃ© donar, no?,
+a la gent que ens escolta i estÃ  una hora allÃ  escoltant les nostres barbaritats.
+Una hora, o mÃ©s, eh, Xavi?
+PerquÃ¨ no et vull dir l'estona que portem gravant, i nosaltres intentem mantenir-nos en una hora,
+perÃ² desprÃ©s tinc una feinada a passar la tisora quan edito, que DÃ©u-n'hi-do, eh?
 I avui em sembla que ens passarem de llarg d'una hora.
-Bé, ho deixem aquí, Albert, o què?
+BÃ©, ho deixem aquÃ­, Albert, o quÃ¨?
 Vinga, va, tanquem la paradeta.
-No hem dit al principi que sempre recomanem aquests pòdcasts que els pots escoltar a qualsevol...
-eina on te pots escoltar pòdcasts, Spotify, i a tots els registres de pòdcasts,
-ens podeu escoltar, i a Telegram, i la xarxa X, i no sé, un més, Albert.
-Si no hi som, ens ho dieu que ens hi posarem. Ara que tothom marxa d'X i se'n va a Blue Sky, o com... Estem a Mastodont, això sí,
-però a Blue Sky, no ho sé, ja veurem si hi anem o no. A TikTok no hi som, no sé si hi serem, ganes cap ni una.
+No hem dit al principi que sempre recomanem aquests pÃ²dcasts que els pots escoltar a qualsevol...
+eina on te pots escoltar pÃ²dcasts, Spotify, i a tots els registres de pÃ²dcasts,
+ens podeu escoltar, i a Telegram, i la xarxa X, i no sÃ©, un mÃ©s, Albert.
+Si no hi som, ens ho dieu que ens hi posarem. Ara que tothom marxa d'X i se'n va a Blue Sky, o com... Estem a Mastodont, aixÃ² sÃ­,
+perÃ² a Blue Sky, no ho sÃ©, ja veurem si hi anem o no. A TikTok no hi som, no sÃ© si hi serem, ganes cap ni una.
 A YouTube, alguna cosa podem veure a YouTube?
-A YouTube tenim coses. Vaig una miqueta tard perquè encara tinc el capítol 39 per penjar, perquè és que no em dóna la vida, tu, no em dóna la vida.
+A YouTube tenim coses. Vaig una miqueta tard perquÃ¨ encara tinc el capÃ­tol 39 per penjar, perquÃ¨ Ã©s que no em dÃ³na la vida, tu, no em dÃ³na la vida.
 Anem fent.
-Tenim pendent de decidir... Bé, de fet, hem decidit abans, el Xavi, que no us proposarem
-de quin article parlarem en l'episodi que farem de lectura crítica d'articles, sinó que el que ell vol i el que jo vull els farem tots dos.
-Fantàstic, molt bé, Albert.
-Llavors ja mirarem com ho fem, perquè potser aquest el fem en públic. En públic vull dir que hi participeu els oients i això.
-En públic i en directe.
-També, mira, per què no, què collons?
-Alguna cosa se'ns acudirà. Aquest sí que s'allargarà, ja t'ho asseguro.
-Molt bé, Albert.
+Tenim pendent de decidir... BÃ©, de fet, hem decidit abans, el Xavi, que no us proposarem
+de quin article parlarem en l'episodi que farem de lectura crÃ­tica d'articles, sinÃ³ que el que ell vol i el que jo vull els farem tots dos.
+FantÃ stic, molt bÃ©, Albert.
+Llavors ja mirarem com ho fem, perquÃ¨ potser aquest el fem en pÃºblic. En pÃºblic vull dir que hi participeu els oients i aixÃ².
+En pÃºblic i en directe.
+TambÃ©, mira, per quÃ¨ no, quÃ¨ collons?
+Alguna cosa se'ns acudirÃ . Aquest sÃ­ que s'allargarÃ , ja t'ho asseguro.
+Molt bÃ©, Albert.
 Volia dir una cosa del canal Telegram, ja hem passat dels 112 usuaris, ara ja som 115 o 116.
-Dels 112, un número interessant per nosaltres, ja l'hem passat. Faltes tu, que ens escoltes i no t'has subscrit encara al canal de Telegram.
-Doncs va, fins al següent episodi, tothom. Moltes gràcies.
+Dels 112, un nÃºmero interessant per nosaltres, ja l'hem passat. Faltes tu, que ens escoltes i no t'has subscrit encara al canal de Telegram.
+Doncs va, fins al segÃ¼ent episodi, tothom. Moltes grÃ cies.
 Ens veiem el mes vinent.
-Per cert, necessitaré ulleres, no sé si ho havia dit, que m'estic fotent vell i necessito ulleres.
+Per cert, necessitarÃ© ulleres, no sÃ© si ho havia dit, que m'estic fotent vell i necessito ulleres.

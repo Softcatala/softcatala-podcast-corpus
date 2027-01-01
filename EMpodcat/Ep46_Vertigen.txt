@@ -1,368 +1,368 @@
-EMPodCat, al pòdcast d'Urgències i Emergències Mèdiques en català.
-Hola, benvingudes a un nou episodi de l'EMPodCat. Si no ens hem descomptat, aquest és el número 46 de la quarta temporada.
-Com sempre som els dos perpetradors habituals. A l'Empordà tenim en Xavi Basurto. Hola, bon dia, Xavi.
-Hola, bon dia, què tal? Com estem?
-Xavi Basurto, @urgemcat a totes les xarxes... bé, ja ens heu sentit les altres vegades. Jo soc l'Albert Homs, @emermedpirineus.
-I avui anem de pressa perquè, a part del nostre rotllo habitual, hem portat un convidat per explicar-nos un tema que potser no és molt sexi, però sí que és rellevant i que és important.
-Us el presento, és en Jose Luís Vallbé, és metge de família al CAP de la Florida de l'Hospitalet, i és també investigador de l'Institut d'Investigació d'Atenció Primària Jordi Gol.
-Ho he dit bé això, Jose Luís?
+EMPodCat, al pÃ²dcast d'UrgÃ¨ncies i EmergÃ¨ncies MÃ¨diques en catalÃ .
+Hola, benvingudes a un nou episodi de l'EMPodCat. Si no ens hem descomptat, aquest Ã©s el nÃºmero 46 de la quarta temporada.
+Com sempre som els dos perpetradors habituals. A l'EmpordÃ  tenim en Xavi Basurto. Hola, bon dia, Xavi.
+Hola, bon dia, quÃ¨ tal? Com estem?
+Xavi Basurto, @urgemcat a totes les xarxes... bÃ©, ja ens heu sentit les altres vegades. Jo soc l'Albert Homs, @emermedpirineus.
+I avui anem de pressa perquÃ¨, a part del nostre rotllo habitual, hem portat un convidat per explicar-nos un tema que potser no Ã©s molt sexi, perÃ² sÃ­ que Ã©s rellevant i que Ã©s important.
+Us el presento, Ã©s en Jose LuÃ­s VallbÃ©, Ã©s metge de famÃ­lia al CAP de la Florida de l'Hospitalet, i Ã©s tambÃ© investigador de l'Institut d'InvestigaciÃ³ d'AtenciÃ³ PrimÃ ria Jordi Gol.
+Ho he dit bÃ© aixÃ², Jose LuÃ­s?
 Perfecte. Ho has dit perfecte.
-Molt bé. I l'hem portat aquí perquè el vaig descobrir escoltant el pòdcast del Col·legi de Metges de Barcelona,
-i aquí on l'escolteu, en Josep Lluís és expert o té molt interès i ha investigat en el tema del vertigen.
-I bé, l'hem portat perquè ens expliqui això del vertigen. No sé, Josep Lluís, si vols començar ja i t'anem interrompent.
-Bé, tots els que visitem malalts de primària o d'urgències, sabem que veiem molts pacients que consulten amb mareig com a símptoma principal.
-De fet, hi ha un 5% de pacients a primària que consulten per mareig com a símptoma principal, i un 3% de les urgències hospitalàries també per mareig com a símptoma principal.
-El mareig és una simptomatologia rara, inespecífica, que no ens agrada als metges perquè els pacients poden tenir mil coses i algunes greus.
-Mareig, com tothom més o menys sap, ve de mar. O sigui que és la sensació desagradable que un té quan està en un vaixell, per exemple, o quan està en un cotxe i es mareja, no?
-I és una sensació de manca d'equilibri, moltes vegades també de nàusees, a vegades vòmits, per tant, molt desagradable.
-Més de la meitat de pacients que consulten per mareig com a símptoma principal tenen vertigen. Com definim el vertigen? El vertigen el definim com una sensació falsa del moviment.
-Normalment, la gent explica que les coses donen voltes al seu voltant o que ells mateixos roden. És una sensació falsa de moviment, com diem.
-I dintre del vertigen, la causa més freqüent, i que aplega més de la meitat de pacients que consulten per vertigen, és el vertigen posicional paroxístic benigne.
-Aquest és un tema que vaig descobrir amb un curs autoadministrat que vam fer al nostre equip sobre motius d'urgències en un moment donat de la nostra vida.
-Allà vaig descobrir la manera de diagnosticar el vertigen posicional, que és amb maniobres de provocació del nistagme.
-Vaig descobrir, per tant, que el nistagme existia, perquè l'havíem estudiat tots, però no es veu gaire sovint a la clínica. Però en aquell moment vaig aprendre a fer-lo sorgir.
-I, per tant, també vaig aprendre una altra cosa, que és que aquests pacients que tenien vertigen,
-que jo tampoc pensava que fos tant majoritària la presència d'aquesta malaltia en els pacients que tenen vertigen en general,
-doncs, tenia un tractament que era molt senzill, que ficant-te un vídeo de YouTube podies aprendre com fer-la.
-I la sorpresa meva és que en aquest cas l'evidència científica quadra perfectament amb la pràctica diària,
-perquè aquests pacients la major part es curen d'una manera immediata, com a molt 24-48 hores, el vertigen desapareix.
-Jo això ho he vist una sola vegada, de tots els metges amb qui he treballat només n'hi ha hagut un que li he vist fer,
-i va ser tan espectacular que vaig pensar: això és la urgència pura. Que arriba la gent feta un nyap, els hi fas màgia i surten arreglats.
-I surten curats. A vegades surten curats de la consulta, que ja això ja és espectacular. Si no, normalment milloren amb 24-48 hores.
-O sigui, que és una millora molt ràpida, molt efectiva, amb molt poc risc i molts pocs efectes adversos,
-algun pacient si ho fas molt bruscament pot tenir un vertigen més fort i vomitar o posar-se amb una reacció vagal molt important, però vaja, molt estrany. Jo porto molts anys fent-ho i he tingut molts pocs ensurts.
-Per tant, té molt poc risc, té molt benefici, perquè amb una maniobra d'Epley... La major part de pacients que tenen vertigen posicional tenen el vertigen que afecta el canal posterior.
-I el canal posterior s'explora amb la maniobra de Dix-Hallpike, que tothom més o menys coneix, si no per Internet hi ha molts vídeos.
-I aquesta fa el diagnòstic i després una molt semblant, que pràcticament pot ser continuació d'aquesta, és la d'Epley. I aquí curem amb una sola visita el 70% de pacients i amb dues visites el 90%.
-Per tant, estem curant a moltíssima gent sense medicació i sense proves diagnòstiques.
-Déu-n'hi-do, eh? 90% i sense medicació, els laboratoris no estaran contents.
-No, però bé, això és el seu problema. No ens guanyem la vida explicant temes de vertigen, això també t'ho dic.
-Per tant, es recupera moltíssima gent.
-Clar, el problema del vertigen posicional paroxístic benigne és que té aquest cognom últim de benigne.
-La qual cosa s'entén, vosaltres que feu urgències estareu d'acord que és benigne perquè, clar, no és un ictus, no és un tumor cerebral, no és una esclerosi múltiple, clar,
-és benigne si ho comparem amb aquestes malalties, és molt benigne. Però què passa? Que el fet de ser benigne no vol dir que sigui banal.
-És una malaltia que invalida molt, que molesta molt, que molta gent que l'ha tingut, tres de cada quatre, deixen de fer el que estiguin fent, és a dir, deixen de treballar o deixen de fer les seves activitats diàries.
-I és veritat que molts es van curant sols, de fet, segons les guies de pràctica clínica, als tres mesos la meitat dels pacients s'han recuperat espontàniament,
-però la resta, l'altre 50%, poden anar tenint episodis de vertigen durant setmanes, mesos o anys.
-Això vol dir que jo, per exemple, al nostre equip, molts de nosaltres, hem tingut pacients que han tingut vertigen tots els dies de la seva vida durant 10 anys, per exemple.
-Venir un dia a la consulta i dir-me: "Escolti, és que jo tinc malament les cervicals, no em facis estirar, que jo quan m'estiro a la llitera em marejo perquè tinc mal a les cervicals."
-O "No, jo no vaig mai a la platja perquè quan vaig a la platja em roda tot. Perquè m'estiro i em roda."
-I aleshores, fer tu la maniobra i després de 10 anys, aquella persona que té vertigen tots els dies de la seva vida, al dia següent estar curada.
-Els pacients al·lucinen i els metges que fan servir aquest tipus de maniobres també al·lucinen.
-Jose Luís, una pregunta. Les maniobres aquestes de l'Epley són igual d'efectives faci dos dies que tens aquest vertigen com que faci dos anys?
-Són una mica més efectives quan abans les facis, per això que a vegades hi havien protocols de dir, bé deixo que aquest pacient, el deixo un mes amb medicació, per exemple, i després ja li faré si no millora.
-Que molts milloren espontàniament... No, això és quan abans la facis millor.
-Però ja et dic, nosaltres tenim, no només un cas, tenim molts casos de gent que, després de molts anys de tenir vertigen, fas la maniobra i es curen.
-Pobra gent, eh?, perquè, uf, es passa malament.
-Pensa que això és freqüentíssim. Vosaltres ho sabeu perfectament. Tots els metges que veiem pacients sabem que això és freqüentíssim.
-No només el típic vertigen posicional, sinó que molts vertígens que diem vertigen perifèric, sabem que no és greu, doncs si fas les maniobres són posicionals i es curen. I són curables.
-El que normalment es fa a tot arreu, a Catalunya, però també a tota Espanya, també a tot el món occidental en general,
-jo diria que es fa bastant bé això que feu vosaltres, que és distingir un vertigen perifèric d'un vertigen central.
-Ens podem equivocar, però en general, menys d'un 1% dels vertígens que no tenen cap focalitat neurològica són centrals.
-És a dir, la major part són perifèrics. Per tant, en principi no ens equivoquem gaire amb això.
-Què passa? Que perquè siguin perifèrics no vol dir que no siguin extraordinàriament problemàtics per la persona que ho té. La seva qualitat de vida empitjora brutalment.
-Hi ha casos més lleus i casos més greus, però hi ha gent que li molesta moltíssim. I a més és que la solució és molt senzilla.
-Per tant, nosaltres el que volem és que... hi ha dos tendències a... si mirem la bibliografia, hi ha dos tendències molt importants.
-Una, liderada per gent de primària, nosaltres hem publicat vàries coses, també un grup de Baviera també ha publicat vàries coses de primària,
-dient: "Home, si us plau, aquests pacients tracteu-los a primària, no els deriveu a un especialista otoneuròleg que quan arribi igual han passat no sé quants mesos, sinó que feu-ho a la primera visita del pacient."
-I després hi ha un altre grup americà que està fent el mateix a urgències hospitalàries, dient: "Escolta, no pot ser que aquests pacients vagin donant tombs tota la vida perquè no es tracten a la primera visita."
-O sigui, la idea una mica és que això es tractés en el primer contacte del pacient amb el sistema sanitari.
-I a més a més, si ho fas, encara millores una mica més això que ja dic que fem bé, que és distingir el vertigen central del perifèric.
-Perquè al final tens més informació, perquè saps provocar la maniobra diagnòstica, veus el nistagme perfectament, i per tant et quedes molt tranquil, no?
-Perquè el nostre dubte és el pacient que et ve amb un vertigen, si no tens clar si és central o perifèric, li fas el Dix-Hallpike a veure si és un...
-Mira, primer de tot, és molt important l'anamnesi, com sabeu, eh? En el vertigen és molt important l'anamnesi.
-Primer que sigui vertigen, i que sigui sensació de rotació o de moviment. Després, molt important, si la durada dels episodis.
-Això s'ha d'interrogar molt bé, perquè si és un vertigen continu, que el pacient està tota l'estona amb rodament de cap i tal i qual, aquests són els que hem de vigilar molt que no sigui un vertigen central.
-Pot ser una neuritis vestibular, que és perifèric, però també pot ser un ictus de la fossa posterior i, per tant, aquí s'ha d'anar molt en compte de que no se't passi.
-Normalment, quan és perifèric, hi ha més vegetatisme, el rodament és més evident, el començament a vegades és més brusc, tot i que l'ictus també pot ser de començament brusc.
-Ja dic, molt important que facis una bona exploració neurològica, si no hi ha cap focalitat és molt estrany que sigui central.
-I després hi ha un algorisme molt senzill, que jo faig servir a la consulta quan hi ha dubtes, bé, hi ha dos coses: una és l'algoritme aquest de Standing, que diu: si un pacient no es pot aguantar dret o no pot caminar,
-allò que dius, Romberg positiu. Romberg positiu si et desvies una mica cap a la dreta sempre o cap a l'esquerra sempre, però el pacient no cau, en principi tranquil.
-Ara, un pacient que tanca els ulls i cau a terra, que l'has d'agafar perquè si no cau, vés molt en compte perquè pot ser central.
-Aquest és l'algoritme Standing. Algú que no pot caminar recte, que camina fatal o que té un Romberg molt, molt positiu, aneu en compte que pot ser central.
-Si a més a més té factors de risc cardiovascular, etcètera, doncs més al meu favor.
-Això que comentes, per la detecció de l'ictus, sobretot el personal no mèdic, fem servir aquestes eines, el cas català és el RÀPID, que deriva del FAST americà, no? Del Face, Arm, Speech, Time.
-I alguns intenten afegir, no sé fins a quin punt està demostrat, el BE-FAST. La B de Balance, d'aguantar-se recte, i d'equilibri mentre caminen.
-És que en el RÀPID, aquests de la fossa posterior moltes vegades podrien quedar fora.
-Tot i que quan tu mires el PowerPoint o les guies aquestes del RÀPID, l'equilibri també surt, no? Vosaltres ho coneixeu millor que jo.
-Bàsicament aquesta idea, no? De que si un pacient fos incapaç de caminar, ostres, ves en compte, no?
-O sigui, si té una atàxia brutal, això un vertigen normal no ho fa. Pots estar insegur, saps?
-I el Romberg també, si et desvies una mica cap a un costat, molt bé, però si el pacient cau, aneu en compte perquè pot ser central.
-I després hi ha una maniobra exploratòria, que tampoc fem, o sigui, no fem ni Dix-Hallpike a urgències, ni tampoc fem el test d'impuls cefàlic. I aquest és molt fàcil de fer.
-És una mica més difícil d'interpretar que el Dix-Hallpike. El Dix-Hallpike és molt evident, apareix el nistagme, que a vegades és súper evident i a vegades no tant, però quan aprens a fer-ho, 
-arriba un punt que si t'hi fixes bé, en el moment que el pacient diu que roda tot, tu mires bé l'ull del pacient i ets capaç de, fins i tot els nistagmes més fins, també els veus.
-Doncs, el Dix-Hallpike és fàcil d'interpretar.
-El test d'impuls cefàlic és allò de, el pacient et mira el nas i li vas movent el cap a poc a poc i fas algun moviment més brusc.
-Quan hi ha una afectació perifèrica, aquesta correcció de la mirada fa com una sacada, com un batec, que quan l'has vist alguna vegada, doncs ja aprens a interpretar-lo molt bé.
-I quan trobes això, ja saps que segur, segur que aquell vertigen és perifèric. Normalment serà una neuritis vestibular.
-Això, combinat amb el test de skew, que és tapar l'ull del pacient, que si és un ictus, es produeix una desviació vertical de l'ull que no tapes.
-Això no ho he vist mai jo, però teòricament això és molt característic de vertigen central, d'ictus, concretament.
-I després l'altre, que és quan tu explores el nistagme espontani, i el pacient té un nistagme tant cap a un costat com per l'altre, quan és un vertigen perifèric, normalment el nistagme sempre és cap a un sol costat.
-Si qualsevol d'aquestes coses surt positiva, teòricament és més precoç per la detecció de l'ictus que la pròpia ressonància magnètica feta al mateix moment.
-Però vaja, jo en definitiva em quedaria que si el pacient no té cap focalitat neurològica, pot caminar i pot estar-se dret, que això és coses molt senzilles de fer a urgències, jo crec que es pot estar bastant tranquil.
-Ara, a mi m'agradaria molt que tothom, a més a més, fes aquest punt de quan el pacient no té un vertigen continu, sinó que té un vertigen episòdic, que dura uns segons.
-La típica pregunta és: "Escolti, vostè quan té el vertigen, està millor al llit o prefereix estar millor assegut en una cadira o caminant?"
-El pacient que està millor al llit, quasi segur que no té un vertigen posicional. Quan el pacient que té un vertigen posicional s'estira en el llit, li roda tot.
-Una altra pregunta molt clau és, si es dona la volta al llit, empitjora el vertigen? I gairebé tots els que tenen un vertigen posicional diran que sí, sí, molt, molt, sobretot cap a un costat, a vegades et diuen.
-Aquests casos segur que és un vertigen posicional. I aquí ja fas la maniobra de Dix-Hallpike, el diagnostiques i el cures.
-Penseu que hi ha un estudi fet a una unitat de caigudes de gent gran, i els hi fan a tots el Dix-Hallpike, inclús als que no han tingut mai sensació de vertigen.
+Molt bÃ©. I l'hem portat aquÃ­ perquÃ¨ el vaig descobrir escoltant el pÃ²dcast del ColÂ·legi de Metges de Barcelona,
+i aquÃ­ on l'escolteu, en Josep LluÃ­s Ã©s expert o tÃ© molt interÃ¨s i ha investigat en el tema del vertigen.
+I bÃ©, l'hem portat perquÃ¨ ens expliqui aixÃ² del vertigen. No sÃ©, Josep LluÃ­s, si vols comenÃ§ar ja i t'anem interrompent.
+BÃ©, tots els que visitem malalts de primÃ ria o d'urgÃ¨ncies, sabem que veiem molts pacients que consulten amb mareig com a sÃ­mptoma principal.
+De fet, hi ha un 5% de pacients a primÃ ria que consulten per mareig com a sÃ­mptoma principal, i un 3% de les urgÃ¨ncies hospitalÃ ries tambÃ© per mareig com a sÃ­mptoma principal.
+El mareig Ã©s una simptomatologia rara, inespecÃ­fica, que no ens agrada als metges perquÃ¨ els pacients poden tenir mil coses i algunes greus.
+Mareig, com tothom mÃ©s o menys sap, ve de mar. O sigui que Ã©s la sensaciÃ³ desagradable que un tÃ© quan estÃ  en un vaixell, per exemple, o quan estÃ  en un cotxe i es mareja, no?
+I Ã©s una sensaciÃ³ de manca d'equilibri, moltes vegades tambÃ© de nÃ usees, a vegades vÃ²mits, per tant, molt desagradable.
+MÃ©s de la meitat de pacients que consulten per mareig com a sÃ­mptoma principal tenen vertigen. Com definim el vertigen? El vertigen el definim com una sensaciÃ³ falsa del moviment.
+Normalment, la gent explica que les coses donen voltes al seu voltant o que ells mateixos roden. Ã‰s una sensaciÃ³ falsa de moviment, com diem.
+I dintre del vertigen, la causa mÃ©s freqÃ¼ent, i que aplega mÃ©s de la meitat de pacients que consulten per vertigen, Ã©s el vertigen posicional paroxÃ­stic benigne.
+Aquest Ã©s un tema que vaig descobrir amb un curs autoadministrat que vam fer al nostre equip sobre motius d'urgÃ¨ncies en un moment donat de la nostra vida.
+AllÃ  vaig descobrir la manera de diagnosticar el vertigen posicional, que Ã©s amb maniobres de provocaciÃ³ del nistagme.
+Vaig descobrir, per tant, que el nistagme existia, perquÃ¨ l'havÃ­em estudiat tots, perÃ² no es veu gaire sovint a la clÃ­nica. PerÃ² en aquell moment vaig aprendre a fer-lo sorgir.
+I, per tant, tambÃ© vaig aprendre una altra cosa, que Ã©s que aquests pacients que tenien vertigen,
+que jo tampoc pensava que fos tant majoritÃ ria la presÃ¨ncia d'aquesta malaltia en els pacients que tenen vertigen en general,
+doncs, tenia un tractament que era molt senzill, que ficant-te un vÃ­deo de YouTube podies aprendre com fer-la.
+I la sorpresa meva Ã©s que en aquest cas l'evidÃ¨ncia cientÃ­fica quadra perfectament amb la prÃ ctica diÃ ria,
+perquÃ¨ aquests pacients la major part es curen d'una manera immediata, com a molt 24-48 hores, el vertigen desapareix.
+Jo aixÃ² ho he vist una sola vegada, de tots els metges amb qui he treballat nomÃ©s n'hi ha hagut un que li he vist fer,
+i va ser tan espectacular que vaig pensar: aixÃ² Ã©s la urgÃ¨ncia pura. Que arriba la gent feta un nyap, els hi fas mÃ gia i surten arreglats.
+I surten curats. A vegades surten curats de la consulta, que ja aixÃ² ja Ã©s espectacular. Si no, normalment milloren amb 24-48 hores.
+O sigui, que Ã©s una millora molt rÃ pida, molt efectiva, amb molt poc risc i molts pocs efectes adversos,
+algun pacient si ho fas molt bruscament pot tenir un vertigen mÃ©s fort i vomitar o posar-se amb una reacciÃ³ vagal molt important, perÃ² vaja, molt estrany. Jo porto molts anys fent-ho i he tingut molts pocs ensurts.
+Per tant, tÃ© molt poc risc, tÃ© molt benefici, perquÃ¨ amb una maniobra d'Epley... La major part de pacients que tenen vertigen posicional tenen el vertigen que afecta el canal posterior.
+I el canal posterior s'explora amb la maniobra de Dix-Hallpike, que tothom mÃ©s o menys coneix, si no per Internet hi ha molts vÃ­deos.
+I aquesta fa el diagnÃ²stic i desprÃ©s una molt semblant, que prÃ cticament pot ser continuaciÃ³ d'aquesta, Ã©s la d'Epley. I aquÃ­ curem amb una sola visita el 70% de pacients i amb dues visites el 90%.
+Per tant, estem curant a moltÃ­ssima gent sense medicaciÃ³ i sense proves diagnÃ²stiques.
+DÃ©u-n'hi-do, eh? 90% i sense medicaciÃ³, els laboratoris no estaran contents.
+No, perÃ² bÃ©, aixÃ² Ã©s el seu problema. No ens guanyem la vida explicant temes de vertigen, aixÃ² tambÃ© t'ho dic.
+Per tant, es recupera moltÃ­ssima gent.
+Clar, el problema del vertigen posicional paroxÃ­stic benigne Ã©s que tÃ© aquest cognom Ãºltim de benigne.
+La qual cosa s'entÃ©n, vosaltres que feu urgÃ¨ncies estareu d'acord que Ã©s benigne perquÃ¨, clar, no Ã©s un ictus, no Ã©s un tumor cerebral, no Ã©s una esclerosi mÃºltiple, clar,
+Ã©s benigne si ho comparem amb aquestes malalties, Ã©s molt benigne. PerÃ² quÃ¨ passa? Que el fet de ser benigne no vol dir que sigui banal.
+Ã‰s una malaltia que invalida molt, que molesta molt, que molta gent que l'ha tingut, tres de cada quatre, deixen de fer el que estiguin fent, Ã©s a dir, deixen de treballar o deixen de fer les seves activitats diÃ ries.
+I Ã©s veritat que molts es van curant sols, de fet, segons les guies de prÃ ctica clÃ­nica, als tres mesos la meitat dels pacients s'han recuperat espontÃ niament,
+perÃ² la resta, l'altre 50%, poden anar tenint episodis de vertigen durant setmanes, mesos o anys.
+AixÃ² vol dir que jo, per exemple, al nostre equip, molts de nosaltres, hem tingut pacients que han tingut vertigen tots els dies de la seva vida durant 10 anys, per exemple.
+Venir un dia a la consulta i dir-me: "Escolti, Ã©s que jo tinc malament les cervicals, no em facis estirar, que jo quan m'estiro a la llitera em marejo perquÃ¨ tinc mal a les cervicals."
+O "No, jo no vaig mai a la platja perquÃ¨ quan vaig a la platja em roda tot. PerquÃ¨ m'estiro i em roda."
+I aleshores, fer tu la maniobra i desprÃ©s de 10 anys, aquella persona que tÃ© vertigen tots els dies de la seva vida, al dia segÃ¼ent estar curada.
+Els pacients alÂ·lucinen i els metges que fan servir aquest tipus de maniobres tambÃ© alÂ·lucinen.
+Jose LuÃ­s, una pregunta. Les maniobres aquestes de l'Epley sÃ³n igual d'efectives faci dos dies que tens aquest vertigen com que faci dos anys?
+SÃ³n una mica mÃ©s efectives quan abans les facis, per aixÃ² que a vegades hi havien protocols de dir, bÃ© deixo que aquest pacient, el deixo un mes amb medicaciÃ³, per exemple, i desprÃ©s ja li farÃ© si no millora.
+Que molts milloren espontÃ niament... No, aixÃ² Ã©s quan abans la facis millor.
+PerÃ² ja et dic, nosaltres tenim, no nomÃ©s un cas, tenim molts casos de gent que, desprÃ©s de molts anys de tenir vertigen, fas la maniobra i es curen.
+Pobra gent, eh?, perquÃ¨, uf, es passa malament.
+Pensa que aixÃ² Ã©s freqÃ¼entÃ­ssim. Vosaltres ho sabeu perfectament. Tots els metges que veiem pacients sabem que aixÃ² Ã©s freqÃ¼entÃ­ssim.
+No nomÃ©s el tÃ­pic vertigen posicional, sinÃ³ que molts vertÃ­gens que diem vertigen perifÃ¨ric, sabem que no Ã©s greu, doncs si fas les maniobres sÃ³n posicionals i es curen. I sÃ³n curables.
+El que normalment es fa a tot arreu, a Catalunya, perÃ² tambÃ© a tota Espanya, tambÃ© a tot el mÃ³n occidental en general,
+jo diria que es fa bastant bÃ© aixÃ² que feu vosaltres, que Ã©s distingir un vertigen perifÃ¨ric d'un vertigen central.
+Ens podem equivocar, perÃ² en general, menys d'un 1% dels vertÃ­gens que no tenen cap focalitat neurolÃ²gica sÃ³n centrals.
+Ã‰s a dir, la major part sÃ³n perifÃ¨rics. Per tant, en principi no ens equivoquem gaire amb aixÃ².
+QuÃ¨ passa? Que perquÃ¨ siguin perifÃ¨rics no vol dir que no siguin extraordinÃ riament problemÃ tics per la persona que ho tÃ©. La seva qualitat de vida empitjora brutalment.
+Hi ha casos mÃ©s lleus i casos mÃ©s greus, perÃ² hi ha gent que li molesta moltÃ­ssim. I a mÃ©s Ã©s que la soluciÃ³ Ã©s molt senzilla.
+Per tant, nosaltres el que volem Ã©s que... hi ha dos tendÃ¨ncies a... si mirem la bibliografia, hi ha dos tendÃ¨ncies molt importants.
+Una, liderada per gent de primÃ ria, nosaltres hem publicat vÃ ries coses, tambÃ© un grup de Baviera tambÃ© ha publicat vÃ ries coses de primÃ ria,
+dient: "Home, si us plau, aquests pacients tracteu-los a primÃ ria, no els deriveu a un especialista otoneurÃ²leg que quan arribi igual han passat no sÃ© quants mesos, sinÃ³ que feu-ho a la primera visita del pacient."
+I desprÃ©s hi ha un altre grup americÃ  que estÃ  fent el mateix a urgÃ¨ncies hospitalÃ ries, dient: "Escolta, no pot ser que aquests pacients vagin donant tombs tota la vida perquÃ¨ no es tracten a la primera visita."
+O sigui, la idea una mica Ã©s que aixÃ² es tractÃ©s en el primer contacte del pacient amb el sistema sanitari.
+I a mÃ©s a mÃ©s, si ho fas, encara millores una mica mÃ©s aixÃ² que ja dic que fem bÃ©, que Ã©s distingir el vertigen central del perifÃ¨ric.
+PerquÃ¨ al final tens mÃ©s informaciÃ³, perquÃ¨ saps provocar la maniobra diagnÃ²stica, veus el nistagme perfectament, i per tant et quedes molt tranquil, no?
+PerquÃ¨ el nostre dubte Ã©s el pacient que et ve amb un vertigen, si no tens clar si Ã©s central o perifÃ¨ric, li fas el Dix-Hallpike a veure si Ã©s un...
+Mira, primer de tot, Ã©s molt important l'anamnesi, com sabeu, eh? En el vertigen Ã©s molt important l'anamnesi.
+Primer que sigui vertigen, i que sigui sensaciÃ³ de rotaciÃ³ o de moviment. DesprÃ©s, molt important, si la durada dels episodis.
+AixÃ² s'ha d'interrogar molt bÃ©, perquÃ¨ si Ã©s un vertigen continu, que el pacient estÃ  tota l'estona amb rodament de cap i tal i qual, aquests sÃ³n els que hem de vigilar molt que no sigui un vertigen central.
+Pot ser una neuritis vestibular, que Ã©s perifÃ¨ric, perÃ² tambÃ© pot ser un ictus de la fossa posterior i, per tant, aquÃ­ s'ha d'anar molt en compte de que no se't passi.
+Normalment, quan Ã©s perifÃ¨ric, hi ha mÃ©s vegetatisme, el rodament Ã©s mÃ©s evident, el comenÃ§ament a vegades Ã©s mÃ©s brusc, tot i que l'ictus tambÃ© pot ser de comenÃ§ament brusc.
+Ja dic, molt important que facis una bona exploraciÃ³ neurolÃ²gica, si no hi ha cap focalitat Ã©s molt estrany que sigui central.
+I desprÃ©s hi ha un algorisme molt senzill, que jo faig servir a la consulta quan hi ha dubtes, bÃ©, hi ha dos coses: una Ã©s l'algoritme aquest de Standing, que diu: si un pacient no es pot aguantar dret o no pot caminar,
+allÃ² que dius, Romberg positiu. Romberg positiu si et desvies una mica cap a la dreta sempre o cap a l'esquerra sempre, perÃ² el pacient no cau, en principi tranquil.
+Ara, un pacient que tanca els ulls i cau a terra, que l'has d'agafar perquÃ¨ si no cau, vÃ©s molt en compte perquÃ¨ pot ser central.
+Aquest Ã©s l'algoritme Standing. AlgÃº que no pot caminar recte, que camina fatal o que tÃ© un Romberg molt, molt positiu, aneu en compte que pot ser central.
+Si a mÃ©s a mÃ©s tÃ© factors de risc cardiovascular, etcÃ¨tera, doncs mÃ©s al meu favor.
+AixÃ² que comentes, per la detecciÃ³ de l'ictus, sobretot el personal no mÃ¨dic, fem servir aquestes eines, el cas catalÃ  Ã©s el RÃ€PID, que deriva del FAST americÃ , no? Del Face, Arm, Speech, Time.
+I alguns intenten afegir, no sÃ© fins a quin punt estÃ  demostrat, el BE-FAST. La B de Balance, d'aguantar-se recte, i d'equilibri mentre caminen.
+Ã‰s que en el RÃ€PID, aquests de la fossa posterior moltes vegades podrien quedar fora.
+Tot i que quan tu mires el PowerPoint o les guies aquestes del RÃ€PID, l'equilibri tambÃ© surt, no? Vosaltres ho coneixeu millor que jo.
+BÃ sicament aquesta idea, no? De que si un pacient fos incapaÃ§ de caminar, ostres, ves en compte, no?
+O sigui, si tÃ© una atÃ xia brutal, aixÃ² un vertigen normal no ho fa. Pots estar insegur, saps?
+I el Romberg tambÃ©, si et desvies una mica cap a un costat, molt bÃ©, perÃ² si el pacient cau, aneu en compte perquÃ¨ pot ser central.
+I desprÃ©s hi ha una maniobra exploratÃ²ria, que tampoc fem, o sigui, no fem ni Dix-Hallpike a urgÃ¨ncies, ni tampoc fem el test d'impuls cefÃ lic. I aquest Ã©s molt fÃ cil de fer.
+Ã‰s una mica mÃ©s difÃ­cil d'interpretar que el Dix-Hallpike. El Dix-Hallpike Ã©s molt evident, apareix el nistagme, que a vegades Ã©s sÃºper evident i a vegades no tant, perÃ² quan aprens a fer-ho, 
+arriba un punt que si t'hi fixes bÃ©, en el moment que el pacient diu que roda tot, tu mires bÃ© l'ull del pacient i ets capaÃ§ de, fins i tot els nistagmes mÃ©s fins, tambÃ© els veus.
+Doncs, el Dix-Hallpike Ã©s fÃ cil d'interpretar.
+El test d'impuls cefÃ lic Ã©s allÃ² de, el pacient et mira el nas i li vas movent el cap a poc a poc i fas algun moviment mÃ©s brusc.
+Quan hi ha una afectaciÃ³ perifÃ¨rica, aquesta correcciÃ³ de la mirada fa com una sacada, com un batec, que quan l'has vist alguna vegada, doncs ja aprens a interpretar-lo molt bÃ©.
+I quan trobes aixÃ², ja saps que segur, segur que aquell vertigen Ã©s perifÃ¨ric. Normalment serÃ  una neuritis vestibular.
+AixÃ², combinat amb el test de skew, que Ã©s tapar l'ull del pacient, que si Ã©s un ictus, es produeix una desviaciÃ³ vertical de l'ull que no tapes.
+AixÃ² no ho he vist mai jo, perÃ² teÃ²ricament aixÃ² Ã©s molt caracterÃ­stic de vertigen central, d'ictus, concretament.
+I desprÃ©s l'altre, que Ã©s quan tu explores el nistagme espontani, i el pacient tÃ© un nistagme tant cap a un costat com per l'altre, quan Ã©s un vertigen perifÃ¨ric, normalment el nistagme sempre Ã©s cap a un sol costat.
+Si qualsevol d'aquestes coses surt positiva, teÃ²ricament Ã©s mÃ©s precoÃ§ per la detecciÃ³ de l'ictus que la prÃ²pia ressonÃ ncia magnÃ¨tica feta al mateix moment.
+PerÃ² vaja, jo en definitiva em quedaria que si el pacient no tÃ© cap focalitat neurolÃ²gica, pot caminar i pot estar-se dret, que aixÃ² Ã©s coses molt senzilles de fer a urgÃ¨ncies, jo crec que es pot estar bastant tranquil.
+Ara, a mi m'agradaria molt que tothom, a mÃ©s a mÃ©s, fes aquest punt de quan el pacient no tÃ© un vertigen continu, sinÃ³ que tÃ© un vertigen episÃ²dic, que dura uns segons.
+La tÃ­pica pregunta Ã©s: "Escolti, vostÃ¨ quan tÃ© el vertigen, estÃ  millor al llit o prefereix estar millor assegut en una cadira o caminant?"
+El pacient que estÃ  millor al llit, quasi segur que no tÃ© un vertigen posicional. Quan el pacient que tÃ© un vertigen posicional s'estira en el llit, li roda tot.
+Una altra pregunta molt clau Ã©s, si es dona la volta al llit, empitjora el vertigen? I gairebÃ© tots els que tenen un vertigen posicional diran que sÃ­, sÃ­, molt, molt, sobretot cap a un costat, a vegades et diuen.
+Aquests casos segur que Ã©s un vertigen posicional. I aquÃ­ ja fas la maniobra de Dix-Hallpike, el diagnostiques i el cures.
+Penseu que hi ha un estudi fet a una unitat de caigudes de gent gran, i els hi fan a tots el Dix-Hallpike, inclÃºs als que no han tingut mai sensaciÃ³ de vertigen.
 Doncs un de cada quatre surt un Dix-Hallpike positiu, els hi fan l'Epley, els curen i aconsegueixen disminuir la llista d'espera d'aquella unitat de caigudes en un 25%.
-És a dir, que realment, fins i tot en gent gran, que a més a més és molt més freqüent, perquè pràcticament hi ha un 10% de majors de 80 anys que tenen vertigen posicional.
-I l'expressió a vegades no és tan típica com la gent adulta normal, o sigui, no gran, doncs explorar això, diguem, millora molt la qualitat de vida de la gent i evita moltes caigudes en gent gran.
-Aquí parlem molt de la maniobra de Dix-Hallpike, aquesta, i després parlarem de la Epley, suposo. Podríem descriure una miqueta com funciona aquesta maniobra?
-L'ideal és veure-ho en vídeo i a les notes de l'episodi, evidentment, posarem els enllaços als vídeos. Aquí el doctor Vallbé també en té algun de seu que fa la demostració.
-Però bé, vejam si ho podem explicar, a veure si s'entén.
-És molt senzill, en realitat. El que passa és que efectivament, si no ho veus en un vídeo costa molt, per molt que ho intentis descriure, però bé.
-La maniobra de Dix-Hallpike el que explora és el canal posterior, que és el 85% dels casos. Després hi ha altres dos maniobres que exploren els altres dos canals.
-Però jo crec que si un es familiaritza amb el Dix-Hallpike ja té molt de guanyat perquè ja dic, és un 85% dels casos.
-Simplement has de posar el pacient a la llitera, el més difícil és calcular la distància entre l'esquena del pacient i el final de la llitera, perquè has d'estirar el pacient de forma que es produeix una hiperextensió del coll de 20 graus.
-És a dir, agafes el pacient, que està assegut a la llitera, amb els peus posats a la llitera de forma longitudinal.
-I li demanes que sobretot no tanqui els ulls, perquè la tendència natural de la persona quan experimenta el vertigen és tancar els ulls, que no tanqui els ulls, li gires el cap uns 45 graus cap a l'esquerra, per exemple, i l'estires a la llitera.
-Teòricament, la exploració de Dix-Hallpike s'ha de fer d'una manera relativament brusca, en 2 segons.
-Però l'experiència, com que nosaltres veiem molta gent gran, ens hem acostumat a fer-ho relativament a poc a poc.
-I la veritat és que la major part de vegades surt positiva igualment, no cal fer-ho tan bruscament com teòricament s'hauria de fer.
-O sigui, que tu estires el pacient tranquil·lament, li fas la hiperextensió del coll, llavors li preguntes quina sensació té o si es mareja.
-És molt important, perquè a vegades al principi ens equivocàvem perquè la donàvem per negativa de seguida, hi ha un període de latència, que a vegades es pot allargar uns quants segons, a vegades fins a 10 segons, o més, fins i tot.
-O sigui, teòricament has d'estar com entre 20 i 30 segons amb el pacient estirat en aquesta posició, i si no apareix cap mareig i cap nistagme, doncs la maniobra és negativa cap al costat esquerre.
-Aleshores tornes a seure el pacient. Quan seuen, normalment noten el vertigen, no molt fort, però normalment el noten.
-Teòricament podries observar un nistagme, però en aquest jo no m'hi fixo, aleshores li faig girar el cap 45 graus cap a l'altre costat, cap a la dreta i tornes a estirar el pacient.
- I tornes a preguntar-li. Deixes passar uns 30 segons i normalment, al cap de 2, 3, 4, 5, 10 segons, el pacient comença a dir, "Ai, sí, sí, sí, ara, ara, ara em marejo, ara em marejo".
-I llavors tu t'has de fixar i veus que comença el nistagme. Si és un nistagme molt evident, que és la majoria, no tens cap dubte.
-Molt important en aquest moment, que quan l'ull comença a bategar més a poc a poc, dir-li al pacient, "Ara ja se li comença a passar, a que sí?"
-Perquè el pacient es tranquil·litza moltíssim.
-És molt important que el pacient estigui tranquil, abans de fer-ho també ja has d'explicar molt bé el que li has de fer i que notarà la sensació de vertigen, perquè si no s'espanten molt i llavors tenen molta més reacció vagal.
-Si els hi expliques molt, si quan ja comencen a baixar el moviment, tu li dius, "Ja està millor, oi?" El pacient veu que controles, es tranquil·litzen molt i tota la sensació normalment no dura més de 20-30 segons. Normalment molt menys.
-Per tant, no és una prova que sigui...jo en tota la meva vida, que porto des de 2009 fent això, doncs potser m'han vomitat un o dos pacients o tres, no sé, algú ha cridat també.
-Però no passa, no passa absolutament res, eh? No, no ho toleren malament.
-I després, a l'Epley, el que has de fer és, quan tens el costat positiu, que el costat positiu és aquell en el qual el pacient ha tingut la simptomatologia més forta
-i el nistagme més evident, normalment el nistagme apareix només en un costat, però en tot cas, si no és així, sempre hi ha un costat molt més fort que l'altre.
-Llavors has d'agafar com a patològic el costat que està el nistagme més fort i ja fas l'Epley, que l'Epley al final és anar girant el cap,
- cada 30 segons, vas mantenint la primera posició del Dix-Hallpike que ha provocat la simptomatologia, gires 90 graus, només el cap,
-i després, com que no som la nena de l'exorcista i no pots girar més el cap, has de girar el cos, 90 graus més, de forma que el pacient mirarà a terra, 30 segons més i ja li dius que segui.
-Normalment, el pacient té la simptomatologia en la primera posició i algunes vegades també en la tercera, en la que miren cap a terra.
-Que diuen que això, en principi, és un signe de bon pronòstic, però bé, això no ho tinc jo tan clar, però bé, això ho diu la bibliografia.
-Aleshores, el que faig sempre és que els truco als 48 o 72 hores a veure com ha anat. La major part estan bé i estan molt contents. Si no han millorat, pot ser que tinguin algun altre canal a part del posterior.
-Aleshores jo me'ls torno a citar, torno a fer el Dix-Hallpike, si torna a sortir positiu, el torno a tractar, però en aquesta segona visita jo sí que exploro els altres dos canals.
-És veritat que això hi ha algun vídeo d'algun dels Popes del vertigen que diu, home, no no t'aficionis a fer els altres canals si no domines molt bé el canal posterior.
-Però vaja, en tot cas, hi ha uns criteris de derivació molt clars també. Clar, si un pacient no millora després d'una tercera maniobra de Epley, l'has de derivar.
-Si un pacient fa un nistagme que no s'esgota, per exemple, després d'un minut, també l'has de derivar.
-Moltes vegades no té res important, però segurament tindrà uns otòlits adherits a la cúpula, però en tot cas, és millor derivar en aquests casos.
-I després també, altres criteris de derivació, per exemple, que aparegui un nistagme molt estrany.
-Això crea una mica de confusió perquè el nistagme que has de derivar és el nistagme vertical pur. Que no és el mateix que l'horitzonto-rotatori que acostumem a veure.
-I a vegades es confon, la gent es pensa que és vertical, perquè veu les voltes que donen alguns nistagmes i es pensen que són verticals. Això ho dic perquè és un criteri de derivació, però en general tampoc ens trobem gairebé mai.
-Després també dir que la maniobra d'Epley, és molt important, això sí que és important, té unes certes contraindicacions. Molt poques, però les té.
-Una contraindicació seria l'obesitat mòrbida, tot i que jo la veritat és que ho he fet a vegades amb més compte. Però vaja, és una possible contraindicació perquè és difícil de fer-ho amb aquests pacients.
-Després també el síndrome de Down perquè tenen una anatomia del coll que pot donar algun problema. I després també l'estenosi de canal cervical molt severa.
-Tot i que jo, en aquest cas, amb pacients amb severa afectació cervical, d'artrosis, hèrnies discals i tot això, 
-si ho fas així com ho faig jo, que ho faig amb compte, amb cuidado i tal, i fas i primer provo una mica si al hiperestendre el coll tenen alguna molèstia, doncs jo aquesta contraindicació la considero relativa.
-Ara, si algú té un artritis reumatoide amb una luxació atlantoaxoidea, no sé què, clar, en aquests casos s'ha d'anar en compte i potser no fer-ho, no?
+Ã‰s a dir, que realment, fins i tot en gent gran, que a mÃ©s a mÃ©s Ã©s molt mÃ©s freqÃ¼ent, perquÃ¨ prÃ cticament hi ha un 10% de majors de 80 anys que tenen vertigen posicional.
+I l'expressiÃ³ a vegades no Ã©s tan tÃ­pica com la gent adulta normal, o sigui, no gran, doncs explorar aixÃ², diguem, millora molt la qualitat de vida de la gent i evita moltes caigudes en gent gran.
+AquÃ­ parlem molt de la maniobra de Dix-Hallpike, aquesta, i desprÃ©s parlarem de la Epley, suposo. PodrÃ­em descriure una miqueta com funciona aquesta maniobra?
+L'ideal Ã©s veure-ho en vÃ­deo i a les notes de l'episodi, evidentment, posarem els enllaÃ§os als vÃ­deos. AquÃ­ el doctor VallbÃ© tambÃ© en tÃ© algun de seu que fa la demostraciÃ³.
+PerÃ² bÃ©, vejam si ho podem explicar, a veure si s'entÃ©n.
+Ã‰s molt senzill, en realitat. El que passa Ã©s que efectivament, si no ho veus en un vÃ­deo costa molt, per molt que ho intentis descriure, perÃ² bÃ©.
+La maniobra de Dix-Hallpike el que explora Ã©s el canal posterior, que Ã©s el 85% dels casos. DesprÃ©s hi ha altres dos maniobres que exploren els altres dos canals.
+PerÃ² jo crec que si un es familiaritza amb el Dix-Hallpike ja tÃ© molt de guanyat perquÃ¨ ja dic, Ã©s un 85% dels casos.
+Simplement has de posar el pacient a la llitera, el mÃ©s difÃ­cil Ã©s calcular la distÃ ncia entre l'esquena del pacient i el final de la llitera, perquÃ¨ has d'estirar el pacient de forma que es produeix una hiperextensiÃ³ del coll de 20 graus.
+Ã‰s a dir, agafes el pacient, que estÃ  assegut a la llitera, amb els peus posats a la llitera de forma longitudinal.
+I li demanes que sobretot no tanqui els ulls, perquÃ¨ la tendÃ¨ncia natural de la persona quan experimenta el vertigen Ã©s tancar els ulls, que no tanqui els ulls, li gires el cap uns 45 graus cap a l'esquerra, per exemple, i l'estires a la llitera.
+TeÃ²ricament, la exploraciÃ³ de Dix-Hallpike s'ha de fer d'una manera relativament brusca, en 2 segons.
+PerÃ² l'experiÃ¨ncia, com que nosaltres veiem molta gent gran, ens hem acostumat a fer-ho relativament a poc a poc.
+I la veritat Ã©s que la major part de vegades surt positiva igualment, no cal fer-ho tan bruscament com teÃ²ricament s'hauria de fer.
+O sigui, que tu estires el pacient tranquilÂ·lament, li fas la hiperextensiÃ³ del coll, llavors li preguntes quina sensaciÃ³ tÃ© o si es mareja.
+Ã‰s molt important, perquÃ¨ a vegades al principi ens equivocÃ vem perquÃ¨ la donÃ vem per negativa de seguida, hi ha un perÃ­ode de latÃ¨ncia, que a vegades es pot allargar uns quants segons, a vegades fins a 10 segons, o mÃ©s, fins i tot.
+O sigui, teÃ²ricament has d'estar com entre 20 i 30 segons amb el pacient estirat en aquesta posiciÃ³, i si no apareix cap mareig i cap nistagme, doncs la maniobra Ã©s negativa cap al costat esquerre.
+Aleshores tornes a seure el pacient. Quan seuen, normalment noten el vertigen, no molt fort, perÃ² normalment el noten.
+TeÃ²ricament podries observar un nistagme, perÃ² en aquest jo no m'hi fixo, aleshores li faig girar el cap 45 graus cap a l'altre costat, cap a la dreta i tornes a estirar el pacient.
+ I tornes a preguntar-li. Deixes passar uns 30 segons i normalment, al cap de 2, 3, 4, 5, 10 segons, el pacient comenÃ§a a dir, "Ai, sÃ­, sÃ­, sÃ­, ara, ara, ara em marejo, ara em marejo".
+I llavors tu t'has de fixar i veus que comenÃ§a el nistagme. Si Ã©s un nistagme molt evident, que Ã©s la majoria, no tens cap dubte.
+Molt important en aquest moment, que quan l'ull comenÃ§a a bategar mÃ©s a poc a poc, dir-li al pacient, "Ara ja se li comenÃ§a a passar, a que sÃ­?"
+PerquÃ¨ el pacient es tranquilÂ·litza moltÃ­ssim.
+Ã‰s molt important que el pacient estigui tranquil, abans de fer-ho tambÃ© ja has d'explicar molt bÃ© el que li has de fer i que notarÃ  la sensaciÃ³ de vertigen, perquÃ¨ si no s'espanten molt i llavors tenen molta mÃ©s reacciÃ³ vagal.
+Si els hi expliques molt, si quan ja comencen a baixar el moviment, tu li dius, "Ja estÃ  millor, oi?" El pacient veu que controles, es tranquilÂ·litzen molt i tota la sensaciÃ³ normalment no dura mÃ©s de 20-30 segons. Normalment molt menys.
+Per tant, no Ã©s una prova que sigui...jo en tota la meva vida, que porto des de 2009 fent aixÃ², doncs potser m'han vomitat un o dos pacients o tres, no sÃ©, algÃº ha cridat tambÃ©.
+PerÃ² no passa, no passa absolutament res, eh? No, no ho toleren malament.
+I desprÃ©s, a l'Epley, el que has de fer Ã©s, quan tens el costat positiu, que el costat positiu Ã©s aquell en el qual el pacient ha tingut la simptomatologia mÃ©s forta
+i el nistagme mÃ©s evident, normalment el nistagme apareix nomÃ©s en un costat, perÃ² en tot cas, si no Ã©s aixÃ­, sempre hi ha un costat molt mÃ©s fort que l'altre.
+Llavors has d'agafar com a patolÃ²gic el costat que estÃ  el nistagme mÃ©s fort i ja fas l'Epley, que l'Epley al final Ã©s anar girant el cap,
+ cada 30 segons, vas mantenint la primera posiciÃ³ del Dix-Hallpike que ha provocat la simptomatologia, gires 90 graus, nomÃ©s el cap,
+i desprÃ©s, com que no som la nena de l'exorcista i no pots girar mÃ©s el cap, has de girar el cos, 90 graus mÃ©s, de forma que el pacient mirarÃ  a terra, 30 segons mÃ©s i ja li dius que segui.
+Normalment, el pacient tÃ© la simptomatologia en la primera posiciÃ³ i algunes vegades tambÃ© en la tercera, en la que miren cap a terra.
+Que diuen que aixÃ², en principi, Ã©s un signe de bon pronÃ²stic, perÃ² bÃ©, aixÃ² no ho tinc jo tan clar, perÃ² bÃ©, aixÃ² ho diu la bibliografia.
+Aleshores, el que faig sempre Ã©s que els truco als 48 o 72 hores a veure com ha anat. La major part estan bÃ© i estan molt contents. Si no han millorat, pot ser que tinguin algun altre canal a part del posterior.
+Aleshores jo me'ls torno a citar, torno a fer el Dix-Hallpike, si torna a sortir positiu, el torno a tractar, perÃ² en aquesta segona visita jo sÃ­ que exploro els altres dos canals.
+Ã‰s veritat que aixÃ² hi ha algun vÃ­deo d'algun dels Popes del vertigen que diu, home, no no t'aficionis a fer els altres canals si no domines molt bÃ© el canal posterior.
+PerÃ² vaja, en tot cas, hi ha uns criteris de derivaciÃ³ molt clars tambÃ©. Clar, si un pacient no millora desprÃ©s d'una tercera maniobra de Epley, l'has de derivar.
+Si un pacient fa un nistagme que no s'esgota, per exemple, desprÃ©s d'un minut, tambÃ© l'has de derivar.
+Moltes vegades no tÃ© res important, perÃ² segurament tindrÃ  uns otÃ²lits adherits a la cÃºpula, perÃ² en tot cas, Ã©s millor derivar en aquests casos.
+I desprÃ©s tambÃ©, altres criteris de derivaciÃ³, per exemple, que aparegui un nistagme molt estrany.
+AixÃ² crea una mica de confusiÃ³ perquÃ¨ el nistagme que has de derivar Ã©s el nistagme vertical pur. Que no Ã©s el mateix que l'horitzonto-rotatori que acostumem a veure.
+I a vegades es confon, la gent es pensa que Ã©s vertical, perquÃ¨ veu les voltes que donen alguns nistagmes i es pensen que sÃ³n verticals. AixÃ² ho dic perquÃ¨ Ã©s un criteri de derivaciÃ³, perÃ² en general tampoc ens trobem gairebÃ© mai.
+DesprÃ©s tambÃ© dir que la maniobra d'Epley, Ã©s molt important, aixÃ² sÃ­ que Ã©s important, tÃ© unes certes contraindicacions. Molt poques, perÃ² les tÃ©.
+Una contraindicaciÃ³ seria l'obesitat mÃ²rbida, tot i que jo la veritat Ã©s que ho he fet a vegades amb mÃ©s compte. PerÃ² vaja, Ã©s una possible contraindicaciÃ³ perquÃ¨ Ã©s difÃ­cil de fer-ho amb aquests pacients.
+DesprÃ©s tambÃ© el sÃ­ndrome de Down perquÃ¨ tenen una anatomia del coll que pot donar algun problema. I desprÃ©s tambÃ© l'estenosi de canal cervical molt severa.
+Tot i que jo, en aquest cas, amb pacients amb severa afectaciÃ³ cervical, d'artrosis, hÃ¨rnies discals i tot aixÃ², 
+si ho fas aixÃ­ com ho faig jo, que ho faig amb compte, amb cuidado i tal, i fas i primer provo una mica si al hiperestendre el coll tenen alguna molÃ¨stia, doncs jo aquesta contraindicaciÃ³ la considero relativa.
+Ara, si algÃº tÃ© un artritis reumatoide amb una luxaciÃ³ atlantoaxoidea, no sÃ© quÃ¨, clar, en aquests casos s'ha d'anar en compte i potser no fer-ho, no?
 Vale.
-En una mateixa consulta, en una mateixa visita, pots repetir al cap de mitja hora? Nosaltres que tenim els malalts... Vosaltres no, si a primària no teniu els malalts estones, no?
-Però si està a urgències i al cap d'una hora no ha millorat, es podria repetir la maniobra?
-Sí, això es podria fer teòricament. El que passa és que, com tu dius, has d'esperar mitja hora, perquè si ho fas abans de mitja hora, hi ha un període refractari en el qual el Dix-Hallpike pot sortir negatiu falsament, diríem.
-És allò que els vertígens perifèrics s'esgoten, diguem, en canvi els centrals no.
-Per tant, en principi, t'hauries d'esperar almenys mitja hora i sí, es pot tornar a repetir, si surt negativa, en principi podries donar-ho per curat, i si surt positiva, doncs ho tornes a repetir.
-Normalment nosaltres, i això, diguem, la bibliografia, hi ha qui és partidari de fer tantes maniobres d'Epley com necessiti el pacient en una sola sessió.
-Nosaltres hem triat un altre model, que és més acceptat, que és el de citar-los al cap d'uns dies.
-Però és veritat que a urgències, si teniu aquesta ocasió, igual augmenteu la ràtio de pacients que poden sortir curats, no? Que nosaltres normalment considerem que la millora apareix a les 24 hores o 48 hores.
-Però bé, probablement si ho fas vàries vegades, millori, o sigui, hi ha alguna alguna publicació en aquest sentit.
-I amb aquest període de temps que vosaltres feu 24, 48 hores o això, si no surten de la consulta totalment asimptomàtics, no els hi feu cap tractament farmacològic, eh? Mentre espera que funcioni...
-No, no, no, perquè ja dic, és molt ràpid, és un dia o dos. I al principi, jo, per exemple, a l'estudi de la meva tesi, a nosaltres ens va fer cosa deixar-los sense tractament.
-Això era el 2015 o així. I als dos grups es vam donar la betahistina, perquè mira, per donar alguna cosa i que no tal.
-Però jo ja fa molts anys que no els hi dono res. Només tracto aquells que no saben bé lo que tenen o que, bé... Molt pocs. Jo he deixat de donar medicaments a aquests pacients pràcticament del tot.
+En una mateixa consulta, en una mateixa visita, pots repetir al cap de mitja hora? Nosaltres que tenim els malalts... Vosaltres no, si a primÃ ria no teniu els malalts estones, no?
+PerÃ² si estÃ  a urgÃ¨ncies i al cap d'una hora no ha millorat, es podria repetir la maniobra?
+SÃ­, aixÃ² es podria fer teÃ²ricament. El que passa Ã©s que, com tu dius, has d'esperar mitja hora, perquÃ¨ si ho fas abans de mitja hora, hi ha un perÃ­ode refractari en el qual el Dix-Hallpike pot sortir negatiu falsament, dirÃ­em.
+Ã‰s allÃ² que els vertÃ­gens perifÃ¨rics s'esgoten, diguem, en canvi els centrals no.
+Per tant, en principi, t'hauries d'esperar almenys mitja hora i sÃ­, es pot tornar a repetir, si surt negativa, en principi podries donar-ho per curat, i si surt positiva, doncs ho tornes a repetir.
+Normalment nosaltres, i aixÃ², diguem, la bibliografia, hi ha qui Ã©s partidari de fer tantes maniobres d'Epley com necessiti el pacient en una sola sessiÃ³.
+Nosaltres hem triat un altre model, que Ã©s mÃ©s acceptat, que Ã©s el de citar-los al cap d'uns dies.
+PerÃ² Ã©s veritat que a urgÃ¨ncies, si teniu aquesta ocasiÃ³, igual augmenteu la rÃ tio de pacients que poden sortir curats, no? Que nosaltres normalment considerem que la millora apareix a les 24 hores o 48 hores.
+PerÃ² bÃ©, probablement si ho fas vÃ ries vegades, millori, o sigui, hi ha alguna alguna publicaciÃ³ en aquest sentit.
+I amb aquest perÃ­ode de temps que vosaltres feu 24, 48 hores o aixÃ², si no surten de la consulta totalment asimptomÃ tics, no els hi feu cap tractament farmacolÃ²gic, eh? Mentre espera que funcioni...
+No, no, no, perquÃ¨ ja dic, Ã©s molt rÃ pid, Ã©s un dia o dos. I al principi, jo, per exemple, a l'estudi de la meva tesi, a nosaltres ens va fer cosa deixar-los sense tractament.
+AixÃ² era el 2015 o aixÃ­. I als dos grups es vam donar la betahistina, perquÃ¨ mira, per donar alguna cosa i que no tal.
+PerÃ² jo ja fa molts anys que no els hi dono res. NomÃ©s tracto aquells que no saben bÃ© lo que tenen o que, bÃ©... Molt pocs. Jo he deixat de donar medicaments a aquests pacients prÃ cticament del tot.
 Vale, vale.
-Aquí, destacar la part important aquesta de ser capaços de separar el que ens fa pensar que el pacient té signes de gravetat o no, i si no els té, aquest tractament és espectacular.
-És espectacular.
-Ja et dic, jo l'he vist una vegada i vaig flipar. I vaig pensar,  però  com pot ser que tots els metges no el feu aquest tractament, si això és la hòstia?
-Sí, sí.
-Efectivament, és així, eh? I la gent queda súper contenta perquè clar, milloren moltíssim, i alguns porten molt de temps.
-I a més és que és tan freqüent que gairebé cada setmana en podreu veure algun cas. Són moltíssims.
-Nosaltres vam fer un recull de premsa de gent que ha tingut vertigen, allò perquè són posicionals, i per exemple, esportistes famosos tenen vertigen.
-I vam trobar una noia, que és la Maialen Chorraut, que és una piragüista basca.
-I aquesta ens va explicar una història impressionant, que va patir aquest vertigen, de fet el vídeo el tenim penjat, va patir vertigen posicional durant 12 mesos, imagineu, una piragüista amb vertigen posicional durant 12 mesos, 
-perquè ningú li donava la solució. Finalment va anar a un fisio que coneixia el tema del vertigen i li va solucionar en una sola sessió.
-I clar, és el seu Salvador, ha tingut algun episodi més, però ja diu, després de 12 mesos de patir. Una una noia que és olímpica tres cops al Japó i que una persona d'aquestes no trobi solució en el sistema mèdic.
-Però jo quan dic això també, m'agrada dir que nosaltres no fem una crítica al sistema mèdic català, sinó tot el contrari.
-El que pensem és que podem ser pioners, o sigui, que amb la nostra atenció primària, que tenim més o menys organitzada, podem ser pioners en què aquests pacients es tractin de veritat en la primera visita, com dieu vosaltres.
-És a dir, que tenim aquesta ocasió. Perquè en realitat, bé, bé no es fa enlloc, és a dir, hi ha estudis a tot arreu i enlloc es fa.
-Hi ha estudis que diuen que si un 10% dels pacients, que si el 13% dels pacients amb vertigen posicional. És a dir, la major part de metges no les fan.
-I la mitjana de durada des de que un pacient té això fins que algú li soluciona, oscil·la entre 5 i 70 mesos, segons la bibliografia. És a dir, que és un tema mundial.
-O sigui, que això no s'ensenya a la facultat, no? A mi no m'ho van ensenyar, vaja.
-Sí, no sé per què. Realment és bastant curiós. Jo tinc estudiants, allà al CAP de la Florida tenim estudiants de Bellvitge.
-I fa uns anys, quan vam començar a fer això, algú els hi havia explicat a la classe, però és veritat que en aquell temps, jo crec que ara deu haver canviat, 
-però en aquell temps el professor els explicava que a vegades es feia això, com una cosa que no... saps? no com una pràctica habitual.
-Ara jo crec que ha canviat, eh, també, però és veritat que sí, que és una cosa que tenim una mica deixats aquests pacients. Una mica amb aquesta idea de que és una malaltia benigna, que soluciona sola, que tal.
-Però penseu que nosaltres, per exemple, vam fer un estudi també a la nostra zona, i gairebé hi ha un 1% de pacients dels nostres que prenen betahistina de forma crònica.
-I quan mires per què, la betahistina, si mireu el prospecte o la fitxa tècnica, la única indicació que té és la malaltia de Menière,
- però fins i tot hi ha algun estudi que que posa en dubte aquesta indicació, és a dir, que s'acostuma a donar, però que és allò que diuen d'evidència clínic dubtosa, no?
-En tot cas, excloent aquests pacients de Menière, que Menière serien 10 pacients o 12.
-La resta, els altres 1000, són pacients que o no tenen diagnòstic, o tenen un vertigen que van tenir un cop, o van tenir un posicional que ningú els hi va tractar.
-El problema d'aquests pacients és que després aquests medicaments disminueixen una mica la sensació de vertigen, amb la qual cosa es queden com enganxats al medicament,
-és veritat que són medicaments que ni són cars, ni tenen grans problemes, diguem, d'efectes adversos, però bé, són medicaments que hi ha gent que els pren durant tota la seva vida. Quan amb una sola visita els podíem haver evitat.
-I una pregunta, els hi doneu alguna recomanació després perquè no tornin a tindre més episodis? Si pot estar relacionat amb alguna factor de risc o amb algun traumatisme previ o alguna cosa especial o no?
-La major part són de causa desconeguda, els episodis.
-Com a desencadenant, hi ha algun traumatisme, a vegades traumatismes molt lleus, per exemple, hi ha que diu fins i tot un massatge o qualsevol cop petit pot donar un vertigen posicional al dia següent, per exemple,
-també una estada llarga en una perruqueria, per exemple, o en un dentista pot provocar un vertigen com a causa.
-També infeccions, etcètera, hi ha una sèrie de desencadenants. Però la major part no tenen desencadenant conegut.
-I sí que és veritat que els pacients un cop curats poden recaure, hi ha un 17% que recauen en el primer any i un 50% que poden tenir nous episodis al llarg de la seva vida. Però no és una malaltia molt recurrent.
-Si un pacient té vertigen molt recurrent, s'ha de pensar en una altra malaltia que és també és una malaltia òrfena, que també ningú hi pensa, i que també té una solució relativament fàcil i que hauríem de pensar tots, que és la migranya vestibular.
-La migranya vestibular és un tipus de migranya que moltes vegades cursa sense cefalea.
-Quan cursa sense cefalea, ningú pensa en migranya i són pacients que van tenint episodis, que moltes vegades més que mal de cap tenen vertigen.
-I quan s'ha de pensar? DOncs quan una persona té, per exemple, un vertigen cada cap de setmana o tres o quatre al mes, que duren 24, 48 hores o 72 hores.
-I que s'acompanyen d'algun símptoma característic de migranya que no té perquè ser el mal de cap, però moltes vegades van només amb fotofòbia, fonofòbia. I són pacients que tenen antecedents personals o familiars de migranya.
-Aquests pacients se'ls hi ha de fer alguna prova d'imatge perquè poden tenir altres coses, però és molt interessant perquè si els hi fas un tractament preventiu de la migranya, els soluciones també la vida.
-I molts d'aquests pacients estan etiquetats de vertigen inespecífic, prenent medicaments pel vertigen i també una mica deixats de la mà de Déu, perquè amb tractaments de la migranya milloren moltíssim.
-És l'altra malaltia òrfena, perquè les altres, el Menière sí que el diagnostiquen molt bé normalment, acaben anant a l'otorrino, li fan una audiometria, es diagnostiquen molt bé.
-I després les neuritis aquestes en realitat el tractament ja és el que habitualment fem, que és un tractament simptomàtic i esperar que es vagi resolent sola.
-Algunes vegades se'ls hi dona corticoides a dosis bastant altes, però això té també una evidència bastant dubtosa.
-És a dir, que si no els diagnostiquem del tot, al final amb el tractament simptomàtic que acostumem a fer sempre, doncs ja els tenim bastant arregladets.
-Després hi ha un altre grup, que són el grup dels trastorns d'ansietat, que algunes vegades van lligats al vertigen.
-Algun pacient que ha tingut un vertigen posicional i ho ha passat molt malament, li queda com una fòbia al vertigen, i això genera una ansietat anticipatòria i tota una simptomatologia que costa separar del vertigen.
-I aquests pacients milloren molt amb un tractament com faríem per qualsevol agorafòbia.
-Per tant, si aprenem aquestes coses, realment és que millorem la vida de moltíssima gent.
-Després queda ja un percentatge d'un 20, 30% de pacients que tenen vertigen, que no som capaços de diagnosticar 
-i que han d'anar a un especialista otoneuròleg i segurament ells els acaben diagnosticant, o a vegades tampoc, i són pacients que requereixen doncs rehabilitació vestibular, etcètera.
-Per exemple, una altra patologia molt freqüent és la patologia del vertigen de l'ancià, no? Que són vertígens per disfuncions vàries, i aquests es tracten amb rehabilitació vestibular.
-Però vaja, bàsicament amb aquestes idees som capaços de millorar la vida de moltíssima gent.
-I sobretot els posicionals, és una pena perquè és que és freqüentíssim, i a urgències jo crec que s'hauria de tractar correctament. I és molt fàcil, de veritat.
-Per la banda aquesta que és molt fàcil de tractar, em consta que fa un temps vau intentar fer una aplicació per a mòbil perquè els professionals tinguéssim a mà per consultar.
+AquÃ­, destacar la part important aquesta de ser capaÃ§os de separar el que ens fa pensar que el pacient tÃ© signes de gravetat o no, i si no els tÃ©, aquest tractament Ã©s espectacular.
+Ã‰s espectacular.
+Ja et dic, jo l'he vist una vegada i vaig flipar. I vaig pensar,  perÃ²  com pot ser que tots els metges no el feu aquest tractament, si aixÃ² Ã©s la hÃ²stia?
+SÃ­, sÃ­.
+Efectivament, Ã©s aixÃ­, eh? I la gent queda sÃºper contenta perquÃ¨ clar, milloren moltÃ­ssim, i alguns porten molt de temps.
+I a mÃ©s Ã©s que Ã©s tan freqÃ¼ent que gairebÃ© cada setmana en podreu veure algun cas. SÃ³n moltÃ­ssims.
+Nosaltres vam fer un recull de premsa de gent que ha tingut vertigen, allÃ² perquÃ¨ sÃ³n posicionals, i per exemple, esportistes famosos tenen vertigen.
+I vam trobar una noia, que Ã©s la Maialen Chorraut, que Ã©s una piragÃ¼ista basca.
+I aquesta ens va explicar una histÃ²ria impressionant, que va patir aquest vertigen, de fet el vÃ­deo el tenim penjat, va patir vertigen posicional durant 12 mesos, imagineu, una piragÃ¼ista amb vertigen posicional durant 12 mesos, 
+perquÃ¨ ningÃº li donava la soluciÃ³. Finalment va anar a un fisio que coneixia el tema del vertigen i li va solucionar en una sola sessiÃ³.
+I clar, Ã©s el seu Salvador, ha tingut algun episodi mÃ©s, perÃ² ja diu, desprÃ©s de 12 mesos de patir. Una una noia que Ã©s olÃ­mpica tres cops al JapÃ³ i que una persona d'aquestes no trobi soluciÃ³ en el sistema mÃ¨dic.
+PerÃ² jo quan dic aixÃ² tambÃ©, m'agrada dir que nosaltres no fem una crÃ­tica al sistema mÃ¨dic catalÃ , sinÃ³ tot el contrari.
+El que pensem Ã©s que podem ser pioners, o sigui, que amb la nostra atenciÃ³ primÃ ria, que tenim mÃ©s o menys organitzada, podem ser pioners en quÃ¨ aquests pacients es tractin de veritat en la primera visita, com dieu vosaltres.
+Ã‰s a dir, que tenim aquesta ocasiÃ³. PerquÃ¨ en realitat, bÃ©, bÃ© no es fa enlloc, Ã©s a dir, hi ha estudis a tot arreu i enlloc es fa.
+Hi ha estudis que diuen que si un 10% dels pacients, que si el 13% dels pacients amb vertigen posicional. Ã‰s a dir, la major part de metges no les fan.
+I la mitjana de durada des de que un pacient tÃ© aixÃ² fins que algÃº li soluciona, oscilÂ·la entre 5 i 70 mesos, segons la bibliografia. Ã‰s a dir, que Ã©s un tema mundial.
+O sigui, que aixÃ² no s'ensenya a la facultat, no? A mi no m'ho van ensenyar, vaja.
+SÃ­, no sÃ© per quÃ¨. Realment Ã©s bastant curiÃ³s. Jo tinc estudiants, allÃ  al CAP de la Florida tenim estudiants de Bellvitge.
+I fa uns anys, quan vam comenÃ§ar a fer aixÃ², algÃº els hi havia explicat a la classe, perÃ² Ã©s veritat que en aquell temps, jo crec que ara deu haver canviat, 
+perÃ² en aquell temps el professor els explicava que a vegades es feia aixÃ², com una cosa que no... saps? no com una prÃ ctica habitual.
+Ara jo crec que ha canviat, eh, tambÃ©, perÃ² Ã©s veritat que sÃ­, que Ã©s una cosa que tenim una mica deixats aquests pacients. Una mica amb aquesta idea de que Ã©s una malaltia benigna, que soluciona sola, que tal.
+PerÃ² penseu que nosaltres, per exemple, vam fer un estudi tambÃ© a la nostra zona, i gairebÃ© hi ha un 1% de pacients dels nostres que prenen betahistina de forma crÃ²nica.
+I quan mires per quÃ¨, la betahistina, si mireu el prospecte o la fitxa tÃ¨cnica, la Ãºnica indicaciÃ³ que tÃ© Ã©s la malaltia de MeniÃ¨re,
+ perÃ² fins i tot hi ha algun estudi que que posa en dubte aquesta indicaciÃ³, Ã©s a dir, que s'acostuma a donar, perÃ² que Ã©s allÃ² que diuen d'evidÃ¨ncia clÃ­nic dubtosa, no?
+En tot cas, excloent aquests pacients de MeniÃ¨re, que MeniÃ¨re serien 10 pacients o 12.
+La resta, els altres 1000, sÃ³n pacients que o no tenen diagnÃ²stic, o tenen un vertigen que van tenir un cop, o van tenir un posicional que ningÃº els hi va tractar.
+El problema d'aquests pacients Ã©s que desprÃ©s aquests medicaments disminueixen una mica la sensaciÃ³ de vertigen, amb la qual cosa es queden com enganxats al medicament,
+Ã©s veritat que sÃ³n medicaments que ni sÃ³n cars, ni tenen grans problemes, diguem, d'efectes adversos, perÃ² bÃ©, sÃ³n medicaments que hi ha gent que els pren durant tota la seva vida. Quan amb una sola visita els podÃ­em haver evitat.
+I una pregunta, els hi doneu alguna recomanaciÃ³ desprÃ©s perquÃ¨ no tornin a tindre mÃ©s episodis? Si pot estar relacionat amb alguna factor de risc o amb algun traumatisme previ o alguna cosa especial o no?
+La major part sÃ³n de causa desconeguda, els episodis.
+Com a desencadenant, hi ha algun traumatisme, a vegades traumatismes molt lleus, per exemple, hi ha que diu fins i tot un massatge o qualsevol cop petit pot donar un vertigen posicional al dia segÃ¼ent, per exemple,
+tambÃ© una estada llarga en una perruqueria, per exemple, o en un dentista pot provocar un vertigen com a causa.
+TambÃ© infeccions, etcÃ¨tera, hi ha una sÃ¨rie de desencadenants. PerÃ² la major part no tenen desencadenant conegut.
+I sÃ­ que Ã©s veritat que els pacients un cop curats poden recaure, hi ha un 17% que recauen en el primer any i un 50% que poden tenir nous episodis al llarg de la seva vida. PerÃ² no Ã©s una malaltia molt recurrent.
+Si un pacient tÃ© vertigen molt recurrent, s'ha de pensar en una altra malaltia que Ã©s tambÃ© Ã©s una malaltia Ã²rfena, que tambÃ© ningÃº hi pensa, i que tambÃ© tÃ© una soluciÃ³ relativament fÃ cil i que haurÃ­em de pensar tots, que Ã©s la migranya vestibular.
+La migranya vestibular Ã©s un tipus de migranya que moltes vegades cursa sense cefalea.
+Quan cursa sense cefalea, ningÃº pensa en migranya i sÃ³n pacients que van tenint episodis, que moltes vegades mÃ©s que mal de cap tenen vertigen.
+I quan s'ha de pensar? DOncs quan una persona tÃ©, per exemple, un vertigen cada cap de setmana o tres o quatre al mes, que duren 24, 48 hores o 72 hores.
+I que s'acompanyen d'algun sÃ­mptoma caracterÃ­stic de migranya que no tÃ© perquÃ¨ ser el mal de cap, perÃ² moltes vegades van nomÃ©s amb fotofÃ²bia, fonofÃ²bia. I sÃ³n pacients que tenen antecedents personals o familiars de migranya.
+Aquests pacients se'ls hi ha de fer alguna prova d'imatge perquÃ¨ poden tenir altres coses, perÃ² Ã©s molt interessant perquÃ¨ si els hi fas un tractament preventiu de la migranya, els soluciones tambÃ© la vida.
+I molts d'aquests pacients estan etiquetats de vertigen inespecÃ­fic, prenent medicaments pel vertigen i tambÃ© una mica deixats de la mÃ  de DÃ©u, perquÃ¨ amb tractaments de la migranya milloren moltÃ­ssim.
+Ã‰s l'altra malaltia Ã²rfena, perquÃ¨ les altres, el MeniÃ¨re sÃ­ que el diagnostiquen molt bÃ© normalment, acaben anant a l'otorrino, li fan una audiometria, es diagnostiquen molt bÃ©.
+I desprÃ©s les neuritis aquestes en realitat el tractament ja Ã©s el que habitualment fem, que Ã©s un tractament simptomÃ tic i esperar que es vagi resolent sola.
+Algunes vegades se'ls hi dona corticoides a dosis bastant altes, perÃ² aixÃ² tÃ© tambÃ© una evidÃ¨ncia bastant dubtosa.
+Ã‰s a dir, que si no els diagnostiquem del tot, al final amb el tractament simptomÃ tic que acostumem a fer sempre, doncs ja els tenim bastant arregladets.
+DesprÃ©s hi ha un altre grup, que sÃ³n el grup dels trastorns d'ansietat, que algunes vegades van lligats al vertigen.
+Algun pacient que ha tingut un vertigen posicional i ho ha passat molt malament, li queda com una fÃ²bia al vertigen, i aixÃ² genera una ansietat anticipatÃ²ria i tota una simptomatologia que costa separar del vertigen.
+I aquests pacients milloren molt amb un tractament com farÃ­em per qualsevol agorafÃ²bia.
+Per tant, si aprenem aquestes coses, realment Ã©s que millorem la vida de moltÃ­ssima gent.
+DesprÃ©s queda ja un percentatge d'un 20, 30% de pacients que tenen vertigen, que no som capaÃ§os de diagnosticar 
+i que han d'anar a un especialista otoneurÃ²leg i segurament ells els acaben diagnosticant, o a vegades tampoc, i sÃ³n pacients que requereixen doncs rehabilitaciÃ³ vestibular, etcÃ¨tera.
+Per exemple, una altra patologia molt freqÃ¼ent Ã©s la patologia del vertigen de l'anciÃ , no? Que sÃ³n vertÃ­gens per disfuncions vÃ ries, i aquests es tracten amb rehabilitaciÃ³ vestibular.
+PerÃ² vaja, bÃ sicament amb aquestes idees som capaÃ§os de millorar la vida de moltÃ­ssima gent.
+I sobretot els posicionals, Ã©s una pena perquÃ¨ Ã©s que Ã©s freqÃ¼entÃ­ssim, i a urgÃ¨ncies jo crec que s'hauria de tractar correctament. I Ã©s molt fÃ cil, de veritat.
+Per la banda aquesta que Ã©s molt fÃ cil de tractar, em consta que fa un temps vau intentar fer una aplicaciÃ³ per a mÃ²bil perquÃ¨ els professionals tinguÃ©ssim a mÃ  per consultar.
 Encara estem en ello.
-Encara està obert el micromecenatge o ja s'ha tancat aquest?
-No, va ser un fracàs, tremendo. Sí, sí, el micromecenatge va funcionar molt malament.
-Sí, això no és senzill això.
-La gent molt contenta quan et sentia parlar en xats i tal, però no posaven diners, no sé. No sé, suposo que és una malaltia que no  és sexi, com dèieu al començament, no?
-Me'n recordo quan vam fer això, també es va fer a la vegada un acte, no?, per recollir diners per les malalties de transmissió sexual, 
-i clar, aquí van anar molts famosos i es van recollir la tira de diners, no? Jo pensava, ostres, que tot és molt important, eh?
-Estic d'acord, però vull dir que és que el vertigen li pot agafar a qualsevol persona. És a dir, és molt més freqüent i ningú té interès.
-No sé, seguim en ello, eh? Estem aplicant a convocatòries públiques per recollir diners, intentar fer aquesta aplicació.
-Perquè realment hem format molts metges, molts metges de família, a través de la CAMFIC, per exemple, i hem fet un assaig clínic formant a metges, a equips d'atenció primària i comparar els resultats amb els metges no formats.
-Però la sensació que tenim, i això la bibliografia també concorda amb els països, és que quan la gent aprèn a fer això, es sensibilitza amb el tema,
-potser alguns més atrevits comencen a fer-ho, però la major part de metges no acaben de fer el pas.
-I pensem que si ho poséssim una mica més fàcil, hi ha algun estudi qualitatiu fent amb grups focals de metges i tal, el que demanen és això, molts vídeos, que sigui molt fàcil, que ho tinguin molt a mà.
-Quan ho comences a fer, després ja... però igual ho fas un dia i el pacient ho tolera malament, i a sobre aquell justament aquell no millora, t'has equivocat i ho has fet al revés o lo que sigui, això et tira enrere, no?
-Però si ho posem molt fàcil, realment, nosaltres al nostre equip tenim diversos metges joves que ho fan desimbolts ja també, nosaltres ho fem a la visita diària, ho fem al dia a dia, a la visita prèvia que tenim, 10 minuts per pacient.
-Sí, sí, és qüestió de posar-s'hi, perdre-li la por i fer-ho. No? És practicar.
-Efectivament. Sí, sí, fem coses molt més agosarades. Vosaltres segur que feu coses molt més agosarades a urgències.
-Doncs escolta'm, des del nostre altaveu, doncs ens agrada contribuir a aquesta formació.
-A les notes de l'episodi posarem enllaços a vídeos i jo penso que no hi ha cap motiu per no fer aquestes maniobres, en el que tinguis clar que és un vertigen paroxismal posicional benigne d'aquests.
-Perquè sí, com has dit molt bé, serà benigne, però la noia aquesta, que per cert, entrenava la Seu d'Urgell, al costat de casa.
-Efectivament, sí, senyor.
-Doncs li va anar molt bé, però segurament si aquells 12 mesos no hagués tingut el vertigen, potser li hagués anat millor i tot, eh?
+Encara estÃ  obert el micromecenatge o ja s'ha tancat aquest?
+No, va ser un fracÃ s, tremendo. SÃ­, sÃ­, el micromecenatge va funcionar molt malament.
+SÃ­, aixÃ² no Ã©s senzill aixÃ².
+La gent molt contenta quan et sentia parlar en xats i tal, perÃ² no posaven diners, no sÃ©. No sÃ©, suposo que Ã©s una malaltia que no  Ã©s sexi, com dÃ¨ieu al comenÃ§ament, no?
+Me'n recordo quan vam fer aixÃ², tambÃ© es va fer a la vegada un acte, no?, per recollir diners per les malalties de transmissiÃ³ sexual, 
+i clar, aquÃ­ van anar molts famosos i es van recollir la tira de diners, no? Jo pensava, ostres, que tot Ã©s molt important, eh?
+Estic d'acord, perÃ² vull dir que Ã©s que el vertigen li pot agafar a qualsevol persona. Ã‰s a dir, Ã©s molt mÃ©s freqÃ¼ent i ningÃº tÃ© interÃ¨s.
+No sÃ©, seguim en ello, eh? Estem aplicant a convocatÃ²ries pÃºbliques per recollir diners, intentar fer aquesta aplicaciÃ³.
+PerquÃ¨ realment hem format molts metges, molts metges de famÃ­lia, a travÃ©s de la CAMFIC, per exemple, i hem fet un assaig clÃ­nic formant a metges, a equips d'atenciÃ³ primÃ ria i comparar els resultats amb els metges no formats.
+PerÃ² la sensaciÃ³ que tenim, i aixÃ² la bibliografia tambÃ© concorda amb els paÃ¯sos, Ã©s que quan la gent aprÃ¨n a fer aixÃ², es sensibilitza amb el tema,
+potser alguns mÃ©s atrevits comencen a fer-ho, perÃ² la major part de metges no acaben de fer el pas.
+I pensem que si ho posÃ©ssim una mica mÃ©s fÃ cil, hi ha algun estudi qualitatiu fent amb grups focals de metges i tal, el que demanen Ã©s aixÃ², molts vÃ­deos, que sigui molt fÃ cil, que ho tinguin molt a mÃ .
+Quan ho comences a fer, desprÃ©s ja... perÃ² igual ho fas un dia i el pacient ho tolera malament, i a sobre aquell justament aquell no millora, t'has equivocat i ho has fet al revÃ©s o lo que sigui, aixÃ² et tira enrere, no?
+PerÃ² si ho posem molt fÃ cil, realment, nosaltres al nostre equip tenim diversos metges joves que ho fan desimbolts ja tambÃ©, nosaltres ho fem a la visita diÃ ria, ho fem al dia a dia, a la visita prÃ¨via que tenim, 10 minuts per pacient.
+SÃ­, sÃ­, Ã©s qÃ¼estiÃ³ de posar-s'hi, perdre-li la por i fer-ho. No? Ã‰s practicar.
+Efectivament. SÃ­, sÃ­, fem coses molt mÃ©s agosarades. Vosaltres segur que feu coses molt mÃ©s agosarades a urgÃ¨ncies.
+Doncs escolta'm, des del nostre altaveu, doncs ens agrada contribuir a aquesta formaciÃ³.
+A les notes de l'episodi posarem enllaÃ§os a vÃ­deos i jo penso que no hi ha cap motiu per no fer aquestes maniobres, en el que tinguis clar que Ã©s un vertigen paroxismal posicional benigne d'aquests.
+PerquÃ¨ sÃ­, com has dit molt bÃ©, serÃ  benigne, perÃ² la noia aquesta, que per cert, entrenava la Seu d'Urgell, al costat de casa.
+Efectivament, sÃ­, senyor.
+Doncs li va anar molt bÃ©, perÃ² segurament si aquells 12 mesos no haguÃ©s tingut el vertigen, potser li haguÃ©s anat millor i tot, eh?
 Segur, segur.
-Sí, totalment. Segur.
-Molt bé, molt bé.
-Molt interessant, eh? Jo la veritat és que no sabia gran cosa. Jo n'he tingut un episodi de vertigen d'aquests que...
-Ah, ostres, doncs ja saps que de què va. Jo també n'he tingut.
+SÃ­, totalment. Segur.
+Molt bÃ©, molt bÃ©.
+Molt interessant, eh? Jo la veritat Ã©s que no sabia gran cosa. Jo n'he tingut un episodi de vertigen d'aquests que...
+Ah, ostres, doncs ja saps que de quÃ¨ va. Jo tambÃ© n'he tingut.
 No em va agradar.
 A que no?
 No.
-I ara quan em preparava per la xerrada, hòstia, que nosaltres ens caguem de por amb els temes aquests de les malalties més greus.
-No, no, és el principal. Però clar...
-No entenc per què no fem moltes d'aquestes coses, eh?
-En fi, doncs escolta, moltes gràcies.
-Moltes gràcies, Josep Lluís.
-Gràcies a vosaltres.
-Adéu siuau, gràcies.
-Adéu. Adéu.
-Vinga, adéu, adéu.
-Molt bé, Albert, després de les explicacions sobre el vertigen posicional d'en Josep Lluís Vallbé, ens tocaria explicar un Menys és Més. Tens alguna cosa preparada, Albert?
-Tinc un Menys és Més, que és gairebé el resum d'això que ens ha fet en José Luis, que justament també surt en aquest en aquest Menys és Més.
-Mira, és un Menys és Més de l'essencial és de casa. És de l'abril del 2016, o sigui, ja té una edat.
-I es titula medicaments sedants vestibulars per al vertigen posicional paroxístic benigne.
-Ho diu així, això, aquesta la recomanació?
-Sí, sí, el vertigen posicional paroxístic benigne, medicaments sedants vestibulars per al vertigen posicional paroxístic benigne.
-Val, fantàstic.
-I el que ens diu aquest Menys és Més, oh sorpresa! és que el vertigen aquest, és la causa més freqüent de vertigen.
-I es caracteritza per la sensació de rotació d'objectes induïda per canvis en la posició del cap de durada breu, és el que ens ha explicat en José Luis.
-Que el diagnòstic es fa amb el Dix-Hallpike i el tractament amb la maniobra aquesta d'Epley, i que no s'ha de tractar de forma rutinària amb sedants vestibulars, que després explicaré quins són.
-Perquè podrien dificultar la compensació espontània del vertigen, que recordeu que ens ha explicat que una bona colla s'arreglen sols,
- perquè és poc útil en els vertígens de curta durada i perquè poden tenir efectes adversos com tots els medicaments.
-Està bé, vale.
-Aquests sedants vestibulars quins medicaments són? Doncs mira, hi ha com quatre famílies d'aquests medicaments.
-Hi han medicaments neurolèptics, que a tothom li sonarà la Sulpirida o Dogmatil, que aquest el punxem intramuscular sovint.
-Hi ha medicaments antihistamínics, que aquí diu el Dimenhidrinat, que això em sembla que és aquesta que es dona quan vas amb el cotxe, com es diu? La Biodramina, em sembla que és aquest?
-Sí, sí.
-Benzos, el Diazepan i també la betahistina o el Serc, que és el comprimit més habitual.
-I de fet, com ens ha dit en José Luis, que hi ha molta gent que el porta de base, doncs, déu-n'hi-do la gent que he anat veient les últimes setmanes que portava el Serc pautat.
-Ens diu la recomanació aquesta, aquest document, hi ha la incidència d'uns 64 casos per 100.000 habitants no sé quin any, l'any 2015 parlava que se'n van diagnosticar 13.000.
-I resulta que gairebé el 60% d'aquests 13.000 de l'any 2015 se'ls hi van receptar algun d'aquests fàrmacs en els 15 dies després del diagnòstic.
-Com molt bé deia en José Luis, si estaven diagnosticats de vertigen paroxismal perifèric benigne, el tractament són les maniobres.
+I ara quan em preparava per la xerrada, hÃ²stia, que nosaltres ens caguem de por amb els temes aquests de les malalties mÃ©s greus.
+No, no, Ã©s el principal. PerÃ² clar...
+No entenc per quÃ¨ no fem moltes d'aquestes coses, eh?
+En fi, doncs escolta, moltes grÃ cies.
+Moltes grÃ cies, Josep LluÃ­s.
+GrÃ cies a vosaltres.
+AdÃ©u siuau, grÃ cies.
+AdÃ©u. AdÃ©u.
+Vinga, adÃ©u, adÃ©u.
+Molt bÃ©, Albert, desprÃ©s de les explicacions sobre el vertigen posicional d'en Josep LluÃ­s VallbÃ©, ens tocaria explicar un Menys Ã©s MÃ©s. Tens alguna cosa preparada, Albert?
+Tinc un Menys Ã©s MÃ©s, que Ã©s gairebÃ© el resum d'aixÃ² que ens ha fet en JosÃ© Luis, que justament tambÃ© surt en aquest en aquest Menys Ã©s MÃ©s.
+Mira, Ã©s un Menys Ã©s MÃ©s de l'essencial Ã©s de casa. Ã‰s de l'abril del 2016, o sigui, ja tÃ© una edat.
+I es titula medicaments sedants vestibulars per al vertigen posicional paroxÃ­stic benigne.
+Ho diu aixÃ­, aixÃ², aquesta la recomanaciÃ³?
+SÃ­, sÃ­, el vertigen posicional paroxÃ­stic benigne, medicaments sedants vestibulars per al vertigen posicional paroxÃ­stic benigne.
+Val, fantÃ stic.
+I el que ens diu aquest Menys Ã©s MÃ©s, oh sorpresa! Ã©s que el vertigen aquest, Ã©s la causa mÃ©s freqÃ¼ent de vertigen.
+I es caracteritza per la sensaciÃ³ de rotaciÃ³ d'objectes induÃ¯da per canvis en la posiciÃ³ del cap de durada breu, Ã©s el que ens ha explicat en JosÃ© Luis.
+Que el diagnÃ²stic es fa amb el Dix-Hallpike i el tractament amb la maniobra aquesta d'Epley, i que no s'ha de tractar de forma rutinÃ ria amb sedants vestibulars, que desprÃ©s explicarÃ© quins sÃ³n.
+PerquÃ¨ podrien dificultar la compensaciÃ³ espontÃ nia del vertigen, que recordeu que ens ha explicat que una bona colla s'arreglen sols,
+ perquÃ¨ Ã©s poc Ãºtil en els vertÃ­gens de curta durada i perquÃ¨ poden tenir efectes adversos com tots els medicaments.
+EstÃ  bÃ©, vale.
+Aquests sedants vestibulars quins medicaments sÃ³n? Doncs mira, hi ha com quatre famÃ­lies d'aquests medicaments.
+Hi han medicaments neurolÃ¨ptics, que a tothom li sonarÃ  la Sulpirida o Dogmatil, que aquest el punxem intramuscular sovint.
+Hi ha medicaments antihistamÃ­nics, que aquÃ­ diu el Dimenhidrinat, que aixÃ² em sembla que Ã©s aquesta que es dona quan vas amb el cotxe, com es diu? La Biodramina, em sembla que Ã©s aquest?
+SÃ­, sÃ­.
+Benzos, el Diazepan i tambÃ© la betahistina o el Serc, que Ã©s el comprimit mÃ©s habitual.
+I de fet, com ens ha dit en JosÃ© Luis, que hi ha molta gent que el porta de base, doncs, dÃ©u-n'hi-do la gent que he anat veient les Ãºltimes setmanes que portava el Serc pautat.
+Ens diu la recomanaciÃ³ aquesta, aquest document, hi ha la incidÃ¨ncia d'uns 64 casos per 100.000 habitants no sÃ© quin any, l'any 2015 parlava que se'n van diagnosticar 13.000.
+I resulta que gairebÃ© el 60% d'aquests 13.000 de l'any 2015 se'ls hi van receptar algun d'aquests fÃ rmacs en els 15 dies desprÃ©s del diagnÃ²stic.
+Com molt bÃ© deia en JosÃ© Luis, si estaven diagnosticats de vertigen paroxismal perifÃ¨ric benigne, el tractament sÃ³n les maniobres.
 A aquests 60% no se'ls hi han fet maniobres, se'ls hi ha receptat algun d'aquests medicaments.
-Aquest Menys és Més és més important que mai, és a dir, no donem medicaments sedants vestibulars si no hem fet les maniobres primer.
-De fet, ell ens explicava, no?, que molt excepcionalment receptava algun fàrmac d'aquests en algun cas excepcional sí, però des de feia anys ja era molt excepcional receptar-ho.
-Exacte, però això no és el que fa la majoria.
+Aquest Menys Ã©s MÃ©s Ã©s mÃ©s important que mai, Ã©s a dir, no donem medicaments sedants vestibulars si no hem fet les maniobres primer.
+De fet, ell ens explicava, no?, que molt excepcionalment receptava algun fÃ rmac d'aquests en algun cas excepcional sÃ­, perÃ² des de feia anys ja era molt excepcional receptar-ho.
+Exacte, perÃ² aixÃ² no Ã©s el que fa la majoria.
 Exacte, exacte.
-Perquè si un 60% s'han emportat tractament, que m'agradaria veure si l'altre 40% els han tractat amb això, que també ho dubto molt.
-Sí, sí, i tant.
-Llegint també aquí hi ha una revisió Cochrane que diu que afegir el Serc a les maniobres podria ser... però és una d'aquestes evidències dèbils que probablement no vagin en lloc, o almenys no és prou forta.
-La forta és la que ja ens ha explicat en José Luis, és a dir que realment aquest essencial quan preparava l'entrevista amb ell i després d'haver-la fet ara dic:
-mira, aquest essencial és exactament el que ens ha explicat ell, només que amb una recomanació doncs de l'Agència de Qualitat i Avaluació de Salut de Catalunya,
-que ens diu això: "No prescriure medicació per al tractament del vertigen posicional paroxismal benigne. S'ha de tractar aquesta patologia amb la maniobra de Dix-Hallpike per diagnosticar i tractar-la amb la d'Epley."
-Si no teníeu prou amb el que ha dit el José Luis, aquests també us diuen que heu de fer això.
-Sí, sí, això ja fa 10 anys, eh, que està escrit.
-Sí, senyor. Sí, sí. No no sembla que hagin avançat molt, eh? O gaire.
+PerquÃ¨ si un 60% s'han emportat tractament, que m'agradaria veure si l'altre 40% els han tractat amb aixÃ², que tambÃ© ho dubto molt.
+SÃ­, sÃ­, i tant.
+Llegint tambÃ© aquÃ­ hi ha una revisiÃ³ Cochrane que diu que afegir el Serc a les maniobres podria ser... perÃ² Ã©s una d'aquestes evidÃ¨ncies dÃ¨bils que probablement no vagin en lloc, o almenys no Ã©s prou forta.
+La forta Ã©s la que ja ens ha explicat en JosÃ© Luis, Ã©s a dir que realment aquest essencial quan preparava l'entrevista amb ell i desprÃ©s d'haver-la fet ara dic:
+mira, aquest essencial Ã©s exactament el que ens ha explicat ell, nomÃ©s que amb una recomanaciÃ³ doncs de l'AgÃ¨ncia de Qualitat i AvaluaciÃ³ de Salut de Catalunya,
+que ens diu aixÃ²: "No prescriure medicaciÃ³ per al tractament del vertigen posicional paroxismal benigne. S'ha de tractar aquesta patologia amb la maniobra de Dix-Hallpike per diagnosticar i tractar-la amb la d'Epley."
+Si no tenÃ­eu prou amb el que ha dit el JosÃ© Luis, aquests tambÃ© us diuen que heu de fer aixÃ².
+SÃ­, sÃ­, aixÃ² ja fa 10 anys, eh, que estÃ  escrit.
+SÃ­, senyor. SÃ­, sÃ­. No no sembla que hagin avanÃ§at molt, eh? O gaire.
 No gaire
-Bé, de fet, ara que ho penso, els últims 10 anys no hem avançat gaire, trobo, eh? Així en general.
+BÃ©, de fet, ara que ho penso, els Ãºltims 10 anys no hem avanÃ§at gaire, trobo, eh? AixÃ­ en general.
 En moltes coses, en moltes coses no.
-Doncs ja està el Menys es Més, va. Anem als UrgemMots, Xavi?
-Val, UrgemMots. Tu també em sembla que tenies preparat algun temes d'aquests, un parell d'UrgemMots?
-Preparar-los no, però són coses que surten. Coses que diem malament segur.
-I mira, una, que en José Luis ha dit molt bé, és que no es diu nistagmus, aquest moviment dels ulls que fan aquest batec cap a alguna banda, sinó que es diu nistagme en català.
-Molt bé, en nistagme, sí, sí.
-Nistagme en comptes de nistagmus. Aquest està molt bé.
-I a més a més, jo el sentia i no em sonava estrany, no sé els nostres oients si els hi semblarà estrany sentir parlar ara de nistagme en comptes de nistagmus, però a mi no a mi no m'ha sonat estrany aquest cop.
-Cada vegada paraules que trobava estranyes ja no les hi trobo. Això els UrgemMots van molt bé, Xavi.
-És un hàbit, és un hàbit.
-Sí, sí.
-I l'altra, que diem malament tots, però tots, tots, tots, tots, és que diem paroxístic i en català és paroxismal.
-Sí.
-La fibril·lació auricular paroxística, doncs no és paroxística, és paroxismal.
-I aquest vertigen, doncs, tot i que l'AQUAS diu vertigen posicional paroxístic benigne, doncs seria vertigen posicional paroxismal benigne.
-Que ara que m'estava fent un embarbussament, doncs escolta, és més fàcil paroxismal que paroxístic, o sigui que també ja em va bé.
-Sí, això em recorda molt a la hemorràgia subaracnoidal, que normalment en diem hemorràgia subaracnoidea, i el correcte és subaracnoidal.
-S'assembla bastant la cosa errònia que fem, no?
-Sí, sí, i em sembla que no és la única d'aquestes combinacions que diem, que són, suposo que són castellanismes, que els catalanitzem, no?
-Bé, doncs aquests eren els UrgemMots molt relacionats amb el tema d'avui, i ja està, un cop dit aquests UrgemMots, ara ens toca les recomanacions.
-Jo volia recomanar una font de informació que es diu openevidence.com. Open Evidence.
-És un buscador científic que té incorporada intel·ligència artificial, és una eina de la clínica Mayo i ara s'hi han ajuntat el New England Journal of Medicine.
+Doncs ja estÃ  el Menys es MÃ©s, va. Anem als UrgemMots, Xavi?
+Val, UrgemMots. Tu tambÃ© em sembla que tenies preparat algun temes d'aquests, un parell d'UrgemMots?
+Preparar-los no, perÃ² sÃ³n coses que surten. Coses que diem malament segur.
+I mira, una, que en JosÃ© Luis ha dit molt bÃ©, Ã©s que no es diu nistagmus, aquest moviment dels ulls que fan aquest batec cap a alguna banda, sinÃ³ que es diu nistagme en catalÃ .
+Molt bÃ©, en nistagme, sÃ­, sÃ­.
+Nistagme en comptes de nistagmus. Aquest estÃ  molt bÃ©.
+I a mÃ©s a mÃ©s, jo el sentia i no em sonava estrany, no sÃ© els nostres oients si els hi semblarÃ  estrany sentir parlar ara de nistagme en comptes de nistagmus, perÃ² a mi no a mi no m'ha sonat estrany aquest cop.
+Cada vegada paraules que trobava estranyes ja no les hi trobo. AixÃ² els UrgemMots van molt bÃ©, Xavi.
+Ã‰s un hÃ bit, Ã©s un hÃ bit.
+SÃ­, sÃ­.
+I l'altra, que diem malament tots, perÃ² tots, tots, tots, tots, Ã©s que diem paroxÃ­stic i en catalÃ  Ã©s paroxismal.
+SÃ­.
+La fibrilÂ·laciÃ³ auricular paroxÃ­stica, doncs no Ã©s paroxÃ­stica, Ã©s paroxismal.
+I aquest vertigen, doncs, tot i que l'AQUAS diu vertigen posicional paroxÃ­stic benigne, doncs seria vertigen posicional paroxismal benigne.
+Que ara que m'estava fent un embarbussament, doncs escolta, Ã©s mÃ©s fÃ cil paroxismal que paroxÃ­stic, o sigui que tambÃ© ja em va bÃ©.
+SÃ­, aixÃ² em recorda molt a la hemorrÃ gia subaracnoidal, que normalment en diem hemorrÃ gia subaracnoidea, i el correcte Ã©s subaracnoidal.
+S'assembla bastant la cosa errÃ²nia que fem, no?
+SÃ­, sÃ­, i em sembla que no Ã©s la Ãºnica d'aquestes combinacions que diem, que sÃ³n, suposo que sÃ³n castellanismes, que els catalanitzem, no?
+BÃ©, doncs aquests eren els UrgemMots molt relacionats amb el tema d'avui, i ja estÃ , un cop dit aquests UrgemMots, ara ens toca les recomanacions.
+Jo volia recomanar una font de informaciÃ³ que es diu openevidence.com. Open Evidence.
+Ã‰s un buscador cientÃ­fic que tÃ© incorporada intelÂ·ligÃ¨ncia artificial, Ã©s una eina de la clÃ­nica Mayo i ara s'hi han ajuntat el New England Journal of Medicine.
 Caram tu, paraules majors.
-Sí, amb lo qual, tot el contingut de totes les revistes d'aquest grup del New England també forma part de la base de dades on aquesta font d'informació consulta quan tu li fas preguntes amb llenguatge natural.
-No cal fer servir, no sé, boleans ni termes mesh, ni històries d'aquestes, sinó que tu escrius la teva pregunta de la forma més correcta que et sembli i ell et contesta fent-te una una redacció sobre aquell tema que tu li has demanat.
-I et va posant a cada un dels paràgrafs que et va explicant les coses, com si fos un document científic amb les seves cites bibliogràfiques
-i després a sota tens tota la bibliografia que ha fet servir, amb el seu enllaç, amb la seva referència bibliogràfica perquè tu puguis veure si això que et diu surt d'una font fiable o no surt d'una font fiable.
-Hi he estat buscant coses i la veritat és que sembla bastant útil i bastant... la informació bastant, crec que és vàlida.
-Com a tota intel·ligència artificial, després tu has de mirar-ho i, però com que tens els enllaços d'on t'ha tret ell la informació, és fàcil de contrastar.
-També és una forma fàcil de poder buscar ràpidament diferents referències bibliogràfiques que puguin ser d'entrada interessants,
-en lloc de fer-ho tu així de qualsevol manera, si no tens ganes o no tens la formació suficient com per fer una bona cerca amb algun altre tipus de buscador o base de dades com Medline, per exemple, a partir d'aquí també pots fer-ho.
-És fàcil de fer servir i en un moment et poses al dia d'algun tema que t'interessi començar-lo a dominar una miqueta.
-Això és openevidence.com?
-Open Evidence, sí.
+SÃ­, amb lo qual, tot el contingut de totes les revistes d'aquest grup del New England tambÃ© forma part de la base de dades on aquesta font d'informaciÃ³ consulta quan tu li fas preguntes amb llenguatge natural.
+No cal fer servir, no sÃ©, boleans ni termes mesh, ni histÃ²ries d'aquestes, sinÃ³ que tu escrius la teva pregunta de la forma mÃ©s correcta que et sembli i ell et contesta fent-te una una redacciÃ³ sobre aquell tema que tu li has demanat.
+I et va posant a cada un dels parÃ grafs que et va explicant les coses, com si fos un document cientÃ­fic amb les seves cites bibliogrÃ fiques
+i desprÃ©s a sota tens tota la bibliografia que ha fet servir, amb el seu enllaÃ§, amb la seva referÃ¨ncia bibliogrÃ fica perquÃ¨ tu puguis veure si aixÃ² que et diu surt d'una font fiable o no surt d'una font fiable.
+Hi he estat buscant coses i la veritat Ã©s que sembla bastant Ãºtil i bastant... la informaciÃ³ bastant, crec que Ã©s vÃ lida.
+Com a tota intelÂ·ligÃ¨ncia artificial, desprÃ©s tu has de mirar-ho i, perÃ² com que tens els enllaÃ§os d'on t'ha tret ell la informaciÃ³, Ã©s fÃ cil de contrastar.
+TambÃ© Ã©s una forma fÃ cil de poder buscar rÃ pidament diferents referÃ¨ncies bibliogrÃ fiques que puguin ser d'entrada interessants,
+en lloc de fer-ho tu aixÃ­ de qualsevol manera, si no tens ganes o no tens la formaciÃ³ suficient com per fer una bona cerca amb algun altre tipus de buscador o base de dades com Medline, per exemple, a partir d'aquÃ­ tambÃ© pots fer-ho.
+Ã‰s fÃ cil de fer servir i en un moment et poses al dia d'algun tema que t'interessi comenÃ§ar-lo a dominar una miqueta.
+AixÃ² Ã©s openevidence.com?
+Open Evidence, sÃ­.
 .com. I necessites registrar-te per...
-Ho pots fer servir sense res. Jo em vaig registrar perquè de fet em demanaven una foto d'algun document que poguessin ells comprovar que era un professional de la salut i no sé què més.
-Jo vaig fer una foto de la meva targeta d'entrada a l'hospital i no sé què, i ho vaig enviar això i tinc accés, però crec que tens accés sense registrar-te i sense res, eh?
-Ara ho he provat i sí que primer m'havia demanat això que m'has dit, però ara no sé per què, ara no m'ho demana.
-Sí que em sembla que per tindre el mateix amb una app en el mòbil, sí que has de ser col·legiat amb no sé què d'Estats Units.
-Però si no ho vols amb una app en el mòbil, ho pots consultar en qualsevol navegador, l'ordinador.
-Cada vegada hi han més trastos d'aquests que es fa difícil saber al final quin has de quedar-te, eh?
-Sí.
-Bé, suposo que estarem un temps amb aquesta història, no? Que ara van apareixent i bé, és qüestió d'anar-los provant i suposo que després cadascú es quedarà amb el que li sembla més...
-amb el que no hagi fet fallida, perquè clar, no no sé si hi ha marcat per tots aquí, eh?
-Bé, depèn com ho facin, no? Si es van associant, no? Com aquests que s'han associat amb el New England i no sé què, bé, doncs a lo millor. 
-Bé, a veure a veure quins aranzels posa aquí, a veure quina Trumpada hi ha que ens obliga a anar a un altre i ja està, com passa amb el Twitter, no? Que el Twitter ja no s'hi pot estar, doncs escolta, gràcies al que mana, hem decidit que Twitter no, doncs mira, a un altre.
-Sí, sí, anem a buscar un altre. Ja està. I tu Albert, tenies alguna recomanació per aquest episodi?
-Doncs sí, jo tenia una recomanació també relacionada amb el tema d'avui, com ens explicava José Luis que amb un vídeo ho veus claríssim, bé, a les notes de l'episodi, evidentment posarem els seus vídeos, 
-però buscant, buscant, a YouTube hi ha un canal d'un metge, un urgentòleg canadenc, un tal Peter Johns, que és específicament de vertigen.
-Hi ha, evidentment, hi ha els vídeos de totes les maniobres aquestes, però, com parlàvem d'aquests altres tests, no? Aquest del Head Impulse, no? El HINTS, aquest que mous el cap i tal, també està allà, bé.
-Si voleu saber com fer-ho, doncs els vídeos de la Dix-Hallpike i de l'Epley els tindreu als notes de l'episodi, i si voleu saber totes aquestes altres maniobres, la de HINTS i no sé quina altra hi ha, 
-doncs en els vídeos d'aquest bon home, del Dr. Peter Johns a can YouTube, doncs els podreu veure.
-Molt bé, molt bé.
-Doncs ja està. M'he descuidat, Albert, d'explicar que en el buscador aquest d'Open Evidence, una de les característiques que també té 
-és que li pots fer les preguntes en català, en castellà, en francès i en l'idioma que tu vulguis. I també reps la resposta en funció de l'idioma que tu li has preguntat.
-El resum del que li has preguntat, t'ho dona en anglès, si li has preguntat en anglès i en català, si li has preguntat en català.
-Interessant de saber, al final seran les màquines qui salvaran el català, ja ho veuràs.
-Molt bé, Albert, penso que ja estem, no? No ens hem deixat cap secció imprescindible d'aquest episodi? 
-No, no, ja està tot, ja està tot. Emplaçar els nostres oients, com sempre, a comentar-nos coses al grup de Telegram i ens veiem a la propera.
-I molt, molt agraït a en José Luis Vallbé per haver-nos donat aquestes explicacions del vertigen i res més. Ens veiem al pròxim episodi.
-Vinga, que vagi bé. Adéu.
-Adéu, siau.
-Vertigen posicional paroxístic benisc.... Vertigen posicional paroxís... beeh.
+Ho pots fer servir sense res. Jo em vaig registrar perquÃ¨ de fet em demanaven una foto d'algun document que poguessin ells comprovar que era un professional de la salut i no sÃ© quÃ¨ mÃ©s.
+Jo vaig fer una foto de la meva targeta d'entrada a l'hospital i no sÃ© quÃ¨, i ho vaig enviar aixÃ² i tinc accÃ©s, perÃ² crec que tens accÃ©s sense registrar-te i sense res, eh?
+Ara ho he provat i sÃ­ que primer m'havia demanat aixÃ² que m'has dit, perÃ² ara no sÃ© per quÃ¨, ara no m'ho demana.
+SÃ­ que em sembla que per tindre el mateix amb una app en el mÃ²bil, sÃ­ que has de ser colÂ·legiat amb no sÃ© quÃ¨ d'Estats Units.
+PerÃ² si no ho vols amb una app en el mÃ²bil, ho pots consultar en qualsevol navegador, l'ordinador.
+Cada vegada hi han mÃ©s trastos d'aquests que es fa difÃ­cil saber al final quin has de quedar-te, eh?
+SÃ­.
+BÃ©, suposo que estarem un temps amb aquesta histÃ²ria, no? Que ara van apareixent i bÃ©, Ã©s qÃ¼estiÃ³ d'anar-los provant i suposo que desprÃ©s cadascÃº es quedarÃ  amb el que li sembla mÃ©s...
+amb el que no hagi fet fallida, perquÃ¨ clar, no no sÃ© si hi ha marcat per tots aquÃ­, eh?
+BÃ©, depÃ¨n com ho facin, no? Si es van associant, no? Com aquests que s'han associat amb el New England i no sÃ© quÃ¨, bÃ©, doncs a lo millor. 
+BÃ©, a veure a veure quins aranzels posa aquÃ­, a veure quina Trumpada hi ha que ens obliga a anar a un altre i ja estÃ , com passa amb el Twitter, no? Que el Twitter ja no s'hi pot estar, doncs escolta, grÃ cies al que mana, hem decidit que Twitter no, doncs mira, a un altre.
+SÃ­, sÃ­, anem a buscar un altre. Ja estÃ . I tu Albert, tenies alguna recomanaciÃ³ per aquest episodi?
+Doncs sÃ­, jo tenia una recomanaciÃ³ tambÃ© relacionada amb el tema d'avui, com ens explicava JosÃ© Luis que amb un vÃ­deo ho veus clarÃ­ssim, bÃ©, a les notes de l'episodi, evidentment posarem els seus vÃ­deos, 
+perÃ² buscant, buscant, a YouTube hi ha un canal d'un metge, un urgentÃ²leg canadenc, un tal Peter Johns, que Ã©s especÃ­ficament de vertigen.
+Hi ha, evidentment, hi ha els vÃ­deos de totes les maniobres aquestes, perÃ², com parlÃ vem d'aquests altres tests, no? Aquest del Head Impulse, no? El HINTS, aquest que mous el cap i tal, tambÃ© estÃ  allÃ , bÃ©.
+Si voleu saber com fer-ho, doncs els vÃ­deos de la Dix-Hallpike i de l'Epley els tindreu als notes de l'episodi, i si voleu saber totes aquestes altres maniobres, la de HINTS i no sÃ© quina altra hi ha, 
+doncs en els vÃ­deos d'aquest bon home, del Dr. Peter Johns a can YouTube, doncs els podreu veure.
+Molt bÃ©, molt bÃ©.
+Doncs ja estÃ . M'he descuidat, Albert, d'explicar que en el buscador aquest d'Open Evidence, una de les caracterÃ­stiques que tambÃ© tÃ© 
+Ã©s que li pots fer les preguntes en catalÃ , en castellÃ , en francÃ¨s i en l'idioma que tu vulguis. I tambÃ© reps la resposta en funciÃ³ de l'idioma que tu li has preguntat.
+El resum del que li has preguntat, t'ho dona en anglÃ¨s, si li has preguntat en anglÃ¨s i en catalÃ , si li has preguntat en catalÃ .
+Interessant de saber, al final seran les mÃ quines qui salvaran el catalÃ , ja ho veurÃ s.
+Molt bÃ©, Albert, penso que ja estem, no? No ens hem deixat cap secciÃ³ imprescindible d'aquest episodi? 
+No, no, ja estÃ  tot, ja estÃ  tot. EmplaÃ§ar els nostres oients, com sempre, a comentar-nos coses al grup de Telegram i ens veiem a la propera.
+I molt, molt agraÃ¯t a en JosÃ© Luis VallbÃ© per haver-nos donat aquestes explicacions del vertigen i res mÃ©s. Ens veiem al prÃ²xim episodi.
+Vinga, que vagi bÃ©. AdÃ©u.
+AdÃ©u, siau.
+Vertigen posicional paroxÃ­stic benisc.... Vertigen posicional paroxÃ­s... beeh.

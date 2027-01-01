@@ -1,14 +1,14 @@
-L'anamnesi, l'exploració física, les proves complementàries. Tot això són proves diagnòstiques.
+L'anamnesi, l'exploraciÃ³ fÃ­sica, les proves complementÃ ries. Tot aixÃ² sÃ³n proves diagnÃ²stiques.
 I sabeu que totes tenen la seva sensibilitat, la seva especificitat.
-De vegades costa una miqueta d'entendre-les, i entendre-les encara, però aplicar-les a la pràctica clínica és complicat.
-Hi ha una cosa que se'n diu les raons de versemblança,
-que en castellà és la razón de verosimilitud i en anglès és el likelihood ratio,
-que és una combinació, és una formuleta, és una divisió entre la sensibilitat i l'especificitat.
-I és un paràmetre, és un número,
-que ens ajuda molt a saber si aquella prova diagnòstica ens ajuda o no ens ajuda.
-I això és el likelihood ratio.
-Si està entre 5 i 10, és una bona prova diagnòstica que ens ajuda a pensar, confirmar no,
-però ens augmenta la probabilitat que aquella persona tingui la patologia que estàs pensant.
-I, al contrari, quan la prova és negativa.
-Quan la prova és negativa és un likelihood ratio negatiu i aquestes serveixen quan és per sota de 0.2.
-Quan és per sota de 0.2, és una bona prova per descartar una patologia.
+De vegades costa una miqueta d'entendre-les, i entendre-les encara, perÃ² aplicar-les a la prÃ ctica clÃ­nica Ã©s complicat.
+Hi ha una cosa que se'n diu les raons de versemblanÃ§a,
+que en castellÃ  Ã©s la razÃ³n de verosimilitud i en anglÃ¨s Ã©s el likelihood ratio,
+que Ã©s una combinaciÃ³, Ã©s una formuleta, Ã©s una divisiÃ³ entre la sensibilitat i l'especificitat.
+I Ã©s un parÃ metre, Ã©s un nÃºmero,
+que ens ajuda molt a saber si aquella prova diagnÃ²stica ens ajuda o no ens ajuda.
+I aixÃ² Ã©s el likelihood ratio.
+Si estÃ  entre 5 i 10, Ã©s una bona prova diagnÃ²stica que ens ajuda a pensar, confirmar no,
+perÃ² ens augmenta la probabilitat que aquella persona tingui la patologia que estÃ s pensant.
+I, al contrari, quan la prova Ã©s negativa.
+Quan la prova Ã©s negativa Ã©s un likelihood ratio negatiu i aquestes serveixen quan Ã©s per sota de 0.2.
+Quan Ã©s per sota de 0.2, Ã©s una bona prova per descartar una patologia.

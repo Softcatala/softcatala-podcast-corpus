@@ -1,726 +1,726 @@
-EMpodcat, el pòdcast d'urgències i emergències mèdiques en català.
-Hola, benvingudes a l'EMpodcat, un nou episodi. El novè, si no em descompto.
-Avui no serem només el Xavi i jo mateix, sinó que tindrem convidat, també. Bé, convidada.
-Com sempre, les presentacions. Jo sóc l'Albert, Albert Homs.
-Sóc infermer d'urgències i emergències. Actualment exerceixo a la plana ceretana, al Pirineu català.
-I a l'Alt Empordà, si no m'equivoco, hi tenim el Xavi Basurto. Bon dia, Xavi.
-Hola, bon dia. Sí, des de l'Alt Empordà.
-Sí, sóc metge del Servei d'Urgències de l'Hospital de Figueres i també a la base SEM,
-que tenim subcontractada amb el SEM, a la 601, 606, perdó.
-I també ens podem veure en el blog d'Urgem.cat i a Twitter, que és @Urgem.cat.
-I avui tenim una convidada especial, que de tant en tant ja fem alguns d'aquests episodis del pòdcast
-amb algun convidat especial que ens ve a explicar algun tema que domina més que nosaltres.
-I en aquest cas avui tenim l'Aurora Fontova. Hola, Aurora, què tal?
+EMpodcat, el pÃ²dcast d'urgÃ¨ncies i emergÃ¨ncies mÃ¨diques en catalÃ .
+Hola, benvingudes a l'EMpodcat, un nou episodi. El novÃ¨, si no em descompto.
+Avui no serem nomÃ©s el Xavi i jo mateix, sinÃ³ que tindrem convidat, tambÃ©. BÃ©, convidada.
+Com sempre, les presentacions. Jo sÃ³c l'Albert, Albert Homs.
+SÃ³c infermer d'urgÃ¨ncies i emergÃ¨ncies. Actualment exerceixo a la plana ceretana, al Pirineu catalÃ .
+I a l'Alt EmpordÃ , si no m'equivoco, hi tenim el Xavi Basurto. Bon dia, Xavi.
+Hola, bon dia. SÃ­, des de l'Alt EmpordÃ .
+SÃ­, sÃ³c metge del Servei d'UrgÃ¨ncies de l'Hospital de Figueres i tambÃ© a la base SEM,
+que tenim subcontractada amb el SEM, a la 601, 606, perdÃ³.
+I tambÃ© ens podem veure en el blog d'Urgem.cat i a Twitter, que Ã©s @Urgem.cat.
+I avui tenim una convidada especial, que de tant en tant ja fem alguns d'aquests episodis del pÃ²dcast
+amb algun convidat especial que ens ve a explicar algun tema que domina mÃ©s que nosaltres.
+I en aquest cas avui tenim l'Aurora Fontova. Hola, Aurora, quÃ¨ tal?
 Hola, bon dia.
-Doncs us presento l'Aurora Fontova, és una infermera del Servei d'Urgències de l'Hospital de Figueres,
-que té un interès especial amb el tema que tractarem avui,
-que són els accidents, incidents de múltiples víctimes.
-Home, aquest és un tema que a mi m'interessa especialment.
+Doncs us presento l'Aurora Fontova, Ã©s una infermera del Servei d'UrgÃ¨ncies de l'Hospital de Figueres,
+que tÃ© un interÃ¨s especial amb el tema que tractarem avui,
+que sÃ³n els accidents, incidents de mÃºltiples vÃ­ctimes.
+Home, aquest Ã©s un tema que a mi m'interessa especialment.
 Fa un parell de setmanes vaig tenir un sidral considerable
-i vaig caure al nivell del meu entrenament, que deia que era una solemne bírria.
-Hagués anat molt bé gravar aquest episodi fa 15 dies o fa un mes.
-De fet, és el primer episodi que gravem el 2022,
-però clar, es publicarà com el segon perquè n'hem publicat un abans i tal.
-En fi, que un altre any, tu, Xavi, això sembla que no pugui ser.
-Sembla que havia de durar misèria i en portem uns quants.
+i vaig caure al nivell del meu entrenament, que deia que era una solemne bÃ­rria.
+HaguÃ©s anat molt bÃ© gravar aquest episodi fa 15 dies o fa un mes.
+De fet, Ã©s el primer episodi que gravem el 2022,
+perÃ² clar, es publicarÃ  com el segon perquÃ¨ n'hem publicat un abans i tal.
+En fi, que un altre any, tu, Xavi, aixÃ² sembla que no pugui ser.
+Sembla que havia de durar misÃ¨ria i en portem uns quants.
 Exacte.
 Va, som-hi.
-Doncs avui, sí, no? Aurora, no sé què ens explicaràs sobre el tema d'incidents de múltiples víctimes.
-No sé si hi ha novetats interessants o actualitzacions sobre el protocol del SEM o del CatSalut
+Doncs avui, sÃ­, no? Aurora, no sÃ© quÃ¨ ens explicarÃ s sobre el tema d'incidents de mÃºltiples vÃ­ctimes.
+No sÃ© si hi ha novetats interessants o actualitzacions sobre el protocol del SEM o del CatSalut
 o de qui sigui sobre com hem d'organitzar totes aquestes situacions desagradables
-i que jo penso que potser m'equivoco, però almenys en el nostre entorn
-estar preparats per això és com bastant teòric i bastant impossible.
-No sé què et sembla a tu.
-Si arribarà algun dia que estiguem preparats per una situació així?
-Bé, bon dia. Doncs jo penso que no crec que arribem a estar-hi mai del tot.
-En general, tot el que diu l'evidència és que quasi tota l'evidència
-que tenim és amb simulacres i poca amb situacions reals
-perquè quan et trobes en una situació real desborda a tots els que estem treballant en aquell moment
-i això simplement es tracta d'una petita guia que ens pugui ajudar en aquest moment de caos,
-intentar convertir el caos en una cosa més controlada.
-Que parlaves d'evidència... Ah, perdona, sí, sí.
+i que jo penso que potser m'equivoco, perÃ² almenys en el nostre entorn
+estar preparats per aixÃ² Ã©s com bastant teÃ²ric i bastant impossible.
+No sÃ© quÃ¨ et sembla a tu.
+Si arribarÃ  algun dia que estiguem preparats per una situaciÃ³ aixÃ­?
+BÃ©, bon dia. Doncs jo penso que no crec que arribem a estar-hi mai del tot.
+En general, tot el que diu l'evidÃ¨ncia Ã©s que quasi tota l'evidÃ¨ncia
+que tenim Ã©s amb simulacres i poca amb situacions reals
+perquÃ¨ quan et trobes en una situaciÃ³ real desborda a tots els que estem treballant en aquell moment
+i aixÃ² simplement es tracta d'una petita guia que ens pugui ajudar en aquest moment de caos,
+intentar convertir el caos en una cosa mÃ©s controlada.
+Que parlaves d'evidÃ¨ncia... Ah, perdona, sÃ­, sÃ­.
 No, no, jo t'ho volia dir. Sempre que estic en aquest tema, llegeixo els protocols, miro els esquemes i tal,
-ho entenc i ho memoritzo durant un període de temps que va des de minuts a hores
-i penso que aquí s'acaba la història.
-Suposo que en una situació real, tindre-ho molt clar i que et surti tot automatitzat i de forma sistemàtica i tal,
-ho veig difícil, sobretot en el nostre entorn que tampoc tenim una pràctica així de fer pràctiques i simulacres
+ho entenc i ho memoritzo durant un perÃ­ode de temps que va des de minuts a hores
+i penso que aquÃ­ s'acaba la histÃ²ria.
+Suposo que en una situaciÃ³ real, tindre-ho molt clar i que et surti tot automatitzat i de forma sistemÃ tica i tal,
+ho veig difÃ­cil, sobretot en el nostre entorn que tampoc tenim una prÃ ctica aixÃ­ de fer prÃ ctiques i simulacres
 tres vegades l'any i de forma ben fetes.
-Penso que no tenim aquesta cultura, almenys al nostre entorn, de fer-ho així i crec que seria l'única manera d'aconseguir-ho, no ho sé.
-Mira, deixem ficar una falca aquí trans... multinacional d'aquestes meves que toquen el meu país.
-Aquí on visc jo ja tenim dos túnels de gran llargada.
+Penso que no tenim aquesta cultura, almenys al nostre entorn, de fer-ho aixÃ­ i crec que seria l'Ãºnica manera d'aconseguir-ho, no ho sÃ©.
+Mira, deixem ficar una falca aquÃ­ trans... multinacional d'aquestes meves que toquen el meu paÃ­s.
+AquÃ­ on visc jo ja tenim dos tÃºnels de gran llargada.
 Suposo que per normativa estan obligats a fer simulacres de tant en tant.
-Doncs un dels dos túnels en fa pràcticament cada any, depèn de si està més obert o menys,
+Doncs un dels dos tÃºnels en fa prÃ cticament cada any, depÃ¨n de si estÃ  mÃ©s obert o menys,
 i l'altre fa com deu anys que no se'n fa cap.
-No diré de quin costat és cadascun.
-Quin és el factor que fa que sigui així d'una manera o d'una altra?
-No ho sé, perquè no hi ha massa distància d'un túnel a l'altre.
-Distància física, clar. Distància administrativa és un altre tema.
-Sí.
+No dirÃ© de quin costat Ã©s cadascun.
+Quin Ã©s el factor que fa que sigui aixÃ­ d'una manera o d'una altra?
+No ho sÃ©, perquÃ¨ no hi ha massa distÃ ncia d'un tÃºnel a l'altre.
+DistÃ ncia fÃ­sica, clar. DistÃ ncia administrativa Ã©s un altre tema.
+SÃ­.
 I normalment aquestes coses depenen de les administracions, no?
-L'obligatorietat de fer simulacres i nosaltres, per exemple, tenim el túnel del Pertús,
-que també ens obliga a fer un simulacre anual.
-Ara amb la pandèmia poder ha baixat, però en general cada any en fem un.
-Un any pertoca al cantó francès i un altre any al cantó català.
-I és una oportunitat per posar en pràctica això que estudies.
+L'obligatorietat de fer simulacres i nosaltres, per exemple, tenim el tÃºnel del PertÃºs,
+que tambÃ© ens obliga a fer un simulacre anual.
+Ara amb la pandÃ¨mia poder ha baixat, perÃ² en general cada any en fem un.
+Un any pertoca al cantÃ³ francÃ¨s i un altre any al cantÃ³ catalÃ .
+I Ã©s una oportunitat per posar en prÃ ctica aixÃ² que estudies.
 Cada any s'intenta fer un simulacre una mica diferent a l'anterior.
-Un any hi ha més víctimes, un altre any és més d'organització, un altre més de despatx,
+Un any hi ha mÃ©s vÃ­ctimes, un altre any Ã©s mÃ©s d'organitzaciÃ³, un altre mÃ©s de despatx,
 i s'intenta que... cada any es fa en realitat.
-I això és el que ens serveix.
-No tinc, per exemple, a nivell de bombers, poder dir que fan una miqueta més de...
-Per exemple, en aquest cas dels túnels, no sé si els bombers,
-jo penso que hi entren més sovint i fan més exercicis que nosaltres els sanitaris.
-Me'n dóna la sensació.
-No ho sé, però clar, el túnel té unes particularitats que és que només es pot fer de nit,
-que és quan no passen mercaderies.
-Llavors, per això el simulacre s'obliga a fer un cop a l'any i es fa només en horari nocturn,
+I aixÃ² Ã©s el que ens serveix.
+No tinc, per exemple, a nivell de bombers, poder dir que fan una miqueta mÃ©s de...
+Per exemple, en aquest cas dels tÃºnels, no sÃ© si els bombers,
+jo penso que hi entren mÃ©s sovint i fan mÃ©s exercicis que nosaltres els sanitaris.
+Me'n dÃ³na la sensaciÃ³.
+No ho sÃ©, perÃ² clar, el tÃºnel tÃ© unes particularitats que Ã©s que nomÃ©s es pot fer de nit,
+que Ã©s quan no passen mercaderies.
+Llavors, per aixÃ² el simulacre s'obliga a fer un cop a l'any i es fa nomÃ©s en horari nocturn,
 quan no passen trens, amb les vies tallades.
-És una mica complicat.
-Però penso que es podrien fer altres escenaris perquè en realitat
-el que més ens pot provocar un incident de múltiples víctimes en el nostre territori
-normalment és un accident de trànsit.
-I això sí que es pot practicar amb més facilitat que no pas anar a un túnel d'un tren
-que has de tenir la circulació tallada.
-Això que deies, Xavi, no sé on ho vaig llegir-ho.
+Ã‰s una mica complicat.
+PerÃ² penso que es podrien fer altres escenaris perquÃ¨ en realitat
+el que mÃ©s ens pot provocar un incident de mÃºltiples vÃ­ctimes en el nostre territori
+normalment Ã©s un accident de trÃ nsit.
+I aixÃ² sÃ­ que es pot practicar amb mÃ©s facilitat que no pas anar a un tÃºnel d'un tren
+que has de tenir la circulaciÃ³ tallada.
+AixÃ² que deies, Xavi, no sÃ© on ho vaig llegir-ho.
 La immensa majoria d'oficis o d'activitats d'alt rendiment, llegeixis esport,
 la immensa majoria del temps es passa entrenant i molt poques vegades actuant.
-En el cas nostre, en el cas de la sanitat, és completament al revés.
+En el cas nostre, en el cas de la sanitat, Ã©s completament al revÃ©s.
 Ens dediquem tot el temps a actuar i si de cas, algun dia potser ja parlarem d'entrenar.
-Sí, sí, sí.
-Bueno, centrant una miqueta perquè ja no hem ni començat i ja estem divagant, anem bé també.
-Quan parlem d'això d'incidents de múltiples víctimes, ben bé a què ens referim?
-Perquè hi ha alguns serveis d'urgències que directament cada dia és un incident de múltiples víctimes,
-només l'activitat ordinària.
-Sí, és així.
-En realitat un incident de múltiples víctimes és allò que fa una desproporció
-entre les víctimes i els recursos disponibles.
-I això ho diferenciem del que seria una catàstrofe, que no havíem parlat fins ara,
-que és allò que encara que un incident de múltiples víctimes,
-en un temps determinat podem arribar a solventar-lo o a convertir-lo en una situació més similar a la normalitat.
-En canvi, quan hi ha una catàstrofe sol haver-hi una desproporció.
-Per tant, en un incident de múltiples víctimes ens podríem posar la idea que seria, per exemple,
-el que dius, un servei d'urgències desbordat en un hivern com el d'aquest any,
-o una catàstrofe seria quan ve l'explosió aquella de Tonga, que s'ha desaparegut una illa
-i allò si algú ho vol arreglar ha de venir algú de fora perquè tot solets poder no se'n surten.
-Un tsunami o un terratrèmol que afecta a moltíssima gent i no es pot atendre amb els mitjans habituals.
-O sigui, el que veiem habitualment aquí són situacions de múltiples víctimes.
+SÃ­, sÃ­, sÃ­.
+Bueno, centrant una miqueta perquÃ¨ ja no hem ni comenÃ§at i ja estem divagant, anem bÃ© tambÃ©.
+Quan parlem d'aixÃ² d'incidents de mÃºltiples vÃ­ctimes, ben bÃ© a quÃ¨ ens referim?
+PerquÃ¨ hi ha alguns serveis d'urgÃ¨ncies que directament cada dia Ã©s un incident de mÃºltiples vÃ­ctimes,
+nomÃ©s l'activitat ordinÃ ria.
+SÃ­, Ã©s aixÃ­.
+En realitat un incident de mÃºltiples vÃ­ctimes Ã©s allÃ² que fa una desproporciÃ³
+entre les vÃ­ctimes i els recursos disponibles.
+I aixÃ² ho diferenciem del que seria una catÃ strofe, que no havÃ­em parlat fins ara,
+que Ã©s allÃ² que encara que un incident de mÃºltiples vÃ­ctimes,
+en un temps determinat podem arribar a solventar-lo o a convertir-lo en una situaciÃ³ mÃ©s similar a la normalitat.
+En canvi, quan hi ha una catÃ strofe sol haver-hi una desproporciÃ³.
+Per tant, en un incident de mÃºltiples vÃ­ctimes ens podrÃ­em posar la idea que seria, per exemple,
+el que dius, un servei d'urgÃ¨ncies desbordat en un hivern com el d'aquest any,
+o una catÃ strofe seria quan ve l'explosiÃ³ aquella de Tonga, que s'ha desaparegut una illa
+i allÃ² si algÃº ho vol arreglar ha de venir algÃº de fora perquÃ¨ tot solets poder no se'n surten.
+Un tsunami o un terratrÃ¨mol que afecta a moltÃ­ssima gent i no es pot atendre amb els mitjans habituals.
+O sigui, el que veiem habitualment aquÃ­ sÃ³n situacions de mÃºltiples vÃ­ctimes.
 Exacte.
-El més habitual.
-Per això tots els plans que hi havia fins ara, tot arreu es deien plans de catàstrofes,
-ja els hem anat canviant a incident de múltiples víctimes per veure que en realitat
-en un futur molt proper es pot tenir la situació continguda,
+El mÃ©s habitual.
+Per aixÃ² tots els plans que hi havia fins ara, tot arreu es deien plans de catÃ strofes,
+ja els hem anat canviant a incident de mÃºltiples vÃ­ctimes per veure que en realitat
+en un futur molt proper es pot tenir la situaciÃ³ continguda,
 i podem atendre amb els recursos que tenim, els que disposem.
-Amb això que has comentat que múltiples víctimes és allò,
-és la desproporció entre el nombre de víctimes i la capacitat de resposta,
-això té molt a veure amb quin lloc del món estiguis,
-i del món global però també del món local.
-No és el mateix un accident de tres, segons on,
+Amb aixÃ² que has comentat que mÃºltiples vÃ­ctimes Ã©s allÃ²,
+Ã©s la desproporciÃ³ entre el nombre de vÃ­ctimes i la capacitat de resposta,
+aixÃ² tÃ© molt a veure amb quin lloc del mÃ³n estiguis,
+i del mÃ³n global perÃ² tambÃ© del mÃ³n local.
+No Ã©s el mateix un accident de tres, segons on,
 un accident de tres a la Diagonal de Barcelona,
-no és el mateix que un accident de tres a dalt, allà a baix, als ports, a Tortosa,
-a dalt del Montcaro, que suposo que abans haurà arribat recursos t'hi pots florir.
-La veritat és que el SEM, per això la definició que n'ha fet, és molt realista.
-O sigui, ha dit que siguin sis víctimes greus o deu de qualsevol altra categoria.
-I això jo crec que és un número molt realista.
-Sis ferits greus a l'Alt Empordà, doncs sí, és un incident de múltiples víctimes.
-És una dificultat molt gran.
-Això a mig de Barcelona, amb totes les unitats properes disponibles,
-doncs de seguida deixa de ser un incident de múltiples víctimes.
+no Ã©s el mateix que un accident de tres a dalt, allÃ  a baix, als ports, a Tortosa,
+a dalt del Montcaro, que suposo que abans haurÃ  arribat recursos t'hi pots florir.
+La veritat Ã©s que el SEM, per aixÃ² la definiciÃ³ que n'ha fet, Ã©s molt realista.
+O sigui, ha dit que siguin sis vÃ­ctimes greus o deu de qualsevol altra categoria.
+I aixÃ² jo crec que Ã©s un nÃºmero molt realista.
+Sis ferits greus a l'Alt EmpordÃ , doncs sÃ­, Ã©s un incident de mÃºltiples vÃ­ctimes.
+Ã‰s una dificultat molt gran.
+AixÃ² a mig de Barcelona, amb totes les unitats properes disponibles,
+doncs de seguida deixa de ser un incident de mÃºltiples vÃ­ctimes.
 Tot i que s'ha de treballar amb una metodologia diferent.
-Tu no pots enfrontar-te a dotze víctimes de la mateixa manera que t'enfrontes a una.
-I per això són els objectius d'aquests procediments operatius que li diu el SEM
-o plans d'actuació en incidents de múltiples víctimes.
-Perquè pensis, quan arribes, que has de treballar diferent.
-Sis víctimes greus, deu de qualsevol altra categoria, això és el que diu el SEM de Catalunya.
-Suposo que a altres llocs dels països catalans potser els números varien lleugerament.
+Tu no pots enfrontar-te a dotze vÃ­ctimes de la mateixa manera que t'enfrontes a una.
+I per aixÃ² sÃ³n els objectius d'aquests procediments operatius que li diu el SEM
+o plans d'actuaciÃ³ en incidents de mÃºltiples vÃ­ctimes.
+PerquÃ¨ pensis, quan arribes, que has de treballar diferent.
+Sis vÃ­ctimes greus, deu de qualsevol altra categoria, aixÃ² Ã©s el que diu el SEM de Catalunya.
+Suposo que a altres llocs dels paÃ¯sos catalans potser els nÃºmeros varien lleugerament.
 Seria interessant de saber-ho.
-I, escolta'm, això que dius que s'ha de treballar amb un procediment diferent
-i tenir clar que no és el mateix un que dotze, en què es diferencia?
-Què és el que hem de valorar primer? Què és el que hem de fer?
-Anant al més bàsic, més bàsic, més bàsic, seria...
-Estem acostumats als sistemes d'emergències a tendre amb el PAS, que li diem
+I, escolta'm, aixÃ² que dius que s'ha de treballar amb un procediment diferent
+i tenir clar que no Ã©s el mateix un que dotze, en quÃ¨ es diferencia?
+QuÃ¨ Ã©s el que hem de valorar primer? QuÃ¨ Ã©s el que hem de fer?
+Anant al mÃ©s bÃ sic, mÃ©s bÃ sic, mÃ©s bÃ sic, seria...
+Estem acostumats als sistemes d'emergÃ¨ncies a tendre amb el PAS, que li diem
 Protegir, Avisar i Socorrer.
-Doncs, quan fas un incident de múltiples víctimes, li afegim una O.
+Doncs, quan fas un incident de mÃºltiples vÃ­ctimes, li afegim una O.
 Es diu PAOS.
-Protegir, Avisar, Organitzar i després Socorrer.
-Hem d'afegir aquesta O enmig per tal que, primer de tot, decidim com gestionem allò
+Protegir, Avisar, Organitzar i desprÃ©s Socorrer.
+Hem d'afegir aquesta O enmig per tal que, primer de tot, decidim com gestionem allÃ²
 abans de posar-nos a atendre.
-Perquè si ens posem a atendre el primer, perdrem la perspectiva de tot l'incident.
-Diguéssim, el tema de començar a organitzar-ho, sempre s'ha dit que és la primera unitat,
-no sé com ho diuen, la primera unitat assistencial, o bombers, o policia, o qui arribi,
-o ha de ser sanitari que comença a organitzar-ho, això?
-Bé, en realitat qualsevol unitat que arriba comença a organitzar, però organitza la seva part.
-Els bombers comencen a organitzar el rescat, la policia comença a organitzar la seguretat
-i nosaltres el que hem d'organitzar és l'assistència.
+PerquÃ¨ si ens posem a atendre el primer, perdrem la perspectiva de tot l'incident.
+DiguÃ©ssim, el tema de comenÃ§ar a organitzar-ho, sempre s'ha dit que Ã©s la primera unitat,
+no sÃ© com ho diuen, la primera unitat assistencial, o bombers, o policia, o qui arribi,
+o ha de ser sanitari que comenÃ§a a organitzar-ho, aixÃ²?
+BÃ©, en realitat qualsevol unitat que arriba comenÃ§a a organitzar, perÃ² organitza la seva part.
+Els bombers comencen a organitzar el rescat, la policia comenÃ§a a organitzar la seguretat
+i nosaltres el que hem d'organitzar Ã©s l'assistÃ¨ncia.
 Llavors, la primera unitat que arriba tant pot ser una unitat medicalitzada
-com una unitat de suport vital bàsic.
-Llavors, el primer més important és saber què ha passat, on estem,
-quin nombre aproximat de víctimes tenim, per fer-nos una idea del que necessitem,
+com una unitat de suport vital bÃ sic.
+Llavors, el primer mÃ©s important Ã©s saber quÃ¨ ha passat, on estem,
+quin nombre aproximat de vÃ­ctimes tenim, per fer-nos una idea del que necessitem,
 si hi ha riscos potencials en l'accident, per veure quins recursos necessitarem
-i si ens fan falta altres coses d'emergències que no hi siguin ja en el lloc de l'accident.
-Això és el primer, fer-nos la idea.
-Què ha passat? Què necessitem?
-I llavors, un cop aquí, el que hem de fer és dividir la zona de l'accident
-en tres zones concèntriques grans que ens permetin dir on posarem tots els recursos que tenim.
-En primer lloc, el que s'ha de fer és veure on està la zona zero de l'accident,
-o sigui, la zona on hi ha major destrucció i aquí només hi entraran en principi els cossos d'emergència,
+i si ens fan falta altres coses d'emergÃ¨ncies que no hi siguin ja en el lloc de l'accident.
+AixÃ² Ã©s el primer, fer-nos la idea.
+QuÃ¨ ha passat? QuÃ¨ necessitem?
+I llavors, un cop aquÃ­, el que hem de fer Ã©s dividir la zona de l'accident
+en tres zones concÃ¨ntriques grans que ens permetin dir on posarem tots els recursos que tenim.
+En primer lloc, el que s'ha de fer Ã©s veure on estÃ  la zona zero de l'accident,
+o sigui, la zona on hi ha major destrucciÃ³ i aquÃ­ nomÃ©s hi entraran en principi els cossos d'emergÃ¨ncia,
 els cossos de rescat que serien els bombers.
-Això és la zona calenta, no?
+AixÃ² Ã©s la zona calenta, no?
 estem molt acostumats a anar a l'accident i entrar nosaltres dintre el cotxe.
-Doncs en aquest cas, en principi no hi hauríem d'entrar.
-Si és un accident de trànsit, els cotxes estan estables, tot això i acabem entrant.
-Però en general hauríem primer de dividir.
-Aquesta és la zona de l'accident i es diu zona de salvament,
-on només haurien d'entrar els equips d'intervenció, els bombers en general.
-A fora hi farem una altra zona, que seria l'àrea d'auxili, que és on estarem nosaltres.
-I allà muntarem tot el que seria l'organització de l'assistència sanitària.
-I llavors a fora d'aquesta hi tindríem el que es diu l'àrea de base,
-que és on es posarien tots aquells serveis que donen suport a l'emergència
-però que no són imprescindibles per atendre els ferits.
-Això seria el primer temps.
-Això ho decideix la unitat d'assistencial que arriba, juntament amb bombers i si cal Mossos, no?
-O és una cosa que ha de fer només el SEM?
-Això s'hauria de decidir entre tots perquè decidir la zona no depèn només d'on te'n vas més bé a posar els ferits,
-sinó també on els bombers et diguin que és segur, que no vindrà fum si hi ha un incendi,
-que no et caurà ferralla si hi ha vagons de tren, el que sigui.
-I per tant crec que això s'ha de decidir en conjunt entre tots.
-I la policia que no tallis el trànsit o que el tallis de la manera menys complicada.
-Suposo que si són coses que en llocs on es pot preveure que pugui haver-hi en algun moment de la vida
-una situació d'aquest tipus, això ja es té pensat.
-Per exemple, si fem simulacres en els túnels dels trens o en els aeroports o en els no sé què,
-això ja està pensat on t'ha d'anar la roda d'ambulàncies i tot això ja està pensat més o menys on t'hauria d'anar.
-Això seria la previsió d'una situació com aquest tipus, no?
-Exacte. En principi això, amb el tren del Pertús, per exemple, que seria el que ens podríem fer una miqueta a la idea,
-tenim ja que hi ha uns ventiladors que tiren el fum d'un cantó a un altre,
-o sigui que ens hem de posar sempre assistint en un cantó del túnel.
-Hi ha una zona on es pot fer una assistència, hi ha una zona on es poden fer una roda d'ambulàncies i poden girar per sortir.
-En aquests llocs on ja és previsible que pugui passar, com per exemple els aeroports i així,
+Doncs en aquest cas, en principi no hi haurÃ­em d'entrar.
+Si Ã©s un accident de trÃ nsit, els cotxes estan estables, tot aixÃ² i acabem entrant.
+PerÃ² en general haurÃ­em primer de dividir.
+Aquesta Ã©s la zona de l'accident i es diu zona de salvament,
+on nomÃ©s haurien d'entrar els equips d'intervenciÃ³, els bombers en general.
+A fora hi farem una altra zona, que seria l'Ã rea d'auxili, que Ã©s on estarem nosaltres.
+I allÃ  muntarem tot el que seria l'organitzaciÃ³ de l'assistÃ¨ncia sanitÃ ria.
+I llavors a fora d'aquesta hi tindrÃ­em el que es diu l'Ã rea de base,
+que Ã©s on es posarien tots aquells serveis que donen suport a l'emergÃ¨ncia
+perÃ² que no sÃ³n imprescindibles per atendre els ferits.
+AixÃ² seria el primer temps.
+AixÃ² ho decideix la unitat d'assistencial que arriba, juntament amb bombers i si cal Mossos, no?
+O Ã©s una cosa que ha de fer nomÃ©s el SEM?
+AixÃ² s'hauria de decidir entre tots perquÃ¨ decidir la zona no depÃ¨n nomÃ©s d'on te'n vas mÃ©s bÃ© a posar els ferits,
+sinÃ³ tambÃ© on els bombers et diguin que Ã©s segur, que no vindrÃ  fum si hi ha un incendi,
+que no et caurÃ  ferralla si hi ha vagons de tren, el que sigui.
+I per tant crec que aixÃ² s'ha de decidir en conjunt entre tots.
+I la policia que no tallis el trÃ nsit o que el tallis de la manera menys complicada.
+Suposo que si sÃ³n coses que en llocs on es pot preveure que pugui haver-hi en algun moment de la vida
+una situaciÃ³ d'aquest tipus, aixÃ² ja es tÃ© pensat.
+Per exemple, si fem simulacres en els tÃºnels dels trens o en els aeroports o en els no sÃ© quÃ¨,
+aixÃ² ja estÃ  pensat on t'ha d'anar la roda d'ambulÃ ncies i tot aixÃ² ja estÃ  pensat mÃ©s o menys on t'hauria d'anar.
+AixÃ² seria la previsiÃ³ d'una situaciÃ³ com aquest tipus, no?
+Exacte. En principi aixÃ², amb el tren del PertÃºs, per exemple, que seria el que ens podrÃ­em fer una miqueta a la idea,
+tenim ja que hi ha uns ventiladors que tiren el fum d'un cantÃ³ a un altre,
+o sigui que ens hem de posar sempre assistint en un cantÃ³ del tÃºnel.
+Hi ha una zona on es pot fer una assistÃ¨ncia, hi ha una zona on es poden fer una roda d'ambulÃ ncies i poden girar per sortir.
+En aquests llocs on ja Ã©s previsible que pugui passar, com per exemple els aeroports i aixÃ­,
 tenen els seus plans establerts i fan simulacres sovint.
-Què més? Tenim les tres zones ja acotades i què comencem a fer després?
-Doncs resulta que hem arribat ja a aquest temps, previsiblement hauríem d'haver arribat com a mínim una ambulància de suport vital bàsic i una de suport vital avançat,
-que això seria el més correcte.
-L'ambulància de suport vital avançat el que fa és dirigir el que seria l'emergència per la part sanitària.
-Llavors, el pilar fonamental de totes les emergències o incidents de múltiples víctimes és el triatge.
-El triatge és el que fa que puguem discernir entre una persona que pot esperar a ser atesa del que no.
-És un pilar fonamental, s'ha de fer de forma sistematitzada, seguint protocols a totes les víctimes i de forma esglaonada, ordenada i ràpida.
-Aquí els especialistes sou infermeria, que sou els que feu normalment el triatge com a mínim a nivell hospitalari.
-Només us han de canviar el lloc, el cubícul de fer el triatge el feu en el punt assistencial, no en el PMA.
-Ja ho teniu fet això vosaltres. A mi si em posen a fer triatge, la veritat és que faré un caos total.
-En realitat estem força avesats als hospitals a fer-ho i no deixa de ser el mateix, però en una situació molt més complicada i amb recursos limitats.
-Llavors és per això que hi ha diferents mètodes de triatge, n'hi ha més de 100, però el SEM i la majoria, i en molts llocs,
+QuÃ¨ mÃ©s? Tenim les tres zones ja acotades i quÃ¨ comencem a fer desprÃ©s?
+Doncs resulta que hem arribat ja a aquest temps, previsiblement haurÃ­em d'haver arribat com a mÃ­nim una ambulÃ ncia de suport vital bÃ sic i una de suport vital avanÃ§at,
+que aixÃ² seria el mÃ©s correcte.
+L'ambulÃ ncia de suport vital avanÃ§at el que fa Ã©s dirigir el que seria l'emergÃ¨ncia per la part sanitÃ ria.
+Llavors, el pilar fonamental de totes les emergÃ¨ncies o incidents de mÃºltiples vÃ­ctimes Ã©s el triatge.
+El triatge Ã©s el que fa que puguem discernir entre una persona que pot esperar a ser atesa del que no.
+Ã‰s un pilar fonamental, s'ha de fer de forma sistematitzada, seguint protocols a totes les vÃ­ctimes i de forma esglaonada, ordenada i rÃ pida.
+AquÃ­ els especialistes sou infermeria, que sou els que feu normalment el triatge com a mÃ­nim a nivell hospitalari.
+NomÃ©s us han de canviar el lloc, el cubÃ­cul de fer el triatge el feu en el punt assistencial, no en el PMA.
+Ja ho teniu fet aixÃ² vosaltres. A mi si em posen a fer triatge, la veritat Ã©s que farÃ© un caos total.
+En realitat estem forÃ§a avesats als hospitals a fer-ho i no deixa de ser el mateix, perÃ² en una situaciÃ³ molt mÃ©s complicada i amb recursos limitats.
+Llavors Ã©s per aixÃ² que hi ha diferents mÃ¨todes de triatge, n'hi ha mÃ©s de 100, perÃ² el SEM i la majoria, i en molts llocs,
 s'han triat dos triatges com els estandarditzats o els que s'han d'utilitzar.
-En primer lloc, tindríem el que seria el triatge bàsic, que això és el que antigament ens pensàvem que només havíem de fer això
-quan anàvem a un incident de múltiples víctimes, fer triatge, fer triatge, fer triatge i anar posant colors i aviam quin és el més greu
-fins que els puguem posar en un lloc per donar-los assistència.
-El triatge bàsic, el que fem servir a Catalunya es diu START pels adults i JUMP START pels nens.
-I simplement amb cinc preguntes molt fàcils el que fa és dir-nos si aquella persona és prioritària o pot esperar a ser atès.
-Aquests pacients els cataloguem en colors, hi ha un codi internacional de colors que tindríem que és el vermell, el pacient més greu,
-el groc, el que pot esperar una mica, el verd que és demorable i el negre que és mort i en aquell moment no s'ha de fer res.
-Escolta'm, Aurora, una pregunta tonta. Aquest triatge bàsic es fa en la zona calenta?
+En primer lloc, tindrÃ­em el que seria el triatge bÃ sic, que aixÃ² Ã©s el que antigament ens pensÃ vem que nomÃ©s havÃ­em de fer aixÃ²
+quan anÃ vem a un incident de mÃºltiples vÃ­ctimes, fer triatge, fer triatge, fer triatge i anar posant colors i aviam quin Ã©s el mÃ©s greu
+fins que els puguem posar en un lloc per donar-los assistÃ¨ncia.
+El triatge bÃ sic, el que fem servir a Catalunya es diu START pels adults i JUMP START pels nens.
+I simplement amb cinc preguntes molt fÃ cils el que fa Ã©s dir-nos si aquella persona Ã©s prioritÃ ria o pot esperar a ser atÃ¨s.
+Aquests pacients els cataloguem en colors, hi ha un codi internacional de colors que tindrÃ­em que Ã©s el vermell, el pacient mÃ©s greu,
+el groc, el que pot esperar una mica, el verd que Ã©s demorable i el negre que Ã©s mort i en aquell moment no s'ha de fer res.
+Escolta'm, Aurora, una pregunta tonta. Aquest triatge bÃ sic es fa en la zona calenta?
 Aquest triatge s'hauria de fer en la zona calenta
 Per tant no el fem els sanitaris
 qualsevol persona amb coneixements sanitaris.
-És a dir, els bombers estan format per fer-se i els nostres tècnics en suport vital.
-És un triatge molt senzill i això en principi només es tracta que una persona que tingui coneixements sanitaris el pugui fer.
+Ã‰s a dir, els bombers estan format per fer-se i els nostres tÃ¨cnics en suport vital.
+Ã‰s un triatge molt senzill i aixÃ² en principi nomÃ©s es tracta que una persona que tingui coneixements sanitaris el pugui fer.
 I mentre fas aquest triatge inclou fer servir les maniobres salvadores.
-Exacte. Les maniobres salvadores són...
-Això també ho fan els bombers o qui sigui.
-Sí, perquè en principi ja quasi les necessites per poder continuar amb el triatge.
-La primera és obrir la via aèria o quan hi ha una hemorràgia fer un taponament d'hemorràgies
-perquè ha de ser una hemorràgia important però tapar l'hemorràgia perquè no acabi de dessagnar-se mentre estiguis fent els altres.
-I també li diuen la posició antixoc.
-Si veiem una persona que no respira però no té un pol radial, li podríem posar les cames una miqueta aixecades
-per intentar, si més no, que ens aguanti fins que arribi algú que li pugui fer una altra cosa.
-Això són les tres maniobres salvadores.
-Algunes vegades se n'ha posat una altra, la posició lateral de seguretat, però vaja, les tres són aquestes.
-Obertura de via aèria, control d'hemorràgia o taponament d'hemorràgia i posició d'antixoc.
-I una pregunta, obrir la via aèria vol dir després instrumentar-la ni que sigui amb un tub de Guedel o no?
-Això seria l'ideal, que poguéssim portar un tub de Guedel i deixar-li posat.
-Però es pot tenir preparat l'ambulància de tenir un kit, una bosseta amb uns quants tubs de Guedel
-per si vas amb un incident de múltiples víctimes, baixar-te-li i posar un tub de Guedel.
-Si no, posar-lo en posició lateral de seguretat, que això ja ens deixarà la via aèria oberta.
-I després això inclou que qui sigui li posi les etiquetes que portem del SEM enganxades en algun lloc visible, no?
-Sí, en aquest cas els bombers també tenen uns braçalets de colors
-que el que fan és una manera molt ràpida de col·locar un braçalet de color
-per poder identificar els pacients en funció del triatge.
-Les que portem nosaltres a l'ambulància també en portem dos, nosaltres que som una unitat de suport vital avançada,
-que és unes per fer el triatge bàsic i les altres per fer el triatge avançat.
-Què més? I després aquestes víctimes suposo que te les van portant en una roda fins on estem els sanitaris la majoria, no?
-Exacte. Aquests pacients estan en el que dèiem, en la zona aquella zero, la zona de l'accident,
+Exacte. Les maniobres salvadores sÃ³n...
+AixÃ² tambÃ© ho fan els bombers o qui sigui.
+SÃ­, perquÃ¨ en principi ja quasi les necessites per poder continuar amb el triatge.
+La primera Ã©s obrir la via aÃ¨ria o quan hi ha una hemorrÃ gia fer un taponament d'hemorrÃ gies
+perquÃ¨ ha de ser una hemorrÃ gia important perÃ² tapar l'hemorrÃ gia perquÃ¨ no acabi de dessagnar-se mentre estiguis fent els altres.
+I tambÃ© li diuen la posiciÃ³ antixoc.
+Si veiem una persona que no respira perÃ² no tÃ© un pol radial, li podrÃ­em posar les cames una miqueta aixecades
+per intentar, si mÃ©s no, que ens aguanti fins que arribi algÃº que li pugui fer una altra cosa.
+AixÃ² sÃ³n les tres maniobres salvadores.
+Algunes vegades se n'ha posat una altra, la posiciÃ³ lateral de seguretat, perÃ² vaja, les tres sÃ³n aquestes.
+Obertura de via aÃ¨ria, control d'hemorrÃ gia o taponament d'hemorrÃ gia i posiciÃ³ d'antixoc.
+I una pregunta, obrir la via aÃ¨ria vol dir desprÃ©s instrumentar-la ni que sigui amb un tub de Guedel o no?
+AixÃ² seria l'ideal, que poguÃ©ssim portar un tub de Guedel i deixar-li posat.
+PerÃ² es pot tenir preparat l'ambulÃ ncia de tenir un kit, una bosseta amb uns quants tubs de Guedel
+per si vas amb un incident de mÃºltiples vÃ­ctimes, baixar-te-li i posar un tub de Guedel.
+Si no, posar-lo en posiciÃ³ lateral de seguretat, que aixÃ² ja ens deixarÃ  la via aÃ¨ria oberta.
+I desprÃ©s aixÃ² inclou que qui sigui li posi les etiquetes que portem del SEM enganxades en algun lloc visible, no?
+SÃ­, en aquest cas els bombers tambÃ© tenen uns braÃ§alets de colors
+que el que fan Ã©s una manera molt rÃ pida de colÂ·locar un braÃ§alet de color
+per poder identificar els pacients en funciÃ³ del triatge.
+Les que portem nosaltres a l'ambulÃ ncia tambÃ© en portem dos, nosaltres que som una unitat de suport vital avanÃ§ada,
+que Ã©s unes per fer el triatge bÃ sic i les altres per fer el triatge avanÃ§at.
+QuÃ¨ mÃ©s? I desprÃ©s aquestes vÃ­ctimes suposo que te les van portant en una roda fins on estem els sanitaris la majoria, no?
+Exacte. Aquests pacients estan en el que dÃ¨iem, en la zona aquella zero, la zona de l'accident,
 i els bombers o podrien entrar els nostres, si necessiten ajuda,
-poden entrar els tècnics en emergències sanitàries, ajudar-los a fer el triatge,
-i els hi posarien la categoria de colors i els el portarien fins a un niu de ferits, que li diríem,
-per poder començar a entrar a la nostra àrea sanitària per poder-los començar a atendre.
-Doncs va, continuem, Aurora. Què més ens trobarem després?
-Llavors tindríem que els bombers o els nostres companys tècnics ens han fet un triatge bàsic
-i ens el porten a dintre aquella zona que dèiem que era la nostra, la d'atenció,
-i allà ens hem d'organitzar l'àrea sanitària.
-L'àrea sanitària consta de diferents llocs, que seria en primer lloc una porta d'entrada,
-per saber el nombre de persones que entren i així després hi ha una porta de sortida
-per saber el nombre de persones que surten. Sembla una tonteria, però una de les coses més complicades,
-sobretot ho veiem molt quan fem simulacres, és comptar el nombre de ferits que entren a l'àrea sanitària
+poden entrar els tÃ¨cnics en emergÃ¨ncies sanitÃ ries, ajudar-los a fer el triatge,
+i els hi posarien la categoria de colors i els el portarien fins a un niu de ferits, que li dirÃ­em,
+per poder comenÃ§ar a entrar a la nostra Ã rea sanitÃ ria per poder-los comenÃ§ar a atendre.
+Doncs va, continuem, Aurora. QuÃ¨ mÃ©s ens trobarem desprÃ©s?
+Llavors tindrÃ­em que els bombers o els nostres companys tÃ¨cnics ens han fet un triatge bÃ sic
+i ens el porten a dintre aquella zona que dÃ¨iem que era la nostra, la d'atenciÃ³,
+i allÃ  ens hem d'organitzar l'Ã rea sanitÃ ria.
+L'Ã rea sanitÃ ria consta de diferents llocs, que seria en primer lloc una porta d'entrada,
+per saber el nombre de persones que entren i aixÃ­ desprÃ©s hi ha una porta de sortida
+per saber el nombre de persones que surten. Sembla una tonteria, perÃ² una de les coses mÃ©s complicades,
+sobretot ho veiem molt quan fem simulacres, Ã©s comptar el nombre de ferits que entren a l'Ã rea sanitÃ ria
 i el nombre de ferits que surten i acaben anant al centre sanitari o al domicili.
-Llavors és molt important comptar els ferits i per tant això és la porta de l'àrea sanitària.
-I després, posteriorment, hi ha un punt de triatge.
-Des fa aproximadament 10 anys la càtedra de Medicina de Catàstrofes de Oviedo va fer un triatge,
-un tipus de triatge per implementar-lo en els incidents de múltiples víctimes
-basat en l'atenció avançada al trauma, en l'ATLS.
-Això és important perquè fins ara, fins aquell moment, el que fèiem era només un triatge bàsic
-i llavors quan tu tenies 10 víctimes vermelles era difícil discernir a quina d'elles l'havies d'atendre primer
-quan els recursos són limitats i per això es va crear el triatge avançat.
-El triatge avançat que nosaltres fem servir a Catalunya i a molts llocs d'Espanya es fa servir aquest que van fer a Oviedo,
-que es diu META, consta de quatre fases i llavors engloba tot el que seria l'atenció
-a l'àrea sanitària de l'incident de múltiples víctimes.
+Llavors Ã©s molt important comptar els ferits i per tant aixÃ² Ã©s la porta de l'Ã rea sanitÃ ria.
+I desprÃ©s, posteriorment, hi ha un punt de triatge.
+Des fa aproximadament 10 anys la cÃ tedra de Medicina de CatÃ strofes de Oviedo va fer un triatge,
+un tipus de triatge per implementar-lo en els incidents de mÃºltiples vÃ­ctimes
+basat en l'atenciÃ³ avanÃ§ada al trauma, en l'ATLS.
+AixÃ² Ã©s important perquÃ¨ fins ara, fins aquell moment, el que fÃ¨iem era nomÃ©s un triatge bÃ sic
+i llavors quan tu tenies 10 vÃ­ctimes vermelles era difÃ­cil discernir a quina d'elles l'havies d'atendre primer
+quan els recursos sÃ³n limitats i per aixÃ² es va crear el triatge avanÃ§at.
+El triatge avanÃ§at que nosaltres fem servir a Catalunya i a molts llocs d'Espanya es fa servir aquest que van fer a Oviedo,
+que es diu META, consta de quatre fases i llavors engloba tot el que seria l'atenciÃ³
+a l'Ã rea sanitÃ ria de l'incident de mÃºltiples vÃ­ctimes.
 Aquestes quatre fases...
-I això sí que ha canviat últimament o no?
-Sí, ara hem fet una revisió, que també us penjaré l'article que vam publicar a la revista Emergències recentment,
-en quan han fet unes petites modificacions que aclareixen els termes més importants que hi havia a la versió anterior.
-És una nova versió que aclara molts punts després de deu anys de posada en funcionament
-i fa que tot, en la meva opinió, sigui molt més clar.
-Sempre queden coses complicades, no deixes fer un incident de múltiples víctimes, però queda molt més clar.
-El primer que ens diu és que hem de fer un triatge assistencial.
-Quin és aquest triatge?
-És un triatge basat en la B, C, D, E, en l'assistència a totes les persones que hem fet suport vital avançat al trauma sabem com funciona.
-El que fa és classificar les víctimes en funció del compromís real o potencial que tinguin en qualsevol d'aquests punts de la valoració sistemàtica.
+I aixÃ² sÃ­ que ha canviat Ãºltimament o no?
+SÃ­, ara hem fet una revisiÃ³, que tambÃ© us penjarÃ© l'article que vam publicar a la revista EmergÃ¨ncies recentment,
+en quan han fet unes petites modificacions que aclareixen els termes mÃ©s importants que hi havia a la versiÃ³ anterior.
+Ã‰s una nova versiÃ³ que aclara molts punts desprÃ©s de deu anys de posada en funcionament
+i fa que tot, en la meva opiniÃ³, sigui molt mÃ©s clar.
+Sempre queden coses complicades, no deixes fer un incident de mÃºltiples vÃ­ctimes, perÃ² queda molt mÃ©s clar.
+El primer que ens diu Ã©s que hem de fer un triatge assistencial.
+Quin Ã©s aquest triatge?
+Ã‰s un triatge basat en la B, C, D, E, en l'assistÃ¨ncia a totes les persones que hem fet suport vital avanÃ§at al trauma sabem com funciona.
+El que fa Ã©s classificar les vÃ­ctimes en funciÃ³ del compromÃ­s real o potencial que tinguin en qualsevol d'aquests punts de la valoraciÃ³ sistemÃ tica.
 Si tenen un problema en la en la B, en la C, en la D o en la E.
-Això el que fa és establir-nos una prioritat d'atenció enfront de les víctimes.
-I per tant sempre s'atendran primer aquelles que tenen un compromís real o potencial en l'A
-abans de les que tenen un compromís real o potencial en la B.
-Perquè una pregunta, Aurora. En aquest triatge només hi entraran els que en el triatge bàsic els hi hàgin posat l'etiqueta vermella?
-En principi aquí hi ha una mica de complicació.
-En principi es comença per les víctimes vermelles.
-Això sí.
-A mesura que et van portant els ferits, tots aquells que tenen l'etiqueta vermella els hauríem de fer aquest triatge.
+AixÃ² el que fa Ã©s establir-nos una prioritat d'atenciÃ³ enfront de les vÃ­ctimes.
+I per tant sempre s'atendran primer aquelles que tenen un compromÃ­s real o potencial en l'A
+abans de les que tenen un compromÃ­s real o potencial en la B.
+PerquÃ¨ una pregunta, Aurora. En aquest triatge nomÃ©s hi entraran els que en el triatge bÃ sic els hi hÃ gin posat l'etiqueta vermella?
+En principi aquÃ­ hi ha una mica de complicaciÃ³.
+En principi es comenÃ§a per les vÃ­ctimes vermelles.
+AixÃ² sÃ­.
+A mesura que et van portant els ferits, tots aquells que tenen l'etiqueta vermella els haurÃ­em de fer aquest triatge.
 I quan aquests...
 El sistema meta diu que els hi facis a tots.
-Però en el protocol del SEM et diu que sobretot li facis als vermells.
-O sigui, incideix en què s'ha de fer als vermells i que els altres podrien entrar sense fer-los ni un triatge i a posteriori podries anar-los fent.
-El sistema en si diu que li facis a tots començant pels vermells.
-Perquè penseu que el triatge bàsic l'ha fet o un bomber o un tècnic en emergències que no té coneixements, en principi, en suport vital avançat.
-Llavors es poden passar coses que clar, és que el triatge bàsic és com molt groller, no?
-Discerneix així una mica de forma molt ràpida.
-I aquest triatge al principi això el fa una persona amb coneixements en suport vital avançat en el trauma.
-El protocol del SEM diu que en principi en les unitats de suport vital avançat que hi va el metge i infermera,
-el metge seria com l'encarregat de l'organització general de tota l'emergència i la infermera seria la que faria aquest triatge assistencial.
-Per tant, parlem de persones que tenen entrenament en atenció en trauma.
-Doncs llavors, això, què dèiem, no?
-Aquí el primer que faríem seria fer una valoració ABCDE de cada ferit vermell que m'entri en primer lloc.
-Llavors, un cop valoro aquest pacient, en funció d'on tingui l'alteració en l'A en la B, en la C o en la D,
-direm que són pacients d'un color o d'un altre, amb el mateix codi de colors que teníem a l'entrada.
-Els pacients vermells són aquells que tenen una complicació real o potencial.
-Es parla molt de potencial perquè tots els que fem assistència sabem que un pacient,
-encara que en aquell moment no tingui una complicació, depèn de què, depèn de les lesions que l'acompanyin,
-en breus minuts pot acabar tenint una complicació.
-Llavors, per això diuen real o potencial.
+PerÃ² en el protocol del SEM et diu que sobretot li facis als vermells.
+O sigui, incideix en quÃ¨ s'ha de fer als vermells i que els altres podrien entrar sense fer-los ni un triatge i a posteriori podries anar-los fent.
+El sistema en si diu que li facis a tots comenÃ§ant pels vermells.
+PerquÃ¨ penseu que el triatge bÃ sic l'ha fet o un bomber o un tÃ¨cnic en emergÃ¨ncies que no tÃ© coneixements, en principi, en suport vital avanÃ§at.
+Llavors es poden passar coses que clar, Ã©s que el triatge bÃ sic Ã©s com molt groller, no?
+Discerneix aixÃ­ una mica de forma molt rÃ pida.
+I aquest triatge al principi aixÃ² el fa una persona amb coneixements en suport vital avanÃ§at en el trauma.
+El protocol del SEM diu que en principi en les unitats de suport vital avanÃ§at que hi va el metge i infermera,
+el metge seria com l'encarregat de l'organitzaciÃ³ general de tota l'emergÃ¨ncia i la infermera seria la que faria aquest triatge assistencial.
+Per tant, parlem de persones que tenen entrenament en atenciÃ³ en trauma.
+Doncs llavors, aixÃ², quÃ¨ dÃ¨iem, no?
+AquÃ­ el primer que farÃ­em seria fer una valoraciÃ³ ABCDE de cada ferit vermell que m'entri en primer lloc.
+Llavors, un cop valoro aquest pacient, en funciÃ³ d'on tingui l'alteraciÃ³ en l'A en la B, en la C o en la D,
+direm que sÃ³n pacients d'un color o d'un altre, amb el mateix codi de colors que tenÃ­em a l'entrada.
+Els pacients vermells sÃ³n aquells que tenen una complicaciÃ³ real o potencial.
+Es parla molt de potencial perquÃ¨ tots els que fem assistÃ¨ncia sabem que un pacient,
+encara que en aquell moment no tingui una complicaciÃ³, depÃ¨n de quÃ¨, depÃ¨n de les lesions que l'acompanyin,
+en breus minuts pot acabar tenint una complicaciÃ³.
+Llavors, per aixÃ² diuen real o potencial.
 Imaginem-nos, per exemple, una persona amb unes cremades a la zona del coll,
 totalment circulars i amb tota una cara i un coll cremat,
-sabem que potencialment aquella via aèria se'ns empitjorarà en pocs temps.
-Llavors, allò seria un compromís potencial de la via aèria.
-Li hauríem de posar una alteració en l'A.
-Llavors, en funció del que tenen alterat, els que tenen una complicació en la en la B o en la C serien pacients vermells.
-I es diuen vermell A, vermell B o vermell C, en funció d'on tenen la complicació real o potencial.
-Aquí és on hi ha hagut un dels canvis, a més li dèiem vermells de primera, vermells de segona.
-Ara han passat a fer-ho més fàcil, a dir complicació a l'A, vermell A, complicació a la B, vermell B,
-complicació a la C, vermell C.
-Seguidament passarem a fer una valoració neurològica, fixant-nos sobretot en el Glasgow motor.
-I les persones que tenen una alteració neurològica es consideren com a grogues D.
+sabem que potencialment aquella via aÃ¨ria se'ns empitjorarÃ  en pocs temps.
+Llavors, allÃ² seria un compromÃ­s potencial de la via aÃ¨ria.
+Li haurÃ­em de posar una alteraciÃ³ en l'A.
+Llavors, en funciÃ³ del que tenen alterat, els que tenen una complicaciÃ³ en la en la B o en la C serien pacients vermells.
+I es diuen vermell A, vermell B o vermell C, en funciÃ³ d'on tenen la complicaciÃ³ real o potencial.
+AquÃ­ Ã©s on hi ha hagut un dels canvis, a mÃ©s li dÃ¨iem vermells de primera, vermells de segona.
+Ara han passat a fer-ho mÃ©s fÃ cil, a dir complicaciÃ³ a l'A, vermell A, complicaciÃ³ a la B, vermell B,
+complicaciÃ³ a la C, vermell C.
+Seguidament passarem a fer una valoraciÃ³ neurolÃ²gica, fixant-nos sobretot en el Glasgow motor.
+I les persones que tenen una alteraciÃ³ neurolÃ²gica es consideren com a grogues D.
 Deiem vermell A, vermell B, vermell C i groc D.
-Posteriorment, si no tenen cap alteració en la D, el que mirarem és farem una exposició de la víctima,
-la E, ràpida, in situ, i el que valorarem és si aquella persona necessita una atenció mèdica in situ,
-és a dir, en el lloc de l'incident, que en aquest cas seria groga, o es pot demorar i fer-ho més tard en un centre sanitari.
+Posteriorment, si no tenen cap alteraciÃ³ en la D, el que mirarem Ã©s farem una exposiciÃ³ de la vÃ­ctima,
+la E, rÃ pida, in situ, i el que valorarem Ã©s si aquella persona necessita una atenciÃ³ mÃ¨dica in situ,
+Ã©s a dir, en el lloc de l'incident, que en aquest cas seria groga, o es pot demorar i fer-ho mÃ©s tard en un centre sanitari.
 Llavors es classificaria com a verd.
-I això és el que faríem inicialment en el triatge assistencial.
-Què més? I després tenim el...
-Tenim un segon pas que és molt important, que es fa dins del triatge després d'haver fet aquesta primera valoració ABCDE
-que és dir si aquest pacient necessita una atenció quirúrgica urgent, que es diuen criteris de valoració quirúrgica precoç.
-Per què es passen aquests criteris? Doncs perquè hi ha certs tipus de patologies que no es beneficiaran de res del que els fem en el lloc de l'incident.
-I aquestes tres situacions necessiten anar al més ràpid possible a un hospital que tingui capacitat de solucionar aquest problema quirúrgic.
-Són tres i són aquestes. Un traumatisme major penetrant, el craniofacial, el coll, el tronc i o proximal als genolls o colzes amb hemorràgia.
-L'altre seria un traumatisme amb sospita de fractura de pelvis i inestabilitat hemodinàmica.
-Sospita, no cal que fem cap maniobra per palpar la pelvis, sospita de fractura de pelvis i inestabilitat hemodinàmica.
+I aixÃ² Ã©s el que farÃ­em inicialment en el triatge assistencial.
+QuÃ¨ mÃ©s? I desprÃ©s tenim el...
+Tenim un segon pas que Ã©s molt important, que es fa dins del triatge desprÃ©s d'haver fet aquesta primera valoraciÃ³ ABCDE
+que Ã©s dir si aquest pacient necessita una atenciÃ³ quirÃºrgica urgent, que es diuen criteris de valoraciÃ³ quirÃºrgica precoÃ§.
+Per quÃ¨ es passen aquests criteris? Doncs perquÃ¨ hi ha certs tipus de patologies que no es beneficiaran de res del que els fem en el lloc de l'incident.
+I aquestes tres situacions necessiten anar al mÃ©s rÃ pid possible a un hospital que tingui capacitat de solucionar aquest problema quirÃºrgic.
+SÃ³n tres i sÃ³n aquestes. Un traumatisme major penetrant, el craniofacial, el coll, el tronc i o proximal als genolls o colzes amb hemorrÃ gia.
+L'altre seria un traumatisme amb sospita de fractura de pelvis i inestabilitat hemodinÃ mica.
+Sospita, no cal que fem cap maniobra per palpar la pelvis, sospita de fractura de pelvis i inestabilitat hemodinÃ mica.
 I el tercer seria el traumatisme tancat de tronc amb signes de xoc.
-O sigui, en aquests malalts no dius que són els que hem d'identificar perquè surtin de l'àrea sanitària el més ràpid possible per anar a un hospital.
-No haurien ni d'entrar a l'àrea sanitària aquests. O sigui, des del triatge han de passar a l'evacuació i marxar.
-Només farem una mesura d'estabilització mínima. Què seria això? Què és el que diu META?
-Doncs posar una via, un sèrum i córrer. A l'antiga usanza, allò de ràpid, ràpid cap a l'hospital.
+O sigui, en aquests malalts no dius que sÃ³n els que hem d'identificar perquÃ¨ surtin de l'Ã rea sanitÃ ria el mÃ©s rÃ pid possible per anar a un hospital.
+No haurien ni d'entrar a l'Ã rea sanitÃ ria aquests. O sigui, des del triatge han de passar a l'evacuaciÃ³ i marxar.
+NomÃ©s farem una mesura d'estabilitzaciÃ³ mÃ­nima. QuÃ¨ seria aixÃ²? QuÃ¨ Ã©s el que diu META?
+Doncs posar una via, un sÃ¨rum i cÃ³rrer. A l'antiga usanza, allÃ² de rÃ pid, rÃ pid cap a l'hospital.
 Carregar i marxar.
-Exacte. En principi, poden marxar aquests amb qualsevol tipus d'ambulància, la primera que estigui disponible, amb instruccions per part dels sanitaris i anar directes a l'hospital.
-I això és nou? Això és la novetat del triatge assistencial? Això és nou o això ja estava escrit?
-Això ja estava escrit. Abans n'hi havia quatre i s'han ajuntat dos, que és aquest de la fractura de pelvis.
-Abans estava dividit en dos, que també parlava d'inestabilitat mecànica de la pelvis.
-Clar, com tots sabem, de les últimes recomanacions de l'ATLS s'ha tret el que seria la maniobra exploratòria de la pelvis en el malalt traumàtic.
-Si a mi un dels criteris quirúrgics és la inestabilitat mecànica de la pelvis, segurament hauré de fer alguna maniobra per discernir si té una inestabilitat mecànica.
-Llavors això s'ha aglutinat en un que diu sospita de fractura de pelvis i inestabilitat hemodinàmica.
-Un pacient inestable que tu sospites que té una fractura de pelvis és un criteri quirúrgic.
-I si a més a més te l'han tret ben empaquetadet en un sac de buit has de desfer per valorar la maniobra i tornar a fer.
-Pèrdua de temps, inútil, sense cap interès.
-Exacte. Molt bé, doncs ara ja sabem quin pacient ha de marxar corrents, quin pacient hem d'atendre primer,
-l'ordre de prioritat ABCDE i classificadets amb unes targetes, allò que deia en Xavi, que portem totes les unitats de suport vital avançat de Catalunya, del SEM,
-porten una motxilla on hi ha tot el material d'incidents de múltiples víctimes.
-No és més que unes targetes de colors que ens serveixen com de full de registre per emplenar les dades mínimes que anem fent en aquells pacients
-i porten també material de visibilització perquè ens vegin, perquè vegin quin és el metge responsable, qui és la infermera que fa el triatge, etc.
-I també molts bolis i llapis perquè si sou com jo que coneixeu el torn amb boli que veu sense, almenys en tingueu, en podeu perdre uns quants abans.
-Exacte. Boli, llapis i altres estris que també són necessaris.
-Un cop els tenim catalogats, el següent pas és fer-los l'assistència.
-Tots aquells que no han marxat urgent perquè es beneficiaven de fer-los alguna cosa en lloc d'in situ,
-serien el que seria el que antigament li havíem dit el PMA o l'Hospital de Campanya, si volem fer-nos una miqueta més la idea del que seria.
-I allà els separaríem per colors i atendríem les víctimes en funció de la prioritat que ha establert el triatge.
+Exacte. En principi, poden marxar aquests amb qualsevol tipus d'ambulÃ ncia, la primera que estigui disponible, amb instruccions per part dels sanitaris i anar directes a l'hospital.
+I aixÃ² Ã©s nou? AixÃ² Ã©s la novetat del triatge assistencial? AixÃ² Ã©s nou o aixÃ² ja estava escrit?
+AixÃ² ja estava escrit. Abans n'hi havia quatre i s'han ajuntat dos, que Ã©s aquest de la fractura de pelvis.
+Abans estava dividit en dos, que tambÃ© parlava d'inestabilitat mecÃ nica de la pelvis.
+Clar, com tots sabem, de les Ãºltimes recomanacions de l'ATLS s'ha tret el que seria la maniobra exploratÃ²ria de la pelvis en el malalt traumÃ tic.
+Si a mi un dels criteris quirÃºrgics Ã©s la inestabilitat mecÃ nica de la pelvis, segurament haurÃ© de fer alguna maniobra per discernir si tÃ© una inestabilitat mecÃ nica.
+Llavors aixÃ² s'ha aglutinat en un que diu sospita de fractura de pelvis i inestabilitat hemodinÃ mica.
+Un pacient inestable que tu sospites que tÃ© una fractura de pelvis Ã©s un criteri quirÃºrgic.
+I si a mÃ©s a mÃ©s te l'han tret ben empaquetadet en un sac de buit has de desfer per valorar la maniobra i tornar a fer.
+PÃ¨rdua de temps, inÃºtil, sense cap interÃ¨s.
+Exacte. Molt bÃ©, doncs ara ja sabem quin pacient ha de marxar corrents, quin pacient hem d'atendre primer,
+l'ordre de prioritat ABCDE i classificadets amb unes targetes, allÃ² que deia en Xavi, que portem totes les unitats de suport vital avanÃ§at de Catalunya, del SEM,
+porten una motxilla on hi ha tot el material d'incidents de mÃºltiples vÃ­ctimes.
+No Ã©s mÃ©s que unes targetes de colors que ens serveixen com de full de registre per emplenar les dades mÃ­nimes que anem fent en aquells pacients
+i porten tambÃ© material de visibilitzaciÃ³ perquÃ¨ ens vegin, perquÃ¨ vegin quin Ã©s el metge responsable, qui Ã©s la infermera que fa el triatge, etc.
+I tambÃ© molts bolis i llapis perquÃ¨ si sou com jo que coneixeu el torn amb boli que veu sense, almenys en tingueu, en podeu perdre uns quants abans.
+Exacte. Boli, llapis i altres estris que tambÃ© sÃ³n necessaris.
+Un cop els tenim catalogats, el segÃ¼ent pas Ã©s fer-los l'assistÃ¨ncia.
+Tots aquells que no han marxat urgent perquÃ¨ es beneficiaven de fer-los alguna cosa en lloc d'in situ,
+serien el que seria el que antigament li havÃ­em dit el PMA o l'Hospital de Campanya, si volem fer-nos una miqueta mÃ©s la idea del que seria.
+I allÃ  els separarÃ­em per colors i atendrÃ­em les vÃ­ctimes en funciÃ³ de la prioritat que ha establert el triatge.
 Primer els vermells, els vermells amb alteracions a l'A, a la B, a la C, a mesura que ens vagin arribant recursos.
-Un altre tema que no hem parlat és dels recursos que arriben. No és el mateix estar a la Cerdanya o a l'Empordà que estar a la Rambla de Barcelona.
-Llavors, a mesura que van arribant recursos, el que has de fer és anar-los distribuint.
-Aquell metge que se'ns ha quedat d'organització, el que ha de fer és anar-los distribuint perquè es vagin col·locant en els llocs on ens falta les persones que atendran els ferits.
-I això seria en principi en l'àrea sanitària. Ens donaran suport a l'àrea sanitària per atendre els ferits i també a la zona d'evacuació.
-Perquè  una pregunta, Aurora. Si a mi ens envien a la unitat avançada que estic, m'envien en una situació així,
-que ja hi ha tot el pollastre muntat, a qui m'haig d'adreçar jo per dir que ja som aquí i on vaig?
-A qui m'haig d'adreçar jo? M'haig d'anar al triatge bàsic, a l'assistencial, al punt d'assistència o on haig d'anar?
-O sigui, si arribes com a segona unitat, diríem, no la primera unitat.
-Sí, segona, tercera, quarta o la que arribi, on vaig? Pregunto a la policia, pregunto a bombers o busco qualsevol sanitari o què faig?
-No, si ja està muntat tot el que seria l'assistència i està organitzada, hauries d'anar a la persona que és la responsable de l'àrea sanitària.
-Aquesta persona porta una armilla d'aquestes que hi ha dintre de la motxilla, aquesta d'incidents de múltiples víctimes,
-que posa responsable de l'àrea sanitària. Hauries d'anar a buscar aquesta persona i aquesta persona et diria,
-mira, doncs ens fa falta un metge a dintre de l'àrea sanitària per atendre els ferits vermells.
-O sigui, vaig amb aquest, que aquest és el que en diem el K1? O quin és aquest?
-Sí, els noms són una miqueta complexes. Aquest seria el K1, que li diu, el SEM ha posat unes denominacions per entendre'ns per l'emissora
-i llavors hi ha diferents rols. Aquest seria el K1, que és el líder de l'àrea sanitària.
-El K0 seria aquella persona que està coordinant més des de fora l'emergència i el D0, que en principi són els coordinadors territorials
-que acaben agafant aquests rols. Llavors el metge que arriba o la primera unitat de suport vital avançat,
-pot ser també una infermera, és el líder de l'àrea sanitària, és el K1. Després hi ha un altre que és el que està al punt d'evacuació,
-que seria el K2 i el que està com a responsable de la nòria d'ambulàncies de sortida és el K3.
-Això ja és encara més complicat, no me'n recordo mai, sempre m'ho he de mirar.
+Un altre tema que no hem parlat Ã©s dels recursos que arriben. No Ã©s el mateix estar a la Cerdanya o a l'EmpordÃ  que estar a la Rambla de Barcelona.
+Llavors, a mesura que van arribant recursos, el que has de fer Ã©s anar-los distribuint.
+Aquell metge que se'ns ha quedat d'organitzaciÃ³, el que ha de fer Ã©s anar-los distribuint perquÃ¨ es vagin colÂ·locant en els llocs on ens falta les persones que atendran els ferits.
+I aixÃ² seria en principi en l'Ã rea sanitÃ ria. Ens donaran suport a l'Ã rea sanitÃ ria per atendre els ferits i tambÃ© a la zona d'evacuaciÃ³.
+PerquÃ¨  una pregunta, Aurora. Si a mi ens envien a la unitat avanÃ§ada que estic, m'envien en una situaciÃ³ aixÃ­,
+que ja hi ha tot el pollastre muntat, a qui m'haig d'adreÃ§ar jo per dir que ja som aquÃ­ i on vaig?
+A qui m'haig d'adreÃ§ar jo? M'haig d'anar al triatge bÃ sic, a l'assistencial, al punt d'assistÃ¨ncia o on haig d'anar?
+O sigui, si arribes com a segona unitat, dirÃ­em, no la primera unitat.
+SÃ­, segona, tercera, quarta o la que arribi, on vaig? Pregunto a la policia, pregunto a bombers o busco qualsevol sanitari o quÃ¨ faig?
+No, si ja estÃ  muntat tot el que seria l'assistÃ¨ncia i estÃ  organitzada, hauries d'anar a la persona que Ã©s la responsable de l'Ã rea sanitÃ ria.
+Aquesta persona porta una armilla d'aquestes que hi ha dintre de la motxilla, aquesta d'incidents de mÃºltiples vÃ­ctimes,
+que posa responsable de l'Ã rea sanitÃ ria. Hauries d'anar a buscar aquesta persona i aquesta persona et diria,
+mira, doncs ens fa falta un metge a dintre de l'Ã rea sanitÃ ria per atendre els ferits vermells.
+O sigui, vaig amb aquest, que aquest Ã©s el que en diem el K1? O quin Ã©s aquest?
+SÃ­, els noms sÃ³n una miqueta complexes. Aquest seria el K1, que li diu, el SEM ha posat unes denominacions per entendre'ns per l'emissora
+i llavors hi ha diferents rols. Aquest seria el K1, que Ã©s el lÃ­der de l'Ã rea sanitÃ ria.
+El K0 seria aquella persona que estÃ  coordinant mÃ©s des de fora l'emergÃ¨ncia i el D0, que en principi sÃ³n els coordinadors territorials
+que acaben agafant aquests rols. Llavors el metge que arriba o la primera unitat de suport vital avanÃ§at,
+pot ser tambÃ© una infermera, Ã©s el lÃ­der de l'Ã rea sanitÃ ria, Ã©s el K1. DesprÃ©s hi ha un altre que Ã©s el que estÃ  al punt d'evacuaciÃ³,
+que seria el K2 i el que estÃ  com a responsable de la nÃ²ria d'ambulÃ ncies de sortida Ã©s el K3.
+AixÃ² ja Ã©s encara mÃ©s complicat, no me'n recordo mai, sempre m'ho he de mirar.
 I suposo que quan arribem ens poden, nosaltres que sempre intentem anar tots juntets,
-suposo que poden dir, sí necessito el K1, ens pot dir necessito un metge aquí,
-la infermera que se'n vagi a no sé on i el tècnic que entri amb els bombers a fer no sé què.
-Ens  poden dividir tranquil·lament, no?
-Exacte. Un cop entres en una emergència d'aquestes, SEM té establert que tot el material assistencial es posa dintre l'àrea sanitària
-i passa a ser comunitari, respirador, monitor, motxilla d'intervenció i els professionals es poden separar
-excepte el tècnic conductor que ha d'estar sempre escrit a la seva ambulància.
-Què vol dir això?
-O sigui, el nostre tècnic, la seva ambulància sempre serà la seva ambulància,
-però nosaltres podem marxar amb una altra ambulància i ens podem separar.
-Ens trobarem més tard un cop s'acabi tot en el punt zero, però ens anirem separant
-i fent allò que sigui necessari per resoldre el millor possible aquesta emergència.
-Molt bé.
-Doncs què ens en falta? Estàvem en el punt assistencial, no? fent l'assistència.
-Ja sabem que tenen més o menys els ferits, qui n'hem d'atendre primer
-i llavors aquí passaríem a fer una assistència com sempre, com quan vas a una sola víctima.
-Tu et centres amb aquell ferit, fas totes les mesures que són necessàries
+suposo que poden dir, sÃ­ necessito el K1, ens pot dir necessito un metge aquÃ­,
+la infermera que se'n vagi a no sÃ© on i el tÃ¨cnic que entri amb els bombers a fer no sÃ© quÃ¨.
+Ens  poden dividir tranquilÂ·lament, no?
+Exacte. Un cop entres en una emergÃ¨ncia d'aquestes, SEM tÃ© establert que tot el material assistencial es posa dintre l'Ã rea sanitÃ ria
+i passa a ser comunitari, respirador, monitor, motxilla d'intervenciÃ³ i els professionals es poden separar
+excepte el tÃ¨cnic conductor que ha d'estar sempre escrit a la seva ambulÃ ncia.
+QuÃ¨ vol dir aixÃ²?
+O sigui, el nostre tÃ¨cnic, la seva ambulÃ ncia sempre serÃ  la seva ambulÃ ncia,
+perÃ² nosaltres podem marxar amb una altra ambulÃ ncia i ens podem separar.
+Ens trobarem mÃ©s tard un cop s'acabi tot en el punt zero, perÃ² ens anirem separant
+i fent allÃ² que sigui necessari per resoldre el millor possible aquesta emergÃ¨ncia.
+Molt bÃ©.
+Doncs quÃ¨ ens en falta? EstÃ vem en el punt assistencial, no? fent l'assistÃ¨ncia.
+Ja sabem que tenen mÃ©s o menys els ferits, qui n'hem d'atendre primer
+i llavors aquÃ­ passarÃ­em a fer una assistÃ¨ncia com sempre, com quan vas a una sola vÃ­ctima.
+Tu et centres amb aquell ferit, fas totes les mesures que sÃ³n necessÃ ries
 per poder-lo traslladar fins a l'hospital, el prepares per sortir
-i esperes que algú et digui que aquell ferit pot anar cap a un hospital.
-I aquí ve l'últim pas del META, que per mi és el més complicat, perquè és el triatge d'evacuació.
-Abans de sortir de l'àrea sanitària, ha d'haver-hi un punt on es fa un últim triatge
-i es decideix quina víctima surt primer i amb quin recurs assistencial ho fa.
-El que genera més dubte, i això és una de les altres coses que han anat fent,
-millorant en el META, és que han intentat clarificar aquests criteris de trasllat.
-Bé, els primers que marxen són aquells, els vermells quirúrgics.
+i esperes que algÃº et digui que aquell ferit pot anar cap a un hospital.
+I aquÃ­ ve l'Ãºltim pas del META, que per mi Ã©s el mÃ©s complicat, perquÃ¨ Ã©s el triatge d'evacuaciÃ³.
+Abans de sortir de l'Ã rea sanitÃ ria, ha d'haver-hi un punt on es fa un Ãºltim triatge
+i es decideix quina vÃ­ctima surt primer i amb quin recurs assistencial ho fa.
+El que genera mÃ©s dubte, i aixÃ² Ã©s una de les altres coses que han anat fent,
+millorant en el META, Ã©s que han intentat clarificar aquests criteris de trasllat.
+BÃ©, els primers que marxen sÃ³n aquells, els vermells quirÃºrgics.
 I aquest, si ens n'hem deixat algun que no haguem vist en el triatge
-i el veiem després en l'àrea d'assistència, serà el primer a marxar, sempre.
-I després el que hem de fer és passar uns criteris de gravetat,
+i el veiem desprÃ©s en l'Ã rea d'assistÃ¨ncia, serÃ  el primer a marxar, sempre.
+I desprÃ©s el que hem de fer Ã©s passar uns criteris de gravetat,
 que es diuen criteris d'alta prioritat, i discernir entre unes lesions que es diuen lesions greus rellevants.
-Això s'ha de portar una xuleta que nosaltres en portem a dintre la motxilla
-perquè en aquell moment això segur que no te'n recordes.
-Lesions greus rellevants tindríem que són fractura de crani oberta o deprimida
-amb traumatisme cranioencefàlic sever, un tòrax batent, un pneumotòrax a tensió,
-fractura proximal de dos o més ossos llargs, extremitats aplastades, arrencades o mutilades,
-amputació proximal a canell o turmell, paràlisi i cremades greus.
-Això són lesions greus rellevants.
-Costa memoritzar-les però és clar que seran molt greus quan les vegis.
-I llavors una altra cosa que li diuen són els criteris d'alta prioritat.
-Això serveix per acabar de decidir qui trasllades primer dintre d'un mateix nivell de gravetat.
-Els criteris d'alta prioritat són lesions greus amb inestabilitat hemodinàmica o respiratòria
-i un dels següents paràmetres que serien una tensió arterial sistòlica inferior a 110,
-un Glasgow motor inferior a 6, la necessitat d'intubació o una lesió per explosió en espai tancat.
-Són moltes dades que has de tenir allà una bona xuleta per decidir qui marxa primer.
-Jo estic atenent amb un que al triatge m'han posat que és un vermell A.
-Aquest no marxarà abans que un... pot ser que marxi després que un vermell B o que un vermell C.
-En funció d'aquests criteris, no sé com en dius, els criteris de... no sé què.
+AixÃ² s'ha de portar una xuleta que nosaltres en portem a dintre la motxilla
+perquÃ¨ en aquell moment aixÃ² segur que no te'n recordes.
+Lesions greus rellevants tindrÃ­em que sÃ³n fractura de crani oberta o deprimida
+amb traumatisme cranioencefÃ lic sever, un tÃ²rax batent, un pneumotÃ²rax a tensiÃ³,
+fractura proximal de dos o mÃ©s ossos llargs, extremitats aplastades, arrencades o mutilades,
+amputaciÃ³ proximal a canell o turmell, parÃ lisi i cremades greus.
+AixÃ² sÃ³n lesions greus rellevants.
+Costa memoritzar-les perÃ² Ã©s clar que seran molt greus quan les vegis.
+I llavors una altra cosa que li diuen sÃ³n els criteris d'alta prioritat.
+AixÃ² serveix per acabar de decidir qui trasllades primer dintre d'un mateix nivell de gravetat.
+Els criteris d'alta prioritat sÃ³n lesions greus amb inestabilitat hemodinÃ mica o respiratÃ²ria
+i un dels segÃ¼ents parÃ metres que serien una tensiÃ³ arterial sistÃ²lica inferior a 110,
+un Glasgow motor inferior a 6, la necessitat d'intubaciÃ³ o una lesiÃ³ per explosiÃ³ en espai tancat.
+SÃ³n moltes dades que has de tenir allÃ  una bona xuleta per decidir qui marxa primer.
+Jo estic atenent amb un que al triatge m'han posat que Ã©s un vermell A.
+Aquest no marxarÃ  abans que un... pot ser que marxi desprÃ©s que un vermell B o que un vermell C.
+En funciÃ³ d'aquests criteris, no sÃ© com en dius, els criteris de... no sÃ© quÃ¨.
 De gravetat, els criteris CAP i les lesions greus rellevants.
-Després tenim una altra cosa, o sigui, dintre la mateixa prioritat A, B, C o D, primer marxa el que té aquests criteris.
-Si tinc un vermell A que té criteris CAP, marxa primer el que no té criteris CAP.
+DesprÃ©s tenim una altra cosa, o sigui, dintre la mateixa prioritat A, B, C o D, primer marxa el que tÃ© aquests criteris.
+Si tinc un vermell A que tÃ© criteris CAP, marxa primer el que no tÃ© criteris CAP.
 Dintre del vermell A, dintre d'aquesta categoria.
-Vermell A. Després passo al vermell B. I llavors si té criteris CAP o no té criteris CAP.
+Vermell A. DesprÃ©s passo al vermell B. I llavors si tÃ© criteris CAP o no tÃ© criteris CAP.
 D'acord.
-Posteriorment marxen els que tenen un compromís en l'ABC no resolt.
-És a dir, l'hem passat allà a l'assistència, hem intentat taponar l'hemorràgia i allò no para de sangrar
-i té una C no resolta. Doncs aquest marxa abans dels que té una C resolta o una A resolta.
-Primer marxen l'ABC no resolt. Després l'ABC resolt.
-I després ja baixaran els grocs D, els que necessiten una valoració hospitalària i els verds.
-O sigui, el que se li poden creuar més els cables és el que està responsable de l'àrea d'evacuació.
+Posteriorment marxen els que tenen un compromÃ­s en l'ABC no resolt.
+Ã‰s a dir, l'hem passat allÃ  a l'assistÃ¨ncia, hem intentat taponar l'hemorrÃ gia i allÃ² no para de sangrar
+i tÃ© una C no resolta. Doncs aquest marxa abans dels que tÃ© una C resolta o una A resolta.
+Primer marxen l'ABC no resolt. DesprÃ©s l'ABC resolt.
+I desprÃ©s ja baixaran els grocs D, els que necessiten una valoraciÃ³ hospitalÃ ria i els verds.
+O sigui, el que se li poden creuar mÃ©s els cables Ã©s el que estÃ  responsable de l'Ã rea d'evacuaciÃ³.
 Exacte.
-Aquests sí que li poden caure faves pertot arreu.
+Aquests sÃ­ que li poden caure faves pertot arreu.
 Exacte. META diu que aquest ha de ser un metge.
-Però el SEM diu que si hi ha alguna infermera que té més expertesa també ho pot fer sense problema.
+PerÃ² el SEM diu que si hi ha alguna infermera que tÃ© mÃ©s expertesa tambÃ© ho pot fer sense problema.
 I fer-ho dos en conjunt no, oi?
-És complicat. Per això META té uns esquemes que estan molt bé i que jo crec que seria interessant
-que veiéssim l'últim article aquest que van publicar ara el 2021, on tenien els esquemes actualitzats.
-Un esquema general on ens fem la idea del triatge assistencial, la prioritat quirúrgica, l'assistència al triatge d'evacuació.
-Un altre que només parla del triatge assistencial i dels vermells quirúrgics.
-I un altre que parla només del triatge de l'evacuació.
-Nosaltres, per exemple, a Figueres el que hem fet és a cada una d'aquelles bossetes que eren per a cada una de les persones
-que tenia un rol assignat dintre l'emergència, hi hem posat una còpia plastificada d'aquestes xuletes del triatge.
-Molt bé.
-Dir també com a cosa novedosa que el SEM està treballant en una aplicació perquè tot això ho puguem fer des del tablet del SEM que portem
-i puguem anar traient el paper i tot sigui com més ràpid i més interconnectat amb la xarxa perquè els hospitals vagin rebent la informació i així.
-Sí, perquè aquesta és una altra. Tots aquesta gent que tens en el lloc i que intentes que no se t'escapin perquè el caos sigui teu i només teu,
-en algun lloc han d'anar a espetegar. I van amb això de l'evacuació.
-Això que has dit que és el lloc més complicat, em sembla que hi estic d'acord. I mira que no és que els altres siguin senzills.
-Perquè a més a més es dona la circumstància que així això, jo ho veig de la perspectiva rural meva.
-És a dir, la meva nòria de trasllat depèn d'on estigui pot ser molt i molt llarga.
-És a dir, una unitat que envio és una unitat que perdo durant molt temps abans no pugui tornar a venir.
-I això també ho has de tenir present de cara a la resolució final.
-Enviar un tio sol o enviar... aprofito que hi col·loco un verd que volta per allà, que si és acompanyant de l'anterior suposo que és molt senzill de decidir.
-Però quan ja no és tan acompanyant, no ho sé. És una d'aquestes coses que els rurals intentem veure com resoldre.
-No, en principi els verds mai els hauries de traslladar en cap primer moment. Els hauries de traslladar encara que sigui en un autobús.
+Ã‰s complicat. Per aixÃ² META tÃ© uns esquemes que estan molt bÃ© i que jo crec que seria interessant
+que veiÃ©ssim l'Ãºltim article aquest que van publicar ara el 2021, on tenien els esquemes actualitzats.
+Un esquema general on ens fem la idea del triatge assistencial, la prioritat quirÃºrgica, l'assistÃ¨ncia al triatge d'evacuaciÃ³.
+Un altre que nomÃ©s parla del triatge assistencial i dels vermells quirÃºrgics.
+I un altre que parla nomÃ©s del triatge de l'evacuaciÃ³.
+Nosaltres, per exemple, a Figueres el que hem fet Ã©s a cada una d'aquelles bossetes que eren per a cada una de les persones
+que tenia un rol assignat dintre l'emergÃ¨ncia, hi hem posat una cÃ²pia plastificada d'aquestes xuletes del triatge.
+Molt bÃ©.
+Dir tambÃ© com a cosa novedosa que el SEM estÃ  treballant en una aplicaciÃ³ perquÃ¨ tot aixÃ² ho puguem fer des del tablet del SEM que portem
+i puguem anar traient el paper i tot sigui com mÃ©s rÃ pid i mÃ©s interconnectat amb la xarxa perquÃ¨ els hospitals vagin rebent la informaciÃ³ i aixÃ­.
+SÃ­, perquÃ¨ aquesta Ã©s una altra. Tots aquesta gent que tens en el lloc i que intentes que no se t'escapin perquÃ¨ el caos sigui teu i nomÃ©s teu,
+en algun lloc han d'anar a espetegar. I van amb aixÃ² de l'evacuaciÃ³.
+AixÃ² que has dit que Ã©s el lloc mÃ©s complicat, em sembla que hi estic d'acord. I mira que no Ã©s que els altres siguin senzills.
+PerquÃ¨ a mÃ©s a mÃ©s es dona la circumstÃ ncia que aixÃ­ aixÃ², jo ho veig de la perspectiva rural meva.
+Ã‰s a dir, la meva nÃ²ria de trasllat depÃ¨n d'on estigui pot ser molt i molt llarga.
+Ã‰s a dir, una unitat que envio Ã©s una unitat que perdo durant molt temps abans no pugui tornar a venir.
+I aixÃ² tambÃ© ho has de tenir present de cara a la resoluciÃ³ final.
+Enviar un tio sol o enviar... aprofito que hi colÂ·loco un verd que volta per allÃ , que si Ã©s acompanyant de l'anterior suposo que Ã©s molt senzill de decidir.
+PerÃ² quan ja no Ã©s tan acompanyant, no ho sÃ©. Ã‰s una d'aquestes coses que els rurals intentem veure com resoldre.
+No, en principi els verds mai els hauries de traslladar en cap primer moment. Els hauries de traslladar encara que sigui en un autobÃºs.
 Trucar la TEISA i que vinguin i se'ls emportin per dir alguna cosa.
-Les ambulàncies les deixarem només pels pacients que necessitin una ambulància.
-Una cosa que diu META i que també diu SEM és que el pacient s'ha de portar a l'hospital que li pugui donar la solució al seu problema.
-Però el vermell quirúrgic, per exemple, pot anar a l'hospital més proper.
-Ho dic perquè tot hospital hauria d'estar preparat per atendre un vermell quirúrgic.
-Només els quirúrgics, que són els que necessiten arribar més ràpid a un hospital.
-Jo també estic, a part d'estar amb el SEM i tot el tema aquest dels incidents de múltiples víctimes,
-a l'hospital també tenim una comissió que treballa per tenir el pla dintre l'hospital.
-Llavors, fa un parell d'anys just abans del Covid, el Departament de Salut i l'àrea territorial de Girona específicament
-ens va demanar que diguéssim quants pacients podríem atendre en una situació d'aquest tipus.
+Les ambulÃ ncies les deixarem nomÃ©s pels pacients que necessitin una ambulÃ ncia.
+Una cosa que diu META i que tambÃ© diu SEM Ã©s que el pacient s'ha de portar a l'hospital que li pugui donar la soluciÃ³ al seu problema.
+PerÃ² el vermell quirÃºrgic, per exemple, pot anar a l'hospital mÃ©s proper.
+Ho dic perquÃ¨ tot hospital hauria d'estar preparat per atendre un vermell quirÃºrgic.
+NomÃ©s els quirÃºrgics, que sÃ³n els que necessiten arribar mÃ©s rÃ pid a un hospital.
+Jo tambÃ© estic, a part d'estar amb el SEM i tot el tema aquest dels incidents de mÃºltiples vÃ­ctimes,
+a l'hospital tambÃ© tenim una comissiÃ³ que treballa per tenir el pla dintre l'hospital.
+Llavors, fa un parell d'anys just abans del Covid, el Departament de Salut i l'Ã rea territorial de Girona especÃ­ficament
+ens va demanar que diguÃ©ssim quants pacients podrÃ­em atendre en una situaciÃ³ d'aquest tipus.
 Llavors, cada un dels hospitals, sobretot els comarcals de la zona de Girona,
-penso que a tot Catalunya es va fer, però Girona estic segura que sí, vàrem dir quants pacients podíem atendre
-i amb quant de temps els podríem atendre.
-És a dir, per exemple, l'hospital de Figueres ha dit que pot atendre fins a dos vermells quirúrgics,
-un inicial i un altre als 30 minuts. I això ho han fet tots els hospitals.
-És a dir, podem atendre deu vermells dels quals dos quirúrgics i si són nens, doncs poder només un.
-Això ho han dit tots els hospitals i, per tant, el SEM sap quina capacitat de resposta tenen els hospitals.
-Llavors, se suposa que en aquell punt d'evacuació també tindràs una trucada directa en coordinació de SEM
-que et dirà aquest vermell quirúrgic envia'l a Puigcerdà, aquest no, aquest ha d'anar a Barcelona.
-Llavors, això també farà que poder puguis enviar pacients més a prop per poder tornar a recuperar aquestes ambulàncies.
-L'ideal per atendre aquestes situacions de múltiples víctimes i de catàstrofes
-seria que tots els hospitals comarcals i no comarcals tinguessin un pla de catàstrofes
-i que la gent el coneixés i que féssim alguna, almenys algun simulacre cada X temps.
-Això seria recomanable, no?
-Sí, això just abans del Covid ja estàvem en això i el simulacre s'havia fet just quan va començar l'altra emergència.
-I sí, tots els hospitals estàvem en això i estàvem treballant conjuntament per poder enviar els nostres plans
-i que tothom els tingués preparats. En principi
-la feina està feta, el problema ha sigut la difusió i posar-ho en pràctica
-que aquests dos anys han sigut com si hi hagués hagut una aturada en el temps.
-Una pregunta, tornant al lloc de l'emergència o catàstrofe,
+penso que a tot Catalunya es va fer, perÃ² Girona estic segura que sÃ­, vÃ rem dir quants pacients podÃ­em atendre
+i amb quant de temps els podrÃ­em atendre.
+Ã‰s a dir, per exemple, l'hospital de Figueres ha dit que pot atendre fins a dos vermells quirÃºrgics,
+un inicial i un altre als 30 minuts. I aixÃ² ho han fet tots els hospitals.
+Ã‰s a dir, podem atendre deu vermells dels quals dos quirÃºrgics i si sÃ³n nens, doncs poder nomÃ©s un.
+AixÃ² ho han dit tots els hospitals i, per tant, el SEM sap quina capacitat de resposta tenen els hospitals.
+Llavors, se suposa que en aquell punt d'evacuaciÃ³ tambÃ© tindrÃ s una trucada directa en coordinaciÃ³ de SEM
+que et dirÃ  aquest vermell quirÃºrgic envia'l a PuigcerdÃ , aquest no, aquest ha d'anar a Barcelona.
+Llavors, aixÃ² tambÃ© farÃ  que poder puguis enviar pacients mÃ©s a prop per poder tornar a recuperar aquestes ambulÃ ncies.
+L'ideal per atendre aquestes situacions de mÃºltiples vÃ­ctimes i de catÃ strofes
+seria que tots els hospitals comarcals i no comarcals tinguessin un pla de catÃ strofes
+i que la gent el coneixÃ©s i que fÃ©ssim alguna, almenys algun simulacre cada X temps.
+AixÃ² seria recomanable, no?
+SÃ­, aixÃ² just abans del Covid ja estÃ vem en aixÃ² i el simulacre s'havia fet just quan va comenÃ§ar l'altra emergÃ¨ncia.
+I sÃ­, tots els hospitals estÃ vem en aixÃ² i estÃ vem treballant conjuntament per poder enviar els nostres plans
+i que tothom els tinguÃ©s preparats. En principi
+la feina estÃ  feta, el problema ha sigut la difusiÃ³ i posar-ho en prÃ ctica
+que aquests dos anys han sigut com si hi haguÃ©s hagut una aturada en el temps.
+Una pregunta, tornant al lloc de l'emergÃ¨ncia o catÃ strofe,
 qui decideix a quin hospital va cada malalt?
-El Kilo 3 o el centre coordinador o qui ho fa això?
-En principi el centre coordinador. T'ha d'ajudar a decidir en funció del triatge que has fet tu.
+El Kilo 3 o el centre coordinador o qui ho fa aixÃ²?
+En principi el centre coordinador. T'ha d'ajudar a decidir en funciÃ³ del triatge que has fet tu.
 Si tinc un vermell CAP A que necessita anar a un hospital, a quin hospital l'he de portar?
-I ell em dirà, mira, a Figueres t'estan esperant.
-Cap a Figueres. O no, mira, aquest millor porta al Trueta i llavors el següent vermell l'enviarem a Figueres.
-Molt bé, no sé si ens ha quedat alguna cosa per concretar.
-Jo penso que hem fet un repàs bastant important.
-Com a últim apunt, dir-vos que darrere dels atemptats del 17 d'agost de Barcelona,
+I ell em dirÃ , mira, a Figueres t'estan esperant.
+Cap a Figueres. O no, mira, aquest millor porta al Trueta i llavors el segÃ¼ent vermell l'enviarem a Figueres.
+Molt bÃ©, no sÃ© si ens ha quedat alguna cosa per concretar.
+Jo penso que hem fet un repÃ s bastant important.
+Com a Ãºltim apunt, dir-vos que darrere dels atemptats del 17 d'agost de Barcelona,
 el Departament de Salut ha fet un altre protocol conjuntament amb el SEM
 en el qual es prioritza la seguretat dels rescatadors, diguem,
-i que en aquest cas sí que s'ha de tractar com una situació molt diferent,
-que no ens podem posar a atendre les víctimes sense assegurar la nostra pròpia seguretat.
-Allò del protegir va primer i sí que la situació canvia molt i no ens podem fer els herois,
-sinó que hem d'esperar que CECOS, en aquest cas, que és el centre coordinador,
-ens digui que realment podem entrar a l'emergència, que ens diguin que és una zona segura
+i que en aquest cas sÃ­ que s'ha de tractar com una situaciÃ³ molt diferent,
+que no ens podem posar a atendre les vÃ­ctimes sense assegurar la nostra prÃ²pia seguretat.
+AllÃ² del protegir va primer i sÃ­ que la situaciÃ³ canvia molt i no ens podem fer els herois,
+sinÃ³ que hem d'esperar que CECOS, en aquest cas, que Ã©s el centre coordinador,
+ens digui que realment podem entrar a l'emergÃ¨ncia, que ens diguin que Ã©s una zona segura
 i que la podem atendre amb la mateixa normalitat que si no fos un incident intencionat.
 Com ha canviat el cuento, eh? Abans eren els bombers els que havien de protegir i treure't els pacients i tal,
-i ara són els polis. Quin món que ens està quedant, eh?
+i ara sÃ³n els polis. Quin mÃ³n que ens estÃ  quedant, eh?
 Situacions molt diferents.
-Bé, doncs molt bé, tu. No sé si hem d'afegir alguna cosa més.
-Jo penso que m'ha quedat molt clar i ara ja estic tranquil a la pròxima guàrdia
-i jo penso que... L'Albert fa una cara així dient el que diu aquest ara.
+BÃ©, doncs molt bÃ©, tu. No sÃ© si hem d'afegir alguna cosa mÃ©s.
+Jo penso que m'ha quedat molt clar i ara ja estic tranquil a la prÃ²xima guÃ rdia
+i jo penso que... L'Albert fa una cara aixÃ­ dient el que diu aquest ara.
 Jo no estic tranquil. Jo gens tranquil.
 Si pot ser que no passi. Companys, si heu de liar-la parda, que sigui lluny, que no sigui a casa meva, sisplau.
-No, va, però tot el que sigui fer una miqueta de difusió i parlar-ne, està... està molt bé, no?
-Almenys això és allò que en anglès no diuen l'spaced repetition.
-És a dir, són coses que tu ja has d'haver après, no precisament en aquest pòdcast,
-però el fet de sentir-ho farà que allò que ja sabies recordis.
-I gràcies al Covid que ens ha enfonsat la misèria durant dos anys
+No, va, perÃ² tot el que sigui fer una miqueta de difusiÃ³ i parlar-ne, estÃ ... estÃ  molt bÃ©, no?
+Almenys aixÃ² Ã©s allÃ² que en anglÃ¨s no diuen l'spaced repetition.
+Ã‰s a dir, sÃ³n coses que tu ja has d'haver aprÃ¨s, no precisament en aquest pÃ²dcast,
+perÃ² el fet de sentir-ho farÃ  que allÃ² que ja sabies recordis.
+I grÃ cies al Covid que ens ha enfonsat la misÃ¨ria durant dos anys
 i que no hem fotut res durant dos anys que no fos Covid,
-recordar que el món segueix també té el seu...
-Perquè lo de la pandèmia aquesta del Covid també es podria interpretar com una catàstrofe, no?
-Bé, de fet és una...
-Bé, ho va ser, eh? Al principi nosaltres a Urgències ja va ser això.
-Vam reorganitzar tota l'assistència per poder atendre aquest tipus de pacients.
+recordar que el mÃ³n segueix tambÃ© tÃ© el seu...
+PerquÃ¨ lo de la pandÃ¨mia aquesta del Covid tambÃ© es podria interpretar com una catÃ strofe, no?
+BÃ©, de fet Ã©s una...
+BÃ©, ho va ser, eh? Al principi nosaltres a UrgÃ¨ncies ja va ser aixÃ².
+Vam reorganitzar tota l'assistÃ¨ncia per poder atendre aquest tipus de pacients.
 Ens van enviar recursos de tot arreu, no?
-Per fer... el mes de març, eh? Ara ja no, ara ja és la normalitat, però ja va ser així, no?
-En realitat vam zonificar el servei d'Urgències, vam decidir on atendrien cada pacient,
-com els atendríem, no? Quins circuits seguirien...
-I els vam prioritzar i vam fer, doncs, una miqueta això.
-La diferència és que encara no l'hem tancat, aquest episodi, no?
-És com un tsunami, que van arribant onades, no?
-I encara, bé, esperem que algun dia sigui l'última, però bé.
-I ara que hem dit això del Covid i de les múltiples víctimes,
-que tot el que hem parlat de les múltiples víctimes està molt pensat en...
-Perquè és el més habitual, entenc, que és en episodis molt puntuals de molta energia, no?
-Molt trauma. Però hi ha emergències o múltiples víctimes que no ho eren.
-Ara imagineu-vos el que havia de ser entrar en una residència d'avis
+Per fer... el mes de marÃ§, eh? Ara ja no, ara ja Ã©s la normalitat, perÃ² ja va ser aixÃ­, no?
+En realitat vam zonificar el servei d'UrgÃ¨ncies, vam decidir on atendrien cada pacient,
+com els atendrÃ­em, no? Quins circuits seguirien...
+I els vam prioritzar i vam fer, doncs, una miqueta aixÃ².
+La diferÃ¨ncia Ã©s que encara no l'hem tancat, aquest episodi, no?
+Ã‰s com un tsunami, que van arribant onades, no?
+I encara, bÃ©, esperem que algun dia sigui l'Ãºltima, perÃ² bÃ©.
+I ara que hem dit aixÃ² del Covid i de les mÃºltiples vÃ­ctimes,
+que tot el que hem parlat de les mÃºltiples vÃ­ctimes estÃ  molt pensat en...
+PerquÃ¨ Ã©s el mÃ©s habitual, entenc, que Ã©s en episodis molt puntuals de molta energia, no?
+Molt trauma. PerÃ² hi ha emergÃ¨ncies o mÃºltiples vÃ­ctimes que no ho eren.
+Ara imagineu-vos el que havia de ser entrar en una residÃ¨ncia d'avis
 que quedava el 10% de la plantilla durant dos dies.
-És a dir, allò són múltiples víctimes. El que passa és que allà ningú s'ha fet mal.
-Però saber què has de començar a triar allà, no?
-Però això, un 80% dels residents de segons on, malalts de Covid.
-Aquí, tot això que hem parlat de triatges i demés, aquí...
-Bé, en realitat faries el mateix.
-Aquí no hi ha ningú que sigui...
-El que li costa respirar anirà davant del que no li costa.
-Sí, sí.
-O penso també ara que també estan de moda això dels múltiples víctimes intencionats.
+Ã‰s a dir, allÃ² sÃ³n mÃºltiples vÃ­ctimes. El que passa Ã©s que allÃ  ningÃº s'ha fet mal.
+PerÃ² saber quÃ¨ has de comenÃ§ar a triar allÃ , no?
+PerÃ² aixÃ², un 80% dels residents de segons on, malalts de Covid.
+AquÃ­, tot aixÃ² que hem parlat de triatges i demÃ©s, aquÃ­...
+BÃ©, en realitat faries el mateix.
+AquÃ­ no hi ha ningÃº que sigui...
+El que li costa respirar anirÃ  davant del que no li costa.
+SÃ­, sÃ­.
+O penso tambÃ© ara que tambÃ© estan de moda aixÃ² dels mÃºltiples vÃ­ctimes intencionats.
 Si en comptes de fer explotar coses, comences a tirar porqueries.
-Digue-n'hi, el cas aquell del gas sarín del metro de Japó, no?
-Aquí moltes de les coses que tenim escrites no ho tens escrit.
-Hauràs de començar a improvisar en base a l'ABCDE, només que no serà de l'SVAT, sinó que serà de les SVA.
+Digue-n'hi, el cas aquell del gas sarÃ­n del metro de JapÃ³, no?
+AquÃ­ moltes de les coses que tenim escrites no ho tens escrit.
+HaurÃ s de comenÃ§ar a improvisar en base a l'ABCDE, nomÃ©s que no serÃ  de l'SVAT, sinÃ³ que serÃ  de les SVA.
 Sense la T, a darrere.
-En realitat l'assistència no discerneix molt.
+En realitat l'assistÃ¨ncia no discerneix molt.
 El tipus de ferides seran unes que unes altres.
-És evident que no tindran aquells criteris, aquelles ferides greus rellevants,
-però els criteris CAP sí que els tindràs, no?
-Si tenen inestabilitat hemodinàmica, si necessiten intubació,
-si tenen una alteració en el Glasgow motor, no?
-Al final li treus la part traumàtica, però l'altre, en el meu punt de vista, segueix vigent.
-Si tens clar els objectius de cada zona i de cada moment de la catàstrofe,
-i quina és la missió, t'hauràs d'adaptar si és més traumàtic, o més per un agent químic, o per un agent biològic.
-No ho sé.
-Però com més sàpigues del que més habitual és, potser te'n sortiràs millor,
-o quedarem més ben parats tots si ho tenim ben estudiat i ben practicat.
+Ã‰s evident que no tindran aquells criteris, aquelles ferides greus rellevants,
+perÃ² els criteris CAP sÃ­ que els tindrÃ s, no?
+Si tenen inestabilitat hemodinÃ mica, si necessiten intubaciÃ³,
+si tenen una alteraciÃ³ en el Glasgow motor, no?
+Al final li treus la part traumÃ tica, perÃ² l'altre, en el meu punt de vista, segueix vigent.
+Si tens clar els objectius de cada zona i de cada moment de la catÃ strofe,
+i quina Ã©s la missiÃ³, t'haurÃ s d'adaptar si Ã©s mÃ©s traumÃ tic, o mÃ©s per un agent quÃ­mic, o per un agent biolÃ²gic.
+No ho sÃ©.
+PerÃ² com mÃ©s sÃ pigues del que mÃ©s habitual Ã©s, potser te'n sortirÃ s millor,
+o quedarem mÃ©s ben parats tots si ho tenim ben estudiat i ben practicat.
 Tot serveix.
-Això de fer servir el Glasgow motor també està ben pensat.
-Perquè fer servir el Glasgow sencer... ja és complicat de normal.
-Hem fet un pòdcast d'això també.
-Imagina't ara aquí amb el sidral aquest, que aquí el Glasgow motor, que també té el seu què,
-perquè l'acció anormal també costa, no és senzill, almenys simplifica una miqueta el tema.
-Això del Glasgow motor ho fem servir només en el triatge aquest META,
-i no pas en l'START, perquè si aquí també els no sanitaris fèieu servir el triatge motor també els pot costar.
+AixÃ² de fer servir el Glasgow motor tambÃ© estÃ  ben pensat.
+PerquÃ¨ fer servir el Glasgow sencer... ja Ã©s complicat de normal.
+Hem fet un pÃ²dcast d'aixÃ² tambÃ©.
+Imagina't ara aquÃ­ amb el sidral aquest, que aquÃ­ el Glasgow motor, que tambÃ© tÃ© el seu quÃ¨,
+perquÃ¨ l'acciÃ³ anormal tambÃ© costa, no Ã©s senzill, almenys simplifica una miqueta el tema.
+AixÃ² del Glasgow motor ho fem servir nomÃ©s en el triatge aquest META,
+i no pas en l'START, perquÃ¨ si aquÃ­ tambÃ© els no sanitaris fÃ¨ieu servir el triatge motor tambÃ© els pot costar.
 No, en l'START es fa servir si obeeix ordres senzilles.
-Que si les obeeix és groc, perquè no era verd abans, després passa a ser groc, si et fa cas.
-Sí, exacte.
-Molt bé, molt bé.
-Doncs res, deixem tancada aquesta situació de múltiples víctimes.
-Moltes gràcies, Aurora, per la teva companyia i per la teva participació en aquest EMpodcat,
-que segur que jo penso que serà interessant per tots els sanitaris que treballem en aquestes zones que parlem català.
+Que si les obeeix Ã©s groc, perquÃ¨ no era verd abans, desprÃ©s passa a ser groc, si et fa cas.
+SÃ­, exacte.
+Molt bÃ©, molt bÃ©.
+Doncs res, deixem tancada aquesta situaciÃ³ de mÃºltiples vÃ­ctimes.
+Moltes grÃ cies, Aurora, per la teva companyia i per la teva participaciÃ³ en aquest EMpodcat,
+que segur que jo penso que serÃ  interessant per tots els sanitaris que treballem en aquestes zones que parlem catalÃ .
 I veiem si ens podem trobar en algun altre episodi.
-Sí, millor en un altre episodi que no pas en un sidral.
-Sí.
-Exacte. Moltes gràcies per haver-me convidat i molt contenta d'estar aquí a l'EMpodcat.
-Molt bé, i fins aquí el tema d'avui. Ara ens toca la secció de l'urgemmot. Xavi, què tens pensat per avui?
-Sí, aviam, tenim una sèrie de termes que en català els podríem millorar, perquè crec que moltes vegades no els fem servir correctament.
-I és, per exemple, aquella situació en què ens arriba un pacient que no pot moure una extremitat,
-o extremitat superior o inferior, o té una pèrdua de força, que n'hauríem de dir que és una hemiplegia.
+SÃ­, millor en un altre episodi que no pas en un sidral.
+SÃ­.
+Exacte. Moltes grÃ cies per haver-me convidat i molt contenta d'estar aquÃ­ a l'EMpodcat.
+Molt bÃ©, i fins aquÃ­ el tema d'avui. Ara ens toca la secciÃ³ de l'urgemmot. Xavi, quÃ¨ tens pensat per avui?
+SÃ­, aviam, tenim una sÃ¨rie de termes que en catalÃ  els podrÃ­em millorar, perquÃ¨ crec que moltes vegades no els fem servir correctament.
+I Ã©s, per exemple, aquella situaciÃ³ en quÃ¨ ens arriba un pacient que no pot moure una extremitat,
+o extremitat superior o inferior, o tÃ© una pÃ¨rdua de forÃ§a, que n'haurÃ­em de dir que Ã©s una hemiplegia.
 Normalment jo sempre n'havia dit, o hi havia sentit, que un pacient tenia una hemiplegia,
-però correctament no porta accent, n'hauríem de dir una hemiplegia.
-Perquè aquesta hemiplegia podria ser un signe d'un atac isquèmic transitori,
-que és la forma correcta del que en diem habitualment un AIT, que abans en dèiem un accident isquèmic transitori.
-Aquest accident no és correcte, n'hauríem de dir en català un atac isquèmic transitori.
-Perquè això també podria ser una manifestació d'un infart lacunar.
-No en diem un infart llacunar, sinó que és un infart lacunar.
-Aquest pacient, que el tens a urgències, en aquestes situacions que ens trobem avui en dia,
-li farem amb un escobilló, li farem un frotis nasal per veure si té algun patogen respiratori.
-Entre aquests patogens respiratoris, ara a més a més hi afegim els habituals,
-com pot ser el virus sincític respiratori, que no és el virus respiratori sincitial,
-sinó que és el virus sincític respiratori.
-I aquest malalt que teníem amb aquest infart cerebral es podria complicar i podria fer un estat epilèptic.
-Aquest estat epilèptic no és el que abans en dèiem erròniament un estatus epilèptic,
-sinó que n'hauríem de dir un estat epilèptic.
+perÃ² correctament no porta accent, n'haurÃ­em de dir una hemiplegia.
+PerquÃ¨ aquesta hemiplegia podria ser un signe d'un atac isquÃ¨mic transitori,
+que Ã©s la forma correcta del que en diem habitualment un AIT, que abans en dÃ¨iem un accident isquÃ¨mic transitori.
+Aquest accident no Ã©s correcte, n'haurÃ­em de dir en catalÃ  un atac isquÃ¨mic transitori.
+PerquÃ¨ aixÃ² tambÃ© podria ser una manifestaciÃ³ d'un infart lacunar.
+No en diem un infart llacunar, sinÃ³ que Ã©s un infart lacunar.
+Aquest pacient, que el tens a urgÃ¨ncies, en aquestes situacions que ens trobem avui en dia,
+li farem amb un escobillÃ³, li farem un frotis nasal per veure si tÃ© algun patogen respiratori.
+Entre aquests patogens respiratoris, ara a mÃ©s a mÃ©s hi afegim els habituals,
+com pot ser el virus sincÃ­tic respiratori, que no Ã©s el virus respiratori sincitial,
+sinÃ³ que Ã©s el virus sincÃ­tic respiratori.
+I aquest malalt que tenÃ­em amb aquest infart cerebral es podria complicar i podria fer un estat epilÃ¨ptic.
+Aquest estat epilÃ¨ptic no Ã©s el que abans en dÃ¨iem errÃ²niament un estatus epilÃ¨ptic,
+sinÃ³ que n'haurÃ­em de dir un estat epilÃ¨ptic.
 I si finalment la cosa ja acaba complicant-se, com estem fent en aquests episodis
-d'incident de múltiples víctimes, que acaba malament per molta gent,
-en últimes instàncies, quan veiem que el pacient està en últimes hores de vida,
-el que hauríem de fer és una adequació de les actuacions sanitàries,
-no una limitació de l'esforç terapèutic, sinó que el terme adequat
-i que es recomana actualment és parlar d'adequació de les actuacions sanitàries.
-I crec que res més. No sé si tu, Albert, tenies algun urgemmot per comentar.
-Quasi m'acabo de quedar hemiplègic amb tots els que acabes de llençar en un minut.
-No estic hemiplègic, però sí que tinc una contractura amb un bonic punt de gatell
-que està just aquí darrere. No ho veieu, però està just aquí darrere.
-Just aquest punt, apretes allà i aquest gatell fa molta... molesta.
+d'incident de mÃºltiples vÃ­ctimes, que acaba malament per molta gent,
+en Ãºltimes instÃ ncies, quan veiem que el pacient estÃ  en Ãºltimes hores de vida,
+el que haurÃ­em de fer Ã©s una adequaciÃ³ de les actuacions sanitÃ ries,
+no una limitaciÃ³ de l'esforÃ§ terapÃ¨utic, sinÃ³ que el terme adequat
+i que es recomana actualment Ã©s parlar d'adequaciÃ³ de les actuacions sanitÃ ries.
+I crec que res mÃ©s. No sÃ© si tu, Albert, tenies algun urgemmot per comentar.
+Quasi m'acabo de quedar hemiplÃ¨gic amb tots els que acabes de llenÃ§ar en un minut.
+No estic hemiplÃ¨gic, perÃ² sÃ­ que tinc una contractura amb un bonic punt de gatell
+que estÃ  just aquÃ­ darrere. No ho veieu, perÃ² estÃ  just aquÃ­ darrere.
+Just aquest punt, apretes allÃ  i aquest gatell fa molta... molesta.
 Aquest gatell, eh? Aquest punt gatell.
-Que no sé com es deu dir malament, perquè jo sempre he sentit dir punt de gatell.
-O sigui que potser per una cosa que diem bé en català aprofitem-ho, no?
-Sí, no sé com en dèiem. En castellà deu ser un punto gatillo, no?
-En castellà en diuen punto gatillo. No sé...
-Jo no ho he fet servir mai, tu. No ho sé.
-Molt bé, molt bé.
-Molt bé. I fins aquí l'urgemmot.
+Que no sÃ© com es deu dir malament, perquÃ¨ jo sempre he sentit dir punt de gatell.
+O sigui que potser per una cosa que diem bÃ© en catalÃ  aprofitem-ho, no?
+SÃ­, no sÃ© com en dÃ¨iem. En castellÃ  deu ser un punto gatillo, no?
+En castellÃ  en diuen punto gatillo. No sÃ©...
+Jo no ho he fet servir mai, tu. No ho sÃ©.
+Molt bÃ©, molt bÃ©.
+Molt bÃ©. I fins aquÃ­ l'urgemmot.
 Ara toquen les recomanacions d'aquest episodi, d'aquest mes, de fet.
 Va, Xavi, quina tens tu?
-Sí, jo fa temps vaig veure una eina, una puntuació,
-que ens servia per tal d'identificar aquells pacients que tenien una infecció,
-que venien a urgències en una clínica infecciosa,
-per ser capaços de fer una predicció sobre quin d'aquests malalts faria una bacterièmia.
-Sabem que un 15% dels pacients que venen a urgències venen per quadres infecciosos
-i d'aquests n'hi ha un petit tant per cent que faran bacterièmia,
-que la bacterièmia es defineix com la presència de bacteris vius a la sang
+SÃ­, jo fa temps vaig veure una eina, una puntuaciÃ³,
+que ens servia per tal d'identificar aquells pacients que tenien una infecciÃ³,
+que venien a urgÃ¨ncies en una clÃ­nica infecciosa,
+per ser capaÃ§os de fer una predicciÃ³ sobre quin d'aquests malalts faria una bacteriÃ¨mia.
+Sabem que un 15% dels pacients que venen a urgÃ¨ncies venen per quadres infecciosos
+i d'aquests n'hi ha un petit tant per cent que faran bacteriÃ¨mia,
+que la bacteriÃ¨mia es defineix com la presÃ¨ncia de bacteris vius a la sang
 i que nosaltres ho demostrem amb un hemocultiu positiu per a algun bacteri.
-Aquests pacients en una clínica infecciosa, si a més a més fan una bacterièmia,
-és un factor de mortalitat.
-Per tant, és important identificar aquests pacients.
+Aquests pacients en una clÃ­nica infecciosa, si a mÃ©s a mÃ©s fan una bacteriÃ¨mia,
+Ã©s un factor de mortalitat.
+Per tant, Ã©s important identificar aquests pacients.
 Aleshores, hi ha molts scores, hi ha quantitat des de fa molts anys
 que es fan diferents escales, puntuacions,
 per veure de quins d'aquests malalts infecciosos
-tenen més risc de fer bacterièmies i, per tant, més mortalitat.
-I un que veig molt fàcil i que és molt recent
-i que es pot aplicar molt fàcilment al servei d'urgències,
-el podeu trobar en una pàgina web, que l'han fet específicament per això,
-que es diu, a la pàgina web heu de posar mpbscore.urgenciasclinico.
+tenen mÃ©s risc de fer bacteriÃ¨mies i, per tant, mÃ©s mortalitat.
+I un que veig molt fÃ cil i que Ã©s molt recent
+i que es pot aplicar molt fÃ cilment al servei d'urgÃ¨ncies,
+el podeu trobar en una pÃ gina web, que l'han fet especÃ­ficament per aixÃ²,
+que es diu, a la pÃ gina web heu de posar mpbscore.urgenciasclinico.
 Vosaltres poseu en el Google mpbscore
-i ja veureu que un dels primers enllaços que us aporta el Google
-és aquesta pàgina web, que només hi ha això, hi ha l'score,
+i ja veureu que un dels primers enllaÃ§os que us aporta el Google
+Ã©s aquesta pÃ gina web, que nomÃ©s hi ha aixÃ², hi ha l'score,
 i tu vas seleccionant cada un dels apartats
-i és molt fàcil de fer perquè et demana coses molt senzilles
-com és ara la temperatura, l'índex de Charlson,
-la freqüència respiratòria, leucos, si té calfreds o no,
+i Ã©s molt fÃ cil de fer perquÃ¨ et demana coses molt senzilles
+com Ã©s ara la temperatura, l'Ã­ndex de Charlson,
+la freqÃ¼Ã¨ncia respiratÃ²ria, leucos, si tÃ© calfreds o no,
 les plaquetes i la procalcitonina.
-Són aquests set ítems que són els que ens demanen
-i res, tu selecciones aquests quatre factors, li dius que et calculi la puntuació
-i en funció d'això et donarà una escala que et diu la mortalitat que té
-en funció dels paràmetres que tu li has marcat
-i què li hauries de fer, si el pacient realment requereix o no requereix hemocultius,
-si requereix o no requereix antibiòtics
-i si requereix o no requereix ingrés hospitalari.
-Això és una eina més, complementària, el més important és com està l'estat clínic del malalt,
-si el malalt és un malalt sèptic xocat, evidentment que li faràs hemocultius,
-evidentment que li posaràs antibiòtic i també és una eina complementària
-a la situació basal prèvia del pacient i a l'òrgan afectat.
-No és el mateix tindre una infecció urinària que tindre una meningitis.
-És a dir, és una eina d'ajuda a preveure quins pacients tindran una bacterièmia
-i això ens pot ajudar a complementar, a decidir si li posem antibiòtics,
+SÃ³n aquests set Ã­tems que sÃ³n els que ens demanen
+i res, tu selecciones aquests quatre factors, li dius que et calculi la puntuaciÃ³
+i en funciÃ³ d'aixÃ² et donarÃ  una escala que et diu la mortalitat que tÃ©
+en funciÃ³ dels parÃ metres que tu li has marcat
+i quÃ¨ li hauries de fer, si el pacient realment requereix o no requereix hemocultius,
+si requereix o no requereix antibiÃ²tics
+i si requereix o no requereix ingrÃ©s hospitalari.
+AixÃ² Ã©s una eina mÃ©s, complementÃ ria, el mÃ©s important Ã©s com estÃ  l'estat clÃ­nic del malalt,
+si el malalt Ã©s un malalt sÃ¨ptic xocat, evidentment que li farÃ s hemocultius,
+evidentment que li posarÃ s antibiÃ²tic i tambÃ© Ã©s una eina complementÃ ria
+a la situaciÃ³ basal prÃ¨via del pacient i a l'Ã²rgan afectat.
+No Ã©s el mateix tindre una infecciÃ³ urinÃ ria que tindre una meningitis.
+Ã‰s a dir, Ã©s una eina d'ajuda a preveure quins pacients tindran una bacteriÃ¨mia
+i aixÃ² ens pot ajudar a complementar, a decidir si li posem antibiÃ²tics,
 si li podem donar d'alta o si li fem uns hemocultius.
-I és molt fàcil de fer i teniu una pàgina a la web exclusiva, que només hi ha aquest score,
-aquesta puntuació, que és això, mpbscore.urgenciasclinico.
-Quan explicaves això pensava que no sé fins a quin punt això altera la teva presa de decisions
-perquè als més greus els és igual.
-Suposo que és pel grup aquest d'entremig que no tens clar què has de fer amb ells,
-perquè pels altres ja és tan evident que no canviarà res fent aquest score, et quedaries amb el...
-Exacte, si tu tens, per exemple, la majoria de bacterièmies són d'origen urinari o d'origen respiratori.
-Aleshores, no tothom que ve amb un quadre de, no sé, una pneumònia lleu o una bronquitis amb febre i tal,
-que és un quadre infecciós, doncs potser això et pot ajudar a decidir si li trec hemocultius
-o no val la pena treure hemocultius, perquè sabem que les contaminacions dels hemocultius són molt importants
-i que després això indueix tractar amb antibiòtics, etcètera, etcètera, etcètera.
-I és una despesa i un temps i un consum d'antibiòtics que faran resistències.
-Per tant, en aquests pacients que dius, ostres, no sé si deixar-lo 24 hores o ingressar-lo o donar l'alta
-perquè està justet, doncs això et pot ajudar.
-Evidentment, el que té una meningitis o el que està sèptic i xocat, és igual,
-li faràs hemos, li faràs antibiòtics i li ingressaràs. Per tant, no t'ajudarà.
-Però els que estan així intermitjos, jo penso que sí que pot ser una bona eina.
-Igual perquè els d'interna comprin.
-Mira, és que té un MPB score de tant, com que abans de reconèixer que no saben què els estàs parlant,
+I Ã©s molt fÃ cil de fer i teniu una pÃ gina a la web exclusiva, que nomÃ©s hi ha aquest score,
+aquesta puntuaciÃ³, que Ã©s aixÃ², mpbscore.urgenciasclinico.
+Quan explicaves aixÃ² pensava que no sÃ© fins a quin punt aixÃ² altera la teva presa de decisions
+perquÃ¨ als mÃ©s greus els Ã©s igual.
+Suposo que Ã©s pel grup aquest d'entremig que no tens clar quÃ¨ has de fer amb ells,
+perquÃ¨ pels altres ja Ã©s tan evident que no canviarÃ  res fent aquest score, et quedaries amb el...
+Exacte, si tu tens, per exemple, la majoria de bacteriÃ¨mies sÃ³n d'origen urinari o d'origen respiratori.
+Aleshores, no tothom que ve amb un quadre de, no sÃ©, una pneumÃ²nia lleu o una bronquitis amb febre i tal,
+que Ã©s un quadre infecciÃ³s, doncs potser aixÃ² et pot ajudar a decidir si li trec hemocultius
+o no val la pena treure hemocultius, perquÃ¨ sabem que les contaminacions dels hemocultius sÃ³n molt importants
+i que desprÃ©s aixÃ² indueix tractar amb antibiÃ²tics, etcÃ¨tera, etcÃ¨tera, etcÃ¨tera.
+I Ã©s una despesa i un temps i un consum d'antibiÃ²tics que faran resistÃ¨ncies.
+Per tant, en aquests pacients que dius, ostres, no sÃ© si deixar-lo 24 hores o ingressar-lo o donar l'alta
+perquÃ¨ estÃ  justet, doncs aixÃ² et pot ajudar.
+Evidentment, el que tÃ© una meningitis o el que estÃ  sÃ¨ptic i xocat, Ã©s igual,
+li farÃ s hemos, li farÃ s antibiÃ²tics i li ingressarÃ s. Per tant, no t'ajudarÃ .
+PerÃ² els que estan aixÃ­ intermitjos, jo penso que sÃ­ que pot ser una bona eina.
+Igual perquÃ¨ els d'interna comprin.
+Mira, Ã©s que tÃ© un MPB score de tant, com que abans de reconÃ¨ixer que no saben quÃ¨ els estÃ s parlant,
 diuen, vale, vale, ingressa'l.
-Ah, ingressa'l, ingressa'l. Doncs sí, no et dic pas que no.
-Molt bé. Mira, jo tinc una recomanació que no sé massa bé com explicar-la.
+Ah, ingressa'l, ingressa'l. Doncs sÃ­, no et dic pas que no.
+Molt bÃ©. Mira, jo tinc una recomanaciÃ³ que no sÃ© massa bÃ© com explicar-la.
 Aquest mes de gener de 2022, resulta que el compte de Twitter de la Difficult Airway Society,
-Trainees, és a dir, suposo que és un compte educatiu de la Societat de la Via Aèria difícil,
-ha posat un hashtag, aprofitant el joc de paraules de January en anglès,
-en comptes de... l'etiqueta, en comptes de ser January, és Januaryway,
-en què cada dia del mes de gener de 2022 posen una infografia, una informació sobre un punt concret.
+Trainees, Ã©s a dir, suposo que Ã©s un compte educatiu de la Societat de la Via AÃ¨ria difÃ­cil,
+ha posat un hashtag, aprofitant el joc de paraules de January en anglÃ¨s,
+en comptes de... l'etiqueta, en comptes de ser January, Ã©s Januaryway,
+en quÃ¨ cada dia del mes de gener de 2022 posen una infografia, una informaciÃ³ sobre un punt concret.
 Per exemple, veig que el 15 de gener, el Januairway parlava de les traqueostomies.
-I tens allà una bonica infografia que t'explica de les traqueostomies què has de saber.
+I tens allÃ  una bonica infografia que t'explica de les traqueostomies quÃ¨ has de saber.
 Un altre dia parlaven del canviador de tubs de Heschman.
 Un altre, mira, avui. Mira, just avui parlen d'equipament extra per fer una cricotirotomia.
-Us sona això de la cricotirotomia, de l'episodi anterior.
-En vam parlar un dia, sí.
-Sí, sí. Doncs això, que és... mira, durant aquest mes de gener de 2022,
+Us sona aixÃ² de la cricotirotomia, de l'episodi anterior.
+En vam parlar un dia, sÃ­.
+SÃ­, sÃ­. Doncs aixÃ², que Ã©s... mira, durant aquest mes de gener de 2022,
 doncs cada dia pots llegir-te una d'aquestes infografies,
-torna a ser el mateix de la repetició espaiada, de quelcom que potser ja sabies,
-doncs mira, amb això te'n recordaries i no quedaria en aquell bagul de records oblidats que tenim tots dins del nostre cap.
-I això ho tenim en un hashtag al Twitter, eh?
-Exactament. En un hashtag al Twitter, que no sé massa bé com apuntar-ho a les notes de l'episodi,
-no sé com posar-ho.
+torna a ser el mateix de la repeticiÃ³ espaiada, de quelcom que potser ja sabies,
+doncs mira, amb aixÃ² te'n recordaries i no quedaria en aquell bagul de records oblidats que tenim tots dins del nostre cap.
+I aixÃ² ho tenim en un hashtag al Twitter, eh?
+Exactament. En un hashtag al Twitter, que no sÃ© massa bÃ© com apuntar-ho a les notes de l'episodi,
+no sÃ© com posar-ho.
 En fi, Difficult Airways Society Trainees, amb l'etiqueta JanuAirway.
-Ho mirarem, ho mirarem. Molt bé.
-Molt bé, doncs fins aquí aquest nové episodi de l'EMpodcat.
+Ho mirarem, ho mirarem. Molt bÃ©.
+Molt bÃ©, doncs fins aquÃ­ aquest novÃ© episodi de l'EMpodcat.
 Esperem que us hagi agradat.
 Com sempre, doneu-nos els vostres m'agrada, si ho creieu convenient,
 subscriviu-vos, feu-ho saber als altres, i si teniu alguna cosa per explicar,
 contacteu-nos, que podem organitzar una altra trobada com la que hem fet avui amb l'Aurora.
-Vinga, que vagi molt bé i gràcies per escoltar-nos.
-Vinga, fins la propera. Moltes gràcies.
+Vinga, que vagi molt bÃ© i grÃ cies per escoltar-nos.
+Vinga, fins la propera. Moltes grÃ cies.
