@@ -1,0 +1,31 @@
+name: Check encoding
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  utf8:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Skip the audio files, they are large and not needed here
+          sparse-checkout: |
+            /*
+            !*.mp3
+          sparse-checkout-cone-mode: false
+      - name: Check that text files are UTF-8
+        run: |
+          failed=0
+          while IFS= read -r -d '' file; do
+            if ! iconv -f UTF-8 -t UTF-8 "$file" > /dev/null 2>&1; then
+              echo "::error file=$file::Not valid UTF-8"
+              failed=1
+            fi
+          done < <(git ls-files -z '*.txt' '*.srt' '*.ass' '*.md')
+          exit $failed
